@@ -1,0 +1,4 @@
+﻿code,severity,count
+duplicate_key,warning,4
+missing_zhCN,warning,90
+official_placeholder_divergence,warning,28

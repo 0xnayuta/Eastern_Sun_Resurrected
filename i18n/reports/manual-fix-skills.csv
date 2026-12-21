@@ -1,0 +1,49 @@
+﻿file,key,zhCN
+skills.json,Eskillphoenix3,充能 3 - 冰霜新星伤害: %d-%d
+skills.json,PoisLenplev,%s: 每等级 %+d%% 毒素时间
+skills.json,PsychicWardLongDesc,"创造一个精神护盾，提升各种防御
+并能短暂击晕近战攻击者"
+skills.json,PsychicWardShortDesc,"创造一个精神护盾，提升各种防御
+并能短暂击晕近战攻击者"
+skills.json,Skillld281,"充能技能
+为终结技添加特殊效果
+必须使用龙型终结技或
+普通攻击来释放充能
+陨石充能 - 持续增加火焰伤害
+连锁闪电充能 - 会从墙壁弹向附近敌人
+冰霜新星充能 - 命中时释放二次爆炸
+必定命中"
+skills.json,StrSkill10,固定命中值: %+d
+skills.json,StrSkill38,敌人物理伤害: %+d%%
+skills.json,StrSkill4,物理伤害: %d-%d
+skills.json,StrSkillDemonAllResist,恶魔所有抗性: %+d%%
+skills.json,StrSkillDemonicMasteryDemonDamage,恶魔伤害: %+d%%
+skills.json,StrSkillDemonicMasteryDemonLife,恶魔总生命: %+d%%
+skills.json,StrSkillPhysicalReductionDemon,恶魔物理与魔法抗性: %+d%%
+skills.json,skillld101,召唤一道穿刺的神圣能量箭，它分裂成 6 道额外的汇聚箭矢
+skills.json,skillld102,激活时，光环会以天堂之火伤害附近的敌人
+skills.json,skillld106,"多次攻击你面前的多个敌人
+热诚让你进入神圣狂热，在激活时提高你的伤害和攻击速度并强化你的其他战斗技能，持续 15 秒
+「十字惩戒」- 有几率使伤害和目标数量加倍
+「复仇」- 有几率造成两倍伤害
+「审判」- 有几率额外重复一次"
+skills.json,skillld107,"向敌方目标或位置冲锋。击中敌方
+目标会释放伤害冲击波，对附近所有敌人造成伤害
+同时对主要目标施加盾击，并施加额外打击
+冲锋被视为引导技能"
+skills.json,skillld114,激活时，光环会冻住附近的怪物
+skills.json,skillld132,猛跃到空中，并在着地时击退附近的敌人，同时降低他们的物理抗性
+skills.json,skillld135,被动 - 提升你的命中值
+skills.json,skillld23,被动 - 提高你的命中值
+skills.json,skillld43,"利用你的心灵力量攻击目标敌人及其
+周围的敌人，逐渐削弱他们的闪电抗性，持续 2 秒"
+skills.json,skillld69,被动: 提高骷髅召唤物的各项属性
+skills.json,skillld74,"对被击杀的怪物尸体施放，使其爆炸并伤害周围敌人。
+若有 50% 以上的伤害转换为魔法，则伤害将依照魔法而非物理法术伤害进行加成。"
+skills.json,skillld79,被动: 强化你的傀儡
+skills.json,skillname146,上古之怒
+skills.json,skillxld118,激活时，光环会引发电流脉冲，对附近的敌人造成伤害
+skills.json,skillxld31,"发射箭矢或弩箭，冻结范围内的敌人。
+基础技能点数达 20 点时，每三支箭或弩箭会强化，
+产生追踪并摧毁敌人的冰霜碎片
+必定命中"

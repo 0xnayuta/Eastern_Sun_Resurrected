@@ -1,0 +1,44 @@
+﻿file,key,enUS,zhCN
+item-modifiers.json,ModStr2h,Increase Maximum Mana %+d%%,%+d%% 法力最大值
+item-modifiers.json,ModStr4c,%+d%% Bonus to Attack Rating,%+d%% 加成命中值
+item-modifiers.json,ItemStatsrejuv1new,Heals 25%% Life and Mana,恢复 25%% 生命和法力
+item-modifiers.json,ItemStatsrejuv2,Heals 50%% Life and Mana,恢复 50% 生命和法力
+item-modifiers.json,elixirofattributesdesc,Grants +%d to All Attributes for 45 seconds,45 秒内 +%d 所有属性
+item-modifiers.json,elixirofskilldesc,Grants +%d to All Skills for 45 seconds,45 秒内 +%d 所有技能
+item-modifiers.json,elixirofphasingdesc,Grants -%d%% Target Defense and Phasing for 45 seconds,45 秒内 -%d%% 目标防御并进入相位状态
+item-modifiers.json,elixirofshieldingdesc,Grants +%d%% to All Maximum Resistances for 45 seconds,45 秒内 +%d%% 所有最大抗性
+item-modifiers.json,elixirofslaughterdesc,Grants +%d%% Enhanced Damage for 45 seconds,45 秒内 +%d%% 强化伤害
+item-modifiers.json,elixirofknowledgedesc,Grants +%d%% Experience Gained for 45 seconds,45 秒内 +%d%% 获得经验
+item-modifiers.json,elixirofspeeddesc,Grants +%d%% to All Speeds for 45 seconds,45 秒内 +%d%% 所有速度
+item-modifiers.json,elixirofluckdesc,Grants +%d%% Magic and Gold Find for 45 seconds,45 秒内 +%d%% 掉宝率与金币获取量
+item-modifiers.json,elixirofstealdesc,Grants +%d%% Life and Mana Steal for 45 seconds,45 秒内 +%d%% 生命与法力偷取
+item-modifiers.json,elixirofdeadlycritsdesc,Grants +%d%% Critical Damage for 45 seconds,45 秒内 +%d%% 暴击伤害
+item-modifiers.json,elixirofquicknessdesc,Grants +%d%% Dodge for 45 seconds,45 秒内 +%d%% 闪避
+item-modifiers.json,elixirofabsolutiondesc,Grants +%d%% Curse Resistance and Poison Length Reduction for 45 seconds,45 秒内 +%d%% 诅咒抗性与毒素持续时间缩短
+item-modifiers.json,elixirofpotencydesc,Grants +%d%% Spell Damage for 45 seconds,45 秒内 +%d%% 法术伤害
+item-modifiers.json,elixirofthegiantdesc,Grants +%d%% Bonus to Strength and Crushing Blow for 45 seconds,45 秒内 +%d%% 力量与粉碎打击加成
+item-modifiers.json,elixirofthefelinedesc,Grants +%d%% Bonus to Dexterity and Deadly Strike for 45 seconds,45 秒内 +%d%% 敏捷与致死打击加成
+item-modifiers.json,elixirofthegorilladesc,Grants +%d%% Bonus to Vitality and Total Defense Bonus for 45 seconds,45 秒内 +%d%% 活力与总防御加成
+item-modifiers.json,elixiroftheravendesc,Grants +%d%% Bonus to Energy and Skill Cooldown Reduction for 45 seconds,45 秒内 +%d%% 能量与技能冷却缩减加成
+item-modifiers.json,hatchetflurryaxebonus,%+d Hatchet Flurry Axes,%+d 飞斧乱舞之斧
+item-modifiers.json,totalpierce,%+d%% to Total Pierce Chance,%+d%% 总穿透几率
+item-modifiers.json,energyshieldabsorbdot,ÿc@Damage over time effects do not bypass energy shield,ÿc@持续伤害效果不会绕过能量护盾
+item-modifiers.json,wizendrawdesc,"speed per 8% pierce
+Gain 2% cold spell damage and 1% projectile",每 8% 穿透获得 1% 速度\n每 8% 穿透获得 2% 冰霜法术伤害和 1% 投射物速度
+item-modifiers.json,endlesshaildesc,"by 1% on striking for 2 seconds, up to 50%
+Lower the cold resist and base movement speed of enemies",击中时使敌人的冰霜抗性和基础移动速度降低 1%，持续 2 秒，最多降低 50%
+item-modifiers.json,witchwildstringdesc,"by 1% on striking for 2 seconds, up to 50%
+Lower the magic resist and base movement speed of enemies",击中时使敌人的魔法抗性和基础移动速度降低 1%，持续 2 秒，最多降低 50%
+item-modifiers.json,scopeofthehawkdesc,"drains it by 30% per second, down to -30%.
+damage per second, up to 60%. Moving or attacking
+Standing still without attacking grants 30% total bonus",站立不动且不攻击时，每秒获得 30% 总加成伤害，最多 60%。\n移动或攻击时，每秒消耗 30%，最低降至 -30%
+item-modifiers.json,lycanderflankdesc,"spears from behind, each dealing 100% weapon damage
+You have a 25% chance on melee attack to release 5 flanking",近战攻击时有 25% 几率从背后释放 5 支长矛，每支造成 100% 武器伤害
+item-modifiers.json,borgoffboltsdesc,Every fifth attack deals 100% critical strike damage and cannot miss,每第五次攻击造成 100% 暴击伤害且必定命中
+item-modifiers.json,muramasadesc,"Maximum stacks: 20
+Gain 3% total attack damage for 1.4 seconds on melee attack",最多叠加 20 层\n近战攻击时获得 3% 总攻击伤害，持续 1.4 秒
+item-modifiers.json,bladeofthereaperdesc,"Enemies you hit that are below 10% life die instantly
+on killing an enemy. Maximum stacks: 20
+Gain 5% deadly strike and 25% enhanced damage for 3 seconds",你击中的生命低于 10% 的敌人会立即死亡\n击杀敌人时获得 5% 致死打击和 25% 强化伤害，持续 3 秒\n最多叠加 20 层
+item-modifiers.json,equiponcedesc,You can only equip one of this item,此物品只能装备一件
+skills.json,barrage1,Barrage,弹幕

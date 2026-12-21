@@ -1,0 +1,34 @@
+﻿file,key,esr_enUS,esr_zhCN,suggested_zhCN,action,note
+item-gems.json,GemXp1,"ÿc8Helms, Boots:ÿc0",ÿc8头盔，靴子：ÿc0,ÿc8头盔，靴子:ÿc0,fix,官方术语对齐
+item-gems.json,GemXp2,"ÿc8Shields, Armor, Belts:ÿc0",ÿc8盾牌、盔甲、腰带：ÿc0,ÿc8盾牌、盔甲、腰带:ÿc0,fix,官方术语对齐
+item-gems.json,GemXp3,"ÿc8Weapons, Gloves, Quivers:ÿc0",ÿc8武器、手套、箭袋：ÿc0,ÿc8武器、手套、箭袋:ÿc0,fix,官方术语对齐
+item-gems.json,GemXp4,"ÿc8Rings, Amulets, Charms:ÿc0",ÿc8戒指、护身符、咒符：ÿc0,ÿc8戒指、护身符、咒符:ÿc0,fix,官方术语对齐
+monsters.json,raises Carvers,Raising Carvers Grants Spell Damage & Cast Speed,复活刨肉沉沦魔时获得法术伤害与施法速度,复活利刃魔时获得法术伤害与施法速度,fix,官方术语对齐
+monsters.json,raises Dark Ones,Raising Dark Ones Grants Spell Damage & Cast Speed,复活暗黑沉沦魔时获得法术伤害与施法速度,复活暗魔时获得法术伤害与施法速度,fix,官方术语对齐
+monsters.json,raises Devilkin,Raising Devilkin Grants Spell Damage & Cast Speed,复活魔妖沉沦魔时获得法术伤害与施法速度,复活小恶魔时获得法术伤害与施法速度,fix,官方术语对齐
+monsters.json,raises Fallen,Raising Fallens Grants Spell Damage & Cast Speed,复活沉沦魔时获得法术伤害与施法速度,复活沉沦魔时获得法术伤害与施法速度,keep,中文与 mod 英文一致
+monsters.json,raises Fetishes,Raising Fetishes Grants Spell Damage & Cast Speed,复活鬼娃时获得法术伤害与施法速度,复活鬼娃时获得法术伤害与施法速度,keep,中文与 mod 英文一致
+monsters.json,raises Flayers,Raising Flayers Grants Spell Damage & Cast Speed,复活剥皮手时获得法术伤害与施法速度,复活剥离者时获得法术伤害与施法速度,fix,官方术语对齐
+monsters.json,raises Ratmen,Raising Ratmen Grants Spell Damage & Cast Speed,复活鼠人时获得法术伤害与施法速度,复活鼠人时获得法术伤害与施法速度,keep,中文与 mod 英文一致
+monsters.json,raises Soul Killers,Raising Soul Killers Grants Spell Damage & Cast Speed,复活灵魂杀手时获得法术伤害与施法速度,复活灵魂杀手时获得法术伤害与施法速度,keep,中文与 mod 英文一致
+monsters.json,raises Stygian Dolls,Raising Stygian Dolls Grants Spell Damage & Cast Speed,复活冥河鬼娃时获得法术伤害与施法速度,复活冥河娃娃时获得法术伤害与施法速度,fix,官方术语对齐
+monsters.json,raises Warped Fallen,Raising The Warped Grants Spell Damage & Cast Speed,复活扭曲沉沦魔时获得法术伤害与施法速度,复活扭曲魔时获得法术伤害与施法速度,fix,官方术语对齐
+monsters.json,raises undead,Raising Undead Grants Spell Damage & Cast Speed,复活不死怪物时获得法术伤害与施法速度,复活亡灵时获得法术伤害与施法速度,fix,官方术语对齐
+monsters.json,uniquemagicresistance,Resistant,抗性,抗性,keep,中文与 mod 英文一致
+shrines.json,ShrId13,Regeneration Shrine,恢复圣坛,恢复魔坛,fix,官方术语对齐
+shrines.json,ShrMsg10,You gain 75% lightning resist and 10% maximum lightning resist.,闪电抗性 +75%，最大闪电抗性 +10%,闪电抗性 +75%，最大闪电抗性 +10%,keep,中文与 mod 英文一致
+shrines.json,ShrMsg11,You gain 75% poison resist and 10% maximum poison resist.,毒素抗性 +75%，最大毒素抗性 +10%,毒素抗性 +75%，最大毒素抗性 +10%,keep,中文与 mod 英文一致
+shrines.json,ShrMsg13,Your gain 5% life and mana regeneration.,生命与法力恢复速度 +5%,生命与法力恢复速度 +5%,keep,中文与 mod 英文一致
+shrines.json,ShrMsg15,You gain 100% experience gained bonus.,获得的经验值 +100%,获得的经验值 +100%,keep,中文与 mod 英文一致
+shrines.json,ShrMsg6,You take 33% reduced damage.,受到的伤害降低 33%,受到的伤害降低 33%,keep,中文与 mod 英文一致
+shrines.json,ShrMsg7,You deal 50% more damage.,造成的伤害提高 50%,造成的伤害提高 50%,keep,中文与 mod 英文一致
+shrines.json,ShrMsg8,You gain 75% fire resist and 10% maximum fire resist.,火焰抗性 +75%，最大火焰抗性 +10%,火焰抗性 +75%，最大火焰抗性 +10%,keep,中文与 mod 英文一致
+shrines.json,ShrMsg9,You gain 75% cold resist and 10% maximum cold resist.,冰冷抗性 +75%，最大冰冷抗性 +10%,冰霜抗性 +75%，最大冰霜抗性 +10%,fix,官方术语对齐
+ui-controller.json,OptionsMenuSettingSwapThumbsticks_xbox,Swap Thumbsticks,交替拇指摇杆,交替拇指摇杆,keep,中文与 mod 英文一致
+ui-controller.json,UseTokenOfAbsolutionController,Hold  to gain a permanently full respec,按住  获得永久完全重置洗点,按住获得永久完全洗点机会,fix,官方术语对齐
+ui.json,TooltipCharacterScreenSpendStatPoint,"Spend Stat Point
+Respecs Left: %d","花费属性点
+剩余洗点次数：%d","花费属性点
+剩余洗点次数: %d",fix,官方术语对齐
+ui.json,strhirespecial1,Poison Arrow,毒箭,毒箭,keep,中文与 mod 英文一致
+skills.json,StrSkillAffixes,[PH]Bind Monsters mimics Unique Monsters and gains a random Affix,束缚怪物可模仿暗金怪物并获得一个随机词缀,束缚怪物可模仿暗金怪物并获得一个随机词缀,keep,官方缺 zhCN，现有译文可用

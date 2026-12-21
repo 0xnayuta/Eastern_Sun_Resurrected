@@ -1,0 +1,515 @@
+﻿file,key,similarity,official_enUS,esr_enUS,official_zhCN,esr_zhCN
+item-gems.json,GemXp1,0.48,Helms:,"ÿc8Helms, Boots:ÿc0",头盔:,ÿc8头盔，靴子：ÿc0
+item-gems.json,GemXp2,0.44,Shields:,"ÿc8Shields, Armor, Belts:ÿc0",盾牌:,ÿc8盾牌、盔甲、腰带：ÿc0
+item-gems.json,GemXp3,0.41,Weapons:,"ÿc8Weapons, Gloves, Quivers:ÿc0",武器:,ÿc8武器、手套、箭袋：ÿc0
+item-gems.json,GemXp4,0.23,Armor:,"ÿc8Rings, Amulets, Charms:ÿc0",护甲:,ÿc8戒指、护身符、咒符：ÿc0
+item-modifiers.json,ItemExpcharmdesc,0.82,Keep in inventory to gain bonus,Keep in Charm Inventory to Gain Bonus,放在物品栏里以享受加成,放在护身符背包中以获得加成
+item-modifiers.json,ItemStats1q,0.39,Points: %d,Amount: %d over 16 seconds,点数: %d,数量：16 秒内 %d
+item-modifiers.json,ModStr1f,0.79,%+d to Maximum Damage,%+d to Maximum Damage to Attacks,%+d 最大伤害,%+d 对攻击的最大伤害
+item-modifiers.json,ModStr1g,0.79,%+d to Minimum Damage,%+d to Minimum Damage to Attacks,%+d 最小伤害,%+d 最小攻击伤害
+item-modifiers.json,ModStr1o,0.83,%+d to Maximum Fire Damage,%+d to Maximum Fire Damage to Attacks,%+d 最大火焰伤害,%+d 最高火焰伤害加成至攻击
+item-modifiers.json,ModStr1p,0.83,%+d to Minimum Fire Damage,%+d to Minimum Fire Damage to Attacks,%+d 最小火焰伤害,%+d 最小火焰伤害加成至攻击
+item-modifiers.json,ModStr1q,0.85,%+d to Maximum Lightning Damage,%+d to Maximum Lightning Damage to Attacks,%+d 最大闪电伤害,%+d 最大闪电伤害加成至攻击
+item-modifiers.json,ModStr1r,0.85,%+d to Minimum Lightning Damage,%+d to Minimum Lightning Damage to Attacks,%+d 最小闪电伤害,%+d 对攻击的最小闪电伤害
+item-modifiers.json,ModStr1s,0.83,%+d to Maximum Cold Damage,%+d to Maximum Cold Damage to Attacks,%+d 最大冰霜伤害,%+d 最大冰冷伤害加成至攻击
+item-modifiers.json,ModStr1t,0.83,%+d to Minimum Cold Damage,%+d to Minimum Cold Damage to Attacks,%+d 最小冰霜伤害,%+d 最小冰冷伤害加成至攻击
+item-modifiers.json,ModStr2y,0.30,%d%% Mana stolen per hit,%+d%% Physical Damage Leeched as Mana,%d%% 击中时偷取法力,%+d%% 物理伤害吸取为法力
+item-modifiers.json,ModStr2z,0.30,%d%% Life stolen per hit,%+d%% Physical Damage Leeched as Life,%d%% 击中时偷取生命,%+d%% 物理伤害转化为生命偷取
+item-modifiers.json,ModStr4h,0.84,%+d to Maximum Poison Damage,%+d to Maximum Poison Damage to Attacks,%+d 最大毒素伤害,%+d 最大毒素伤害加成于攻击
+item-modifiers.json,ModStr4i,0.84,%+d to Minimum Poison Damage,%+d to Minimum Poison Damage to Attacks,%+d 最小毒素伤害,%+d 最小毒素伤害加成至攻击
+item-modifiers.json,ModStr5b,0.41,Damage %+d,Melee Attacks and Base Smite Damage %+d,伤害 %+d,近战攻击与基础盾击伤害 %+d
+item-modifiers.json,ModStrDamPierce,0.85,-%d%% to Enemy Physical Damage Resistance,-%d%% to Enemy Physical Resist,-%d%% 敌人的物理伤害抗性,-%d%% 敌人物理抗性
+item-modifiers.json,UseTokenOfAbsolution,0.46,Right Click to reset Stat/Skill Points,Right Click to permanently gain 1 full respec,右键点击重设属性/技能点,右键使用，增加1次完整洗点机会
+item-modifiers.json,strModColdDamageRange,0.73,Adds %d-%d cold damage,Adds %d-%d Cold Damage to Attacks,+ %d-%d 冰霜伤害,对攻击增加 %d-%d 冰冷伤害
+item-modifiers.json,strModFireDamageRange,0.73,Adds %d-%d fire damage,Adds %d-%d Fire Damage to Attacks,+ %d-%d 火焰伤害,增加 %d-%d 火焰伤害到攻击中
+item-modifiers.json,strModLightningDamageRange,0.77,Adds %d-%d lightning damage,Adds %d-%d Lightning Damage to Attacks,+ %d-%d 闪电伤害,增加 %d-%d 点闪电伤害到攻击中
+item-modifiers.json,strModMagicDamage,0.65,%+d magic damage,%+d Magic Damage to Attacks,%+d 魔法伤害,%+d 攻击魔法伤害
+item-modifiers.json,strModMagicDamageRange,0.74,Adds %d-%d magic damage,Adds %d-%d Magic Damage to Attacks,+ %d-%d 魔法伤害,增加 %d-%d 魔法伤害到攻击中
+item-modifiers.json,strModMinDamage,0.58,%+d damage,%+d Damage to Attacks,%+d 伤害,%+d 攻击伤害
+item-modifiers.json,strModMinDamageRange,0.71,Adds %d-%d damage,Adds %d-%d Damage to Attacks,+ %d-%d 伤害,对攻击增加 %d-%d 伤害
+item-modifiers.json,strModPoisonDamageRange,0.84,Adds %d-%d poison damage over %d seconds,Adds %d-%d Poison Damage to Attacks over %d seconds,+ %d-%d 毒素伤害，持续%d秒,在 %d 秒内为攻击增加 %d-%d 毒素伤害
+item-names.json,brz,0.77,Brain,ÿc1Brain,智慧,ÿc1大脑
+item-names.json,eyz,0.67,Eye,ÿc9Eye,晶体,ÿc9眼球
+item-names.json,flg,0.73,Flag,ÿc1Flag,旗帜,ÿc1旗帜
+item-names.json,fng,0.73,Fang,ÿc5Fang,尖牙,ÿc5尖牙
+item-names.json,gpb,0.59,Perfect Sapphire,ÿcQBlemished Sapphire,完美的蓝宝石,ÿcQ瑕疵蓝宝石
+item-names.json,gpg,0.57,Perfect Emerald,ÿc2Blemished Emerald,完美的绿宝石,ÿc2瑕疵翡翠
+item-names.json,gpr,0.48,Perfect Ruby,ÿc1Blemished Ruby,完美的红宝石,ÿc1瑕疵红宝石
+item-names.json,gpv,0.59,Perfect Amethyst,ÿc;Blemished Amethyst,完美的紫宝石,ÿc;瑕疵的紫水晶
+item-names.json,gpw,0.62,Perfect Diamond,Blemished Diamond,完美的钻石,瑕疵钻石
+item-names.json,gpy,0.52,Perfect Topaz,ÿc9Blemished Topaz,完美的黄宝石,ÿc9瑕疵黄玉
+item-names.json,gsv,0.84,Amethyst,ÿc;Amethyst,紫宝石,ÿc;紫水晶
+item-names.json,gsy,0.77,Topaz,ÿc9Topaz,黄宝石,ÿc9黄玉
+item-names.json,hp1,0.13,Minor Healing Potion,ÿc1*ÿc0HP1,初级治疗药水,ÿc1红1ÿc0
+item-names.json,hp2,0.13,Light Healing Potion,ÿc1*ÿc0HP2,次级治疗药水,ÿc1红2ÿc0
+item-names.json,hp3,0.17,Healing Potion,ÿc1*ÿc0HP3,治疗药水,ÿc1红3ÿc0
+item-names.json,hp4,0.12,Greater Healing Potion,ÿc1*ÿc0HP4,高级治疗药水,ÿc1红4ÿc0
+item-names.json,hp5,0.13,Super Healing Potion,ÿc1*ÿc0HP5,超级治疗药水,ÿc1红5ÿc0
+item-names.json,hrn,0.73,Horn,ÿc:Horn,尖角,ÿc:角
+item-names.json,hrt,0.77,Heart,ÿc1Heart,生命核心,ÿc1心脏
+item-names.json,isc,0.15,Scroll of Identify,ÿc1+ÿc0ID,鉴定卷轴,ÿc1+ÿc0ID
+item-names.json,jaw,0.82,Jawbone,ÿc7Jawbone,颚骨,ÿc7颚骨
+item-names.json,mp1,0.15,Minor Mana Potion,ÿc3*ÿc0MP1,初级法力药水,ÿc3蓝1ÿc0
+item-names.json,mp2,0.15,Light Mana Potion,ÿc3*ÿc0MP2,次级法力药水,ÿc3蓝2ÿc0
+item-names.json,mp3,0.19,Mana Potion,ÿc3*ÿc0MP3,法力药水,ÿc3蓝3ÿc0
+item-names.json,mp4,0.14,Greater Mana Potion,ÿc3*ÿc0MP4,高级法力药水,ÿc3蓝4ÿc0
+item-names.json,mp5,0.15,Super Mana Potion,ÿc3*ÿc0MP5,超级法力药水,ÿc3蓝5ÿc0
+item-names.json,qll,0.77,Quill,ÿc5Quill,短匕,ÿc5羽刺
+item-names.json,rvl,0.00,Full Rejuvenation Potion,ÿc;*ÿc050%,完全复苏药水,ÿc;50%ÿc0
+item-names.json,rvs,0.00,Rejuvenation Potion,ÿc;*ÿc025%,复苏药水,ÿc;ÿc025%
+item-names.json,scz,0.77,Scalp,ÿc:Scalp,头皮,ÿc:头皮
+item-names.json,sku,0.77,Skull,ÿcNSkull,头骨宝石,ÿcN骷髅
+item-names.json,skz,0.52,Perfect Skull,ÿcNBlemished Skull,完美的头骨宝石,ÿcN瑕疵骷髅
+item-names.json,sol,0.73,Soul,ÿcQSoul,灵魂,ÿcQ灵魂
+item-names.json,spe,0.80,Spleen,ÿc;Spleen,脾脏,ÿc;脾脏
+item-names.json,tal,0.73,Tail,ÿc8Tail,尾巴,ÿc8尾巴
+item-names.json,tsc,0.20,Scroll of Town Portal,ÿc3+ÿc0TP,城镇传送卷轴,ÿc3+ÿc0TP
+item-names.json,um1,0.31,Defender's Fire,ÿc;Diablo's Demonic Horn,防御者之火,ÿc;迪亚波罗的恶魔之角
+item-names.json,um2,0.28,Defender's Bile,ÿc;Baal's Demonic Eye,防御者之怒,ÿc;巴尔的恶魔之眼
+item-names.json,um3,0.32,Protector's Frost,ÿc;Mephisto's Demonic Brain,保卫者之霜,ÿc;墨菲斯托的恶魔之脑
+item-names.json,um4,0.33,Protector's Stone,ÿc;Broken hourglass shard,保卫者之石,ÿc;破损的沙漏碎片
+item-names.json,um5,0.19,Guardian's Thunder,ÿc;Broken hourglass shard,守护者之雷,ÿc;破损的沙漏碎片
+item-names.json,um6,0.17,Guardian's Light,ÿc;Broken hourglass,守护者之光,ÿc;破损的沙漏
+item-names.json,vps,0.42,Stamina Potion,*Stam,耐力药水,*耐
+item-names.json,wms,0.32,Thawing Potion,ÿc9*ÿc0Thaw,解冻药水,ÿc9*ÿc0解冻
+item-names.json,yps,0.31,Antidote Potion,ÿc2*ÿc0Anti,解毒药水,ÿc2*ÿc0反对
+item-runes.json,r01,0.62,El Rune,ÿc0I Rune,艾尔符文,ÿc0I 符文
+item-runes.json,r01L,0.00,El,I,艾尔,我
+item-runes.json,r02,0.59,Eld Rune,ÿc0U Rune,艾德符文,ÿc0U 符文
+item-runes.json,r02L,0.00,Eld,U,艾德,U
+item-runes.json,r03,0.63,Tir Rune,ÿc0Shi Rune,提尔符文,ÿc0石符
+item-runes.json,r03L,0.33,Tir,Shi,提尔,石
+item-runes.json,r04,0.56,Nef Rune,ÿc0Ka Rune,奈夫符文,ÿc0卡符
+item-runes.json,r04L,0.00,Nef,Ka,奈夫,卡
+item-runes.json,r05,0.59,Eth Rune,ÿc0N Rune,艾斯符文,ÿc0N 符文
+item-runes.json,r05L,0.00,Eth,N,艾斯,N
+item-runes.json,r06,0.56,Ith Rune,ÿc0Ku Rune,伊司符文,ÿc0库 rune
+item-runes.json,r06L,0.00,Ith,Ku,伊司,库
+item-runes.json,r07,0.56,Tal Rune,ÿc0Yo Rune,塔尔符文,ÿc0优 Rune
+item-runes.json,r07L,0.00,Tal,Yo,塔尔,你好
+item-runes.json,r08,0.56,Ral Rune,ÿc1Ki Rune,拉尔符文,ÿc1Ki 符文
+item-runes.json,r08L,0.00,Ral,Ki,拉尔,气
+item-runes.json,r09,0.56,Ort Rune,ÿc1Ri Rune,欧特符文,ÿc1瑞符文
+item-runes.json,r09L,0.00,Ort,Ri,欧特,瑞
+item-runes.json,r10,0.53,Thul Rune,ÿc1Mi Rune,图尔符文,ÿc1米符文
+item-runes.json,r10L,0.00,Thul,Mi,图尔,我
+item-runes.json,r11,0.56,Amn Rune,ÿc1Ya Rune,安姆符文,ÿc1雅鲁恩
+item-runes.json,r11L,0.00,Amn,Ya,安姆,是的
+item-runes.json,r12,0.59,Sol Rune,ÿc1A Rune,索尔符文,ÿc1一个符文
+item-runes.json,r12L,0.00,Sol,A,索尔,A
+item-runes.json,r13,0.48,Shael Rune,ÿc1Tsu Rune,沙伊符文,ÿc1祖符
+item-runes.json,r13L,0.00,Shael,Tsu,沙伊,Tsu
+item-runes.json,r14,0.53,Dol Rune,ÿc1Chi Rune,多尔符文,ÿc1气符文
+item-runes.json,r14L,0.00,Dol,Chi,多尔,气
+item-runes.json,r15,0.56,Hel Rune,ÿc9Sa Rune,海尔符文,ÿc9萨符文
+item-runes.json,r15L,0.00,Hel,Sa,海尔,萨
+item-runes.json,r16,0.59,Io Rune,ÿc9Yu Rune,艾欧符文,ÿc9余符文
+item-runes.json,r16L,0.00,Io,Yu,艾欧,余
+item-runes.json,r17,0.56,Lum Rune,ÿc9Ke Rune,卢姆符文,ÿc9凯符
+item-runes.json,r17L,0.00,Lum,Ke,卢姆,克
+item-runes.json,r18,0.62,Ko Rune,ÿc9E Rune,科符文,ÿc9E 符文
+item-runes.json,r18L,0.00,Ko,E,科,E
+item-runes.json,r19,0.56,Fal Rune,ÿc9Ko Rune,法尔符文,ÿc9Ko 符文
+item-runes.json,r19L,0.00,Fal,Ko,法尔,Ko
+item-runes.json,r20,0.56,Lem Rune,ÿc9Ra Rune,兰姆符文,ÿc9拉符文
+item-runes.json,r20L,0.00,Lem,Ra,兰姆,拉
+item-runes.json,r21,0.59,Pul Rune,ÿc9O Rune,普尔符文,ÿc9O 符文
+item-runes.json,r21L,0.00,Pul,O,普尔,O
+item-runes.json,r22,0.59,Um Rune,ÿc8Ho Rune,乌姆符文,ÿc8霍符文
+item-runes.json,r22L,0.00,Um,Ho,乌姆,嗨
+item-runes.json,r23,0.67,Mal Rune,ÿc8Me Rune,玛尔符文,ÿc8我符文
+item-runes.json,r23L,0.40,Mal,Me,玛尔,我
+item-runes.json,r24,0.56,Ist Rune,ÿc8Ru Rune,伊司特符文,ÿc8鲁符文
+item-runes.json,r24L,0.00,Ist,Ru,伊司特,鲁
+item-runes.json,r25,0.56,Gul Rune,ÿc8Ta Rune,古尔符文,ÿc8塔符文
+item-runes.json,r25L,0.00,Gul,Ta,古尔,她
+item-runes.json,r26,0.56,Vex Rune,ÿc8To Rune,伐克斯符文,ÿc8到符文
+item-runes.json,r26L,0.00,Vex,To,伐克斯,到
+item-runes.json,r27,0.56,Ohm Rune,ÿc8Wa Rune,欧姆符文,ÿc8瓦符文
+item-runes.json,r27L,0.00,Ohm,Wa,欧姆,瓦
+item-runes.json,r28,0.59,Lo Rune,ÿc8Ha Rune,罗符文,ÿc8哈符
+item-runes.json,r28L,0.00,Lo,Ha,罗,哈
+item-runes.json,r29,0.56,Sur Rune,ÿc2Na Rune,瑟符文,ÿc2纳符
+item-runes.json,r29L,0.00,Sur,Na,瑟,那
+item-runes.json,r30,0.56,Ber Rune,ÿc2Ni Rune,贝符文,ÿc2尼符文
+item-runes.json,r30L,0.00,Ber,Ni,贝,你
+item-runes.json,r31,0.56,Jah Rune,ÿc2Se Rune,扎哈符文,ÿc2塞符文
+item-runes.json,r31L,0.00,Jah,Se,扎哈,是
+item-runes.json,r32,0.53,Cham Rune,ÿc2Fu Rune,查姆符文,ÿc2符文
+item-runes.json,r32L,0.00,Cham,Fu,查姆,福
+item-runes.json,r33,0.56,Zod Rune,ÿc2Ma Rune,佐德符文,ÿc2马符
+item-runes.json,r33L,0.00,Zod,Ma,佐德,妈
+monsters.json,raises Carvers,0.39,Raises Carvers,Raising Carvers Grants Spell Damage & Cast Speed,复活利刃魔,复活刨肉沉沦魔时获得法术伤害与施法速度
+monsters.json,raises Dark Ones,0.42,Raises Dark Ones,Raising Dark Ones Grants Spell Damage & Cast Speed,复活暗魔,复活暗黑沉沦魔时获得法术伤害与施法速度
+monsters.json,raises Devilkin,0.41,Raises Devilkin,Raising Devilkin Grants Spell Damage & Cast Speed,复活小恶魔,复活魔妖沉沦魔时获得法术伤害与施法速度
+monsters.json,raises Fallen,0.36,Raises Fallen,Raising Fallens Grants Spell Damage & Cast Speed,复活沉沦魔,复活沉沦魔时获得法术伤害与施法速度
+monsters.json,raises Fetishes,0.41,Raises Fetishes,Raising Fetishes Grants Spell Damage & Cast Speed,复活鬼娃,复活鬼娃时获得法术伤害与施法速度
+monsters.json,raises Flayers,0.39,Raises Flayers,Raising Flayers Grants Spell Damage & Cast Speed,复活剥离者,复活剥皮手时获得法术伤害与施法速度
+monsters.json,raises Ratmen,0.37,Raises Ratmen,Raising Ratmen Grants Spell Damage & Cast Speed,复活鼠人,复活鼠人时获得法术伤害与施法速度
+monsters.json,raises Soul Killers,0.47,Raises Soul Killers,Raising Soul Killers Grants Spell Damage & Cast Speed,复活灵魂杀手,复活灵魂杀手时获得法术伤害与施法速度
+monsters.json,raises Stygian Dolls,0.49,Raises Stygian Dolls,Raising Stygian Dolls Grants Spell Damage & Cast Speed,复活冥河娃娃,复活冥河鬼娃时获得法术伤害与施法速度
+monsters.json,raises Warped Fallen,0.44,Raises The Warped,Raising The Warped Grants Spell Damage & Cast Speed,复活扭曲魔,复活扭曲沉沦魔时获得法术伤害与施法速度
+monsters.json,raises undead,0.37,Raises Undead,Raising Undead Grants Spell Damage & Cast Speed,复活亡灵,复活不死怪物时获得法术伤害与施法速度
+monsters.json,uniquemagicresistance,0.75,Magic Resistant,Resistant,魔法抵抗,抗性
+shrines.json,ShrId13,0.56,Mana Recharge Shrine,Regeneration Shrine,法力补充魔坛,恢复圣坛
+shrines.json,ShrMsg10,0.37,You no longer fear lightning.,You gain 75% lightning resist and 10% maximum lightning resist.,你不再惧怕闪电。,闪电抗性 +75%，最大闪电抗性 +10%
+shrines.json,ShrMsg11,0.34,You no longer fear poison.,You gain 75% poison resist and 10% maximum poison resist.,你不再惧怕毒素。,毒素抗性 +75%，最大毒素抗性 +10%
+shrines.json,ShrMsg13,0.41,Your spiritual force recovers quickly.,Your gain 5% life and mana regeneration.,你的精神力量正在快速恢复。,生命与法力恢复速度 +5%
+shrines.json,ShrMsg15,0.51,Your experience teaches you well.,You gain 100% experience gained bonus.,你从经历中感悟到了许多。,获得的经验值 +100%
+shrines.json,ShrMsg6,0.35,Your skin hardens.,You take 33% reduced damage.,你的皮肤变硬了。,受到的伤害降低 33%
+shrines.json,ShrMsg7,0.51,You feel ready for battle.,You deal 50% more damage.,你感觉自己斗志旺盛。,造成的伤害提高 50%
+shrines.json,ShrMsg8,0.31,You no longer fear fire.,You gain 75% fire resist and 10% maximum fire resist.,你不再惧怕火焰。,火焰抗性 +75%，最大火焰抗性 +10%
+shrines.json,ShrMsg9,0.31,You no longer fear cold.,You gain 75% cold resist and 10% maximum cold resist.,你不再惧怕寒冷。,冰冷抗性 +75%，最大冰冷抗性 +10%
+skills.json,AbyssLongDesc,0.81,"Create a tear in the fabric of reality which pulls enemies
+ close before violently collapsing","Create a tear in the fabric of reality which pulls enemies
+ close before violently collapsing and lowers
+enemy magic resist for 5 seconds","在现实结构间撕裂出一道裂口，
+将敌人拉近后猛烈坍塌","在现实结构间撕裂出一道裂口，
+将敌人拉近后猛烈坍塌，
+并降低敌人魔法抗性，持续 5 秒"
+skills.json,AbyssShortDesc,0.81,"Create a tear in the fabric of reality which pulls enemies
+ close before violently collapsing","Create a tear in the fabric of reality which pulls enemies
+ close before violently collapsing and lowers
+enemy magic resist for 5 seconds","在现实结构间撕裂出一道裂口，
+将敌人拉近后猛烈坍塌","在现实结构间撕裂出一道裂口，
+将敌人拉近后猛烈坍塌，
+并降低敌人魔法抗性，持续 5 秒"
+skills.json,AttSpeedplev,0.81,Attack Speed per Level,%s: %+d%% Attack Speed per Level,每等级攻击速度,%s: 每等级 %+d%% 攻击速度
+skills.json,BaneHexLongDesc,0.54,Hexes your weapon to impair enemies and add magic damage,"Hexes your weapon to convert your eldritch attacks to magic
+and reduces hexed enemies' magic resist",对武器施加咒术，削弱敌人并增加魔法伤害,"对武器施加咒术，将邪术攻击转化为魔法伤害
+并降低被诅咒敌人的魔法抗性"
+skills.json,BaneHexShortDesc,0.55,Hexes your weapon to impair enemies and add magic damage,"Hexes your weapon to convert your eldritch attacks to magic
+and grants magic resist pierce",对武器施加咒术，削弱敌人并增加魔法伤害,"对武器施加咒术，将邪术攻击转化为魔法伤害
+并获得魔法抗性穿透"
+skills.json,BindDemonName,0.64,Bind Demon,Bind Monster,束缚恶魔,束缚怪物
+skills.json,BladeWarpLongDesc,0.69,Hurl an astral weapon that teleports you to its impact,"Hurl an astral weapon that teleports you to its impact
+The projectile gains increased speed with levels",投掷一把星体武器，将你传送到其撞击位置,"投掷一把星体武器，将你传送到其撞击位置
+投射物速度随等级提升"
+skills.json,BladeWarpShortDesc,0.69,Hurl an astral weapon that teleports you to its impact,"Hurl an astral weapon that teleports you to its impact
+The projectile gains increased speed with levels",投掷一把星体武器，将你传送到其撞击位置,"投掷一把星体武器，将你传送到其撞击位置
+投射物速度随等级提升"
+skills.json,BloodBoilLongDesc,0.75,Erupt your demon's blood to damage nearby enemies,"Erupt your demon's blood to damage nearby enemies
+Damage scales with summon damage",引爆恶魔红液，对附近敌人造成伤害,"引爆恶魔血液，对附近敌人造成伤害
+伤害随召唤物伤害加成"
+skills.json,BloodBoilShortDesc,0.75,Erupt your demon's blood to damage nearby enemies,"Erupt your demon's blood to damage nearby enemies
+Damage scales with summon damage",引爆恶魔红液，对附近敌人造成伤害,"引爆恶魔血液，对附近敌人造成伤害
+伤害随召唤物伤害加成"
+skills.json,DeathMarkLongDesc,0.63,Forces your demon to teleport to and attack an enemy,"Forces your demon to teleport to and attack an enemy
+Reduces all resists of the marked target for a brief duration",强制使你的恶魔传送并攻击一名敌人,"强制使你的恶魔传送至敌人位置并进行攻击
+短暂降低被标记目标的所有抗性"
+skills.json,DeathMarkShortDesc,0.63,Forces your demon to teleport to and attack an enemy,"Forces your demon to teleport to and attack an enemy
+Reduces all resists of the marked target for a brief duration",强制使你的恶魔传送并攻击一名敌人,"强制使你的恶魔传送至敌人位置并进行攻击
+短暂降低被标记目标的所有抗性"
+skills.json,DeathSigilLongDesc,0.53,"Lay a sigil on the ground that hastens the death
+ of injured enemies in a violent explosion","Lay a sigil on the ground that hastens the death
+ of injured enemies in a violent explosion
+The sigil also increases the physical damage taken by a fixed amount
+The penalty increases over time, additional identical sigils
+causing it to ramp up faster","在地面放置符徽
+使受伤的敌人加速殒灭并引发剧烈爆炸","在地面布下符印，使受伤敌人爆炸并加速死亡
+敌人受到的物理伤害额外增加固定数值
+减益随时间增强
+叠放相同符印会加快减益的增长"
+skills.json,DeathSigilShortDesc,0.53,"Lay a sigil on the ground that hastens the death
+ of injured enemies in a violent explosion","Lay a sigil on the ground that hastens the death
+ of injured enemies in a violent explosion
+The sigil also increases the physical damage taken by a fixed amount
+The penalty increases over time, additional identical sigils
+causing it to ramp up faster","在地面放置符徽
+使受伤的敌人加速殒灭并引发剧烈爆炸","在地面布下符印，使受伤敌人爆炸并加速死亡
+敌人受到的物理伤害额外增加固定数值
+减益随时间增强
+叠放相同符印会加快减益的增长"
+skills.json,Eskillphoenix3,0.83,Charge 3 - Chaos Ice Bolt Damage: %d-%d,Charge 3 - Ice Nova Damage: %d-%d,2次充能 - 混沌冰霜弹伤害: %d-%d,集气3 - 冰霜新星伤害: %d-%d
+skills.json,LethargySigilLongDesc,0.47,Lay a sigil on the ground that slows and weakens enemies,"Lay a sigil on the ground that slows and reduces enemies' physical resist
+The penalty increases over time, additional identical sigils
+causing it to ramp up faster",在地面放置符徽，减缓并削弱敌人,"在地面布下符印，减缓敌人并降低其物理抗性
+减益随时间增强
+叠放相同符印会加快减益的增长"
+skills.json,LethargySigilShortDesc,0.47,Lay a sigil on the ground that slows and weakens enemies,"Lay a sigil on the ground that slows and reduces enemies' physical resist
+The penalty increases over time, additional identical sigils
+causing it to ramp up faster",在地面放置符徽，减缓并削弱敌人,"在地面布下符印，减缓敌人并降低其物理抗性
+减益随时间增强
+叠放相同符印会加快减益的增长"
+skills.json,PoisLenplev,0.82,Poison Length per Level,%s: %+d%% Poison Length per Level,每等级毒素时间,%s: 每等级 %+d%% 中毒时效
+skills.json,PsychicWardLongDesc,0.62,"Creates a mental shield that absorbs damage from 
+ attacks and can stun melee attackers","Creates a mental shield that boosts various defenses
+Stuns melee attackers for a short period","创造一个精神护盾，吸收攻击伤害
+并能击晕近战攻击者","创造一个精神护盾，提升各种防御
+并能使近战攻击者昏迷短暂时间"
+skills.json,PsychicWardShortDesc,0.62,"Creates a mental shield that absorbs damage from 
+ attacks and can stun melee attackers","Creates a mental shield that boosts various defenses
+Stuns melee attackers for a short period","创造一个精神护盾，吸收攻击伤害
+并能击晕近战攻击者","创造一个精神护盾，提升各种防御
+并能使近战攻击者昏迷短暂时间"
+skills.json,RancorSigilLongDesc,0.40,"Lay a sigil on the ground that enrages those who enter
+ and has a chance for enemies to attack one another","Lay a sigil on the ground that lowers enemies' non-physical resists
+The penalty increases over time, additional identical sigils
+causing it to ramp up faster","在地面放置符徽，使进入者激怒并有几率
+让敌人互相攻击","在地面布下符印，降低敌人的非物理抗性
+减益随时间增强
+叠放相同符印会加快减益的增长"
+skills.json,RancorSigilShortDesc,0.40,"Lay a sigil on the ground that enrages those who enter
+ and has a chance for enemies to attack one another","Lay a sigil on the ground that lowers enemies' non-physical resists
+The penalty increases over time, additional identical sigils
+causing it to ramp up faster","在地面放置符徽，使进入者激怒并有几率
+让敌人互相攻击","在地面布下符印，降低敌人的非物理抗性
+减益随时间增强
+叠放相同符印会加快减益的增长"
+skills.json,SiphonHexLongDesc,0.44,Hexes your weapon to extract the lifeforce of slain enemies,"Hexes your weapon to progressively slow and weaken struck enemies
+Grants life and mana on striking while active",对武器施加咒术，提取被消灭敌人的生命力,"对你的武器施加咒术，逐渐减速并削弱被击中的敌人
+激活时，命中敌人可获得生命和法力"
+skills.json,SiphonHexShortDesc,0.44,Hexes your weapon to extract the lifeforce of slain enemies,"Hexes your weapon to progressively slow and weaken struck enemies
+Grants life and mana on striking while active",对武器施加咒术，提取被消灭敌人的生命力,"对你的武器施加咒术，逐渐减速并削弱被击中的敌人
+激活时，命中敌人可获得生命和法力"
+skills.json,Skillld226,0.63,unleash fiery chaos to burn your enemies,"Unleash fiery chaos to burn your enemies,
+temporarily weakening their resist to fire",释放出混乱的烈焰烧焦敌人,"释放炽热的混乱火焰燃烧你的敌人，
+暂时削弱他们的火焰抗性。"
+skills.json,Skillld236,0.30,"shield yourself from damage caused by
+fire, cold, and lightning","Surround yourself with magical gusts of wind, shielding you against
+elemental and magic damage and providing you with health regeneration","为自己创造护盾
+减免火焰, 冰霜和闪电伤害",以魔法之风环绕自身，抵御元素与魔法伤害，并提供生命恢复。
+skills.json,Skillld243,0.48,"when in werewolf or werebear
+form, bite your enemies
+to gain life and mana","When in werewolf or werebear form, enrage for 3 seconds, increasing
+total physical attack damage done based on the amount of current
+number of Feral Rage or Maul charges","在狼人或熊人形态下
+撕咬敌人
+获得生命和法力",当处于狼人或熊形态时，狂怒持续 3 秒，根据当前的野性怒火或猛击充能数量增加总物理伤害。
+skills.json,Skillld264,0.64,"passive - chance to block when
+you are using dual claw class weapons","passive - provies a chance to block when
+wearing two claws or a two handed sword","被动 - 当你双持爪类武器时
+有几率格挡敌人的攻击",被动：双持爪类武器或装备双手剑时，获得格挡几率
+skills.json,Skillld272,0.61,"a trap that shoots lightning
+to scorch passing enemies","Lay a trap that shoots devastating lightning
+bolts that stun enemies that are hit","设下陷阱, 当敌人靠近时
+发射出灼热的闪电",设置一个陷阱，发射毁灭性的闪电箭，击中敌人会使其昏迷
+skills.json,Skillld279,0.40,add poison damage to your weapons,"Add almost instantaneous poison damage to weapons
+Other poison damage to attacks sources no longer work",你的武器附加毒素伤害,"将几乎瞬间的毒素伤害添加到武器  
+其他毒素伤害的攻击来源不再有效"
+skills.json,Skillld281,0.17,"Charge-up Skill
+
+adds elemental novas to finishing moves
+must use a dragon finishing move or
+normal attack to release charges","Charge-up Skill
+
+Adds special effects to finishing moves
+must use a dragon finishing move or
+normal attack to release charges
+
+Meteor Charge - Increasing fire damage
+Chain Lightning Charge - Ricochet off walls to nearby enemies
+Ice Nova Charge - Releases secondary explosions on hit
+Always hits","充能技
+
+为终结技附带元素新星效果
+必须使用龙系终结技
+或普通攻击来释放充能","集气技能
+为终结技添加特殊效果
+必须使用龙型终结技或
+普通攻击来释放集气
+陨石集气 - 持续增加火焰伤害
+连锁闪电集气 - 会从墙壁弹向附近敌人
+冰霜新星集气 - 命中时释放二次爆炸
+必定命中"
+skills.json,Skillname243,0.29,Hunger,Primal Savagery,饥饿,原始狂暴
+skills.json,StrSkill10,0.78,To Attack Rating: ,Flat Attack Rating: %+d,至命中值:,固定准确率：%+d
+skills.json,StrSkill33,0.25,Weakens Enemies by %d%%,"Deals %d Lightning Damage
+or
+Deals Lightning Damage Equal to %d%% of Target's Current Life",敌人削弱%d%%,"造成 %d 点闪电伤害
+或
+造成目标当前生命值 %d%% 的闪电伤害"
+skills.json,StrSkill38,0.81,Enemy Damage: %+d%%,Enemy Physical Damage: %+d%%,敌人的伤害: %+d%%,敌人物理伤害：%+d%%
+skills.json,StrSkill4,0.74,Damage: %d-%d,Physical Damage: %d-%d,伤害: %d-%d,物理伤害：%d-%d
+skills.json,StrSkill72,0.77,Releases %d charged bolts,Releases %d lightning bolts,释放出%d枚电荷弹,释放 %d 枚闪电弹
+skills.json,StrSkillDemonAllResist,0.46,Resist All for your demon: %+d%%,Demons All Resists: %+d%%,恶魔所有抗性: +%d%%,恶魔所有抗性：%+d%%
+skills.json,StrSkillDemonicMasteryDemonDamage,0.79,Damage: %+d%%,Demons Damage: %+d%%,伤害: +%d%%,恶魔伤害：%+d%%
+skills.json,StrSkillDemonicMasteryDemonLife,0.45,Life of your demon: %+d%%,Demons Total Life: %+d%%,恶魔生命: +%d%%,恶魔总生命：%+d%%
+skills.json,StrSkillPhysicalReductionDemon,0.48,Physical Damage to your demon Reduced by %d%%,Demons Physical and Magic Resist: %+d%%,恶魔受到的物理伤害减少%d%%,恶魔物理与魔法抗性：%+d%%
+skills.json,SummonGoatmanLongDesc,0.60,Summons a Goatman to fight by your side,"Summon a Goatman to fight by your side
+Uses Cleave and Frenzy. Gains Berserk at level 10",召唤一名羊头人为你而战,"召唤一名羊头人与你并肩作战
+使用劈斩与狂乱。等级 10 时获得狂暴"
+skills.json,SummonGoatmanShortDesc,0.60,Summons a Goatman to fight by your side,"Summon a Goatman to fight by your side
+Uses Cleave and Frenzy. Gains Berserk at level 10",召唤一名羊头人为你而战,"召唤一名羊头人与你并肩作战
+使用劈斩与狂乱。等级 10 时获得狂暴"
+skills.json,skillld101,0.45,"a bolt of divine energy
+that damages demons and undead
+or heals allies","Conjure a piercing bolt of divine energy that splits
+into 6 additional converging bolts","释放出一道神圣能量箭
+对恶魔和亡灵敌人造成伤害
+也可以治疗盟友",召唤一道穿刺的神圣能量箭，它分裂成6道额外的汇聚箭矢
+skills.json,skillld102,0.79,"when active, aura damages nearby enemies
+with heavenly flames
+adds fire damage to your attack","when active, aura damages nearby enemies
+with heavenly flames","激活时, 这个光环会用
+天堂的火焰攻击附近的敌人
+在你的攻击中附加火焰伤害",启用时，灵气会以天堂之火伤害附近的敌人
+skills.json,skillld106,0.02,"allows you to attack multiple adjacent enemies
+with a single attack","Attacks multiple enemies in front of you multiple times
+Zeal puts you into a divine frenzy, increasing your damage and
+attack speed and empowering your other combat skills for 15 seconds
+
+Crucify - Chance to Double the Damage and Number of Targets
+Vengeance - Chance to deal double damage
+Judgement - Chance to repeat itself once","你可以在一次攻击中
+攻击多个附近的敌人","多次攻击你面前的多个敌人
+热诚让你进入神圣狂热，在激活时提高你的伤害和攻击速度并强化你的其他战斗技能，持续 15 秒
+「十字惩戒」- 有机率使伤害和目标数量加倍
+「复仇」- 有机率造成两倍伤害  
+「审判」- 有机率额外重复一次"
+skills.json,skillld107,0.01,charge into battle and attack an enemy,"Charge towards the enemy target or location. Hitting an enemy
+target releases a damage shockwave, dealing damage to all nearby enemies
+Also applies a smite hit to the main target, extra hits applied
+Charge is considered a channeling skill","冲向战场, 攻击一名敌人","向敌方目标或位置冲锋。击中敌方
+目标会释放伤害冲击波，对附近所有敌人造成伤害
+同时对主要目标施加重击，并施加额外打击
+冲锋被视为引导技能"
+skills.json,skillld112,0.70,"summons an ethereal hammer that
+spirals outwards damaging enemies it hits",Summon an ethereal hammer that seeks out nearby enemies,"召唤出一柄盘旋的灵体飞锤
+对其击中的敌人造成伤害",召唤一把虚灵之锤，追寻附近的敌人
+skills.json,skillld114,0.72,"when active, aura freezes nearby monsters
+adds cold damage to your attack","when active, aura freezes nearby monsters","激活时, 这个光环会冻结怪物
+你的攻击附加冰霜伤害",启用时，灵气会冻住附近的怪物
+skills.json,skillld130,0.28,"sends nearby monsters
+scrambling away in fear","Unleash a bone-chilling shout that paralyzes nearby enemies,
+freezing them into place and reducing their magic resist and total defense","让附近的怪物
+在恐惧中逃窜","发出令人骨寒的怒吼，使附近的敌人瘫痪，
+将他们冻结在原地并降低他们的魔法抗性和总防御"
+skills.json,skillld132,0.77,"Jump into the air and knock back
+nearby enemies when you land","Jump into the air and knock back nearby enemies
+when you land, reducing their physical resist","跳向空中, 并在落地时
+击退附近的敌人",猛跃到空中，并在著地时击退附近的敌人，同时降低他们的物理抗性
+skills.json,skillld135,0.61,passive - improves throwing weapon skill,passive - improves your accuracy,被动 - 提高使用投掷武器的技巧,被动 - 提升你的命中率
+skills.json,skillld137,0.21,enrages a monster into relentlessly attacking,"Let loose a series of violent shouts, knockbacking all nearby enemies,
+lowering their movement speed and making them take extra physical damage","激怒怪物, 使其开始鲁莽地攻击","发出猛烈怒吼，击退所有附近的敌人，
+降低他们的移动速度并使其承受额外物理伤害"
+skills.json,skillld143,0.55,"leaps to and attacks target enemy
+and damages surrounding enemies","Leaps to the target location and
+damage all nearby enemies on landing","跳跃至目标身边发起攻击
+对其和附近的敌人造成伤害","跳跃至目标位置，并在
+落地时对附近所有敌人造成伤害"
+skills.json,skillld145,0.72,passive - improves defense,passive - improves defense and physical resist,被动 - 提高防御值,被动 - 提高防御和物理抗性
+skills.json,skillld146,0.31,"fearsome cry that decreases
+enemies' defense and damage","Call out the fury of the ancients, summoning their
+spirits in battle, chasing down enemies to destroy them","可怕的战吼
+降低敌人的防御和伤害","召唤上古之怒，在战斗中召唤他们的
+灵魂，追击敌人以摧毁他们"
+skills.json,skillld147,0.23,"allows you to swing two weapons at once
+each successful attack increases your overall speed
+requires you to equip two weapons","Swing your weapons and gain increasing bonuses for every attack
+Requires two weapons","让你可以同时挥舞两把武器
+每次成功的攻击都会提高整体速度
+要求装备两把武器","挥动你的武器，每次攻击获得逐渐增加的加成
+需要两把武器"
+skills.json,skillld153,0.54,"passive - increases natural resistances
+to elemental and poison damage",passive - increases all non-physical resists,"被动 - 提高对元素和毒素的
+自然抗性",被动 - 提高所有非物理抗性
+skills.json,skillld23,0.74,passive - increases your attack rating,passive - increases your chance to hit,被动 - 提高你的命中值,被动 - 增加你的命中机率
+skills.json,skillld30,0.04,attacks all adjacent targets,"Unleash alternating waves of spear novas, one smaller
+and one larger. The smaller nova deals 50% more damage
+The bigger nova applies a physical resist debuff and slows enemies
+Requires a javelin or spear",攻击附近所有敌人,"释放交替的长矛新星，一小一大
+小新星伤害增加50%
+大新星施加物理抗性减益并减缓敌人
+需要标枪或长矛类武器"
+skills.json,skillld36,0.32,creates a magical flaming missile,"Create a magical flaming missile to scorch your target
+Every cast of Fire Bolt grants one Firestarter stack
+Each Firestarter stack adds microexplosions on impact",创造出燃烧的魔法飞弹,"创造一枚魔法火焰飞弹，灼烧你的目标
+每次施放火焰箭获得一层火种堆叠
+每层火种堆叠会在命中时触发微型爆炸"
+skills.json,skillld39,0.39,"creates a magical bolt of ice
+that damages and slows your enemies","Cast a bolt of ice at the target location which
+explodes in multiple shards that seek nearby enemies","创造出魔法冰霜飞弹
+对敌人造成伤害并减速",在目标位置施放一个冰霜箭，该箭会爆炸并产生多个碎片，寻找附近的敌人。
+skills.json,skillld42,0.47,"creates an electrical field that reduces life
+of all nearby enemies","Create an electrical field that deals damage to nearby
+enemies based on their current health or the
+listed lightning damage, whichever is greater.","制造一个电场
+降低周围敌人的生命值","创造一个电场，对附近敌人造成伤害，
+基于其当前生命值或指定的闪电伤害，以较高者为准。"
+skills.json,skillld43,0.37,"uses the power of your mind to
+pick up items, use objects,
+and knock back enemies","Use the power of your mind to blast a target enemy and those
+around it, progressively weakening their lightning resist for 2 seconds","可以用意念的力量
+拾起或使用物品
+还能够击退敌人","利用你的心灵力量攻击目标敌人及其
+周围的敌人，逐渐削弱他们的雷电抗性，持续2秒"
+skills.json,skillld46,0.46,"creates a wall of fire
+in your wake to scorch your enemies","Creates fire novas in your wake to incinerate your enemies
+The fire trails increasingly reduce affected enemies' fire resist","在你身后创造出一道火墙
+灼烧你的敌人","在你身后创造火焰新星来焚烧你的敌人  
+火焰轨迹会逐渐降低受影响敌人的火焰抗性"
+skills.json,skillld52,0.57,"enchants equipped weapon of targeted character or minion
+adds fire damage to all weapons","Enchant the weapons of all nearby allies, adding fire damage to attacks","强化目标角色或仆从装备的武器
+为所有武器附加火焰伤害",为所有附近盟友的武器施加附魔，为攻击附加火焰伤害
+skills.json,skillld55,0.51,"creates a magical ice comet
+that freezes or kills nearby enemies","Create a magical ice comet that shatters
+into multiple homing shards as it travels","创造出魔法寒冰的彗星
+冻结或消灭附近的敌人",创造一个魔法冰彗星，当它移动时会破碎成多个追踪碎片
+skills.json,skillld59,0.57,summons massive shards of ice to destroy your enemies,"Summon a massive ice storm to destroy your enemies
+Each shard has a chance to freeze enemies",召唤巨大的冰块摧毁敌人,"召唤一场巨大的冰暴来摧毁你的敌人  
+每个碎片都有机会冻结敌人"
+skills.json,skillld68,0.47,"creates an orbiting shield of bone
+that absorbs melee damage","Surround yourself with a ring of bones that
+empowers your melee and spellcaster capabilities","制造出盘旋的白骨盾牌
+吸收近战伤害","召唤骸骨之环环绕身边，
+强化您的近战和施法能力"
+skills.json,skillld69,0.49,"passive - increases life and damage
+of raised skeletons and revived creatures",passive - provides various stats to your skeletons,"被动 - 你复活的骷髅和怪物
+具有更高的生命和伤害",被动：提高骷髅召唤物的各项属性
+skills.json,skillld74,0.49,"cast on the corpse of a slain monster,
+it explodes, damaging nearby enemies","Cast on the corpse of a slain monster, exploding it and damaging
+nearby enemies. If 50% or more of the damage is converted to magic, then
+the damage scales with magic instead of physical spell damage","对死去怪物的残骸施放
+使其爆炸, 对周围的敌人造成伤害","若有 50% 以上的伤害转化为魔法，则伤害将依照魔法而非物理法术伤害进行加成。
+对被击杀的怪物尸体施放，使其爆炸并伤害周围敌人。"
+skills.json,skillld76,0.79,"curses a group of enemies, causing them
+to damage themselves when damaging others","curses a group of enemies, causing them
+to damage themselves when damaging others
+Reduces physical resist of affected enemies","诅咒一群敌人, 使它们
+在造成伤害的同时也伤害自己","诅咒一群敌人，使他们对其他人造成伤害时，也会对自己造成伤害
+降低受影响敌人的物理抗性"
+skills.json,skillld79,0.39,Enhances Speed and Life of all your Golems,passive - improves your golems,提高所有傀儡的速度和生命,被动：强化你的魔像
+skills.json,skillld93,0.41,"releases a spirit of the restless undead that
+tracks its target or finds one of its own","Release a magical undead spirit that searches a target
+and splits upon multiple homing spirits upon impact","释放出不知疲惫的亡灵魂魄
+追踪目标或自动搜寻目标",释放一个魔法不死灵魂，搜寻目标并在撞击时分裂成多个自导灵魂
+skills.json,skillld97,0.65,"temporarily stun your enemy
+by bashing it with your shield","Temporarily stun your enemy by bashing it with your shield
+Bonuses from synergies last for a short period of time","用盾牌猛击敌人
+使其短暂地昏迷","用盾牌猛击敌人，暂时让对手昏迷
+协同作用的加成效果会持续一小段时间"
+skills.json,skillname135,0.67,Throwing Mastery,Precision Mastery,投掷精通,精准精通
+skills.json,skillname146,0.32,Battle Cry,Wrath of the Ancients,战嗥,古代的愤怒
+skills.json,skillxld118,0.79,"when active, aura causes pulses of electricity
+to damage nearby enemies
+adds lightning damage to your attack","when active, aura causes pulses of electricity
+to damage nearby enemies","激活时, 这个光环会发出电流脉冲
+对附近的敌人造成伤害
+在你的攻击中附加闪电伤害",启用时，灵气会引发电流脉冲，对附近的敌人造成伤害
+skills.json,skillxld27,0.36,"enhances arrows or bolts to
+cause severe fire damage and
+creates a pyre upon impact","Fire an arrow or bolt to create a pyre upon impact.
+With 20 base points, every third arrow or bolt is enhanced,
+releasing consuming fires that seek down enemies
+Always hits","强化你的箭矢或弩矢
+造成大量的火焰伤害
+命中时制造出一片火海","发射箭矢或弩箭，在撞击时创造火堆。
+基础技能点数达 20 点时，每三支箭或弩箭会强化，
+释放会追寻敌人的吞噬之火
+必定命中"
+skills.json,skillxld31,0.32,"magically enhances an arrow or bolt
+to freeze entire groups of monsters","Fire an arrow or bolt that freezes enemies in an area of effect.
+With 20 base points, every third arrow or bolt is enhanced,
+spawning icy shards that track down and destroy your enemies
+Always hits","用魔法强化你的箭矢或弩矢
+冻结成群的怪物","发射箭矢或弩箭，冻结范围内的敌人。
+基础技能点数达 20 点时，每三支箭或弩箭会强化，
+产生追踪并摧毁敌人的冰冷碎片
+必定命中"
+ui-controller.json,OptionsMenuSettingSwapThumbsticks_xbox,0.74,Swap Sticks,Swap Thumbsticks,交替摇杆,交替拇指摇杆
+ui-controller.json,UseTokenOfAbsolutionController,0.38,Hold  to reset Stat/Skill Points,Hold  to gain a permanently full respec,按住重设属性技能点,按住  获得永久完全重置洗点
+ui.json,TooltipCharacterScreenSpendStatPoint,0.65,Spend Stat Point,"Spend Stat Point
+Respecs Left: %d",花费属性点,"花费属性点
+剩余洗点次数：%d"
+ui.json,strhirespecial1,0.64,Fire Arrow,Poison Arrow,火焰箭,毒箭

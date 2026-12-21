@@ -1,0 +1,67 @@
+﻿file,key,esr_enUS,esr_zhCN,suggested_zhCN,action,note
+item-runes.json,r01,ÿc0I Rune,ÿc0I 符文,ÿc0伊 符文,fix,I 为日文音节，按音译译为“伊”
+item-runes.json,r01L,I,我,伊,fix,I 按音译译为“伊”
+item-runes.json,r02,ÿc0U Rune,ÿc0U 符文,ÿc0宇 符文,fix,U 为日文音节，按音译译为“宇”
+item-runes.json,r02L,U,U,宇,fix,U 按音译译为“宇”
+item-runes.json,r03,ÿc0Shi Rune,ÿc0石符,ÿc0石 符文,fix,Shi 为日文音节，按音译译为“石”
+item-runes.json,r03L,Shi,石,石,keep,Shi 按音译译为“石”
+item-runes.json,r04,ÿc0Ka Rune,ÿc0卡符,ÿc0卡 符文,fix,Ka 为日文音节，按音译译为“卡”
+item-runes.json,r04L,Ka,卡,卡,keep,Ka 按音译译为“卡”
+item-runes.json,r05,ÿc0N Rune,ÿc0N 符文,ÿc0恩 符文,fix,N 为日文音节，按音译译为“恩”
+item-runes.json,r05L,N,N,恩,fix,N 按音译译为“恩”
+item-runes.json,r06,ÿc0Ku Rune,ÿc0库 rune,ÿc0库 符文,fix,Ku 为日文音节，按音译译为“库”
+item-runes.json,r06L,Ku,库,库,keep,Ku 按音译译为“库”
+item-runes.json,r07,ÿc0Yo Rune,ÿc0优 Rune,ÿc0约 符文,fix,Yo 为日文音节，按音译译为“约”
+item-runes.json,r07L,Yo,你好,约,fix,Yo 按音译译为“约”
+item-runes.json,r08,ÿc1Ki Rune,ÿc1Ki 符文,ÿc1气 符文,fix,Ki 为日文音节，按音译译为“气”
+item-runes.json,r08L,Ki,气,气,keep,Ki 按音译译为“气”
+item-runes.json,r09,ÿc1Ri Rune,ÿc1瑞符文,ÿc1瑞 符文,fix,Ri 为日文音节，按音译译为“瑞”
+item-runes.json,r09L,Ri,瑞,瑞,keep,Ri 按音译译为“瑞”
+item-runes.json,r10,ÿc1Mi Rune,ÿc1米符文,ÿc1米 符文,fix,Mi 为日文音节，按音译译为“米”
+item-runes.json,r10L,Mi,我,米,fix,Mi 按音译译为“米”
+item-runes.json,r11,ÿc1Ya Rune,ÿc1雅鲁恩,ÿc1雅 符文,fix,Ya 为日文音节，按音译译为“雅”
+item-runes.json,r11L,Ya,是的,雅,fix,Ya 按音译译为“雅”
+item-runes.json,r12,ÿc1A Rune,ÿc1一个符文,ÿc1阿 符文,fix,A 为日文音节，按音译译为“阿”
+item-runes.json,r12L,A,A,阿,fix,A 按音译译为“阿”
+item-runes.json,r13,ÿc1Tsu Rune,ÿc1祖符,ÿc1津 符文,fix,Tsu 为日文音节，按音译译为“津”
+item-runes.json,r13L,Tsu,Tsu,津,fix,Tsu 按音译译为“津”
+item-runes.json,r14,ÿc1Chi Rune,ÿc1气符文,ÿc1智 符文,fix,Chi 为日文音节，按音译译为“智”
+item-runes.json,r14L,Chi,气,智,fix,Chi 按音译译为“智”
+item-runes.json,r15,ÿc9Sa Rune,ÿc9萨符文,ÿc9萨 符文,fix,Sa 为日文音节，按音译译为“萨”
+item-runes.json,r15L,Sa,萨,萨,keep,Sa 按音译译为“萨”
+item-runes.json,r16,ÿc9Yu Rune,ÿc9余符文,ÿc9余 符文,fix,Yu 为日文音节，按音译译为“余”
+item-runes.json,r16L,Yu,余,余,keep,Yu 按音译译为“余”
+item-runes.json,r17,ÿc9Ke Rune,ÿc9凯符,ÿc9凯 符文,fix,Ke 为日文音节，按音译译为“凯”
+item-runes.json,r17L,Ke,克,凯,fix,Ke 按音译译为“凯”
+item-runes.json,r18,ÿc9E Rune,ÿc9E 符文,ÿc9依 符文,fix,E 为日文音节，按音译译为“依”
+item-runes.json,r18L,E,E,依,fix,E 按音译译为“依”
+item-runes.json,r19,ÿc9Ko Rune,ÿc9Ko 符文,ÿc9科 符文,fix,Ko 为日文音节，按音译译为“科”
+item-runes.json,r19L,Ko,Ko,科,fix,Ko 按音译译为“科”
+item-runes.json,r20,ÿc9Ra Rune,ÿc9拉符文,ÿc9拉 符文,fix,Ra 为日文音节，按音译译为“拉”
+item-runes.json,r20L,Ra,拉,拉,keep,Ra 按音译译为“拉”
+item-runes.json,r21,ÿc9O Rune,ÿc9O 符文,ÿc9奥 符文,fix,O 为日文音节，按音译译为“奥”
+item-runes.json,r21L,O,O,奥,fix,O 按音译译为“奥”
+item-runes.json,r22,ÿc8Ho Rune,ÿc8霍符文,ÿc8霍 符文,fix,Ho 为日文音节，按音译译为“霍”
+item-runes.json,r22L,Ho,嗨,霍,fix,Ho 按音译译为“霍”
+item-runes.json,r23,ÿc8Me Rune,ÿc8我符文,ÿc8目 符文,fix,Me 为日文音节，按音译译为“目”
+item-runes.json,r23L,Me,我,目,fix,Me 按音译译为“目”
+item-runes.json,r24,ÿc8Ru Rune,ÿc8鲁符文,ÿc8鲁 符文,fix,Ru 为日文音节，按音译译为“鲁”
+item-runes.json,r24L,Ru,鲁,鲁,keep,Ru 按音译译为“鲁”
+item-runes.json,r25,ÿc8Ta Rune,ÿc8塔符文,ÿc8多 符文,fix,Ta 为日文音节，按音译译为“多”
+item-runes.json,r25L,Ta,她,多,fix,Ta 按音译译为“多”
+item-runes.json,r26,ÿc8To Rune,ÿc8到符文,ÿc8托 符文,fix,To 为日文音节，按音译译为“托”
+item-runes.json,r26L,To,到,托,fix,To 按音译译为“托”
+item-runes.json,r27,ÿc8Wa Rune,ÿc8瓦符文,ÿc8瓦 符文,fix,Wa 为日文音节，按音译译为“瓦”
+item-runes.json,r27L,Wa,瓦,瓦,keep,Wa 按音译译为“瓦”
+item-runes.json,r28,ÿc8Ha Rune,ÿc8哈符,ÿc8哈 符文,fix,Ha 为日文音节，按音译译为“哈”
+item-runes.json,r28L,Ha,哈,哈,keep,Ha 按音译译为“哈”
+item-runes.json,r29,ÿc2Na Rune,ÿc2纳符,ÿc2纳 符文,fix,Na 为日文音节，按音译译为“纳”
+item-runes.json,r29L,Na,那,纳,fix,Na 按音译译为“纳”
+item-runes.json,r30,ÿc2Ni Rune,ÿc2尼符文,ÿc2仁 符文,fix,Ni 为日文音节，按音译译为“仁”
+item-runes.json,r30L,Ni,你,仁,fix,Ni 按音译译为“仁”
+item-runes.json,r31,ÿc2Se Rune,ÿc2塞符文,ÿc2世 符文,fix,Se 为日文音节，按音译译为“世”
+item-runes.json,r31L,Se,是,世,fix,Se 按音译译为“世”
+item-runes.json,r32,ÿc2Fu Rune,ÿc2符文,ÿc2福 符文,fix,Fu 为日文音节，按音译译为“福”
+item-runes.json,r32L,Fu,福,福,keep,Fu 按音译译为“福”
+item-runes.json,r33,ÿc2Ma Rune,ÿc2马符,ÿc2真 符文,fix,Ma 为日文音节，按音译译为“真”
+item-runes.json,r33L,Ma,妈,真,fix,Ma 按音译译为“真”

@@ -1,0 +1,129 @@
+﻿file,key,official_zhCN,esr_zhCN,suggested_zhCN,action,note
+item-gems.json,gemeffect2,"头盔: 增加最大法力
+盾牌: 增加冰霜抗性
+武器: 增加攻击时的冰霜伤害","头盔：提高法力上限
+护盾：提高冰寒抗性
+武器：攻击附加冰寒伤害
+","头盔: 增加最大法力
+盾牌: 增加冰霜抗性
+武器: 增加攻击时的冰霜伤害",apply,enUS 仅措辞微调，套用官方简中
+item-gems.json,gemeffect3,"头盔: 增加敏捷
+盾牌: 增加毒素抗性
+武器: 增加攻击时的毒素伤害","头盔：提高敏捷
+护盾：提高毒素抗性
+武器：攻击附加毒素伤害
+","头盔: 增加敏捷
+盾牌: 增加毒素抗性
+武器: 增加攻击时的毒素伤害",apply,enUS 仅措辞微调，套用官方简中
+item-gems.json,gemeffect4,"头盔: 增加最大生命
+盾牌: 增加火焰抗性
+武器: 增加攻击时的火焰伤害","头盔：提高生命上限
+护盾：提高火焰抗性
+武器：攻击附加火焰伤害
+","头盔: 增加最大生命
+盾牌: 增加火焰抗性
+武器: 增加攻击时的火焰伤害",apply,enUS 仅措辞微调，套用官方简中
+item-gems.json,gemeffect5,"头盔: 增加命中值
+盾牌: 增加所有抗性
+武器: 增加对亡灵的伤害","头盔：提高准确率
+护盾：提高所有抗性
+武器：提高对不死怪物的伤害
+","头盔: 增加命中值
+盾牌: 增加所有抗性
+武器: 增加对亡灵的伤害",apply,enUS 仅措辞微调，套用官方简中
+item-gems.json,gemeffect6,"头盔: 增加找到魔法物品几率
+盾牌: 增加闪电抗性
+武器: 增加攻击时的闪电伤害","头盔：提高魔法物品寻获机率
+护盾：提高电击抗性
+武器：攻击附加电击伤害
+","头盔: 增加找到魔法物品几率
+盾牌: 增加闪电抗性
+武器: 增加攻击时的闪电伤害",apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,Charmdes,放在物品栏里以享受加成,放在护身符背包中以获得加成,放在护身符背包中以获得加成,keep,mod 新增“护身符背包”语义，保留现有译文
+item-modifiers.json,ItemExpansiveChanc1,%d%% 几率在击中时施放%d级%s,击中时有 %d%% 机率施展等级 %d %s,%d%% 几率在击中时施放%d级%s,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,ItemExpansiveChanc2,%d%% 几率在被击中时施放%d级%s,被击中时有 %d%% 机率施展等级 %d %s,%d%% 几率在被击中时施放%d级%s,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,ItemExpansiveChancX,%d%% 几率在攻击时施放%d级%s,有 %d%% 机率在近战攻击时施放 %d 级的 %s,%d%% 几率在攻击时施放%d级%s,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,ItemStatsrejuv2,治愈 100% 生命和法力,恢复 50% 生命和法力,恢复 50% 生命和法力,keep,mod 将 100% 改为 50%，保留现有译文
+item-modifiers.json,ModStrMagPierce,-%d%% 敌人的魔法抗性,-%d%% 敌人的魔法抗性,-%d%% 敌人的魔法抗性,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,Moditem2allattrib,%+d 所有属性,%+d 所有属性,%+d 所有属性,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,ModitemdamColdsk,%+d%% 冰霜技能伤害,%+d%% 冰冷法术伤害,%+d%% 冰霜技能伤害,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,ModitemdamFiresk,%+d%% 火焰技能伤害,%+d%% 火焰法术伤害,%+d%% 火焰技能伤害,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,ModitemdamLtngsk,%+d%% 闪电技能伤害,%+d%% 对闪电法术伤害,%+d%% 闪电技能伤害,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,ModitemdamPoissk,%+d%% 毒素技能伤害,%+d%% 毒法术伤害,%+d%% 毒素技能伤害,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,Moditemenrescoldsk,-%d%% 敌人的冰霜抗性,-%d%% 对敌人冰冷抗性,-%d%% 敌人的冰霜抗性,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,Moditemenresfiresk,-%d%% 敌人的火焰抗性,-%d%% 对敌人火焰抗性,-%d%% 敌人的火焰抗性,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,Moditemenresltngsk,-%d%% 敌人的闪电抗性,-%d%% 对敌人闪电抗性,-%d%% 敌人的闪电抗性,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,Moditemenrespoissk,-%d%% 敌人的毒素抗性,-%d%% 对敌人毒素抗性,-%d%% 敌人的毒素抗性,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,ModitemskonKill,%d%% 几率在消灭一名敌人时施放%d级%s,当你杀敌时有 %d%% 机率施展等级 %d %s,%d%% 几率在消灭一名敌人时施放%d级%s,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,ModitemskonLevel,%d%% 几率在升级时施放%d级%s,当你升级时有 %d%% 机率施展等级 %d %s,%d%% 几率在升级时施放%d级%s,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,Moditemskondeath,%d%% 几率在死亡时施放%d级%s,当你死亡时有 %d%% 机率施展等级 %d %s,%d%% 几率在死亡时施放%d级%s,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,strModAllResistances,%+d 所有抗性,所有抗性 %+d,%+d 所有抗性,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,strModFireDamage,%+d 火焰伤害,%+d 火焰伤害,%+d 火焰伤害,apply,enUS 仅措辞微调，套用官方简中
+item-modifiers.json,strModPoisonDamage,%+d 毒素伤害，持续%d秒,%+d 毒素伤害对攻击持续 %d 秒,%+d 毒素伤害，持续%d秒,apply,enUS 仅措辞微调，套用官方简中
+monsters.json,drains mana and stamina,抽取法力和耐力,吸取法力和精力,抽取法力和耐力,apply,enUS 仅措辞微调，套用官方简中
+monsters.json,eats and spits corpses,吃吐残骸,吞食与吐出尸体,吃吐残骸,apply,enUS 仅措辞微调，套用官方简中
+skills.json,ApocalypseLongDesc,"创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人对末日伤害的火焰抗性","创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人火焰抗性，持续 5 秒","创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人对末日伤害的火焰抗性",apply,enUS 仅措辞微调，套用官方简中
+skills.json,ApocalypseShortDesc,"创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人对末日伤害的火焰抗性","创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人火焰抗性，持续 5 秒","创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人对末日伤害的火焰抗性",apply,enUS 仅措辞微调，套用官方简中
+skills.json,Corexpdam,邪爆伤害: 残骸生命值的%d-%d%%,尸爆伤害：尸体生命的 %d-%d%% 火焰伤害,邪爆伤害: 残骸生命值的%d-%d%%,apply,enUS 仅措辞微调，套用官方简中
+skills.json,Skillld265,"创造出一片阴影, 遮蔽附近的敌人
+暂时降低他们的防御值","施加阴影以致盲附近的敌人  
+在一段时间内降低他们的防御","创造出一片阴影, 遮蔽附近的敌人
+暂时降低他们的防御值",apply,enUS 仅措辞微调，套用官方简中
+skills.json,Skillld268,"在一段时间内提高
+所有抗性及对诅咒的抵抗力",暂时提高所有抗性并抵挡诅咒,"在一段时间内提高
+所有抗性及对诅咒的抵抗力",apply,enUS 仅措辞微调，套用官方简中
+skills.json,Skillld277,"设下陷阱, 当敌人靠近时射出闪电
+或引爆周围的残骸, 消灭更多敌人",设置一个陷阱，会对你的敌人射出闪电，或引爆附近的尸体以消灭更多敌人,"设下陷阱, 当敌人靠近时射出闪电
+或引爆周围的残骸, 消灭更多敌人",apply,enUS 仅措辞微调，套用官方简中
+skills.json,StrSkill24,%d%%几率,%d%% 机率,%d%%几率,apply,enUS 仅措辞微调，套用官方简中
+skills.json,StrSkillAttackSpeedRange,攻击速度: %+d-%d%%,基础攻击速度：%+d-%d%%,攻击速度: %+d-%d%%,apply,enUS 仅措辞微调，套用官方简中
+skills.json,StrSkillRunWalkRange,跑步/步行速度: %+d-%d%%,基础奔跑/行走速度：%+d-%d%%,跑步/步行速度: %+d-%d%%,apply,enUS 仅措辞微调，套用官方简中
+skills.json,StrSkillSlayEnemies,消灭生命低于 %d%% 的敌人,消灭生命低于 %d%% 的普通敌人,消灭生命低于 %d%% 的敌人,apply,enUS 仅措辞微调，套用官方简中
+skills.json,SummonDefilerLongDesc,"召唤一只污秽者，将敌人灵魂束缚起来
+使其共同承受伤害","召唤一只污秽者，将敌人灵魂束缚起来
+使其共同承受伤害","召唤一只污秽者，将敌人灵魂束缚起来
+使其共同承受伤害",apply,enUS 仅措辞微调，套用官方简中
+skills.json,SummonDefilerShortDesc,"召唤一只污秽者，将敌人灵魂束缚起来
+使其共同承受伤害","召唤一只污秽者，将敌人灵魂束缚起来
+使其共同承受伤害","召唤一只污秽者，将敌人灵魂束缚起来
+使其共同承受伤害",apply,enUS 仅措辞微调，套用官方简中
+skills.json,SummonTaintedLongDesc,召唤一只污染魔为你而战,召唤一只污染魔为你而战,召唤一只污染魔为你而战,apply,enUS 仅措辞微调，套用官方简中
+skills.json,SummonTaintedShortDesc,召唤一只污染魔为你而战,召唤一只污染魔为你而战,召唤一只污染魔为你而战,apply,enUS 仅措辞微调，套用官方简中
+skills.json,skillld12,"将一枚箭矢或弩矢
+用魔法化作多支",以魔法让箭矢或弩箭一分为多,"将一枚箭矢或弩矢
+用魔法化作多支",apply,enUS 仅措辞微调，套用官方简中
+skills.json,skillld120,"激活时, 这个光环会提高你和
+小队成员的法力回复速度",启用时，灵气会提高你和队伍成员的法力恢复速度和施法速度,"激活时, 这个光环会提高你和
+小队成员的法力回复速度",apply,enUS 仅措辞微调，套用官方简中
+skills.json,skillld123,"激活时, 这个光环会降低附近
+敌人的防御值和抗性",启用时，灵气会降低附近敌人的防御和抗性,"激活时, 这个光环会降低附近
+敌人的防御值和抗性",apply,enUS 仅措辞微调，套用官方简中
+skills.json,skillld26,"将一枚箭矢或弩矢化作多支
+攻击附近的多名敌人","以魔法将一支箭分裂成数支
+并自动瞄准多个附近的敌人","将一枚箭矢或弩矢化作多支
+攻击附近的多名敌人",apply,enUS 仅措辞微调，套用官方简中
+skills.json,skillld32,召唤一位强大的女武神盟友,召唤威力强大的女武神同伴,召唤一位强大的女武神盟友,apply,enUS 仅措辞微调，套用官方简中
+skills.json,skillld47,"创造出猛烈爆炸的死亡之球
+吞噬你的敌人",发射一团爆炸的致命火球，将敌人吞没,"创造出猛烈爆炸的死亡之球
+吞噬你的敌人",apply,enUS 仅措辞微调，套用官方简中
+skills.json,skillld54,立即移动到视野内的目的地,立即移动到你视线所及的指定地点,立即移动到视野内的目的地,apply,enUS 仅措辞微调，套用官方简中
+skills.json,skillld58,"创造出魔法护盾, 当你受到伤害时
+将消耗法力而非生命","创造一个魔法护盾
+当你受到伤害时消耗法力而不是生命值
+毒素仍会伤害生命","创造出魔法护盾, 当你受到伤害时
+将消耗法力而非生命",apply,enUS 仅措辞微调，套用官方简中
+skills.json,skillld89,"被动 - 提高所有召唤
+生物的抗性",被动 - 使你召唤的所有仆从抗性提高,"被动 - 提高所有召唤
+生物的抗性",apply,enUS 仅措辞微调，套用官方简中
+skills.json,skillld92,喷出一道不断扩大的浓缩毒素之环,发射一圈向外扩张的浓缩毒环,喷出一道不断扩大的浓缩毒素之环,apply,enUS 仅措辞微调，套用官方简中
+ui-controller.json,OptionsMenuSettingSwapThumbsticksTooltip_xbox,启用后可以交替左右摇杆的输入。,启用后可以交替左右拇指摇杆的输入。,启用后可以交替左右摇杆的输入。,apply,enUS 仅措辞微调，套用官方简中
+ui.json,DesecratedManyLevelsListEntryFormat,ÿc;%sÿc0,ÿc;%sÿc0,ÿc;%sÿc0,apply,enUS 仅措辞微调，套用官方简中
+ui.json,DesecratedManyLevelsListLastFormat,与ÿc;%sÿc0,与ÿc;%sÿc0,与ÿc;%sÿc0,apply,enUS 仅措辞微调，套用官方简中
+ui.json,DesecratedSingleLevelFormat,ÿc;%sÿc0,ÿc;%sÿc0,ÿc;%sÿc0,apply,enUS 仅措辞微调，套用官方简中
+ui.json,DesecratedTwoLevelsFormat,ÿc;%sÿc0和ÿc;%sÿc0,ÿc;%sÿc0和ÿc;%sÿc0,ÿc;%sÿc0和ÿc;%sÿc0,apply,enUS 仅措辞微调，套用官方简中

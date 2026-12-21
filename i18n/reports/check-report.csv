@@ -1,0 +1,126 @@
+﻿file,key,code,severity,detail,official_zhCN,esr_zhCN
+commands.json,D2CommandsFriendsRevoke,duplicate_key,warning,重复 1 次，后者覆盖前者,,
+commands.json,D2CommandFriendsRevokeDescription,duplicate_key,warning,重复 1 次，后者覆盖前者,,
+commands.json,UnknownLeaderboardName,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+item-modifiers.json,WarOnly,duplicate_key,warning,重复 1 次，后者覆盖前者,,
+item-modifiers.json,ItemStatsrejuv1,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,治愈 %d%% 生命和法力,治愈 %+d%% 生命和法力
+item-modifiers.json,ModStr2g,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,+%d%% 生命最大值,%+d%% 生命最大值
+item-modifiers.json,ModStr2h,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,+%d%% 法力最大值,%+d%% 法力最大值
+item-modifiers.json,ModStr2i,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,+%d%% 最大耐久度,%+d%% 最大耐久度
+item-modifiers.json,ModStr2y,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 击中时偷取法力,%+d%% 物理伤害吸取为法力
+item-modifiers.json,ModStr2z,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 击中时偷取生命,%+d%% 物理伤害转化为生命偷取
+item-modifiers.json,ModStr3g,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 格挡几率提高,%+d%% 格挡几率提高
+item-modifiers.json,ModStr3r,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,中毒时间缩短 %d%%,中毒时间缩短 %+d%%
+item-modifiers.json,ModStr3v,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,治愈耐力外加 %d%%,治愈耐力外加 %+d%%
+item-modifiers.json,ModStr4g,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 法力回复,%+d%% 法力回复
+item-modifiers.json,ModStr6e,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 降低耐力消耗,%+d%% 降低耐力消耗
+item-modifiers.json,ModitemRedVendP,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,所有商人的收费减少 %d%%,所有商人的收费减少 %+d%%
+item-modifiers.json,ModitemAttratvsM,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,"%d%% 提高命中值, 对","%+d%% 提高命中值, 对"
+item-modifiers.json,Moditemdamvsm,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,"%d%% 提高伤害, 对","%+d%% 提高伤害, 对"
+item-modifiers.json,ItemStats1r,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,格挡几率: %d%%,格挡几率: %+d%%
+item-modifiers.json,ModStr1w,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 怪物额外掉落金币,%+d%% 怪物额外掉落金币
+item-modifiers.json,ModStr1x,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 额外几率获得魔法物品,%+d%% 额外几率获得魔法物品
+item-modifiers.json,ModStr4c,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 加成命中值,%+d%% 加成命中值
+item-modifiers.json,ModStr5r,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,使目标减速 %d%%,使目标减速 %+d%%
+item-nameaffixes.json,RndStone,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+quests.json,qstsa1q13,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+skills.json,StrSkill0,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+skills.json,StrSkill10,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,至命中值:,固定命中值: %+d
+skills.json,StrSkill33,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,敌人削弱%d%%,"造成 %d 点闪电伤害
+或
+造成目标当前生命值 %d%% 的闪电伤害"
+skills.json,AttSpeedplev,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,每等级攻击速度,%s: 每等级 %+d%% 攻击速度
+skills.json,PoisLenplev,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,每等级毒素时间,%s: 每等级 %+d%% 毒素时间
+skills.json,strSkillOver_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+skills.json,strSkillHandOfAthena_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+skills.json,strSkillReleases_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+skills.json,strSkillChanceUninterruptable_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+skills.json,strSkillRemainsTargetFor_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+skills.json,strSkillConverts_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+skills.json,strSkillCurseReduction_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+skills.json,strSkillStrafe_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+skills.json,StrSkillDemonAllResist,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,恶魔所有抗性: +%d%%,恶魔所有抗性: %+d%%
+skills.json,StrSkillDemonicMasteryDemonDamage,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,伤害: +%d%%,恶魔伤害: %+d%%
+skills.json,StrSkillDemonicMasteryDemonLife,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,恶魔生命: +%d%%,恶魔总生命: %+d%%
+skills.json,StrSkillPhysicalReductionDemon,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,恶魔受到的物理伤害减少%d%%,恶魔物理与魔法抗性: %+d%%
+ui.json,ChronicleRewardsTitle,duplicate_key,warning,重复 1 次，后者覆盖前者,,
+ui.json,CapsJoinMenu4,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,CapsJoinMenu5,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Guild 1,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Guild 2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Guild 3,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Guild 4,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Guild 5,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,CapsBnet9,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,CapsBnet10,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,CapsBnet11,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,CapsBnet12,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,CapsBnet13,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,CapsBnet14,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,CapsBnet15,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,CapsGuildName,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,CapsGuildTag,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,GuildText1,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,GuildText2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Ladder3,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Ladder7,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmGuildTitle,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmGuildName,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmGuildTag,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmWWW,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmGuildCharter,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmGuildCurrentGolds,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmGuildNextLevel,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmGuildMaster,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmOfficer,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmName,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmClass,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmLevel,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmDonate,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmRemove,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmPal,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmSor,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmAma,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmNec,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmBar,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmChangeSym,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmChangeCharter,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmChangeWebLink,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Guild Portal,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,createdguildsuccess,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,createdguildfailure,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,inviteguildsuccess,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,inviteguildfailure,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,inviteguildins,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,joinedguildsuccess,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,joinedguildfailure,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,quitguildsuccess,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,quitguildfailure,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,guildentererror,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strGuildMasterKicked,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strGuildPerk1,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strGuildPerk2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strGuildPerk3,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strGuildPerk4,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strGuildPerk5,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strGuildPerk6,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strGuildGoldDonated,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strGuildDonateGold,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmGuildCurrentGoldPopup,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmGuildNextLevelPopup,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,gmGuildDonateGoldPopup,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Message Board,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Trophy Case,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Guild Vault,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Steeg Stone,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,guildaccepticon,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,guildmsgtext,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strSklTree,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strcharexpirewarnlongB,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strScaryMonDescA,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strScaryMonDescB,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,Lord of Destruction,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,strexpansionconvert4,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
+ui.json,TooltipCharacterScreenSpendStatPoint,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,花费属性点,"花费属性点
+剩余洗点次数: %d"
+ui.json,BetaWelcomeDescriptionB,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,

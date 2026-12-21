@@ -1,0 +1,18 @@
+﻿file,key,enUS,zhCN,esr_zhCN,action
+item-modifiers.json,ItemStats1r,Chance to Block: %+d%%,格挡几率: %+d%%,格挡机率：%+d%%,apply
+item-modifiers.json,ItemStatsrejuv1,Heals %+d%% Life and Mana,治愈 %+d%% 生命和法力,恢复 %+d%% 的生命和法力,apply
+item-modifiers.json,ModStr1w,%+d%% Extra Gold from Monsters,%+d%% 怪物额外掉落金币,%+d%% 从怪物身上获得额外金币,apply
+item-modifiers.json,ModStr1x,%+d%% Better Chance of Getting Magic Items,%+d%% 额外几率获得魔法物品,%+d%% 更好的获得魔法物品的机会,apply
+item-modifiers.json,ModStr2g,Increase Maximum Life %+d%%,%+d%% 生命最大值,增加最大生命 %+d%%,apply
+item-modifiers.json,ModStr2h,Increase Maximum Mana %+d%%,%+d%% 法力最大值,%+d%% 法力最大值,apply
+item-modifiers.json,ModStr2i,Increase Maximum Durability %+d%%,%+d%% 最大耐久度,增加最大耐久度 %+d%%,apply
+item-modifiers.json,ModStr3g,%+d%% Increased Chance of Blocking,%+d%% 格挡几率提高,%+d%% 增加格挡几率,apply
+item-modifiers.json,ModStr3r,Poison Length Reduced by %+d%%,中毒时间缩短 %+d%%,毒素持续时间减少 %+d%%,apply
+item-modifiers.json,ModStr3v,Heal Stamina Plus %+d%%,治愈耐力外加 %+d%%,恢复耐力加成 %+d%%,apply
+item-modifiers.json,ModStr4c,%+d%% Bonus to Attack Rating,%+d%% 加成命中值,%+d%% 加成命中值,apply
+item-modifiers.json,ModStr4g,Regenerate Mana %+d%%,%+d%% 法力回复,恢复法力 %+d%%,apply
+item-modifiers.json,ModStr5r,Slows Target by %+d%%,使目标减速 %+d%%,减缓目标 %+d%%,apply
+item-modifiers.json,ModStr6e,%+d%% Slower Stamina Drain,%+d%% 降低耐力消耗,精力消耗减缓 %+d%%,apply
+item-modifiers.json,ModitemAttratvsM,%+d%% to Attack Rating versus,"%+d%% 提高命中值, 对",%+d%% 攻击评级对抗,apply
+item-modifiers.json,ModitemRedVendP,Reduces all Vendor Prices %+d%%,所有商人的收费减少 %+d%%,减少所有商人价格 %+d%%,apply
+item-modifiers.json,Moditemdamvsm,%+d%% to Damage versus,"%+d%% 提高伤害, 对",%+d%% 对于伤害,apply

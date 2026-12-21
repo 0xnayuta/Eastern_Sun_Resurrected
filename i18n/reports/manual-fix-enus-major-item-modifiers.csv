@@ -1,0 +1,20 @@
+﻿file,key,zhCN
+item-modifiers.json,ModStr1f,攻击附加 %+d 最大伤害
+item-modifiers.json,ModStr1g,攻击附加 %+d 最小伤害
+item-modifiers.json,ModStr1o,攻击附加 %+d 最高火焰伤害
+item-modifiers.json,ModStr1p,攻击附加 %+d 最小火焰伤害
+item-modifiers.json,ModStr1q,攻击附加 %+d 最大闪电伤害
+item-modifiers.json,ModStr1r,攻击附加 %+d 最小闪电伤害
+item-modifiers.json,ModStr1s,攻击附加 %+d 最大冰霜伤害
+item-modifiers.json,ModStr1t,攻击附加 %+d 最小冰霜伤害
+item-modifiers.json,ModStr4h,攻击附加 %+d 最大毒素伤害
+item-modifiers.json,ModStr4i,攻击附加 %+d 最小毒素伤害
+item-modifiers.json,ModStrDamPierce,-%d%% 敌人物理伤害抗性
+item-modifiers.json,strModColdDamageRange,攻击附加 %d-%d 冰霜伤害
+item-modifiers.json,strModFireDamageRange,攻击附加 %d-%d 火焰伤害
+item-modifiers.json,strModLightningDamageRange,攻击附加 %d-%d 闪电伤害
+item-modifiers.json,strModMagicDamage,攻击附加 %+d 魔法伤害
+item-modifiers.json,strModMagicDamageRange,攻击附加 %d-%d 魔法伤害
+item-modifiers.json,strModMinDamage,攻击附加 %+d 伤害
+item-modifiers.json,strModMinDamageRange,攻击附加 %d-%d 伤害
+item-modifiers.json,strModPoisonDamageRange,攻击附加 %d-%d 毒素伤害，持续 %d 秒

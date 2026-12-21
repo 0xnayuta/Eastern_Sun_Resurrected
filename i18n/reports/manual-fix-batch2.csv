@@ -1,0 +1,31 @@
+﻿file,key,enUS,zhCN
+skills.json,MindBarrierRangedThornsDamage,[PH]%d%% damage returned to ranged attackers,向远程攻击者反弹 %d%% 伤害
+skills.json,ShadowMasteryAbyssDamageIncrease,[PH]+%d%% Abyss damage over time,+%d%% 深渊持续伤害
+skills.json,ShadowMasteryMiasmaDamageIncrease,[PH]+%d%% Miasma Damage,+%d%% 瘴气伤害
+skills.json,StrSkillAbsorbMissile,[PH]Missiles Absorbed: %d,吸收的投射物数量：%d
+skills.json,StrSkillAffixBaseFive,[PH]Grants an Additional Affix every 5 Base Levels,每 5 个基础等级获得一个额外词缀
+skills.json,StrSkillBaseFive,[PH]Grants an Additional Skill every 5 Base Levels,每 5 个基础等级获得一个额外技能
+skills.json,StrSkillBonusAffixes,[PH]Bonus Affixes: %d,额外词缀数量：%d
+skills.json,StrSkillBonusSkillBerserk,[PH]Berserk Magic Damage: %+d%%,狂战士魔法伤害：%+d%%
+skills.json,StrSkillBonusSkillFrenzy,[PH]Frenzy Damage Bonus: %+d%%,狂乱伤害加成：%+d%%
+skills.json,StrSkillDuplicates,[PH]Duplicates: %d,分身数量：%d
+skills.json,StrSkillEffectChanceToStun,[PH]Chance to Stun Attackers: %+d%%,使攻击者昏迷的几率：%+d%%
+skills.json,StrSkillEffectLength,[PH]Effect Length: %d seconds,效果持续时间：%d 秒
+skills.json,StrSkillEffectLengthSingular,[PH] Effect Length: %d second,效果持续时间：%d 秒
+skills.json,StrSkillEffectRadius,[PH]Radius: %+d%%,范围：%+d%%
+skills.json,StrSkillEffectRadiusSingular,[PH]Radius: %+d%%,范围：%+d%%
+skills.json,StrSkillExplode,[PH]Chance to Explode: %d%%,爆炸几率：%d%%
+skills.json,StrSkillFasterHitRecovery,[PH]+%d Faster Hit Recovery,+%d 更快速打击回复
+skills.json,StrSkillKnockbackChance,[PH]Chance to Knockback: %+d%%,击退几率：%+d%%
+skills.json,StrSkillLifeCost,[PH]Minimum Life Cost: %+d Life,最低生命消耗：%+d 生命
+skills.json,StrSkillMiasmaChainsSplashRadius,[PH]Miasma Chains Splash Radius: %d,瘴气锁链溅射范围：%d
+skills.json,StrSkillMissileAbsorbChance,[PH]Chance for Missile to Absorb: %+d%%,吸收投射物的几率：%+d%%
+skills.json,StrSkillMitigationFromMonster,[PH]Mitigate Damage based on the monster you Subsume,根据吞噬的怪物获得伤害减免
+skills.json,StrSkillPull,[PH] Pull Radius: %d Yards,拉拽范围：%d 码
+skills.json,StrSkillPullChance,[PH]+%d%% Chance to Pull,+%d%% 拉拽几率
+skills.json,StrSkillRequiredHealth,[PH]Health required to attempt: %d%%,尝试施放所需生命：%d%%
+skills.json,StrSkillShardDamage,[PH]Shard Damage: %d-%d,碎片伤害：%d-%d
+skills.json,SynCriticalStrikePerLevel,[PH]%s: %+d%% Chance to Critical Strike per level,%s：每级 %+d%% 暴击几率
+skills.json,SynFlurryChanceToBlock,[PH]%s: %+d%% Block per level,%s：每级 %+d%% 格挡几率
+skills.json,SynMoveSpeedPerLevel,[PH]%s: %+d%% Walk/Run Speed per level,%s：每级 %+d%% 跑步/步行速度
+skills.json,SynResistAllPerLevel,[PH]%s: %+d%% Resist all per level,%s：每级 %+d%% 所有抗性

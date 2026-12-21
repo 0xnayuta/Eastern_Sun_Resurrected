@@ -1,0 +1,87 @@
+﻿file,key,enUS,esr_zhCN,suggested_zhCN,action,note
+vo.json,A1Q3AfterInitGheedAlt,"74I have offered my nomadic phallus, but to no avail.",我已经献出了我的游牧阴茎，但无济于事。,,review,英文原文含低俗措辞（nomadic phallus），现有中文直译；建议按原意保留或改写，需人工决定
+vo.json,AlkorGossip5,"50There was a very fat man here recently asking after the Golden Bird of Ku Y'Leh. Have you heard of it? He kept muttering about ashes. I would imagine one Golden Bird's ash-hole to be about the same as another, wouldn't you?",50最近这里有个非常胖的人在询问库·耶雷的金鸟。你听说过吗？他一直在嘟囔着关于灰烬的事。我想一只金鸟的灰烬孔和另一只差不多，是吧？,50最近这里有个非常胖的人在打听库·耶雷的金鸟。,review,中文比英文多出两句，且含“灰烬孔”措辞；英文原文截断，建议按可见英文重译
+vo.json,CompletingBeneathCityAss,This is one drain I don't mind cleaning out.,这是我不介意清理的一个排水口。,这是我不介意清理的一个排水口。,keep,现有译文可用
+vo.json,CompletingBeneathCityBar,Good. Now I can get out of here and get some fresh air!,很好。现在我可以离开这里，呼吸新鲜空气了！,很好。现在我可以离开这里，呼吸新鲜空气了！,keep,现有译文可用
+vo.json,CompletingBeneathCityDru,From trash to treasure...,从垃圾到宝藏...,从垃圾到宝藏...,keep,现有译文可用
+vo.json,CompletingBeneathCityNec,Great. More junk. Just what I'd expect to find in a sewer...,太好了。更多垃圾。正是我在下水道里预期会找到的……,太好了。更多垃圾。正是我在下水道里预期会找到的……,keep,现有译文可用
+vo.json,CompletingBeneathCityPal,This trove will help lift the curse from Kurast!,这个宝藏将帮助解除库拉斯特的诅咒！,这个宝藏将帮助解除库拉斯特的诅咒！,keep,现有译文可用
+vo.json,CompletingBeneathCitySor,I hope these items can aid me against the demons.,我希望这些物品能帮助我对抗恶魔。,我希望这些物品能帮助我对抗恶魔。,keep,现有译文可用
+vo.json,EnteringRadamentAma,This place disgusts me.,这个地方让我恶心。,这个地方让我恶心。,keep,现有译文可用
+vo.json,EnteringRadamentAss,Why must evil hide in such wretched places?,为什么邪恶必须隐藏在如此悲惨的地方？,为什么邪恶必须隐藏在如此悲惨的地方？,keep,现有译文可用
+vo.json,EnteringRadamentBar,Ugh... The tell-tale stench of a carnivore's lair.,呃……肉食动物巢穴的明显臭味。,呃……肉食动物巢穴的明显臭味。,keep,现有译文可用
+vo.json,EnteringRadamentDru,Face the light or lurk in darkness.,面对光明或潜伏在黑暗中。,面对光明或潜伏在黑暗中。,keep,现有译文可用
+vo.json,EnteringRadamentNec,I sense a powerful undead being within this place.,我感受到这个地方有一个强大的不死生物。,我感受到这个地方有一个强大的不死生物。,keep,现有译文可用
+vo.json,EnteringRadamentPal,The foul stench of evil assails me.,邪恶的恶臭袭来。,邪恶的恶臭袭来。,keep,现有译文可用
+vo.json,EnteringRadamentSor,I sense strange magic here.,我在这里感受到奇怪的魔法。,我在这里感受到奇怪的魔法。,keep,现有译文可用
+vo.json,FindingBeneathCityAma,Whoa.... What died down here?,哇.... 这里死了什么？,哇.... 这里死了什么？,keep,现有译文可用
+vo.json,FindingBeneathCityAss,And I thought the Forgotten Tower stank.,我还以为被遗忘的塔很臭。,我还以为被遗忘的塔很臭。,keep,现有译文可用
+vo.json,FindingBeneathCityBar,Cough... The stench down here is choking!,咳... 这里的臭味让人窒息！,咳... 这里的臭味让人窒息！,keep,现有译文可用
+vo.json,FindingBeneathCityDru,This smells worse than the sewers of Lut Gohlein.,这闻起来比卢特·戈海林的下水道还要糟糕。,这闻起来比鲁·高因的下水道还要糟糕。,revise,统一官方专名/术语
+vo.json,FindingBeneathCityNec,It's been years since I waded through sewers for fun.,我已经有好几年没为了好玩而在下水道里摸爬滚打了。,我已经有好几年没为了好玩而在下水道里摸爬滚打了。,keep,现有译文可用
+vo.json,FindingBeneathCityPal,The smell of death... or worse... surrounds me.,死亡的气息……或者更糟的……环绕着我。,死亡的气息……或者更糟的……环绕着我。,keep,现有译文可用
+vo.json,FindingBeneathCitySor,It smells worse than rotting reagents down here.,这里的味道比腐烂的试剂还要难闻。,这里的味道比腐烂的试剂还要难闻。,keep,现有译文可用
+vo.json,FindingDrainLeverAma,I hope this does something good...,我希望这能带来一些好结果……,我希望这能带来一些好结果……,keep,现有译文可用
+vo.json,FindingDrainLeverAss,Levers are made to be pulled.,杠杆是用来拉动的。,杠杆是用来拉动的。,keep,现有译文可用
+vo.json,FindingDrainLeverBar,This will drain out some of the filth.,这将排出一些污垢。,这将排出一些污垢。,keep,现有译文可用
+vo.json,FindingDrainLeverDru,Finally... The drain lever.,最后... 排水杠杆。,最后... 排水杠杆。,keep,现有译文可用
+vo.json,FindingDrainLeverNec,This looks like what I've been searching for.,这看起来像我一直在寻找的东西。,这看起来像我一直在寻找的东西。,keep,现有译文可用
+vo.json,FindingDrainLeverPal,This appears to control the ancient valves.,这似乎控制着古老的阀门。,这似乎控制着古老的阀门。,keep,现有译文可用
+vo.json,FindingGuardianTowerAma,This must be where Mephisto is.,这一定是梅菲斯托所在的地方。,这一定是墨菲斯托所在的地方。,revise,统一官方专名/术语
+vo.json,FindingGuardianTowerAss,Mephisto... I'm coming for you.,梅菲斯特……我来了。,墨菲斯托……我来了。,revise,统一官方专名/术语
+vo.json,FindingGuardianTowerBar,The final resting place of Hatred itself.,仇恨本身的最终安息之地。,仇恨本身的最终安息之地。,keep,现有译文可用
+vo.json,FindingGuardianTowerNec,The Tower that holds Mephisto....,囚禁梅菲斯托的塔……,囚禁墨菲斯托的塔……,revise,统一官方专名/术语
+vo.json,FindingGuardianTowerPal,This must be where the Horadrim imprisoned Mephisto.,这一定是霍拉德里姆囚禁梅菲斯特的地方。,这一定是赫拉迪姆囚禁墨菲斯托的地方。,revise,统一官方专名/术语
+vo.json,FindingGuardianTowerSor,Ah... Mephisto's prison.,啊……梅菲斯托的监狱。,啊……墨菲斯托的监狱。,revise,统一官方专名/术语
+vo.json,FindingLamEsenAma,I hope the secrets within this book can help us.,我希望这本书中的秘密能帮助我们。,我希望这本书中的秘密能帮助我们。,keep,现有译文可用
+vo.json,FindingLamEsenAss,Black books make for dark thoughts.,黑书引发黑暗的思绪。,黑书引发黑暗的思绪。,keep,现有译文可用
+vo.json,FindingLamEsenBar,I hope this book is worth all the trouble.,我希望这本书值得所有的麻烦。,我希望这本书值得所有的麻烦。,keep,现有译文可用
+vo.json,FindingLamEsenDru,An ancient manuscript...  This could be useful.,一本古老的手稿……这可能会有用。,一本古老的手稿……这可能会有用。,keep,现有译文可用
+vo.json,FindingLamEsenNec,This ancient book radiates arcane power!,这本古老的书散发着神秘的力量！,这本古老的书散发着神秘的力量！,keep,现有译文可用
+vo.json,FindingLamEsenPal,The Black Book... It's heresy to the Zakarum High Council.,黑书……这对扎卡鲁姆高级委员会来说是异端。,黑书……这对萨卡兰姆高级委员会来说是异端。,revise,统一官方专名/术语
+vo.json,FindingLamEsenSor,This tome has the weight of knowledge about it.,这本书蕴含着知识的分量。,这本书蕴含着知识的分量。,keep,现有译文可用
+vo.json,FindingSummonerAma,What a freak!,真是个怪胎！,真是个怪胎！,keep,现有译文可用
+vo.json,FindingSummonerAss,"Summoner, the dark magics have corrupted you.",召唤者，黑暗魔法已经腐蚀了你。,召唤者，黑暗魔法已经腐蚀了你。,keep,现有译文可用
+vo.json,FindingSummonerBar,"Stand aside, old fool. I have no time for your babblings.",让开，老傻瓜。我没时间听你的胡言乱语。,让开，老傻瓜。我没时间听你的胡言乱语。,keep,现有译文可用
+vo.json,FindingSummonerDru,This place would drive anyone mad.,这个地方会让任何人发疯。,这个地方会让任何人发疯。,keep,现有译文可用
+vo.json,FindingSummonerNec,This bumbling fool cannot be the mighty Horazon!,这个笨拙的傻瓜不可能是强大的霍拉宗！,这个笨拙的傻瓜不可能是强大的霍拉松！,revise,统一官方专名/术语
+vo.json,FindingSummonerPal,Surely the evil here has driven you mad.,这里的邪恶肯定让你发疯了。,这里的邪恶肯定让你发疯了。,keep,现有译文可用
+vo.json,FindingSummonerSor,Is this truly Horazon?,这真的是霍拉宗吗？,这真的是霍拉松吗？,revise,统一官方专名/术语
+vo.json,FindingTempleAma,Such a dark temple for a Religion of Light...,如此黑暗的神殿，竟是光明的宗教……,如此黑暗的神殿，竟是光明的宗教……,keep,现有译文可用
+vo.json,FindingTempleAss,I dread this place of darkness.,我畏惧这个黑暗的地方。,我畏惧这个黑暗的地方。,keep,现有译文可用
+vo.json,FindingTempleBar,The spirits of nature have fled this dreaded place.,自然的灵魂已逃离这个可怕的地方。,自然的灵魂已逃离这个可怕的地方。,keep,现有译文可用
+vo.json,FindingTempleDru,This temple is a nest of evil.,这个神殿是邪恶的巢穴。,这个神殿是邪恶的巢穴。,keep,现有译文可用
+vo.json,FindingTempleNec,This temple exudes darkness.,这个神庙散发着黑暗。,这个神殿散发着黑暗。,revise,统一官方专名/术语
+vo.json,FindingTemplePal,This corrupted temple was once the shining heart of my religion...,这个腐败的神庙曾是我宗教的光辉心脏……,这个腐败的神殿曾是我宗教的光辉心脏……,revise,统一官方专名/术语
+vo.json,FindingTempleSor,I sense tremendous evil within this place.,我感受到这个地方有巨大的邪恶。,我感受到这个地方有巨大的邪恶。,keep,现有译文可用
+vo.json,FindingTrueTombAma,Should I enter...?  Diablo and Baal may have laid a trap...,我应该进去吗...?  Diablo 和 Baal 可能设下了陷阱...,我应该进去吗...?  迪亚波罗和巴尔可能设下了陷阱...,revise,统一官方专名/术语
+vo.json,FindingTrueTombAss,I can sense Tal Rasha's presence now.,我现在能感受到Tal 拉沙的存在。,我现在能感受到塔·拉夏的存在。,revise,统一官方专名/术语
+vo.json,FindingTrueTombBar,Such a cold breeze... Tal Rasha must be kept here.,如此寒冷的微风……Tal 拉莎必须被留在这里。,如此寒冷的微风……塔·拉夏必须被留在这里。,revise,统一官方专名/术语
+vo.json,FindingTrueTombDru,"So, Tal Rasha... This is your resting place.",所以，Tal 拉莎……这是你的安息之地。,所以，塔·拉夏……这是你的安息之地。,revise,统一官方专名/术语
+vo.json,FindingTrueTombNec,I sense an incredible aura about this tomb. The Horadrim hid something powerful inside.,我感受到这个墓穴周围有一种不可思议的气息。霍拉德里姆在里面隐藏了某种强大的东西。,我感受到这个墓穴周围有一种不可思议的气息。赫拉迪姆在里面隐藏了某种强大的东西。,revise,统一官方专名/术语
+vo.json,FindingTrueTombPal,"Here, at last, is a fitting testament in stone to Tal Rasha's sacrifice.",在这里，终于有了一块合适的石碑，铭刻着Tal拉沙的牺牲。,在这里，终于有了一块合适的石碑，铭刻着塔·拉夏的牺牲。,revise,统一官方专名/术语
+vo.json,FindingTrueTombSor,This must be the true Tomb of Tal Rasha!,这一定是真正的Tal拉沙的墓！,这一定是真正的塔·拉夏的墓！,revise,统一官方专名/术语
+vo.json,FindingdecoyTombAma,This has got to be the right place.,这一定是正确的地方。,这一定是正确的地方。,keep,现有译文可用
+vo.json,FindingdecoyTombAss,The Horadrim have left their mark here.,霍拉德里姆在这里留下了他们的印记。,赫拉迪姆在这里留下了他们的印记。,revise,统一官方专名/术语
+vo.json,FindingdecoyTombBar,This tomb is very ornate. This must be Tal Rasha's resting place.,这个墓非常华丽。这一定是Tal 拉沙的安息之地。,这个墓非常华丽。这一定是塔·拉夏的安息之地。,revise,统一官方专名/术语
+vo.json,FindingdecoyTombDru,These Horadric markings are mysterious.,这些霍拉德里克标记是神秘的。,这些赫拉迪姆标记是神秘的。,revise,统一官方专名/术语
+vo.json,FindingdecoyTombNec,"This could be Tal Rasha's tomb. However, I'm sensing very strange energies here.",这可能是Tal拉沙的墓。然而，我在这里感受到非常奇怪的能量。,这可能是塔·拉夏的墓。然而，我在这里感受到非常奇怪的能量。,revise,统一官方专名/术语
+vo.json,FindingdecoyTombPal,Is this the tomb I seek?,这是我寻找的墓穴吗？,这是我寻找的墓穴吗？,keep,现有译文可用
+vo.json,FindingdecoyTombSor,This tomb has Horadric markings. I wonder if this is Tal Rasha's tomb?,这个墓穴有霍拉德里克的标记。我想知道这是否是Tal 拉沙的墓？,这个墓穴有赫拉迪姆的标记。我想知道这是否是塔·拉夏的墓？,revise,统一官方专名/术语
+vo.json,FreezingIzualAma2,"Goodbye, Izual.",再见，伊祖尔。,再见，衣卒尔。,revise,统一官方专名/术语
+vo.json,OrmusGossip2,"65Your salvation can only be reached through Hatred. A strange fate, but a true one.",65你的救赎只能通过仇恨来实现。一个奇怪的命运，但却是真实的。,65你的救赎只能通过仇恨来实现。一个奇怪的命运，但却是真实的。,keep,现有译文可用
+vo.json,Playersubtitles04,Follow Me.,跟我来。,跟我来。,keep,现有译文可用
+vo.json,Playersubtitles07,This is yours.,这是你的。,这是你的。,keep,现有译文可用
+vo.json,Playersubtitles24,Not in Town.,不在城镇。,不在城镇。,keep,现有译文可用
+vo.json,Playersubtitles25,Not Here.,不在这里。,不在这里。,keep,现有译文可用
+vo.json,Playersubtitles27,It's Locked.,它被锁定了。,它被锁定了。,keep,现有译文可用
+vo.json,Playersubtitles28,I need a key.,我需要一把钥匙。,我需要一把钥匙。,keep,现有译文可用
+vo.json,hiredanger2,I hate these vermin.,我讨厌这些害虫。,我讨厌这些害虫。,keep,现有译文可用
+vo.json,hiredanger5,I detest spiders.,我厌恶蜘蛛。,我厌恶蜘蛛。,keep,现有译文可用
+vo.json,hiredanger6,"Eek, snakes!",哎呀，蛇！,哎呀，蛇！,keep,现有译文可用
+vo.json,hirefeelstronger2,I am more experienced.,我更有经验。,我更有经验。,keep,现有译文可用
+vo.json,hiregreets1,Good morning.,早上好。,早上好。,keep,现有译文可用
+vo.json,hiregreets2,Good afternoon.,下午好。,下午好。,keep,现有译文可用
+vo.json,hirehelp1,I am hurt!,我受伤了！,我受伤了！,keep,现有译文可用
+vo.json,hirehelp3,I am dying.,我快死了。,我快死了。,keep,现有译文可用
+vo.json,hirepraise1,It is good to work for someone who cares.,为一个关心你的人工作是件好事。,为一个关心你的人工作是件好事。,keep,现有译文可用

@@ -1,0 +1,162 @@
+﻿file,key,similarity,official_enUS,esr_enUS,official_zhCN,esr_zhCN
+item-gems.json,gemeffect2,0.98,"Helm: adds to maximum mana
+Shield: adds resistance to cold
+Weapon: adds cold damage to attack
+","Helm: adds to maximum mana
+Shield: adds resist to cold
+Weapon: adds cold damage to attack
+","头盔: 增加最大法力
+盾牌: 增加冰霜抗性
+武器: 增加攻击时的冰霜伤害","头盔：提高法力上限
+护盾：提高冰寒抗性
+武器：攻击附加冰寒伤害
+"
+item-gems.json,gemeffect3,0.98,"Helm: adds to dexterity
+Shield: adds resistance to poison
+Weapon: adds poison damage to attack
+","Helm: adds to dexterity
+Shield: adds resist to poison
+Weapon: adds poison damage to attack
+","头盔: 增加敏捷
+盾牌: 增加毒素抗性
+武器: 增加攻击时的毒素伤害","头盔：提高敏捷
+护盾：提高毒素抗性
+武器：攻击附加毒素伤害
+"
+item-gems.json,gemeffect4,0.98,"Helm: adds to maximum life
+Shield: adds resistance to fire
+Weapon: adds fire damage to attack
+","Helm: adds to maximum life
+Shield: adds resist to fire
+Weapon: adds fire damage to attack
+","头盔: 增加最大生命
+盾牌: 增加火焰抗性
+武器: 增加攻击时的火焰伤害","头盔：提高生命上限
+护盾：提高火焰抗性
+武器：攻击附加火焰伤害
+"
+item-gems.json,gemeffect5,0.98,"Helm: adds to attack rating
+Shield: adds to all resistances
+Weapon: adds to damage vs. undead
+","Helm: adds to attack rating
+Shield: adds to all resists
+Weapon: adds to damage vs. undead
+","头盔: 增加命中值
+盾牌: 增加所有抗性
+武器: 增加对亡灵的伤害","头盔：提高准确率
+护盾：提高所有抗性
+武器：提高对不死怪物的伤害
+"
+item-gems.json,gemeffect6,0.98,"Helm: adds to chance to find magic items
+Shield: adds resistance to lightning
+Weapon: adds lightning damage to attack
+","Helm: adds to chance to find magic items
+Shield: adds resist to lightning
+Weapon: adds lightning damage to attack
+","头盔: 增加找到魔法物品几率
+盾牌: 增加闪电抗性
+武器: 增加攻击时的闪电伤害","头盔：提高魔法物品寻获机率
+护盾：提高电击抗性
+武器：攻击附加电击伤害
+"
+item-modifiers.json,Charmdes,0.91,Keep in Inventory to Gain Bonus,Keep in Charm Inventory to Gain Bonus,放在物品栏里以享受加成,放在护身符背包中以获得加成
+item-modifiers.json,ItemExpansiveChanc1,0.93,%d%% Chance to cast level %d %s on striking,%d%% Chance to Cast Level %d %s on Striking,%d%% 几率在击中时施放%d级%s,击中时有 %d%% 机率施展等级 %d %s
+item-modifiers.json,ItemExpansiveChanc2,0.93,%d%% Chance to cast level %d %s when struck,%d%% Chance to Cast Level %d %s when Struck,%d%% 几率在被击中时施放%d级%s,被击中时有 %d%% 机率施展等级 %d %s
+item-modifiers.json,ItemExpansiveChancX,0.86,%d%% Chance to cast level %d %s on attack,%d%% Chance to Cast Level %d %s on Melee Attack,%d%% 几率在攻击时施放%d级%s,有 %d%% 机率在近战攻击时施放 %d 级的 %s
+item-modifiers.json,ItemStatsrejuv2,0.92,Heals 100% Life and Mana,Heals 50%% Life and Mana,治愈 100% 生命和法力,恢复 50% 生命和法力
+item-modifiers.json,ModStrMagPierce,0.93,-%d%% to Enemy Magic Resistance,-%d%% to Enemy Magic Resist,-%d%% 敌人的魔法抗性,-%d%% 敌人的魔法抗性
+item-modifiers.json,Moditem2allattrib,0.95,%+d to all Attributes,%+d to All Attributes,%+d 所有属性,%+d 所有属性
+item-modifiers.json,ModitemdamColdsk,0.92,%+d%% to Cold Skill Damage,%+d%% to Cold Spell Damage,%+d%% 冰霜技能伤害,%+d%% 冰冷法术伤害
+item-modifiers.json,ModitemdamFiresk,0.92,%+d%% to Fire Skill Damage,%+d%% to Fire Spell Damage,%+d%% 火焰技能伤害,%+d%% 火焰法术伤害
+item-modifiers.json,ModitemdamLtngsk,0.94,%+d%% to Lightning Skill Damage,%+d%% to Lightning Spell Damage,%+d%% 闪电技能伤害,%+d%% 对闪电法术伤害
+item-modifiers.json,ModitemdamPoissk,0.93,%+d%% to Poison Skill Damage,%+d%% to Poison Spell Damage,%+d%% 毒素技能伤害,%+d%% 毒法术伤害
+item-modifiers.json,Moditemenrescoldsk,0.93,-%d%% to Enemy Cold Resistance,-%d%% to Enemy Cold Resist,-%d%% 敌人的冰霜抗性,-%d%% 对敌人冰冷抗性
+item-modifiers.json,Moditemenresfiresk,0.93,-%d%% to Enemy Fire Resistance,-%d%% to Enemy Fire Resist,-%d%% 敌人的火焰抗性,-%d%% 对敌人火焰抗性
+item-modifiers.json,Moditemenresltngsk,0.94,-%d%% to Enemy Lightning Resistance,-%d%% to Enemy Lightning Resist,-%d%% 敌人的闪电抗性,-%d%% 对敌人闪电抗性
+item-modifiers.json,Moditemenrespoissk,0.93,-%d%% to Enemy Poison Resistance,-%d%% to Enemy Poison Resist,-%d%% 敌人的毒素抗性,-%d%% 对敌人毒素抗性
+item-modifiers.json,ModitemskonKill,0.96,%d%% Chance to cast level %d %s when you Kill an Enemy,%d%% Chance to Cast Level %d %s when you Kill an Enemy,%d%% 几率在消灭一名敌人时施放%d级%s,当你杀敌时有 %d%% 机率施展等级 %d %s
+item-modifiers.json,ModitemskonLevel,0.96,%d%% Chance to cast level %d %s when you Level-Up,%d%% Chance to Cast Level %d %s when you Level-Up,%d%% 几率在升级时施放%d级%s,当你升级时有 %d%% 机率施展等级 %d %s
+item-modifiers.json,Moditemskondeath,0.93,%d%% Chance to cast level %d %s when you Die,%d%% Chance to Cast Level %d %s When you Die,%d%% 几率在死亡时施放%d级%s,当你死亡时有 %d%% 机率施展等级 %d %s
+item-modifiers.json,strModAllResistances,0.88,All Resistances %+d,All Resists %+d,%+d 所有抗性,所有抗性 %+d
+item-modifiers.json,strModFireDamage,0.87,%+d fire damage,%+d Fire Damage,%+d 火焰伤害,%+d 火焰伤害
+item-modifiers.json,strModPoisonDamage,0.86,%+d poison damage over %d seconds,%+d poison damage to attacks over %d seconds,%+d 毒素伤害，持续%d秒,%+d 毒素伤害对攻击持续 %d 秒
+monsters.json,drains mana and stamina,0.91,Drains Mana and Stamina,Drains Mana & Stamina,抽取法力和耐力,吸取法力和精力
+monsters.json,eats and spits corpses,0.90,Eats and Spits Corpses,Eats & Spits Corpses,吃吐残骸,吞食与吐出尸体
+skills.json,ApocalypseLongDesc,0.87,"Create a pentagram that engulfs all enemies in hellfire
+Reduces enemy fire resistance for apocalypse’s damage","Create a pentagram that engulfs all enemies in hellfire
+Reduces enemy fire resist for 5 seconds","创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人对末日伤害的火焰抗性","创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人火焰抗性，持续 5 秒"
+skills.json,ApocalypseShortDesc,0.87,"Create a pentagram that engulfs all enemies in hellfire
+Reduces enemy fire resistance for apocalypse’s damage","Create a pentagram that engulfs all enemies in hellfire
+Reduces enemy fire resist for 5 seconds","创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人对末日伤害的火焰抗性","创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人火焰抗性，持续 5 秒"
+skills.json,Corexpdam,0.92,Corpse Explosion Damage: %d-%d%% of corpse Life,Corpse Explosion Damage: %d-%d%% of corpse Life as Fire,邪爆伤害: 残骸生命值的%d-%d%%,尸爆伤害：尸体生命的 %d-%d%% 火焰伤害
+skills.json,Skillld265,0.87,"cast a shadow to blind nearby enemies
+lowering their defenses for a period of time","cast a shadow to blind nearby enemies lowering their
+defenses and physical resist for a period of time","创造出一片阴影, 遮蔽附近的敌人
+暂时降低他们的防御值","施加阴影以致盲附近的敌人  
+在一段时间内降低他们的防御"
+skills.json,Skillld268,0.97,"raise all resistances and resist curses
+for a period of time","raise all resists and resist curses
+for a period of time","在一段时间内提高
+所有抗性及对诅咒的抵抗力",暂时提高所有抗性并抵挡诅咒
+skills.json,Skillld277,0.97,"trap that shoots lightning at your enemies
+or explodes nearby corpses laying waste to more enemies","Lay a trap that shoots lightning at your enemies
+or explodes nearby corpses laying waste to more enemies","设下陷阱, 当敌人靠近时射出闪电
+或引爆周围的残骸, 消灭更多敌人",设置一个陷阱，会对你的敌人射出闪电，或引爆附近的尸体以消灭更多敌人
+skills.json,StrSkill24,0.91,%d%% chance,%d%% Chance,%d%%几率,%d%% 机率
+skills.json,StrSkillAttackSpeedRange,0.90,Attack Speed: %+d-%d%%,Base Attack Speed: %+d-%d%%,攻击速度: %+d-%d%%,基础攻击速度：%+d-%d%%
+skills.json,StrSkillRunWalkRange,0.91,Run/Walk Speed: %+d-%d%%,Base Run/Walk Speed: %+d-%d%%,跑步/步行速度: %+d-%d%%,基础奔跑/行走速度：%+d-%d%%
+skills.json,StrSkillSlayEnemies,0.91,Slays enemies with less than %d%% health,Slays regular enemies with less than %d%% health,消灭生命低于 %d%% 的敌人,消灭生命低于 %d%% 的普通敌人
+skills.json,SummonDefilerLongDesc,0.99,"Summons a defiler that binds enemy souls together 
+ to take shared damage","Summon a defiler that binds enemy souls together 
+ to take shared damage","召唤一只污秽者，将敌人灵魂束缚起来
+使其共同承受伤害","召唤一只污秽者，将敌人灵魂束缚起来
+使其共同承受伤害"
+skills.json,SummonDefilerShortDesc,0.99,"Summons a Defiler that binds enemy souls together 
+ to take shared damage","Summon a Defiler that binds enemy souls together 
+ to take shared damage","召唤一只污秽者，将敌人灵魂束缚起来
+使其共同承受伤害","召唤一只污秽者，将敌人灵魂束缚起来
+使其共同承受伤害"
+skills.json,SummonTaintedLongDesc,0.99,Summons a Tainted to fight by your side,Summon a Tainted to fight by your side,召唤一只污染魔为你而战,召唤一只污染魔为你而战
+skills.json,SummonTaintedShortDesc,0.99,Summons a Tainted to fight by your side,Summon a Tainted to fight by your side,召唤一只污染魔为你而战,召唤一只污染魔为你而战
+skills.json,skillld12,0.98,"magically splits one arrow
+or bolt into many",magically splits one arrow or bolt into many,"将一枚箭矢或弩矢
+用魔法化作多支",以魔法让箭矢或弩箭一分为多
+skills.json,skillld120,0.90,"when active, aura increases mana recovery
+for you and your party","when active, aura increases mana recovery
+and cast rate for you and your party","激活时, 这个光环会提高你和
+小队成员的法力回复速度",启用时，灵气会提高你和队伍成员的法力恢复速度和施法速度
+skills.json,skillld123,0.97,"when active, aura reduces the defenses
+and resistances of nearby enemies","when active, aura reduces the defenses
+and resists of nearby enemies","激活时, 这个光环会降低附近
+敌人的防御值和抗性",启用时，灵气会降低附近敌人的防御和抗性
+skills.json,skillld26,0.98,"magically splits one arrow into several
+that target multiple nearby enemies","Magically split one arrow into several
+that target multiple nearby enemies","将一枚箭矢或弩矢化作多支
+攻击附近的多名敌人","以魔法将一支箭分裂成数支
+并自动瞄准多个附近的敌人"
+skills.json,skillld32,0.98,summons a powerful Valkyrie ally,summon a powerful Valkyrie ally,召唤一位强大的女武神盟友,召唤威力强大的女武神同伴
+skills.json,skillld47,0.98,"creates an explosive sphere of fiery death
+to engulf your enemies",creates an explosive sphere of fiery death to engulf your enemies,"创造出猛烈爆炸的死亡之球
+吞噬你的敌人",发射一团爆炸的致命火球，将敌人吞没
+skills.json,skillld54,0.97,instantly moves to a destination within your line of sight,Instantly move to a destination within your line of sight,立即移动到视野内的目的地,立即移动到你视线所及的指定地点
+skills.json,skillld58,0.86,"creates a magical shield that consumes mana
+instead of health when you take damage","creates a magical shield that consumes mana
+instead of health when you take damage
+Poison still damages life","创造出魔法护盾, 当你受到伤害时
+将消耗法力而非生命","创造一个魔法护盾
+当你受到伤害时消耗法力而不是生命值
+毒素仍会伤害生命"
+skills.json,skillld89,0.97,"passive - increases the resistances
+of all summoned creatures","passive - increases the resists
+of all summoned creatures","被动 - 提高所有召唤
+生物的抗性",被动 - 使你召唤的所有仆从抗性提高
+skills.json,skillld92,0.97,emits an expanding ring of concentrated poison,Emit an expanding ring of concentrated poison,喷出一道不断扩大的浓缩毒素之环,发射一圈向外扩张的浓缩毒环
+ui-controller.json,OptionsMenuSettingSwapThumbsticksTooltip_xbox,0.95,Enable to swap the left and right stick inputs.,Enable to swap the left and right thumbstick inputs.,启用后可以交替左右摇杆的输入。,启用后可以交替左右拇指摇杆的输入。
+ui.json,DesecratedManyLevelsListEntryFormat,0.88,ÿcM%sÿc0,ÿc;%sÿc0,ÿc;%sÿc0,ÿc;%sÿc0
+ui.json,DesecratedManyLevelsListLastFormat,0.93,", and ÿcM%sÿc0",", and ÿc;%sÿc0",与ÿc;%sÿc0,与ÿc;%sÿc0
+ui.json,DesecratedSingleLevelFormat,0.88,ÿcM%sÿc0,ÿc;%sÿc0,ÿc;%sÿc0,ÿc;%sÿc0
+ui.json,DesecratedTwoLevelsFormat,0.90,ÿcM%sÿc0 and ÿcM%sÿc0,ÿc;%sÿc0 and ÿc;%sÿc0,ÿc;%sÿc0和ÿc;%sÿc0,ÿc;%sÿc0和ÿc;%sÿc0

@@ -1,0 +1,46 @@
+﻿file,key,esr_enUS,esr_zhCN,suggested_zhCN,action,note
+item-names.json,brz,ÿc1Brain,ÿc1大脑,ÿc1大脑,keep,中文与 mod 英文一致
+item-names.json,eyz,ÿc9Eye,ÿc9眼球,ÿc9眼球,keep,中文与 mod 英文一致
+item-names.json,flg,ÿc1Flag,ÿc1旗帜,ÿc1旗帜,keep,中文与 mod 英文一致
+item-names.json,fng,ÿc5Fang,ÿc5尖牙,ÿc5尖牙,keep,中文与 mod 英文一致
+item-names.json,gpb,ÿcQBlemished Sapphire,ÿcQ瑕疵蓝宝石,ÿcQ瑕疵蓝宝石,keep,中文与 mod 英文一致
+item-names.json,gpg,ÿc2Blemished Emerald,ÿc2瑕疵翡翠,ÿc2瑕疵翡翠,keep,中文与 mod 英文一致
+item-names.json,gpr,ÿc1Blemished Ruby,ÿc1瑕疵红宝石,ÿc1瑕疵红宝石,keep,中文与 mod 英文一致
+item-names.json,gpv,ÿc;Blemished Amethyst,ÿc;瑕疵的紫水晶,ÿc;瑕疵的紫水晶,keep,中文与 mod 英文一致
+item-names.json,gpw,Blemished Diamond,瑕疵钻石,瑕疵钻石,keep,中文与 mod 英文一致
+item-names.json,gpy,ÿc9Blemished Topaz,ÿc9瑕疵黄玉,ÿc9瑕疵黄玉,keep,中文与 mod 英文一致
+item-names.json,gsv,ÿc;Amethyst,ÿc;紫水晶,ÿc;紫水晶,keep,中文与 mod 英文一致
+item-names.json,gsy,ÿc9Topaz,ÿc9黄玉,ÿc9黄玉,keep,中文与 mod 英文一致
+item-names.json,hp1,ÿc1*ÿc0HP1,ÿc1红1ÿc0,ÿc1红1ÿc0,keep,中文与 mod 英文一致
+item-names.json,hp2,ÿc1*ÿc0HP2,ÿc1红2ÿc0,ÿc1红2ÿc0,keep,中文与 mod 英文一致
+item-names.json,hp3,ÿc1*ÿc0HP3,ÿc1红3ÿc0,ÿc1红3ÿc0,keep,中文与 mod 英文一致
+item-names.json,hp4,ÿc1*ÿc0HP4,ÿc1红4ÿc0,ÿc1红4ÿc0,keep,中文与 mod 英文一致
+item-names.json,hp5,ÿc1*ÿc0HP5,ÿc1红5ÿc0,ÿc1红5ÿc0,keep,中文与 mod 英文一致
+item-names.json,hrn,ÿc:Horn,ÿc:角,ÿc:角,keep,中文与 mod 英文一致
+item-names.json,hrt,ÿc1Heart,ÿc1心脏,ÿc1心脏,keep,中文与 mod 英文一致
+item-names.json,isc,ÿc1+ÿc0ID,ÿc1+ÿc0ID,ÿc1+ÿc0ID,keep,中文与 mod 英文一致
+item-names.json,jaw,ÿc7Jawbone,ÿc7颚骨,ÿc7颚骨,keep,中文与 mod 英文一致
+item-names.json,mp1,ÿc3*ÿc0MP1,ÿc3蓝1ÿc0,ÿc3蓝1ÿc0,keep,中文与 mod 英文一致
+item-names.json,mp2,ÿc3*ÿc0MP2,ÿc3蓝2ÿc0,ÿc3蓝2ÿc0,keep,中文与 mod 英文一致
+item-names.json,mp3,ÿc3*ÿc0MP3,ÿc3蓝3ÿc0,ÿc3蓝3ÿc0,keep,中文与 mod 英文一致
+item-names.json,mp4,ÿc3*ÿc0MP4,ÿc3蓝4ÿc0,ÿc3蓝4ÿc0,keep,中文与 mod 英文一致
+item-names.json,mp5,ÿc3*ÿc0MP5,ÿc3蓝5ÿc0,ÿc3蓝5ÿc0,keep,中文与 mod 英文一致
+item-names.json,qll,ÿc5Quill,ÿc5羽刺,ÿc5羽刺,keep,中文与 mod 英文一致
+item-names.json,rvl,ÿc;*ÿc050%,ÿc;50%ÿc0,ÿc;*ÿc050%,fix,补回丢失的 * 前缀标记，与 enUS 一致
+item-names.json,rvs,ÿc;*ÿc025%,ÿc;ÿc025%,ÿc;*ÿc025%,fix,补回丢失的 * 前缀标记，与 enUS 一致
+item-names.json,scz,ÿc:Scalp,ÿc:头皮,ÿc:头皮,keep,中文与 mod 英文一致
+item-names.json,sku,ÿcNSkull,ÿcN骷髅,ÿcN骷髅,keep,中文与 mod 英文一致
+item-names.json,skz,ÿcNBlemished Skull,ÿcN瑕疵骷髅,ÿcN瑕疵骷髅,keep,中文与 mod 英文一致
+item-names.json,sol,ÿcQSoul,ÿcQ灵魂,ÿcQ灵魂,keep,中文与 mod 英文一致
+item-names.json,spe,ÿc;Spleen,ÿc;脾脏,ÿc;脾脏,keep,中文与 mod 英文一致
+item-names.json,tal,ÿc8Tail,ÿc8尾巴,ÿc8尾巴,keep,中文与 mod 英文一致
+item-names.json,tsc,ÿc3+ÿc0TP,ÿc3+ÿc0TP,ÿc3+ÿc0TP,keep,中文与 mod 英文一致
+item-names.json,um1,ÿc;Diablo's Demonic Horn,ÿc;迪亚波罗的恶魔之角,ÿc;迪亚波罗的恶魔之角,keep,中文与 mod 英文一致
+item-names.json,um2,ÿc;Baal's Demonic Eye,ÿc;巴尔的恶魔之眼,ÿc;巴尔的恶魔之眼,keep,中文与 mod 英文一致
+item-names.json,um3,ÿc;Mephisto's Demonic Brain,ÿc;墨菲斯托的恶魔之脑,ÿc;墨菲斯托的恶魔之脑,keep,中文与 mod 英文一致
+item-names.json,um4,ÿc;Broken hourglass shard,ÿc;破损的沙漏碎片,ÿc;破损的沙漏碎片,keep,中文与 mod 英文一致
+item-names.json,um5,ÿc;Broken hourglass shard,ÿc;破损的沙漏碎片,ÿc;破损的沙漏碎片,keep,中文与 mod 英文一致
+item-names.json,um6,ÿc;Broken hourglass,ÿc;破损的沙漏,ÿc;破损的沙漏,keep,中文与 mod 英文一致
+item-names.json,vps,*Stam,*耐,*耐,keep,中文与 mod 英文一致
+item-names.json,wms,ÿc9*ÿc0Thaw,ÿc9*ÿc0解冻,ÿc9*ÿc0解冻,keep,中文与 mod 英文一致
+item-names.json,yps,ÿc2*ÿc0Anti,ÿc2*ÿc0反对,ÿc2*ÿc0解毒,fix,Anti 被机翻为“反对”，应为“解毒”

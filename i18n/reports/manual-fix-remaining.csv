@@ -1,0 +1,17 @@
+﻿file,key,zhCN
+item-gems.json,GemXp1,ÿc8头盔，靴子:ÿc0
+item-gems.json,GemXp2,ÿc8盾牌、盔甲、腰带:ÿc0
+item-gems.json,GemXp3,ÿc8武器、手套、箭袋:ÿc0
+item-gems.json,GemXp4,ÿc8戒指、护身符、咒符:ÿc0
+monsters.json,raises Carvers,复活利刃魔时获得法术伤害与施法速度
+monsters.json,raises Dark Ones,复活暗魔时获得法术伤害与施法速度
+monsters.json,raises Devilkin,复活小恶魔时获得法术伤害与施法速度
+monsters.json,raises Flayers,复活剥离者时获得法术伤害与施法速度
+monsters.json,raises Stygian Dolls,复活冥河娃娃时获得法术伤害与施法速度
+monsters.json,raises Warped Fallen,复活扭曲魔时获得法术伤害与施法速度
+monsters.json,raises undead,复活亡灵时获得法术伤害与施法速度
+shrines.json,ShrId13,恢复魔坛
+shrines.json,ShrMsg9,冰霜抗性 +75%，最大冰霜抗性 +10%
+ui-controller.json,UseTokenOfAbsolutionController,按住  获得永久完全洗点机会
+ui.json,TooltipCharacterScreenSpendStatPoint,"花费属性点
+剩余洗点次数: %d"
