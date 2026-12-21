@@ -102,7 +102,24 @@ official_only    2877
 
 ## 5. 术语表 `glossary.csv`
 
-字段：`key,enUS,official_zhCN,esr_zhCN,match,decision,status,note`
+字段：`key,enUS,official_zhCN,esr_zhCN,match,decision,status,scope,note`
+
+`scope` 决定校验范围，避免术语词与技能名、词缀同形时误报：
+
+| 值 | 范围 | 例 |
+|---|---|---|
+| `key` | 只校验 glossary.key 指定条目 | `Block`、`strGoldLabel` |
+| `stat` | 属性类条目（`ModStr`/`ItemStats`/`Moditem` 等前缀） | `Vitality`、`Mana` |
+| `skill` | 仅 `skills.json` | 技能名 |
+| `all` | 全库 | 无同形冲突的术语 |
+
+校验命令：
+
+```bash
+python tools/i18n_terms.py
+```
+
+输出 `i18n/reports/term-violations.csv`。同形不同技能无法用 key 区分时，登记到 `i18n/term-ignore.csv`（`term_en,file,key,reason`）。
 
 | 列 | 含义 |
 |---|---|
@@ -372,6 +389,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | 颜色码修复 | 36 条：符文前缀 20、PUA 转 ÿc 8、错位条目 8 |
 | 错位重译 | 13 条：`圣化（饰品）` 6、`巫妖王加成` 6、`eternalreigndesc` 1 |
 | 外部引用 | 79 条：`s01`–`s30` 输出符文名 77、底材英文 2 |
+| 术语校验 | 按 scope 校验后 0 违规；技能名引用统一 11 条 |
 | 审阅表 | 6899 行：`review-item-modifiers` 1504、`review-skills` 1767、`review-item-names` 3628 |
 
 ### 剩余
