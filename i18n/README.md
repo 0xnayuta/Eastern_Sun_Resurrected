@@ -44,7 +44,8 @@ tools/
 ├─ i18n_report.py        台账生成脚本
 ├─ i18n_check.py         校验脚本
 ├─ i18n_todo.py          分批次待改清单生成
-└─ i18n_apply.py         按清单批量替换 zhCN（保留编码/换行/缩进）
+├─ i18n_apply.py         按清单批量替换指定字段（保留编码/换行/缩进）
+└─ i18n_percent_audit.py 固定值 %% 审计
 ```
 
 ## 3. 台账
@@ -259,9 +260,24 @@ python tools/i18n_todo.py
 
 `ui-controller` 的 `UseTokenOfAbsolutionController` 保留 `\uE013` 手柄图标转义，勿写成普通空格。
 
+### 已处理：固定值 %%
+
+20 个条目、39 处 `%%` 改为单 `%`（`enUS` 与 `zhCN` 同步）：
+
+| 组 | 条目 | 说明 |
+|---|---|---|
+| 地图描述 | 16 | `普通精英怪群数量增加 100%%` 等 |
+| `leddesc` | 1 | 4 处 `+1%%` 与 `50%% 效率` |
+| `permafroststorm2` | 1 | `100%% 物理伤害转化为寒冷伤害` |
+| 药水 | 2 | `ItemStatsrejuv1new`、`ItemStatsrejuv2` |
+
+判定规则：含 `%d`/`%s` 等占位符的格式化文本保留 `%%`；不含占位符的固定值文本直接写 `%`。
+
+`python tools/i18n_percent_audit.py` 复检结果为 0 条目。
+
 ## 10. 待办
 
-- 润色 `percent-audit.csv` 的 20 个固定值 `%%` 条目：固定值改单 `%`，含占位符的格式化串保留 `%%`。
+- 润色 `permafroststorm2` 与 `leddesc` 的“寒冷/冰冷”→“冰霜”、“每25级”→“每 25 级”。
 - 扩充 `glossary.csv`，覆盖技能、UI、状态名。
 - 核对 `official_only` 中技能 1661 条的存留意图。
 - 处理官方与 ESR 的重复 Key，确认游戏实际生效条目。
