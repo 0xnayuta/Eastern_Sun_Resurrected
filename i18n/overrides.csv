@@ -1974,3 +1974,13 @@ chinese-overlay.json,countesstaunt2,术语统一（T2/T4）,active,i18n,2026-12-
 ui.json,UseBookOfSkill,术语统一（T2/T4）,active,i18n,2026-12-21
 chinese-overlay.json,HungSkeleton,译名统一,active,i18n,2026-12-21
 chinese-overlay.json,StrUI1,译名统一,active,i18n,2026-12-21
+item-modifiers.json,Archer's,官方为前缀词缀“弓手的”，ESR 在物品描述中作“弓箭手的”，保留现译,active,i18n,2026-12-22
+item-modifiers.json,UseBookOfSkill,ESR 书本语义为学习自选技能，官方为增加技能点，保留现译,active,i18n,2026-12-22
+item-nameaffixes.json,Strengthening,官方 ui 条目为“增强中”，词缀语境为“强化”，保留现译,active,i18n,2026-12-22
+item-nameaffixes.json,Quality,官方 ui 条目为“质量”，词缀语境为“品质”，保留现译,active,i18n,2026-12-22
+item-names.json,Dazzling,官方前缀词缀为“夺目”，ESR 作物品名“炫目”，保留现译,active,i18n,2026-12-22
+item-names.json,Ghostly,官方前缀词缀为“厉魂”，ESR 作物品名“幽灵”，保留现译,active,i18n,2026-12-22
+item-names.json,Glowing,官方前缀词缀为“辉光”，ESR 作物品名“发光”，保留现译,active,i18n,2026-12-22
+item-names.json,Fleet,官方前缀词缀为“飞驰”，ESR 作物品名“迅捷”，保留现译,active,i18n,2026-12-22
+item-runes.json,Holy,官方前缀词缀为“圣佑”，ESR 作符文名“神圣”，保留现译,active,i18n,2026-12-22
+commands.json,UnknownLeaderboardName,commands 为占位空串，与 ui 的“未知”语义不同，保留现译,active,i18n,2026-12-22

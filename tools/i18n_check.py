@@ -16,7 +16,7 @@ import csv
 import json
 import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -165,6 +165,45 @@ def main():
             if off and off.get("enUS") == en and off_zh != zh and (name, key) not in overrides:
                 add(name, key, "official_mismatch", "warning", "与官方简中不同，待评审", off_zh, zh)
 
+    # 跨文件检查：官方与 ESR 可能把同一 Key 放在不同文件，同文件配对会漏检
+    # chinese-overlay.json 为 ESR 旧版残留层，按约定不参与告警，仅在清单中列出
+    SKIP_FILE = "chinese-overlay.json"
+
+    def global_index(files):
+        g = defaultdict(list)
+        for name, payload in files.items():
+            if "__error__" in payload:
+                continue
+            for key, e in payload["index"].items():
+                if isinstance(key, str) and key:
+                    g[key].append((name, e.get("enUS") or "", e.get("zhCN") or ""))
+        return g
+
+    esr_global = global_index(esr)
+    off_global = global_index(official)
+    conflict_rows = []
+    seen_miss = set()
+    for key, entries in esr_global.items():
+        active = [(f, en, zh) for f, en, zh in entries if f != SKIP_FILE]
+        active_files = {f for f, _, _ in active}
+        active_zh = {zh for _, _, zh in active}
+        if len(active_files) > 1 and len(active_zh) > 1:
+            detail = "；".join(f"{f}: {zh}" for f, _, zh in entries)
+            if not any((f, key) in overrides for f in active_files):
+                add(",".join(sorted(active_files)), key, "cross_file_conflict", "warning",
+                    "同 Key 在多文件取值不同：" + detail)
+            conflict_rows.append([key, "conflict", ",".join(f for f, _, _ in entries), detail])
+        if key in off_global:
+            off_files = {f for f, _, _ in off_global[key]}
+            for f, en, zh in active:
+                if not en or f in off_files or (f, key) in overrides or (f, key, en) in seen_miss:
+                    continue
+                for of, oen, ozh in off_global[key]:
+                    if oen == en and ozh != zh:
+                        add(f, key, "cross_file_miss", "warning", f"官方位于 {of}", ozh, zh)
+                        conflict_rows.append([key, f"miss:{f}", of, f"ESR {zh} / 官方 {ozh}"])
+                        seen_miss.add((f, key, en))
+                        break
     # override 有效性
     for file, key in overrides:
         if not file or not key:
@@ -189,6 +228,10 @@ def main():
         w = csv.writer(f)
         w.writerow(["file", "key", "code", "severity", "detail", "official_zhCN", "esr_zhCN"])
         w.writerows(report)
+    with open(out_dir / "cross-file-conflicts.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(["key", "kind", "files", "detail"])
+        w.writerows(conflict_rows)
     with open(out_dir / "check-summary.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
         w.writerow(["code", "severity", "count"])

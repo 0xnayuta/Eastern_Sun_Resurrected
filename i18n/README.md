@@ -210,8 +210,10 @@ python tools/i18n_check.py
 | `glossary_lock_violation` | error | 违反锁定术语 |
 | `override_target_missing` | error | override 指向不存在条目 |
 | `override_unused` | warning | override 已无必要 |
+| `cross_file_conflict` | warning | 同 Key 在多个文件取值不同（`chinese-overlay.json` 除外） |
+| `cross_file_miss` | warning | 官方把该 Key 放在别的文件，简中与官方不同 |
 
-当前基线结果（3.4.95041）：error 37（`banned_term` 7、`placeholder_mismatch` 30），warning 2929。
+当前基线结果（3.4.95041）：error 0，warning 95（`missing_zhCN` 90、`official_placeholder_divergence` 5）。
 
 ### 待改清单
 
