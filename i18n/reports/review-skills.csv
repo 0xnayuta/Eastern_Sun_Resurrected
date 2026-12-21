@@ -16,7 +16,7 @@ skills.json,hatchetflurry3,3,num,Throw a flurry of homing hatchets that bounce t
 skills.json,hellpendulum23,3,num,"Release two icy orbs from hell, leaving trails of icy fires\nas it travels. The orb oscillates towards you periodically\nGains synergy damage bonus from all direct damage dealing cold spells",从地狱释放两个冰霜法球，移动时留下冰霜火焰轨迹。\n法球会定期向你摇摆\n从所有造成直接伤害的冰霜技能中获得协同伤害加成
 skills.json,holyfreezeenhancement,2,num,"ÿc@grant twice the amount of cold damage to attacksÿc6.ÿc@\nHalves the periodic damage of Holy Freeze, but makes it",ÿc@赋予攻击两倍的冰寒伤害ÿc6。ÿc@\n使神圣冰冻的持续伤害减半，但会使其效果变得…
 skills.json,lightningstrikedoublesynergy,2,num,You have a 10% chance to release two times more charged bolts\nIf both Maelstrom Cascade and Sharpened Focus have 20 levels:,你有 10% 的几率释放两倍数量的充能箭矢。\n若「漩涡瀑流」与「锐利专注」皆拥有 20 级：
-skills.json,mosaicrepeatchance,2,num,"ÿc@have a 25% chance to release twice on discharge.\nFists of Fire, Claws of Thunder and Blades of Ice",ÿc@烈火拳、闪电爪和寒冰刃，在释放时有 25% 几率触发两次
+skills.json,mosaicrepeatchance,2,num,"ÿc@have a 25% chance to release twice on discharge.\nFists of Fire, Claws of Thunder and Blades of Ice",ÿc@烈火拳、雷电爪和寒冰刃，在释放时有 25% 几率触发两次
 skills.json,omnipotence23,3,num,Become one with nature in order to gain massive\ndamage bonus at the expense of your wellbeing\nCan be toggled on and off,与自然融为一体以获得巨大的伤害加成，但会以自身生命为代价。\n可切换开启或关闭
 skills.json,orbofwinter23,3,short,"Conjure a mystical ice orb at the target location\nthat unleashes a violent storm of frost, enveloping\nnearby enemies and lowering their cold resist.",在目标位置召唤一颗神秘冰球，释放猛烈的霜暴，吞噬附近敌人，并降低其冰霜抗性。
 skills.json,permafrost23,3,short,Creates an expanding ice ring that increasingly\nslows enemies and reduces their resists before\nerupting in a massive ice explosion,创造一个扩散的冰霜环，逐渐减缓敌人并降低其抗性，最后以巨大的冰爆终结
@@ -684,7 +684,7 @@ skills.json,ccmastery1,1,,Combat Mastery,战斗专精
 skills.json,celestialempowerment1,1,,Celestial Empowerment,天界赋能
 skills.json,chainlightning1,1,,Chain Lightning,连锁闪电
 skills.json,chancetofreeze,1,,Chance to freeze: %d%%,冰冻几率：%d%%
-skills.json,chaosaura,3,,"ÿc@This effect can stack\nper each level of Fists of Fire, Blades of Ice or Claws of Thunder, respectively\nYou have a 45% chance to gain either 5% Fire, Cold or Lightning Spell Damage",ÿc@此效果可以叠加\n分别依火焰之拳、冰之刃或闪电之爪的每个等级\n你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害
+skills.json,chaosaura,3,,"ÿc@This effect can stack\nper each level of Fists of Fire, Blades of Ice or Claws of Thunder, respectively\nYou have a 45% chance to gain either 5% Fire, Cold or Lightning Spell Damage",ÿc@此效果可以叠加\n分别依火焰之拳、冰之刃或雷电之爪的每个等级\n你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害
 skills.json,chargedamageshockwaves,1,,%d damage shockwaves,%d 冲击波
 skills.json,chargedamageshockwavessyn,1,,%s: %+d Additional Damage Shockwave per 20 Levels,%s：每 20 级 %+d 额外伤害冲击波
 skills.json,chargedclaws23,3,,"When in werewolf or werebear form,\nunleash a random number of charged bolts to blanket the battlefield\nEach charged bolt splits into 2 other bolts, up to 2 times",在狼人或熊人形态下，\n释放随机数量的充能闪电复盖战场\n每道充能闪电分裂成 2 道其他闪电，最多 2 次
@@ -696,7 +696,7 @@ skills.json,clawsofthunder23,7,,Charge-up Skill\n\nConsecutive hits add special 
 skills.json,clawsofthundercharge1,1,,Charge 1 - Lightning Nova: %d-%d Lightning Damage,充能 1 - 闪电新星：%d-%d 闪电伤害
 skills.json,clawsofthundercharge2,1,,Charge 2 - Homing Lightning: %d-%d Lightning Damage,充能 2 - 追踪闪电：%d-%d 闪电伤害
 skills.json,clawsofthundercharge3,1,,Charge 3 - Converging Lightning Bolts: %d-%d Lightning Damage,充能 3 - 聚合闪电箭：%d-%d 闪电伤害
-skills.json,clawsofthunderdischarge1,1,,Claws of Thunder Discharge,闪电爪释放
+skills.json,clawsofthunderdischarge1,1,,Claws of Thunder Discharge,雷电爪释放
 skills.json,claygolem23,2,,Create a golem from the earth to fight by your side and slow enemies\nHas a 25% chance to shower rocks over enemies on melee attacks,以大地创造傀儡，为你作战并减缓敌人\n近战攻击有 25% 几率对敌人降下落石
 skills.json,cleavespecialsynergy,2,,You have a 50% chance to double the radius and the attack rating bonus\nIf both Cleave and Eldritch Blast have 20 levels:,有 50% 几率使作用范围和命中值加成翻倍\n当劈斩与邪术冲击均达到 20 级时：
 skills.json,coldandfreezelength,1,,Cold and Freeze Length: %d seconds,冰冻与冻结持续时间：%d 秒
@@ -1116,7 +1116,7 @@ skills.json,mainaxesynergy,1,,%s: %+d Main Axe per 10 Levels,%s：每 10 级 %+d
 skills.json,mainmissiledamage,1,,Main Missile Damage: %+d%%,主飞弹伤害：%+d%%
 skills.json,mainmissiles,1,,Main Missiles: %d,主飞弹数量：%d
 skills.json,manaonstrikingskill,1,,Mana on striking: +%d,击中时法力：%+d
-skills.json,manarecovered,1,,Mana Recovered: %d,魔力恢复：%d
+skills.json,manarecovered,1,,Mana Recovered: %d,法力恢复：%d
 skills.json,manarecoveredsynergy,1,,%s: %+d%% Mana Recovered per Level,%s：每级恢复 %+d%% 法力
 skills.json,manashards1,1,,Mana Shards,法力碎片
 skills.json,manashards23,4,,"Cast a volley of ice shards that grow in numbers based on total mana\nThe shards split 2 times on impact, searching nearby enemies\nGain +1 shard for every 3000 maximum mana, up to a maximum of 15\nGains synergy damage bonus from all damage dealing cold spells",根据总法力释放数量增加的冰霜碎片\n碎片命中时分裂 2 次，追踪附近敌人\n每 3000 最大法力+1 碎片，最多 15 个\n从所有造成冰霜伤害的魔法获得协同伤害加成
@@ -1300,7 +1300,7 @@ skills.json,sacrificialofferingcorpses,1,,Number of sacrifices: %d,献祭数量�
 skills.json,sanctuary23,3,,"When active, adds magic damage to attacks and\nlowers nearby enemies' magic resist and movement speed\nbased on your total damage to undead and demons amount",激活时，攻击附加魔法伤害\n并根据对亡灵与恶魔的总伤害，降低附近敌人魔抗与移动速度
 skills.json,scorchstacks,2,,Firestarter duration: 6 seconds\nScorch can use up to %d firestarter stacks,引燃者持续时间：6 秒\n灼烧可消耗最多 %d 层引燃者」
 skills.json,scosglenresonance1,1,,Scosglen Resonance,索斯格兰共鸣
-skills.json,scosglenresonancedesc,3,,"ÿc@Elemental spells now synergize across all elements\nmaking Flameburst, Twister or Frozen Blast fire three times more projectiles, respectively\nEvery 5 attacks, you gain Resonance with a specific element, empowering the element and",ÿc@元素法术现在可跨元素产生协同效果\n使烈焰爆、旋风或冰爆分别发射三倍投射物\n每进行 5 次攻击，获得特定元素的共鸣，强化该元素并…
+skills.json,scosglenresonancedesc,3,,"ÿc@Elemental spells now synergize across all elements\nmaking Flameburst, Twister or Frozen Blast fire three times more projectiles, respectively\nEvery 5 attacks, you gain Resonance with a specific element, empowering the element and",ÿc@元素法术现在可跨元素产生协同效果\n使烈焰爆、小旋风或冰爆分别发射三倍投射物\n每进行 5 次攻击，获得特定元素的共鸣，强化该元素并…
 skills.json,scurry1,1,,Scurry,疾行
 skills.json,secondsplevhalf,1,,%s: %+d Second per 2 Levels,%s：每 2 级 %+d 秒
 skills.json,seekingflames1,1,,Seeking Flames,追踪烈焰
@@ -1603,7 +1603,7 @@ skills.json,strModMaxElementalResists,1,,%+d%% Maximum Elemental Resists,%+d%% �
 skills.json,strModPierceResAll,1,,-%d%% to Enemy Elemental And Poison Resists,敌方元素与毒素抗性：-%d%%
 skills.json,strModSpellDamage,1,,%+d%% to Spell Damage,%+d%% 法术伤害
 skills.json,strModStrengthPercent,1,,%+d%% Bonus to Strength,%+d%% 力量加成
-skills.json,strModVitalityPercent,1,,%+d%% Bonus to Vitality,%+d%% 体力加成
+skills.json,strModVitalityPercent,1,,%+d%% Bonus to Vitality,%+d%% 活力加成
 skills.json,strafemaintarget,1,,Max %d Hits per Target,每目标最多 %d 次命中
 skills.json,strafemaintargetsynergy,2,,"Strafe gains 1% extra weapon damage per missile fired for a short time, up to 25%\nIf both Strafe and Eagle Eye have 20 levels:",扫射在短时间内每发射一枚箭矢获得 1% 额外武器伤害，最高 25%\n若「扫射」与「鹰眼」皆拥有 20 级：
 skills.json,strenght3,1,,passive - increases strength and crushing blow,被动 - 增加力量和压碎性打击
@@ -1611,7 +1611,7 @@ skills.json,strgamefailbadcharskills,1,,Unable to enter game. Bad character skil
 skills.json,stun3,1,,Strike with such force that you stun all enemies in the area,以强大力量攻击，震晕区域内所有敌人
 skills.json,stundoubledamage,2,,Stun gains Double Damage against Main target\nIf both Stun and Strength of the Ancients have 20 levels:,震晕对主要目标造成双倍伤害\n若「震晕」与「远古之力」皆拥有 20 级：
 skills.json,stunlengthsynergy,1,,%s: %+d%% Stun Length Duration per Level,%s：每级 %+d%% 震晕持续时间
-skills.json,stwister3,2,,"Release a violent twister that stops when it hits an enemy,\nreleasing additional twisters that seek out nearby enemies",释放一个暴力的旋风，当它击中敌人时停止，并释放出寻找附近敌人的额外旋风。
+skills.json,stwister3,2,,"Release a violent twister that stops when it hits an enemy,\nreleasing additional twisters that seek out nearby enemies",释放一个暴力的小旋风，当它击中敌人时停止，并释放出寻找附近敌人的额外小旋风。
 skills.json,summonabyssknight1,1,,Abyss Knight,深渊骑士
 skills.json,summonabyssknight23,1,,Summon an abyss knight to fight by your side,召唤一名深渊骑士并肩作战
 skills.json,summondirewolf3,1,,Summon a wolf from the physical realm to fight by your side,召唤来自现世的狼与你并肩作战
@@ -1680,7 +1680,7 @@ skills.json,twinfangs3,2,,minion skill - your spirit wolves will now infuse thei
 skills.json,twinkle1,1,,Twinkle,闪烁
 skills.json,twister3,2,,Release several small whirlwinds that\ndeal damage in a small area of effect,释放多道小旋风，造成小范围伤害
 skills.json,twisternumber,1,,%d Twisters,%d 个龙卷风
-skills.json,twisterweapondamage,1,,Twister weapon damage: %d%%,龙卷风武器伤害：%d%%
+skills.json,twisterweapondamage,1,,Twister weapon damage: %d%%,小旋风武器伤害：%d%%
 skills.json,typhoon1,1,,Typhoon,台风
 skills.json,typhoon23,3,,"Spawn several tornadoes that seek nearby enemies, deal 25% weapon\ndamage and reduce physical resist by 1% per hit, up to 100%\nSpawn more tornadoes with time spent moving or channeling",生成数个寻找附近敌人的龙卷风，造成 25% 武器\n伤害并在每次命中时降低 1% 的物理抗性，最高可达 100%\n移动或引导的时间越长，生成的龙卷风越多
 skills.json,umbralflight1,1,,Umbral Flight,幽影飞行
@@ -1715,7 +1715,7 @@ skills.json,vengefulspirit23,3,,"Release a vengeful wraith that seeks down enemi
 skills.json,venomduration,1,,over 0.04 seconds,持续 0.04 秒内生效
 skills.json,venomveil1,1,,Venom Veil,毒素之面纱
 skills.json,venomveil23,4,,Dissolve into a deadly veil and coalesce at the target location\ndealing devastating poison damage on reconstruction\nThis spell ignores cooldown reduction cap\nGains synergy damage bonus from all damage dealing poison spells,融入致命的面纱中并在目标位置凝聚，\n重组时造成毁灭性的毒素伤害\n此法术无视冷却时间减少上限\n从所有造成伤害的毒素技能中获得协同伤害加成
-skills.json,vigor3,2,,"passive - increases vitality, run/walk speed\nProvides additional replenish life equal to 0.15% of total life per base level",被动 - 增加生命、跑步/行走速度\n每基础等级提供额外的生命回复，等于总生命的 0.15%
+skills.json,vigor3,2,,"passive - increases vitality, run/walk speed\nProvides additional replenish life equal to 0.15% of total life per base level",被动 - 增加活力、跑步/行走速度\n每基础等级提供额外的生命回复，等于总生命的 0.15%
 skills.json,vigorlife,1,,Maximum Life from Stamina: +%d%%,耐力提供最大生命：%+d%%
 skills.json,vigorlifedesc,1,,+%d%% Max Life per 9600 Stamina,每 9600 耐力增加 %+d%% 最大生命
 skills.json,vigorlong3,3,,"When active, aura increases stamina recovery rate, maximum stamina\nand movement speed for you and your party\nIncreases gold and magic find based on total stamina",激活时，光环提升你及队友的耐力恢复速度、最大耐力及移动速度\n根据总耐力提升金币及魔法物品掉落
@@ -1727,7 +1727,7 @@ skills.json,vulnerabilityduration,1,,Vulnerability Duration: %d seconds,易伤�
 skills.json,warcrybonusnovasynergy,1,,%s: %+d Additional War Cry Nova per 20 Levels,%s：每 20 级增加 %+d 额外的战争呐喊新星
 skills.json,warmup1,1,,Warm Up,热身
 skills.json,warpath1,1,,Warpath,战行
-skills.json,warpathtwisterchance,1,,Twister spawn chance: %d%%,龙卷风触发概率：%d%%
+skills.json,warpathtwisterchance,1,,Twister spawn chance: %d%%,小旋风触发概率：%d%%
 skills.json,warshrike1,1,,Warshrike,战伯劳
 skills.json,warshrike23,4,,Throw a dagger at the target location that teleports you\nafter scattering a flurry of daggers on the battlefield\nThe daggers fly towards you after a brief period\nCooldown cannot be reduced by any means,向目标位置投掷一把匕首，在战场上散落一阵匕首后将你传送过去\n短暂延迟后，匕首会飞向你\n冷却时间无法以任何方式缩短
 skills.json,weaken3,3,,"Curses a group of monsters,\nreducing the amount of damage they inflict\nand increasing the elemental damage they receive",诅咒一群怪物，降低其造成的伤害\n并增加其受到的元素伤害
@@ -1751,7 +1751,7 @@ skills.json,wisdomattackspeedtotal,1,,%+d%% Faster Attack Speed per %d Strength,
 skills.json,wisdomcastspeedcurrent,1,,%+d%% Faster Cast Rate,%+d%% 施法速度
 skills.json,wisdomcastspeedtotal,1,,%+d%% Faster Cast Rate per %d Energy,%+d%% 施法速度（每 %d 点能量）
 skills.json,wisdomhitspeedcurrent,1,,%+d%% Faster Hit Recovery and Block Rate,%+d%% 击中恢复与格挡速度
-skills.json,wisdomhitspeedtotal,1,,%+d%% Faster Hit Recovery and Block Rate per %d Vitality,%+d%% 快速打击恢复与快速格挡（每 %d 点体能）
+skills.json,wisdomhitspeedtotal,1,,%+d%% Faster Hit Recovery and Block Rate per %d Vitality,%+d%% 快速打击恢复与快速格挡（每 %d 点活力）
 skills.json,wisdomofathulua1,1,,Athulua's Wisdom,阿苏鲁阿的智慧
 skills.json,wisdomofathulua3,3,,passive - harness the wisdom of the amazon goddess\nto gain various bonuses based on your attributes.\nAttribute requirements decrease with levels,被动 - 利用亚马逊女神智慧\n根据你的属性获得各种加成。\n属性需求随等级降低
 skills.json,wisdomrunspeedcurrent,1,,%+d%% Faster Run Walk,%+d%% 跑步/行走速度

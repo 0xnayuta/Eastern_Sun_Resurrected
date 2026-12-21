@@ -167,27 +167,27 @@ item-modifiers.json,AscendancyBlademasterTier2,3,,+1 to Class Skill Levels\n25% 
 item-modifiers.json,AscendancyBlademasterTier3,1,,20% Physical Resist,20% 物理抗性
 item-modifiers.json,AscendancyBlademasterTier4,2,,+40 to Minimum Damage to Attacks\n+50 to Maximum Damage to Attacks,+40 攻击最小伤害\n+50 攻击最大伤害
 item-modifiers.json,AscendancyBlademasterTier5,2,,+3 to Class Skill Levels\n15% Chance to Cast Level 20 Thrown Axe on Striking,+3 职业技能等级\n15% 击中时施放 20 级飞斧
-item-modifiers.json,AscendancyBloodmageTier1,4,,+1 to Class Skill Levels\n+45 to Strength\n+45 to Vitality\n+45 to Energy,+1 职业技能等级\n+45 力量\n+45 体能\n+45 能量
-item-modifiers.json,AscendancyBloodmageTier2,4,,+1 to Class Skill Levels\n20% Bonus to Strength\n20% Bonus to Vitality\n20% Bonus to Energy,+1 职业技能等级\n20% 力量加成\n20% 体能加成\n20% 能量加成
+item-modifiers.json,AscendancyBloodmageTier1,4,,+1 to Class Skill Levels\n+45 to Strength\n+45 to Vitality\n+45 to Energy,+1 职业技能等级\n+45 力量\n+45 活力\n+45 能量
+item-modifiers.json,AscendancyBloodmageTier2,4,,+1 to Class Skill Levels\n20% Bonus to Strength\n20% Bonus to Vitality\n20% Bonus to Energy,+1 职业技能等级\n20% 力量加成\n20% 活力加成\n20% 能量加成
 item-modifiers.json,AscendancyBloodmageTier3,1,,+200 to Life,+200 生命
 item-modifiers.json,AscendancyBloodmageTier4,2,,+50% Faster Hit Recovery\n+25% Physical Resist,+50% 更快打击恢复\n+25% 物理抗性
 item-modifiers.json,AscendancyBloodmageTier5,3,,+3 to Class Skill Levels\n+25% to Summon Life\n50% Increased Maximum Life,+3 职业技能等级\n+25% 召唤生命\n生命最大值提升 50%
 item-modifiers.json,AscendancyConfirm,1,,"Renounce your ascendancy? Every tier, your Primordial Soulstones and the Lich King bonus will be lost.",确定要放弃你的升华吗？所有阶级、你的原始灵魂石与巫妖王加成将会丢失。
 item-modifiers.json,AscendancyConfirmNo,1,,Cancel,取消
 item-modifiers.json,AscendancyConfirmYes,1,,Renounce,放弃
-item-modifiers.json,AscendancyIronboltTier1,3,,+1 to Class Skill Levels\n+60 to Strength\n+60 to Vitality,+1 职业技能等级\n+60 力量\n+60 体能
-item-modifiers.json,AscendancyIronboltTier2,3,,+1 to Class Skill Levels\n25% Bonus to Strength\n25% Bonus to Vitality,+1 职业技能等级\n25% 力量加成\n25% 体能加成
+item-modifiers.json,AscendancyIronboltTier1,3,,+1 to Class Skill Levels\n+60 to Strength\n+60 to Vitality,+1 职业技能等级\n+60 力量\n+60 活力
+item-modifiers.json,AscendancyIronboltTier2,3,,+1 to Class Skill Levels\n25% Bonus to Strength\n25% Bonus to Vitality,+1 职业技能等级\n25% 力量加成\n25% 活力加成
 item-modifiers.json,AscendancyIronboltTier3,1,,+150 to Strength,+150 力量
 item-modifiers.json,AscendancyIronboltTier4,3,,+20% Faster Crossbow Reload Time\nCrossbow Reload Speed Limit Reduced by 20%\n+500 to Attack Rating,+20% 更快十字弓装填时间\n十字弓装填速度上限降低 20%\n+500 命中值
 item-modifiers.json,AscendancyIronboltTier5,3,,+3 to Class Skill Levels\n2% Chance to Cast Level 40 Inner Sight on Striking\n+25 To Sharpened Focus (All Classes),+3 职业技能等级\n2% 击中时施放 40 级内视\n+25 敏锐专注（所有职业）
 item-modifiers.json,AscendancyLichKingTip,1,,Lich King bonus: slay the Lich King on Hell difficulty at /players 8 to increase your Tier 3 and Tier 4 stat scaling effects by 10%,巫妖王加成：在地狱难度、/players 8 下击杀巫妖王，使你第 3 和第 4 阶级的属性成长效果提高 10%
-item-modifiers.json,AscendancyLifebreakerTier1,2,,+1 to Class Skill Levels\n+75 to Vitality,+1 职业技能等级\n+75 体能
-item-modifiers.json,AscendancyLifebreakerTier2,2,,+1 to Class Skill Levels\n30% Bonus to Vitality,+1 职业技能等级\n30% 体能加成
+item-modifiers.json,AscendancyLifebreakerTier1,2,,+1 to Class Skill Levels\n+75 to Vitality,+1 职业技能等级\n+75 活力
+item-modifiers.json,AscendancyLifebreakerTier2,2,,+1 to Class Skill Levels\n30% Bonus to Vitality,+1 职业技能等级\n30% 活力加成
 item-modifiers.json,AscendancyLifebreakerTier3,1,,Increase Maximum Life +30%,生命最大值提升 +30%
 item-modifiers.json,AscendancyLifebreakerTier4,3,,+1 to Trap Limit\nDamage Reduced by 50\nMagic Damage Reduced by 50,+1 陷阱上限\n受到伤害减少 50\n受到魔法伤害减少 50
 item-modifiers.json,AscendancyLifebreakerTier5,4,,+3 to Class Skill Levels\n+10 to Life Pact\nMagic Resist +15%\nPhysical Resist: +15%,+3 职业技能等级\n+10 生命契约\n魔法抗性 +15%\n物理抗性：+15%
-item-modifiers.json,AscendancyManaWardenTier1,4,,+1 to Class Skill Levels\n+45 to Dexterity\n+45 to Vitality\n+45 to Energy,+1 职业技能等级\n+45 敏捷\n+45 体能\n+45 能量
-item-modifiers.json,AscendancyManaWardenTier2,4,,+1 to Class Skill Levels\n20% Bonus to Dexterity\n20% Bonus to Vitality\n20% Bonus to Energy,+1 职业技能等级\n20% 敏捷加成\n20% 体能加成\n20% 能量加成
+item-modifiers.json,AscendancyManaWardenTier1,4,,+1 to Class Skill Levels\n+45 to Dexterity\n+45 to Vitality\n+45 to Energy,+1 职业技能等级\n+45 敏捷\n+45 活力\n+45 能量
+item-modifiers.json,AscendancyManaWardenTier2,4,,+1 to Class Skill Levels\n20% Bonus to Dexterity\n20% Bonus to Vitality\n20% Bonus to Energy,+1 职业技能等级\n20% 敏捷加成\n20% 活力加成\n20% 能量加成
 item-modifiers.json,AscendancyManaWardenTier3,2,,+5 Mana on Striking\nRegenerate Mana +100%,+5 击中时恢复法力\n法力回复速度 +100%
 item-modifiers.json,AscendancyManaWardenTier4,2,,+20 to Energy Shield (All Classes)\n+10% to Maximum Poison Resist,+20 能量护盾（所有职业）\n+10% 最大毒素抗性
 item-modifiers.json,AscendancyManaWardenTier5,4,,+3 to Class Skill Levels\n20% Chance to Cast Level 50 Time Stop when Struck\nPoison Resist +75%\n+20 to Light Radius,+3 职业技能等级\n20% 受伤时施放 50 级时间停止\n毒素抗性 +75%\n+20 视野范围
@@ -211,8 +211,8 @@ item-modifiers.json,AscendancyNextTier2,1,,Next tier: slay Nihlathak on Hell dif
 item-modifiers.json,AscendancyNextTier3,1,,"Next tier: slay Uber Diablo, Uber Mephisto and Uber Baal within one minute of each other, without dying",下一阶级：在未死亡的情况下，于一分钟内依次击杀超级迪亚波罗、超级墨菲斯托与超级巴尔
 item-modifiers.json,AscendancyNextTier4,1,,Next tier: capture Primordial Soulstones (%d/10),下一阶级：收集原始灵魂石（%d/10）
 item-modifiers.json,AscendancyNextTier5,1,,Next tier: slay any tier 5 map boss,下一阶级：击杀任意 5 阶地图首领
-item-modifiers.json,AscendancyNomadTier1,3,,+1 to Class Skill Levels\n+60 to Dexterity\n+60 to Vitality,+1 职业技能等级\n+60 敏捷\n+60 体能
-item-modifiers.json,AscendancyNomadTier2,3,,+1 to Class Skill Levels\n25% Bonus to Dexterity\n25% Bonus to Vitality,+1 职业技能等级\n25% 敏捷加成\n25% 体能加成
+item-modifiers.json,AscendancyNomadTier1,3,,+1 to Class Skill Levels\n+60 to Dexterity\n+60 to Vitality,+1 职业技能等级\n+60 敏捷\n+60 活力
+item-modifiers.json,AscendancyNomadTier2,3,,+1 to Class Skill Levels\n25% Bonus to Dexterity\n25% Bonus to Vitality,+1 职业技能等级\n25% 敏捷加成\n25% 活力加成
 item-modifiers.json,AscendancyNomadTier3,2,,+75% Faster Run/Walk\nAdds 150%-250% Bleed Damage over 1 second,+75% 更快跑步/步行速度\n在 1 秒内附加 150%-250% 流血伤害
 item-modifiers.json,AscendancyNomadTier4,1,,+300 to Life,+300 生命
 item-modifiers.json,AscendancyNomadTier5,2,,+3 to Class Skill Levels\n20% Chance to Cast Level 1 Scurry when Struck,+3 职业技能等级\n20% 受伤时施放 1 级小跑
@@ -227,10 +227,10 @@ item-modifiers.json,AscendancySharpshooterTier3,2,,+30 to Minimum Damage\n+20 to
 item-modifiers.json,AscendancySharpshooterTier4,2,,+75% Faster Run/Walk\n+20 to Dodge (All Classes),+75% 更快跑步/步行速度\n+20 闪避（所有职业）
 item-modifiers.json,AscendancySharpshooterTier5,2,,+3 to Class Skill Levels\n15% Chance to Cast Level 20 Arrow on Striking,+3 职业技能等级\n15% 击中时施放 20 级箭矢
 item-modifiers.json,AscendancySheetEntry,1,,Ascendancy,升华
-item-modifiers.json,AscendancySoulWardenTier1,3,,+1 to Class Skill Levels\n+60 to Vitality\n+60 to Energy,+1 职业技能等级\n+60 体能\n+60 能量
-item-modifiers.json,AscendancySoulWardenTier2,3,,+1 to Class Skill Levels\n25% Bonus to Vitality\n25% Bonus to Energy,+1 职业技能等级\n25% 体能加成\n25% 能量加成
+item-modifiers.json,AscendancySoulWardenTier1,3,,+1 to Class Skill Levels\n+60 to Vitality\n+60 to Energy,+1 职业技能等级\n+60 活力\n+60 能量
+item-modifiers.json,AscendancySoulWardenTier2,3,,+1 to Class Skill Levels\n25% Bonus to Vitality\n25% Bonus to Energy,+1 职业技能等级\n25% 活力加成\n25% 能量加成
 item-modifiers.json,AscendancySoulWardenTier3,1,,+150 to Energy,+150 能量
-item-modifiers.json,AscendancySoulWardenTier4,2,,Magic Absorb +10%\nCannot be Frozen,魔法吸收 +10%\n无法被冰冻
+item-modifiers.json,AscendancySoulWardenTier4,2,,Magic Absorb +10%\nCannot be Frozen,魔法吸收 +10%\n无法被冻结
 item-modifiers.json,AscendancySoulWardenTier5,4,,+3 to Class Skill Levels\n+1 to Non-Unique Summons Limit\nDamage Reduced by 50\nMagic Damage Reduced by 50,+3 职业技能等级\n+1 非独特召唤物上限\n受到伤害减少 50\n受到魔法伤害减少 50
 item-modifiers.json,AscendancyStanceDancerTier1,4,,+1 to Class Skill Levels\n+45 to Strength\n+45 to Dexterity\n+45 to Energy,+1 职业技能等级\n+45 力量\n+45 敏捷\n+45 能量
 item-modifiers.json,AscendancyStanceDancerTier2,4,,+1 to Class Skill Levels\n20% Bonus to Strength\n20% Bonus to Dexterity\n20% Bonus to Energy,+1 职业技能等级\n20% 力量加成\n20% 敏捷加成\n20% 能量加成
@@ -243,8 +243,8 @@ item-modifiers.json,AscendancyStarbornTier3,1,,+400 to Mana,+400 法力
 item-modifiers.json,AscendancyStarbornTier4,2,,+20 to Omnipotence (All Classes)\n+25% to All Speeds,+20 全能（所有职业）\n+25% 所有速度
 item-modifiers.json,AscendancyStarbornTier5,3,,+3 to Class Skill Levels\n+1 to Teleport\n+1 to All Skills,+3 职业技能等级\n+1 传送\n+1 所有技能
 item-modifiers.json,AscendancyTier,1,,Tier %d,阶级 %d
-item-modifiers.json,AscendancyWorldshaperTier1,4,,+1 to Class Skill Levels\n+45 to Strength\n+45 to Dexterity\n+45 to Vitality,+1 职业技能等级\n+45 力量\n+45 敏捷\n+45 体能
-item-modifiers.json,AscendancyWorldshaperTier2,4,,+1 to Class Skill Levels\n20% Bonus to Strength\n20% Bonus to Dexterity\n20% Bonus to Vitality,+1 职业技能等级\n20% 力量加成\n20% 敏捷加成\n20% 体能加成
+item-modifiers.json,AscendancyWorldshaperTier1,4,,+1 to Class Skill Levels\n+45 to Strength\n+45 to Dexterity\n+45 to Vitality,+1 职业技能等级\n+45 力量\n+45 敏捷\n+45 活力
+item-modifiers.json,AscendancyWorldshaperTier2,4,,+1 to Class Skill Levels\n20% Bonus to Strength\n20% Bonus to Dexterity\n20% Bonus to Vitality,+1 职业技能等级\n20% 力量加成\n20% 敏捷加成\n20% 活力加成
 item-modifiers.json,AscendancyWorldshaperTier3,3,,Fire Resist +50%\nCold Resist +50%\nLightning Resist +50%,火炕 +50%\n冰抗 +50%\n电抗 +50%
 item-modifiers.json,AscendancyWorldshaperTier4,1,,Spell Damage: +50%,法术伤害：+50%
 item-modifiers.json,AscendancyWorldshaperTier5,2,,+3 to Class Skill Levels\n2% Chance to Cast Level 1 Fury of Creation on Striking,+3 职业技能等级\n2% 击中时施放 1 级造物之怒
@@ -749,8 +749,8 @@ item-modifiers.json,bonusmana,1,,Bonus mana while active: %+d,开启时获得额
 item-modifiers.json,bootsoftheserpentdesc,2,,ÿc@Maximum stacks: 20\nGain 5% poison spell damage when striking an enemy while moving or channeling,ÿc@移动或引导技能时击中敌人，获得 5% 毒素法术伤害。最大叠加：20
 item-modifiers.json,borgoffboltsdesc,1,,Every fifth attack deals 100% critical strike damage and cannot miss,每第五次攻击造成 100% 暴击伤害且必定命中
 item-modifiers.json,branded,1,,ÿc4Brandedÿc3,ÿc4已标记ÿc3
-item-modifiers.json,brilliancedesc,2,,ÿc@find for every socket on your character\nGain 5% experience gained and 20% gold and magic,ÿc@寻找（适用于角色的每个插槽）\n获得 5% 经验值加成以及 20% 黄金和魔法寻找
-item-modifiers.json,burningsandsdesc,2,,"Sandstorm lowers fire resist instead of physical resist\nTwister, Sandstorm and Cataclysm deal fire damage instead",沙暴改为降低火焰抗性而非物理抗性\n龙卷风、沙暴和灾变改为造成火焰伤害
+item-modifiers.json,brilliancedesc,2,,ÿc@find for every socket on your character\nGain 5% experience gained and 20% gold and magic,ÿc@寻找（适用于角色的每个插槽）\n获得 5% 经验值加成以及 20% 金币和魔法物品寻找
+item-modifiers.json,burningsandsdesc,2,,"Sandstorm lowers fire resist instead of physical resist\nTwister, Sandstorm and Cataclysm deal fire damage instead",沙暴改为降低火焰抗性而非物理抗性\n小旋风、沙暴和灾变改为造成火焰伤害
 item-modifiers.json,burningsulphurbias,1,,Smash bias: ÿc9Flawed Burning Sulphurÿc0,赌石偏向：ÿc9燃烧硫磺ÿc0
 item-modifiers.json,butchertenderizerdesc,2,,ÿc@10 additional unscalable damage per hit for 2 seconds. Maximum stacks: 100\nEach hit applies a debuff that makes your physical attacks deal,ÿc@每次击中额外造成 10 点不可缩放伤害。最大堆叠：100\n每次命中都会施加削弱效果，使你的物理攻击在 2 秒内
 item-modifiers.json,cavemanfurydesc,3,,"ÿc@Conflagrate from this weapon deals 20% weapon damage as fire\nEach hit reduces enemy fire resist by 1%. Maximum stacks: 50\nEvery 5 melee attacks, unleash a Conflagrate wave",ÿc@每进行 5 次近战攻击，释放一道大火浪。\n此武器的大火造成 20% 武器伤害的火焰伤害。\n每次击中降低敌人 1% 火焰抗性。最大堆叠：50
@@ -961,7 +961,7 @@ item-modifiers.json,larzukinnovationdesc,2,,ÿc@lightning skills and their corps
 item-modifiers.json,lastwishdesc,2,,current life. Enemies you hit that are below 20% life die instantly\nYour hits apply a 3% physical resist debuff for every 2% of enemy's,你的攻击每根据敌人目前生命每 2% 施加 3% 物理抗性降低。生命低于 20% 的敌人会立即死亡
 item-modifiers.json,leaderofthelightdesc,2,,"gains curse immunity and can now use a holy bolt nova that deals weapon damage as magic\nYou can only summon one Holy Defender now, but its life and damage is increased by 500%,",获得诅咒免疫，并且现在可以使用神圣之箭新星，将武器伤害转化为魔法伤害\n你现在只能召唤一名神圣守护者，但其生命和伤害增加 500%，
 item-modifiers.json,leapattackenhancement,1,,ÿc@Leap Attack hits enemies an additional time,ÿc@跃击会额外打击敌人一次
-item-modifiers.json,leddesc,7,,ÿc0+1% to Magic/Physical per 50 Energy Points\n+1% to Fire/Cold/Lightning/Poison Damage per 50 Energy Points\nÿc0+1% to Summon Damage per 50 Energy Points\nIncreases to Maximum Life and Mana now work on Soft Vitality and Energy Points at 50% Efficiency\nUsed by certain skills for their random effects\nUnlocks unique bonuses at specific kill milestones\nTracks the amount of enemies you have slain,ÿc0每 50 点能量提供 +1% 魔法与物理伤害\n每 50 点能量提供 +1% 火焰、冰霜、闪电与毒素伤害\nÿc0每 50 点能量提供 +1% 召唤物伤害\n装备等加成提供的软性体能与软性能量，也能以 50% 效率提高生命最大值与法力最大值\n部分技能使用其记录来决定随机效果\n达到特定击杀数量时，解锁专属加成\n记录你击杀的敌人数量
+item-modifiers.json,leddesc,7,,ÿc0+1% to Magic/Physical per 50 Energy Points\n+1% to Fire/Cold/Lightning/Poison Damage per 50 Energy Points\nÿc0+1% to Summon Damage per 50 Energy Points\nIncreases to Maximum Life and Mana now work on Soft Vitality and Energy Points at 50% Efficiency\nUsed by certain skills for their random effects\nUnlocks unique bonuses at specific kill milestones\nTracks the amount of enemies you have slain,ÿc0每 50 点能量提供 +1% 魔法与物理伤害\n每 50 点能量提供 +1% 火焰、冰霜、闪电与毒素伤害\nÿc0每 50 点能量提供 +1% 召唤物伤害\n装备等加成提供的软性活力与软性能量，也能以 50% 效率提高生命最大值与法力最大值\n部分技能使用其记录来决定随机效果\n达到特定击杀数量时，解锁专属加成\n记录你击杀的敌人数量
 item-modifiers.json,ledgertier1,1,,ÿc@Transmute with a Flawless Gem and at least 500 kills for a bonus,ÿc@使用无瑕宝石和至少 500 次击杀来变换以获得奖励
 item-modifiers.json,ledgertier2,1,,ÿc@Transmute with a Blemished Gem and at least 5000 kills for a bonus,ÿc@使用受损宝石和至少 5000 次击杀来变换以获得奖励
 item-modifiers.json,ledgertier3,1,,ÿc@Transmute with a Perfect Gem and at least 10.000 kills for a bonus,"ÿc@使用完美宝石和至少 10,000 次击杀来变换以获得奖励"
@@ -1017,7 +1017,7 @@ item-modifiers.json,muramasadesc,2,,Maximum stacks: 20\nGain 3% total attack dam
 item-modifiers.json,mythdesc,2,,Bonuses are based on your current Shout of the Ancients level\nYour Shout of the Ancients is now an aura,你的远古战吼现在成为光环。加成取决于你目前的远古战吼等级
 item-modifiers.json,mythicalitemdesc,1,,ÿc6.ÿc@%1ÿc6%0,ÿc6.ÿc@%1ÿc6%0
 item-modifiers.json,necropolisdesc,10,,"ÿc5A session restart is required to refresh the zone\nThe map zone will not reset upon opening another identical map\nMaps can only be opened in act 5 hell difficulty\nTransmute this item with itself to open a permanent portal to an endgame area\n\nÿc0Boss room contains 100% more regular boss packs\nCan contain ÿc9treasure goblins\n\nÿc0Drop Bias: Scepter and Mace ÿc4Ancient Couponsÿc0, ÿc1Enigmatic Cinnabarÿc0 Ores\nÿc0Monster Level: ÿc2100",ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间的普通精英怪群数量增加 100%\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落：权杖和钉锤 ÿc4古代兑换券ÿc0，ÿc1神秘朱砂ÿc0 矿石\nÿc0怪物等级：ÿc2100
-item-modifiers.json,necrosummonsextraskills,2,,"ÿc@and your Summoned Skeleton King can use Empowered Poison Weapon\nIf you have at least 1000 vitality, your Raised Skeletons",ÿc@并且你召唤的骷髅王可以使用强化毒素武器。\n如果你的体力至少有 1000，你的召唤骷髅
+item-modifiers.json,necrosummonsextraskills,2,,"ÿc@and your Summoned Skeleton King can use Empowered Poison Weapon\nIf you have at least 1000 vitality, your Raised Skeletons",ÿc@并且你召唤的骷髅王可以使用强化毒素武器。\n如果你的活力至少有 1000，你的召唤骷髅
 item-modifiers.json,nightwingveildesc,3,,"Stacks decay slowly while moving\nup to 5 seconds. At maximum stacks, you gain 200% attack and cast speed\nWhile not moving, you gain 10% cold pierce and 40 dexterity per second,",移动时层数会缓慢衰减\n最多持续 5 秒。达到最大层数时，获得 200% 攻击和施法速度\n静止时，每秒获得 10% 冰霜穿透和 40 点敏捷，
 item-modifiers.json,noattackspeed,1,,ÿc@Increased attack speed no longer applies,ÿc@攻击速度增加不再生效
 item-modifiers.json,nomadtierone,1,,Gain 5 Maximum Damage per 5% Faster Run/Walk or 1% Base Run/Walk Speed,每 5% 高速跑步/行走或 1% 基础跑走速度获得 5 点最大伤害
@@ -1396,13 +1396,13 @@ item-modifiers.json,totalphysicaldamage,1,,%+d%% Total Physical Attack Damage,%+
 item-modifiers.json,totalpierce,1,,%+d%% to Total Pierce Chance,%+d%% 总穿透几率
 item-modifiers.json,tr2,1,,Scroll of Resistance,抗性卷轴
 item-modifiers.json,traplimitpositive,1,,ÿc@%+d to Trap Limit,ÿc@%+d 至陷阱限制
-item-modifiers.json,treacherydesc,2,,"10% of its poison damage over 1 second\nVenom grants bleed damage instead of poison, dealing",剧毒现在造成流血而非中毒，在 1 秒内造成其毒素伤害的 10%
+item-modifiers.json,treacherydesc,2,,"10% of its poison damage over 1 second\nVenom grants bleed damage instead of poison, dealing",涂毒现在造成流血而非中毒，在 1 秒内造成其毒素伤害的 10%
 item-modifiers.json,tristrampart,1,,Transmute all Uber Prime Evil parts to create a Hellfire Torch,将所有超级三魔神部件合成，制作地狱火炬
 item-modifiers.json,tristramuberpart,2,,to anoint it with a one-time random bonus\nÿc0Transmute all Eye of the Storm boss parts with any ÿc4Unique Charm,用一次性随机奖励来涂抹它\nÿc0用任何ÿc4暗金魅力转化所有风暴之眼首领部件
 item-modifiers.json,tttdesc,1,,Transmute to make Void Shard,在魔方中合成以制作虚空碎片
 item-modifiers.json,twinkledesc,3,,"ÿc@charged bolts at 50 and 100 stacks, respectively. Maximum stacks: 100\nenemy lightning resist for 5 seconds. Twinkle procs spawn more\nStriking an enemy grants you 50 maximum lightning damage and -0.5% to",ÿc@在 50 层和 100 层时分别生成更多电能弹。最多叠加 100 层\n敌人的闪电抗性，持续 5 秒。闪烁触发时会\n击中敌人获得 50 点最大闪电伤害，并降低 0.5%
 item-modifiers.json,twistedmazedesc,12,,"ÿc5A session restart is required to refresh the zone\nThe map zone will not reset upon opening another identical map\nMaps can only be opened in act 5 hell difficulty\nTransmute this item with itself to open a permanent portal to an endgame area\n\nÿc0Contains 100% more regular boss packs\nDoes not contain a map boss\nTreasure Goblins are three times as many in maps where they spawned\nCan contain ÿc9treasure goblins\n\nÿc0Drop Bias: Helm ÿc4Ancient Couponsÿc0, ÿc0Solid Mercury Ores\nÿc0Monster Level: ÿc@104",ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0普通精英怪群数量增加 100%\n没有地图首领\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落：头盔 ÿc4古代兑换券ÿc0，ÿc0固态水银 矿石\nÿc0怪物等级：ÿc@104
-item-modifiers.json,twisterlimit,1,,ÿc@Increase Twister Count by %+d%%,ÿc@增加旋风数量 %+d%%
+item-modifiers.json,twisterlimit,1,,ÿc@Increase Twister Count by %+d%%,ÿc@增加小旋风数量 %+d%%
 item-modifiers.json,twitchthroedesc,2,,50% deadly strike damage when struck\nYou have a 20% chance to get 100% deadly strike and,被击中时有 20% 的几率获得 100% 致命打击与\n50% 致命打击伤害
 item-modifiers.json,tyraelfeatherdesc,1,,Transmute with any Weapon that has durability to make it Ethereal,使用任何具有耐久性的武器进行转化，使其变为虚无。
 item-modifiers.json,tyraelmightdesc,1,,"ÿc@You gain total damage bonus based on your total attributes, up to 30% at 10000",ÿc@根据你的总属性获得总伤害加成，在 10000 点时达到上限 30%

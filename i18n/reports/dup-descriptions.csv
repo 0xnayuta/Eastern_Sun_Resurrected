@@ -1,0 +1,836 @@
+﻿enUS,file,key,zhCN,kind
+Name,bnet.json,strBnetPPName,名字,diff-key
+Name,ui.json,strrejectnameone,名称,diff-key
+Name,ui.json,strName,名字,diff-key
+Rot,chinese-overlay.json,Corpse,残骸,diff-key
+Rot,item-nameaffixes.json,Rot,恶疮,diff-key
+Hidden Stash,chinese-overlay.json,HungSkeleton,隐蔽储物箱,diff-key
+Hidden Stash,objects.json,hidden stash,藏匿物,diff-key
+Hidden Stash,objects.json,object1,藏匿物,diff-key
+Hidden Stash,objects.json,object,藏匿物,diff-key
+Hidden Stash,objects.json,mrjar,藏匿物,diff-key
+Hidden Stash,objects.json,object2,藏匿物,diff-key
+Hidden Stash,objects.json,hiddenstash,藏匿物,diff-key
+Skeleton,chinese-overlay.json,StrUI1,亡灵,diff-key
+Skeleton,monsters.json,Skeleton,骷髅,diff-key
+Skeleton,monsters.json,skeleton,骷髅,diff-key
+Skeleton,ui.json,StrUI1,骷髅,diff-key
+%d skeletons total,chinese-overlay.json,StrSkill44,总计 %d 个亡灵,same-key
+%d skeletons total,skills.json,StrSkill44,总计 %d 个骷髅,same-key
+%d skeleton total,chinese-overlay.json,StrSkill94,总计 %d 个亡灵,same-key
+%d skeleton total,skills.json,StrSkill94,总计 %d 个骷髅,same-key
+of the Gargantuan,chinese-overlay.json,of the Colossus,腐朽者巨兽之,same-key
+of the Gargantuan,item-nameaffixes.json,of the Colossus,邪身巨兽之,same-key
+Your blood will boil.,chinese-overlay.json,countesstaunt2,你会后悔踏入此地。,same-key
+Your blood will boil.,vo.json,countesstaunt2,你的精华会沸腾。,same-key
+%+d%% Faster Cast Rate,item-modifiers.json,ModStr4v,%+d%% 更快速施法,diff-key
+%+d%% Faster Cast Rate,skills.json,wisdomcastspeedcurrent,%+d%% 施法速度,diff-key
+"per 25 Levels in any Golem Skill
++1 to Maximum Summoned Golem Limit",item-modifiers.json,maxgolemsdesc,"每 25 级任何傀儡技能
++1 至最大召唤傀儡上限",diff-key
+"per 25 Levels in any Golem Skill
++1 to Maximum Summoned Golem Limit",item-names.json,maxgolemsdescfire,"每 25 等级任意魔像技能
++1 最大召唤魔像限制",diff-key
+Right Click to learn skill of your choice,item-modifiers.json,UseBookOfSkill,右键点击，学习一个自选技能,same-key
+Right Click to learn skill of your choice,ui.json,UseBookOfSkill,右键点击学习来增加你的技能点,same-key
+Gold Digger,item-modifiers.json,SpecializationsArchaeologist2_2Title,淘金者,diff-key
+Gold Digger,item-names.json,Gold Digger,掘金者,diff-key
+Power Overwhelming,item-modifiers.json,SpecializationsArchaeologist5_1Title,压倒性力量,diff-key
+Power Overwhelming,skills.json,poweroverwhelming1,压倒性的力量,diff-key
+Mass Dig,item-modifiers.json,SpecializationsArchaeologist5_2Title,大规模挖掘,diff-key
+Mass Dig,skills.json,massdig1,集体挖掘,diff-key
+Berserker,item-modifiers.json,AscendancyNameBerserker,狂战士,diff-key
+Berserker,item-nameaffixes.json,champberserkX,[狂战士],diff-key
+Berserker,item-nameaffixes.json,Berserk,狂战士,diff-key
+Superior,item-nameaffixes.json,Hiquality,精良,diff-key
+Superior,item-names.json,Superior,优越,diff-key
+Superior,ui.json,LootFilterSuperiorRarity,精良,diff-key
+Gold,item-nameaffixes.json,Gold,金色,diff-key
+Gold,item-nameaffixes.json,gld,金币,diff-key
+Gold,item-runes.json,Runeword595,黄金,diff-key
+Gold,item-runes.json,Runeword901,黄金,diff-key
+Gold,item-runes.json,Runeword923,黄金,diff-key
+Gold,ui.json,strGoldLabel,金币,diff-key
+Gold,ui.json,LootFilterGoldTitle,金币,diff-key
+Red,item-nameaffixes.json,Red,丹红,diff-key
+Red,item-runes.json,Runeword609,红色,diff-key
+Eagle,item-nameaffixes.json,Eagle,雄鹰,diff-key
+Eagle,monsters.json,Eagleexp,鹰,diff-key
+Skull,item-nameaffixes.json,Skull,颅骨,diff-key
+Skull,item-nameaffixes.json,skullUM,之颅,diff-key
+Blood,item-nameaffixes.json,Blood,精华,diff-key
+Blood,item-nameaffixes.json,BloodUM,精华,diff-key
+Blood,item-runes.json,Runeword634,血,diff-key
+Dread,item-nameaffixes.json,Dread,惊悚,diff-key
+Dread,item-nameaffixes.json,DreadUM,惊悚,diff-key
+Dread,item-runes.json,Runeword792,恐惧,diff-key
+Doom,item-nameaffixes.json,Doom,厄运,diff-key
+Doom,item-nameaffixes.json,DoomUM,厄运,diff-key
+Doom,item-runes.json,Runeword847,末日,diff-key
+Bone,item-nameaffixes.json,Bone,白骨,diff-key
+Bone,item-nameaffixes.json,BoneUM,白骨,diff-key
+Bone,item-runes.json,Runeword786,骸骨,diff-key
+Bone,item-runes.json,Runeword886,骨头,diff-key
+Death,item-nameaffixes.json,Death,枯瘪,diff-key
+Death,item-nameaffixes.json,DeathUM,死亡,diff-key
+Death,item-names.json,r95l,死亡,diff-key
+Death,item-runes.json,Runeword582,终焉,diff-key
+Death,item-runes.json,Runeword864,死亡,diff-key
+Shadow,item-nameaffixes.json,Shadow,暗影,diff-key
+Shadow,item-nameaffixes.json,ShadowUM,暗影,diff-key
+Shadow,ui.json,StrSklTree31,影身,diff-key
+Shadow,ui.json,UIShadowMinion,影身,diff-key
+Plague,item-nameaffixes.json,PlagueRI,瘟疫,diff-key
+Plague,item-nameaffixes.json,Plague,疾疫,diff-key
+Plague,item-runes.json,Runeword894,瘟疫,diff-key
+Plague,item-runes.json,Runeword977,疫病,diff-key
+Stone,item-nameaffixes.json,Stone,岩石,diff-key
+Stone,item-nameaffixes.json,StoneUM,岩石,diff-key
+Stone,item-runes.json,Runeword583,石头,diff-key
+Stone,item-runes.json,Runeword861,石头,diff-key
+Stone,item-runes.json,Runeword898,岩石,diff-key
+Stone,item-runes.json,Runeword920,石头,diff-key
+Spirit,item-nameaffixes.json,Spirit,精神,diff-key
+Spirit,item-nameaffixes.json,SpiritUM,恶灵,diff-key
+Spirit,item-runes.json,Runeword775,灵,diff-key
+Spirit,item-runes.json,Runeword883,精神,diff-key
+Spirit,item-runes.json,Runeword918,精神,diff-key
+Spirit,ui.json,strUI14,灵体,diff-key
+Bramble,item-nameaffixes.json,Bramble,刺棘,diff-key
+Bramble,item-runes.json,Runeword840,荆棘,diff-key
+Dire,item-nameaffixes.json,Dire,恐怖,diff-key
+Dire,item-nameaffixes.json,DireUM,凶邪,diff-key
+Soul,item-nameaffixes.json,Soul,灵魂,diff-key
+Soul,item-nameaffixes.json,SoulUM,恶魂,diff-key
+Chaos,item-nameaffixes.json,Chaos,混沌,diff-key
+Chaos,item-nameaffixes.json,ChaosUM,混沌,diff-key
+Chaos,item-runes.json,Runeword685,混乱,diff-key
+Chaos,item-runes.json,Runeword843,混沌,diff-key
+Chaos,skills.json,SkillCategoryWa3,混沌,diff-key
+Rift,item-nameaffixes.json,Rift,裂隙,diff-key
+Rift,item-runes.json,Runeword790,裂隙,diff-key
+Rift,item-runes.json,Runeword882,裂缝,diff-key
+Bite,item-nameaffixes.json,bite,撕咬,diff-key
+Bite,item-nameaffixes.json,biteUM,噬咬,diff-key
+Fang,item-nameaffixes.json,fang,尖牙,diff-key
+Fang,item-nameaffixes.json,fangUM,之牙,diff-key
+Thirst,item-nameaffixes.json,thirst,渴求,diff-key
+Thirst,item-nameaffixes.json,thirstUM,饥渴,diff-key
+Thirst,item-runes.json,Runeword768,渴望,diff-key
+Scythe,item-nameaffixes.json,scythe,镰刀,diff-key
+Scythe,item-names.json,scy,巨镰,diff-key
+Edge,item-nameaffixes.json,edge,刀锋,diff-key
+Edge,item-runes.json,Runeword733,刀刃,diff-key
+Edge,item-runes.json,Runeword868,边缘,diff-key
+Cleaver,item-nameaffixes.json,cleaver,切肉刀,diff-key
+Cleaver,item-names.json,9ax,剁肉斧,diff-key
+Rend,item-nameaffixes.json,rend,刮肉者,diff-key
+Rend,item-nameaffixes.json,rendUM,痛割,diff-key
+Star,item-nameaffixes.json,star,之星,diff-key
+Star,item-nameaffixes.json,Star,星界,diff-key
+Bane,item-nameaffixes.json,Bane,之灾,diff-key
+Bane,item-nameaffixes.json,BaneUM,灾祸,diff-key
+Lance,item-nameaffixes.json,lance,长枪,diff-key
+Lance,item-names.json,9p9,骑枪,diff-key
+Impaler,item-nameaffixes.json,impaler,洞穿者,diff-key
+Impaler,item-names.json,0p0,刺戟,diff-key
+Scourge,item-nameaffixes.json,scourge,灾星,diff-key
+Scourge,item-names.json,7fl,鞭锤,diff-key
+Horn,item-nameaffixes.json,horn,角刺,diff-key
+Horn,item-nameaffixes.json,hornUM,之角,diff-key
+Horn,item-names.json,Horn,号角,diff-key
+Call,item-nameaffixes.json,call,呼唤,diff-key
+Call,item-nameaffixes.json,callUM,之唤,diff-key
+Gloom,item-nameaffixes.json,GloomUM,幽暗,diff-key
+Gloom,item-runes.json,Runeword629,幽暗,diff-key
+Gloom,item-runes.json,Runeword853,阴郁,diff-key
+Wind,item-nameaffixes.json,Wind,凄风,diff-key
+Wind,item-names.json,r92l,风,diff-key
+Wind,item-runes.json,Runeword862,风,diff-key
+Moon,item-nameaffixes.json,Moon,月界,diff-key
+Moon,item-names.json,r84l,月亮,diff-key
+Moon,item-runes.json,Runeword619,月,diff-key
+Moon,item-runes.json,Runeword903,月亮,diff-key
+Moon,item-runes.json,Runeword925,月亮,diff-key
+Ice,item-nameaffixes.json,Cold,寒冰,diff-key
+Ice,item-runes.json,Runeword651,冰,diff-key
+Ice,item-runes.json,Runeword873,冰,diff-key
+Blade,item-nameaffixes.json,Blade,利刃,diff-key
+Blade,item-names.json,bld,短刃,diff-key
+Gore,item-nameaffixes.json,Gore,角刺,diff-key
+Gore,ui.json,AdvancedGore,外壳,diff-key
+Wrath,item-nameaffixes.json,Wrath,怒火,diff-key
+Wrath,item-runes.json,Runeword601,愤怒,diff-key
+Wrath,item-runes.json,Runeword885,愤怒,diff-key
+Grief,item-nameaffixes.json,GriefUM,悲惨,diff-key
+Grief,item-runes.json,Runeword871,悲伤,diff-key
+Foul,item-nameaffixes.json,Foul,歹毒,diff-key
+Foul,item-nameaffixes.json,Envenomed,污毒,diff-key
+Sin,item-nameaffixes.json,Sin,罪恶,diff-key
+Sin,item-runes.json,Runeword620,罪,diff-key
+Sin,item-runes.json,Runeword904,罪,diff-key
+Sin,item-runes.json,Runeword926,罪孽,diff-key
+Dragon,item-nameaffixes.json,Dragon,恶龙,diff-key
+Dragon,item-names.json,r93l,龙,diff-key
+Dragon,item-runes.json,Runeword672,龙,diff-key
+Dragon,item-runes.json,Runeword866,龙,diff-key
+Dragon,item-runes.json,Runeword927,龙,diff-key
+Touch,item-nameaffixes.json,touchUM,邪触,diff-key
+Touch,item-names.json,touch,触摸,diff-key
+Touch,item-names.json,Touch,死触,diff-key
+Vex,item-nameaffixes.json,vex,妖术,diff-key
+Vex,item-names.json,r76l,Vex,diff-key
+Shield,item-nameaffixes.json,shieldUM,之盾,diff-key
+Shield,item-names.json,shield,盾牌,diff-key
+Wolf,item-nameaffixes.json,wolf,恶狼,diff-key
+Wolf,monsters.json,Wolf,狼,diff-key
+Wolf,ui.json,strUI6,恶狼,diff-key
+Hawk,item-nameaffixes.json,hawk,恶鹰,diff-key
+Hawk,item-runes.json,Runeword669,鹰,diff-key
+Head,item-nameaffixes.json,head,之首,diff-key
+Head,item-names.json,Head,头,diff-key
+Brow,item-nameaffixes.json,browUM,恶面,diff-key
+Brow,item-names.json,brow,护额,diff-key
+Eye,item-nameaffixes.json,eyeUM,之眼,diff-key
+Eye,item-names.json,eye,法瞳,diff-key
+Claw,item-nameaffixes.json,clawUM,之爪,diff-key
+Claw,item-names.json,claw,利爪,diff-key
+Claw,item-names.json,Claw,克爪,diff-key
+Shank,item-nameaffixes.json,shankUM,跛足,diff-key
+Shank,item-names.json,shank,护腿,diff-key
+Shank,item-runes.json,Runeword957,刺刀,diff-key
+Wing,item-nameaffixes.json,wingUM,翼魔,diff-key
+Wing,item-names.json,wing,飞翼,diff-key
+Venom,item-nameaffixes.json,venom,剧毒,diff-key
+Venom,item-runes.json,Runeword835,毒液,diff-key
+Venom,skills.json,Skillname279,涂毒,diff-key
+Poison,item-nameaffixes.json,poison,毒物,diff-key
+Poison,ui.json,StrSklTree17,剧毒,diff-key
+Maul,item-nameaffixes.json,maul,锤击,diff-key
+Maul,item-names.json,mau,大锤,diff-key
+Maul,skills.json,Skillname234,猛槌,diff-key
+Void,item-nameaffixes.json,Blank,空无,diff-key
+Void,item-runes.json,Runeword588,虚无,diff-key
+Void,item-runes.json,Runeword921,空无,diff-key
+Void,item-runes.json,Runeword899,虚空,diff-key
+Fanatic,item-nameaffixes.json,champfanaticX,[癫狂者],diff-key
+Fanatic,item-nameaffixes.json,Fanatic,凶怒,diff-key
+Null,item-nameaffixes.json,Null,空白,diff-key
+Null,item-names.json,Nul,无效,diff-key
+Faithful,item-nameaffixes.json,Paleocene,虔信者,diff-key
+Faithful,monsters.json,Faithful,虔诚者,diff-key
+Psychic,item-nameaffixes.json,Psychic,会心,diff-key
+Psychic,item-runes.json,Runeword647,超能力,diff-key
+Psychic,item-runes.json,Runeword912,心灵,diff-key
+Cunning,item-nameaffixes.json,Cunning,陷阱大师的,diff-key
+Cunning,item-runes.json,Runeword808,狡猾,diff-key
+Divine,item-nameaffixes.json,Divine,至圣,diff-key
+Divine,item-runes.json,Runeword724,神圣,diff-key
+Warrior,item-nameaffixes.json,ShadowWarrior,暗影战士,diff-key
+Warrior,monsters.json,UiRescuedBarUI,战士,diff-key
+Strengthening,item-nameaffixes.json,Strengthening,强化,same-key
+Strengthening,ui.json,Strengthening,增强中,same-key
+Quality,item-nameaffixes.json,Quality,品质,diff-key
+Quality,ui-controller.json,GraphicsModeQuality,质量,diff-key
+Quality,ui.json,Quality,质量,diff-key
+Quality,ui.json,LootFilterQualityTitle,品质,diff-key
+Master,item-nameaffixes.json,ShadowMaster,暗影宗师,diff-key
+Master,item-names.json,master,主宰,diff-key
+Master,ui.json,StrUI18,总音量,diff-key
+Boots,item-names.json,lbt,短靴,diff-key
+Boots,item-names.json,boots,靴子,diff-key
+Greaves,item-names.json,hbt,护胫靴,diff-key
+Greaves,item-names.json,greave,护胫,diff-key
+Belt,item-names.json,mbl,腰带,diff-key
+Belt,ui.json,StrHelp21,腰带栏位,diff-key
+Defender,item-names.json,xuc,防卫盾,diff-key
+Defender,item-names.json,UIdefender,防卫者,diff-key
+Casque,item-names.json,xlm,护鼻盔,diff-key
+Casque,item-names.json,casque,战盔,diff-key
+Bill,item-names.json,9vo,钩镰枪,diff-key
+Bill,mercenaries.json,MercX166,比尔,diff-key
+Torch,item-names.json,tch,火把,diff-key
+Torch,item-names.json,Torch,火炬,diff-key
+Torch,objects.json,torch2,火把,diff-key
+Torch,objects.json,torch1,火把,diff-key
+Torch,objects.json,ttor,火把,diff-key
+Torch,objects.json,icecave_torch2,火把,diff-key
+Torch,objects.json,icecave_torch1,火把,diff-key
+Torch,objects.json,etorch2,火把,diff-key
+Torch,objects.json,ettr,火把,diff-key
+Torch,objects.json,etorch1,火把,diff-key
+Armageddon,item-names.json,Holocaust,末日,diff-key
+Armageddon,item-runes.json,Runeword684,末日决战,diff-key
+Hood,item-names.json,hood,头罩,diff-key
+Hood,item-names.json,yap,兜帽,diff-key
+Hide,item-names.json,hide,兽皮,diff-key
+Hide,ui.json,HideRule,隐藏,diff-key
+Cloak,item-names.json,cloak,披风,diff-key
+Cloak,item-names.json,clk,斗蓬,diff-key
+Guard,item-names.json,guard,守卫,diff-key
+Guard,item-names.json,Guard,之御,diff-key
+Guard,npcs.json,Act 5 Townguard,卫兵,diff-key
+Aegis,item-names.json,aegis,壁垒,diff-key
+Aegis,item-names.json,uow,圣盾,diff-key
+Aegis,item-names.json,Aegis,外星神器,diff-key
+Ward,item-names.json,ward,守御,diff-key
+Ward,item-names.json,Ward,防护,diff-key
+Ward,item-names.json,uts,守护之盾,diff-key
+Hand,item-names.json,hand,之手,diff-key
+Hand,item-names.json,Hand,死手,diff-key
+Hold,item-names.json,hold,之握,diff-key
+Hold,ui.json,ItemDisplayHold,长按,diff-key
+Wood,item-names.json,wood,木头,diff-key
+Wood,item-names.json,r87l,木材,diff-key
+Bar,item-names.json,barRI,木条,diff-key
+Bar,ui.json,StrHelp16a,进度条,diff-key
+Robe,item-names.json,Robe,长袍,diff-key
+Robe,item-names.json,rob,外袍,diff-key
+Baal's Eye,item-names.json,bey,巴尔的眼睛,diff-key
+Baal's Eye,item-names.json,Baal's Eye,巴尔之眼,diff-key
+Shillelagh,item-names.json,6bs,橡木棍,diff-key
+Shillelagh,item-names.json,0sh,木棍,diff-key
+Small Charm,item-names.json,cm1,小型神符,diff-key
+Small Charm,item-names.json,cx1,小型咒符,diff-key
+Large Charm,item-names.json,cm2,大型神符,diff-key
+Large Charm,item-names.json,cx2,大型咒符,diff-key
+Plague Bearer,item-names.json,Plague Bearer,瘟疫散播者,diff-key
+Plague Bearer,monsters.json,PlagueBearer,疫物,diff-key
+Buriza-Do Kyanon,item-names.json,Buriza-Do Kyanon,暴雪重炮,diff-key
+Buriza-Do Kyanon,item-names.json,Mythical Buriza-Do Kyanon,暴雪炮弩,diff-key
+Warshrike,item-names.json,Warshrike,战争伯劳鸟,diff-key
+Warshrike,skills.json,warshrike1,战伯劳,diff-key
+Gheed's Fortune,item-names.json,Gheed's Fortune,基德的好运,diff-key
+Gheed's Fortune,item-names.json,Gheed's Fortune Old,基德的财运,diff-key
+Eaglehorn,item-names.json,Eaglehorn,鹰之号角,diff-key
+Eaglehorn,item-names.json,Eaglehorn_lod,鹰角弓,diff-key
+The Grandfather,item-names.json,The Grandfather,祖父,diff-key
+The Grandfather,item-names.json,The Grandfather_lod,高祖,diff-key
+Schaefer's Hammer,item-names.json,Schaefer's Hammer,舍费尔之锤,diff-key
+Schaefer's Hammer,item-names.json,Schaefer's Hammer_lod,史恰佛之锤,diff-key
+Messerschmidt's Reaver,item-names.json,Messerschmidt's Reaver,梅塞施密特的劫掠者,diff-key
+Messerschmidt's Reaver,item-names.json,Messerschmidt's Reaver_lod,梅希斯密特之劫掠者,diff-key
+Lycander's Aim,item-names.json,Lycander's Aim,莱姗德的远击,diff-key
+Lycander's Aim,item-names.json,Lycander's Aim_lod,莱坎德的准头,diff-key
+Arreat's Face,item-names.json,Arreat's Face,亚瑞特之貌,diff-key
+Arreat's Face,item-names.json,Arreat's Face_lod,亚瑞特的面容,diff-key
+The Oculus,item-names.json,The Oculus,海妖之瞳,diff-key
+The Oculus,item-names.json,The Oculus_lod,核瞳,diff-key
+Lycander's Flank,item-names.json,Lycander's Flank,莱姗德的侧击,diff-key
+Lycander's Flank,item-names.json,Lycander's Flank_lod,莱坎德的侧翼,diff-key
+Assassin,item-names.json,assas,刺客,diff-key
+Assassin,ui.json,assassinstr,猎法者,diff-key
+Assassin,ui.json,Assassin,猎法者,diff-key
+Assassin,ui.json,partycharass,猎法者,diff-key
+No,item-names.json,r36L,不,diff-key
+No,ui.json,VerifyTransaction2,否,diff-key
+Jindujun,item-names.json,Jindujun,金都君,diff-key
+Jindujun,item-runes.json,Runeword796,筋斗云,diff-key
+Enigma,item-names.json,Enigma,谜,diff-key
+Enigma,item-runes.json,Runeword849,谜团,diff-key
+Cataclysm,item-names.json,Cataclysm,灾难,diff-key
+Cataclysm,skills.json,cataclysm1,灾变,diff-key
+Famine,item-names.json,Famine,饥荒,diff-key
+Famine,item-runes.json,Runeword598,饥馑,diff-key
+Famine,item-runes.json,Runeword852,饥荒,diff-key
+Eternal Reign,item-names.json,Eternal Reign,永恒之治,diff-key
+Eternal Reign,item-runes.json,Runeword811,永恒统治,diff-key
+Dragon's Breath,item-names.json,Dragon's Breath,龙息,diff-key
+Dragon's Breath,skills.json,dragonbreath1,巨龙吐息,diff-key
+Twinkle,item-names.json,Twinkle,闪耀,diff-key
+Twinkle,skills.json,twinkle1,闪烁,diff-key
+Knowledge,item-names.json,Knowledge,知识,diff-key
+Knowledge,item-runes.json,Runeword624,学识,diff-key
+Faith,item-names.json,Faith,信仰,diff-key
+Faith,item-runes.json,Runeword639,信念,diff-key
+Faith,item-runes.json,Runeword869,信仰,diff-key
+Winged Embrace,item-names.json,Winged Embrace,翼之拥,diff-key
+Winged Embrace,skills.json,wingedembrace1,飞翼拥抱,diff-key
+Guardian,item-names.json,0h0,守护者,diff-key
+Guardian,monsters.json,Guardian,墓穴守卫,diff-key
+Ko,item-names.json,r68l,Ko,diff-key
+Ko,item-runes.json,r19L,科,diff-key
+Ghostly,item-names.json,Ghostly,幽灵,diff-key
+Ghostly,monsters.json,champghostlyX,[厉魂],diff-key
+Lister the Tormentor,item-names.json,Lister the Tormentor,折磨者李斯特,diff-key
+Lister the Tormentor,monsters.json,Baal Subject 5,利斯特·折磨者,diff-key
+Fire,item-names.json,r85l,火,diff-key
+Fire,objects.json,fire,火,diff-key
+Fire,objects.json,ecfra,火堆,diff-key
+Fire,ui.json,strhirespecial7,火焰,diff-key
+Fire,ui.json,StrSklTree25,火焰,diff-key
+Earth,item-names.json,r89l,地球,diff-key
+Earth,item-runes.json,Runeword987,大地,diff-key
+Thunder,item-names.json,r91l,雷霆,diff-key
+Thunder,item-runes.json,Runeword664,雷鸣,diff-key
+Herald of Zakarum,item-names.json,Herald of Zakarum,萨卡兰姆的使者,diff-key
+Herald of Zakarum,item-names.json,Herald of Zakarum_lod,扎卡鲁姆使者,diff-key
+Jalal's Mane,item-names.json,Jalal's Mane,狼王之鬃,diff-key
+Jalal's Mane,item-names.json,Jalal's Mane_lod,加尔的鬃毛,diff-key
+Grand Charm,item-names.json,cm3,巨型神符,diff-key
+Grand Charm,item-names.json,cx3,特大咒符,diff-key
+Wraithstep,item-names.json,Wraithstep,怨灵步,diff-key
+Wraithstep,skills.json,wraithstep1,幽灵步,diff-key
+Cow,item-runes.json,Runeword584,牛,diff-key
+Cow,objects.json,cowa,奶牛,diff-key
+Fog,item-runes.json,Runeword603,雾,diff-key
+Fog,item-runes.json,Runeword902,雾气,diff-key
+Fog,item-runes.json,Runeword924,雾,diff-key
+Oath,item-runes.json,Runeword622,誓约,diff-key
+Oath,item-runes.json,Runeword878,誓言,diff-key
+Millenium,item-runes.json,Runeword623,千禧年,diff-key
+Millenium,item-runes.json,Runeword906,千年,diff-key
+Whisper,item-runes.json,Runeword626,低语,diff-key
+Whisper,ui.json,ContextMenuWhisper,密语,diff-key
+Wisdom,item-runes.json,Runeword633,睿智,diff-key
+Wisdom,item-runes.json,Runeword979,智慧,diff-key
+Eternity,item-runes.json,Runeword635,永劫,diff-key
+Eternity,item-runes.json,Runeword850,永恒,diff-key
+Fortune,item-runes.json,Runeword637,机运,diff-key
+Fortune,item-runes.json,Runeword638,财富,diff-key
+Trust,item-runes.json,Runeword644,信赖,diff-key
+Trust,item-runes.json,Runeword645,信任,diff-key
+Memory,item-runes.json,Runeword650,回忆,diff-key
+Memory,item-runes.json,Runeword826,记忆,diff-key
+Memory,item-runes.json,Runeword907,追忆,diff-key
+Captive,item-runes.json,Runeword652,俘虏,diff-key
+Captive,item-runes.json,Runeword913,囚徒,diff-key
+Pride,item-runes.json,Runeword655,傲慢,diff-key
+Pride,item-runes.json,Runeword881,自豪,diff-key
+Honor,item-runes.json,Runeword657,名誉,diff-key
+Honor,item-runes.json,Runeword819,荣誉,diff-key
+Dream,item-runes.json,Runeword661,梦,diff-key
+Dream,item-runes.json,Runeword662,梦,diff-key
+Dream,item-runes.json,Runeword663,梦,diff-key
+Dream,item-runes.json,Runeword867,梦境,diff-key
+Dream,item-runes.json,Runeword928,梦,diff-key
+Wealth,item-runes.json,Runeword676,富裕,diff-key
+Wealth,item-runes.json,Runeword677,财富,diff-key
+Wealth,item-runes.json,Runeword836,财富,diff-key
+Wealth,item-runes.json,Runeword914,财富,diff-key
+Deception,item-runes.json,Runeword688,欺骗,diff-key
+Deception,item-runes.json,Runeword689,诓骗,diff-key
+Youth,item-runes.json,Runeword690,青春,diff-key
+Youth,item-runes.json,Runeword915,少年,diff-key
+Destruction,item-runes.json,Runeword696,破坏,diff-key
+Destruction,item-runes.json,Runeword865,毁灭,diff-key
+Duress,item-runes.json,Runeword699,强迫,diff-key
+Duress,item-runes.json,Runeword848,胁迫,diff-key
+Animal Friend,item-runes.json,Runeword706,动物之友,diff-key
+Animal Friend,item-runes.json,Runeword707,兽友,diff-key
+Sorrow,item-runes.json,Runeword708,悲恸,diff-key
+Sorrow,item-runes.json,Runeword709,哀愁,diff-key
+Summer,item-runes.json,Runeword713,夏天,diff-key
+Summer,item-runes.json,Runeword714,夏日,diff-key
+Lionheart,item-runes.json,Runeword716,狮心,diff-key
+Lionheart,item-runes.json,Runeword822,狮子心,diff-key
+Authority,item-runes.json,Runeword719,权威,diff-key
+Authority,item-runes.json,Runeword720,威权,diff-key
+Terror,item-runes.json,Runeword731,恐怖,diff-key
+Terror,skills.json,skillname77,恐惧,diff-key
+Radiance,item-runes.json,Runeword745,辉耀,diff-key
+Radiance,item-runes.json,Runeword828,光辉,diff-key
+Pattern,item-runes.json,Runeword750,图样,diff-key
+Pattern,item-runes.json,Runeword893,图纹,diff-key
+Mist,item-runes.json,Runeword751,薄雾,diff-key
+Mist,item-runes.json,Runeword752,雾,diff-key
+Mist,item-runes.json,Runeword753,雾霭,diff-key
+Mist,item-runes.json,Runeword975,迷雾,diff-key
+Question,item-runes.json,Runeword754,问题,diff-key
+Question,item-runes.json,Runeword755,疑问,diff-key
+Silence,item-runes.json,Runeword756,沉默,diff-key
+Silence,item-runes.json,Runeword830,寂静,diff-key
+Enlightenment,item-runes.json,Runeword757,悟道,diff-key
+Enlightenment,item-runes.json,Runeword887,启蒙,diff-key
+Feminine,item-runes.json,Runeword769,阴柔,diff-key
+Feminine,item-runes.json,Runeword770,女性,diff-key
+Feminine,item-runes.json,Runeword771,女性的,diff-key
+Fade,item-runes.json,Runeword777,消逝,diff-key
+Fade,skills.json,Skillname268,消隐,diff-key
+Fury,item-runes.json,Runeword779,狂怒,diff-key
+Fury,item-runes.json,Runeword817,狂怒,diff-key
+Fury,skills.json,Skillname249,狼怒,diff-key
+Smoke,item-runes.json,Runeword781,烟,diff-key
+Smoke,item-runes.json,Runeword831,烟雾,diff-key
+Smoke,objects.json,clientsmoke,烟雾,diff-key
+Obedience,item-runes.json,Runeword791,顺从,diff-key
+Obedience,item-runes.json,Runeword879,服从,diff-key
+Abandon,item-runes.json,Runeword799,舍弃,diff-key
+Abandon,item-runes.json,Runeword919,背弃,diff-key
+Peace,item-runes.json,Runeword801,安宁,diff-key
+Peace,item-runes.json,Runeword889,和平,diff-key
+Insight,item-runes.json,Runeword807,洞察力,diff-key
+Insight,item-runes.json,Runeword875,洞察,diff-key
+Sanctuary,item-runes.json,Runeword859,庇护所,diff-key
+Sanctuary,skills.json,skillname119,庇护之光,diff-key
+Thief,item-runes.json,Runeword897,窃贼,diff-key
+Thief,monsters.json,monsteruniqueprop8,偷窃,diff-key
+Prohibit,item-runes.json,Runeword948,禁令,diff-key
+Prohibit,item-runes.json,Runeword949,禁止,diff-key
+Prohibit,item-runes.json,Runeword950,禁止,diff-key
+Prohibit,item-runes.json,Runeword960,封禁,diff-key
+Kick,item-runes.json,Runeword952,踢击,diff-key
+Kick,skills.json,skillname1,脚踢,diff-key
+Diablo,item-runes.json,Runeword980,暗黑破坏神,diff-key
+Diablo,monsters.json,Diablo,迪亚波罗,diff-key
+Annihilation,item-runes.json,Runeword1002,歼灭,diff-key
+Annihilation,skills.json,annihilation1,湮灭,diff-key
+Execute,keybinds.json,KeyExecute,执行,diff-key
+Execute,skills.json,execute1,处决,diff-key
+Delete,keybinds.json,KeyDelete,Delete,diff-key
+Delete,ui.json,strDelete,删除,diff-key
+Delete,ui.json,DeleteProfile,删除,diff-key
+Delete,ui.json,DeleteRule,删除,diff-key
+",",keybinds.json,KeyComma,",",diff-key
+",",ui.json,DesecratedManyLevelsListDivider,，,diff-key
+:,keybinds.json,colon,:,diff-key
+:,ui.json,SysmsgPlayer1,：,diff-key
+Vikhyat,mercenaries.json,merca221,维希亚特,diff-key
+Vikhyat,mercenaries.json,MercX119,维基亚特,diff-key
+Scorch,mercenaries.json,merca241,斯科奇,diff-key
+Scorch,skills.json,flamewave1,灼烧,diff-key
+Stun Attack,monsters.json,stun attack,击晕,diff-key
+Stun Attack,monsters.json,monstunattack,眩晕攻击,diff-key
+Bear,monsters.json,Bear,熊,diff-key
+Bear,ui.json,strUI7,巨熊,diff-key
+Buffs Allies on Death,monsters.json,monaoebuffondeath,死亡时增益盟友,diff-key
+Buffs Allies on Death,monsters.json,monaoebuffondeathred,死亡时增强盟友,diff-key
+Empowers Players on Death,monsters.json,monweakeningtower,在死亡时赋予玩家力量,diff-key
+Empowers Players on Death,monsters.json,moneternalpendulum,死亡时赋予玩家力量,diff-key
+Empowers Players on Death,monsters.json,monlichkingvalkyrie,死亡时赋予玩家力量,diff-key
+Axe Stampede • Seeking Axes • Very High Critical Chance & Damage,monsters.json,monwarlordofslaughter,斧头冲锋 • 寻找斧头 • 非常高的暴击几率与伤害,diff-key
+Axe Stampede • Seeking Axes • Very High Critical Chance & Damage,monsters.json,mondeathbringer,斧头冲锋 • 寻找斧头 • 非常高的暴击几率和伤害,diff-key
+Poison Sentry,monsters.json,Poison Sentry,毒素守卫,diff-key
+Poison Sentry,skills.json,poisonsentry1,剧毒守卫,diff-key
+Barrel,objects.json,Barrel,桶,diff-key
+Barrel,objects.json,barrel wilderness,木桶,diff-key
+Barrel,objects.json,explodingbarrel,桶,diff-key
+Stash,objects.json,stash,储藏箱,diff-key
+Stash,objects.json,pene,藏匿处,diff-key
+Resist Cold Shrine,shrines.json,ShrId9,抗冰魔坛,diff-key
+Resist Cold Shrine,skills.json,resistcoldshrine1,抗寒魔坛,diff-key
+Resist Lightning Shrine,shrines.json,ShrId10,抗雷魔坛,diff-key
+Resist Lightning Shrine,skills.json,resistlightningshrine1,抗电魔坛,diff-key
+Summoning,skills.json,SkillCategoryNe1,召唤术,diff-key
+Summoning,skills.json,SkillCategoryDr3,召唤,diff-key
+Summoning,ui.json,StrSklTree16,召唤,diff-key
+Summoning,ui.json,StrSklTree26,召唤,diff-key
+Curses,skills.json,SkillCategoryNe3,诅咒术,diff-key
+Curses,ui.json,StrSklTree19,诅咒,diff-key
+Warcries,skills.json,SkillCategoryBa1,呐喊技能,diff-key
+Warcries,ui.json,StrSklTree20,战吼,diff-key
+Weapon Swap Separate Skill Buttons,ui-controller.json,ControllerWeaponSwapSeparateBindingsSetting,切换武器时更换技能键,diff-key
+Weapon Swap Separate Skill Buttons,ui-controller.json,ControllerWeaponSwapSeparateBindingsSetting_xbox,切换武器时更换技能按钮,diff-key
+Weapon Swap Separate Skill Buttons,ui-controller.json,ControllerWeaponSwapSeparateBindingsSetting_ps4,切换武器时更换技能键,diff-key
+Weapon Swap Separate Skill Buttons,ui-controller.json,ControllerWeaponSwapSeparateBindingsSetting_ps5,切换武器时更换技能键,diff-key
+Weapon Swap Separate Skill Buttons,ui-controller.json,ControllerWeaponSwapSeparateBindingsSetting_switch,切换武器时更换技能键,diff-key
+Legacy Toggle,ui-controller.json,ControllerPromptToggleHDMode,切换经典版,diff-key
+Legacy Toggle,ui.json,CfgToggleRenderer,切换《经典版》,diff-key
+Die!,ui-controller.json,EmoteDie,死吧！,diff-key
+Die!,vo.json,Playersubtitles15,死吧！,diff-key
+Die!,vo.json,bar_die,死吧！,diff-key
+Die!,vo.json,rathmaboneprison,去死吧！,diff-key
+Performance,ui-controller.json,GraphicsModePerformance,性能表现,diff-key
+Performance,ui.json,Performance,性能,diff-key
+Button Skill,ui-controller.json,StrHelp11_xbox,按钮技能,diff-key
+Button Skill,ui-controller.json,StrHelp11_ps4,键技能,diff-key
+Button Skill,ui-controller.json,StrHelp11_ps5,键技能,diff-key
+Button Skill,ui-controller.json,StrHelp11_switch,键技能,diff-key
+Button Skill,ui.json,StrHelp11,键技能,diff-key
+to join your party.,ui-controller.json,strParty2_xbox,加入你的队伍,diff-key
+to join your party.,ui-controller.json,strParty2_ps4,加入你的队伍。,diff-key
+to join your party.,ui-controller.json,strParty2_ps5,加入你的队伍。,diff-key
+to join your party.,ui-controller.json,strParty2_switch,加入你的队伍。,diff-key
+to join your party.,ui.json,strParty2,加入你的队伍,diff-key
+Swap Thumbsticks,ui-controller.json,OptionsMenuSettingSwapThumbsticks_xbox,交替拇指摇杆,diff-key
+Swap Thumbsticks,ui.json,OptionsMenuSettingSwapThumbsticks,交替左/右摇杆,diff-key
+Enable to swap the left and right stick inputs.,ui-controller.json,OptionsMenuSettingSwapThumbsticksTooltip_ps4,启用后可以交替左右操作杆的输入。,diff-key
+Enable to swap the left and right stick inputs.,ui-controller.json,OptionsMenuSettingSwapThumbsticksTooltip_ps5,启用后可以交替左右操作杆的输入。,diff-key
+Enable to swap the left and right stick inputs.,ui-controller.json,OptionsMenuSettingSwapThumbsticksTooltip_switch,启用后可以交替 L 摇杆和 R 摇杆的输入。,diff-key
+"Adjust the behavior of the 'Show Items
+on Ground' button when pressed.",ui-controller.json,ItemNameDisplayModeTooltip_xbox,设置按下“在地面上显示物品”绑定按钮时的行为。,diff-key
+"Adjust the behavior of the 'Show Items
+on Ground' button when pressed.",ui-controller.json,ItemNameDisplayModeTooltip_ps4,设置按下“在地面上显示物品”绑定键时的行为。,diff-key
+"Adjust the behavior of the 'Show Items
+on Ground' button when pressed.",ui-controller.json,ItemNameDisplayModeTooltip_ps5,设置按下“在地面上显示物品”绑定键时的行为。,diff-key
+"Adjust the behavior of the 'Show Items
+on Ground' button when pressed.",ui-controller.json,ItemNameDisplayModeTooltip_switch,设置按下“在地面上显示物品”绑定键时的行为。,diff-key
+"Adjust the behavior of the 'Show Items
+on Ground' button when pressed.",ui.json,ItemNameDisplayModeTooltip,设置按下“在地面上显示物品”绑定键时的行为。,diff-key
+Hold Any Button to Skip,ui-controller.json,MoviePlaybackHoldToSkip_xbox,长按任意按钮跳过,diff-key
+Hold Any Button to Skip,ui-controller.json,MoviePlaybackHoldToSkip_ps4,长按任意键跳过,diff-key
+Hold Any Button to Skip,ui-controller.json,MoviePlaybackHoldToSkip_ps5,长按任意键跳过,diff-key
+Hold Any Button to Skip,ui-controller.json,MoviePlaybackHoldToSkip_switch,长按任意键跳过,diff-key
+Hold Any Button to Skip,ui.json,MoviePlaybackHoldToSkip,长按任意键跳过,diff-key
+"Create a profile of rules that affect what items
+ appear when the 'Show Items' button is pressed.",ui-controller.json,LootFilterProfileHelpTooltip_switch,"创建规则配置，影响按下“显示物品”键时
+显示的物品。",diff-key
+"Create a profile of rules that affect what items
+ appear when the 'Show Items' button is pressed.",ui-controller.json,LootFilterProfileHelpTooltip_xbox,"创建规则配置，影响按下“显示物品”按钮时
+显示的物品。",diff-key
+"Create a profile of rules that affect what items
+ appear when the 'Show Items' button is pressed.",ui-controller.json,LootFilterProfileHelpTooltip_ps4,"创建规则配置，影响按下“显示物品”键时
+显示的物品。",diff-key
+"Create a profile of rules that affect what items
+ appear when the 'Show Items' button is pressed.",ui-controller.json,LootFilterProfileHelpTooltip_ps5,"创建规则配置，影响按下“显示物品”键时
+显示的物品。",diff-key
+"Create a profile of rules that affect what items
+ appear when the 'Show Items' button is pressed.",ui.json,LootFilterProfileHelpTooltip,"创建规则配置，影响按下“显示物品”键时
+显示的物品。",diff-key
+Open,ui-controller.json,ControllerPromptItemOpen,打开,diff-key
+Open,ui.json,stropengamechar,开放,diff-key
+Open,ui.json,AutomapOpen,开放,diff-key
+%0 %1,ui.json,ScrollFormat,%0%1,diff-key
+%0 %1,ui.json,BookFormat,%0%1,diff-key
+%0 %1,ui.json,HiqualityFormat,%0%1,diff-key
+%0 %1,ui.json,LowqualityFormat,%0%1,diff-key
+%0 %1,ui.json,HerbFormat,%0%1,diff-key
+%0 %1,ui.json,GemmedNormalName,%0%1,diff-key
+%0 %1,ui.json,BodyPartsFormat,%0%1,diff-key
+%0 %1,ui.json,PlayerBodyPartFormat,%0%1,diff-key
+%0 %1,ui.json,RareFormat,%0%1,diff-key
+%0 %1,ui.json,SetItemFormat,%0%1,diff-key
+%0 %1,ui.json,ChampionFormat,%0%1,diff-key
+%0 %1,ui.json,Monster1Format,%0%1,diff-key
+%0 %1,ui.json,strChampionFormatXp,%0%1,diff-key
+%0 %1,ui.json,ItemNameMagicFormatPrefixOnly,%0%1,diff-key
+%0 %1,ui.json,ItemNameMagicFormatSuffixOnly,%1%0,diff-key
+Drop Gold,ui.json,strDropGoldInfo,掉落金币,diff-key
+Drop Gold,ui.json,strGoldDrop,丢弃金币,diff-key
+with this player.,ui.json,strParty8,进入敌对状态,diff-key
+with this player.,ui.json,strParty10,进入中立状态,diff-key
+Toggle,ui.json,StrHelp14a,切换,diff-key
+Toggle,ui.json,FrontEndToggleLegacyButtonText,切换,diff-key
+Toggle,ui.json,ItemDisplayToggle,开关,diff-key
+Offensive,ui.json,StrSklTree14,攻击,diff-key
+Offensive,ui.json,PalMercEXST3X,攻击,diff-key
+Offensive,ui.json,StrMercEx14,进攻,diff-key
+Lady %s,ui.json,strTitleFeminine,%s 女爵,diff-key
+Lady %s,ui.json,LadyPlayerTitle,女勋爵 %s,diff-key
+Lord %s,ui.json,strTitleMasculine,%s 勋爵,diff-key
+Lord %s,ui.json,LordPlayerTitle,勋爵 %s,diff-key
+This realm will be shut down when the current ladder season ends in %d minutes and %d seconds.,ui.json,LadderSeasonEndingSoonRealmShutdownWarning,当前天梯赛季将于 %d 分 %d 秒后结束，届时该服务器将被关闭。,diff-key
+This realm will be shut down when the current ladder season ends in %d minutes and %d seconds.,ui.json,LadderSeasonEndingSoonRealmShutdownWarningXMinsXSecs,当前天梯赛季将于 %d 分 %d 秒后结束，届时该服务器将关闭。,diff-key
+Hold Shift to Compare,ui.json,holdShift,按住 SHIFT 进行对比,diff-key
+Hold Shift to Compare,ui.json,hireComparisonTooltip,按住 Shift 进行比较,diff-key
+User Interface,ui.json,AdvancedUI,用户界面,diff-key
+User Interface,ui.json,StrHDHelp11,界面,diff-key
+Footsteps,ui.json,AdvancedFootsteps,脚步声,diff-key
+Footsteps,ui.json,ChronicleRewardsSetTitle,足迹,diff-key
+Gameplay,ui.json,Gameplay,游戏,diff-key
+Gameplay,ui.json,GameplayOptions,游戏选项,diff-key
+Gameplay,ui.json,StrHDHelp12,游戏,diff-key
+Online,ui.json,OnlineButton,线上,diff-key
+Online,ui.json,OnlineGameSettingsHD,在线,diff-key
+Online,ui.json,OnlineHeader,线上,diff-key
+Join Game,ui.json,ContextMenuJoinGame,加入游戏,diff-key
+Join Game,ui.json,LobbyJoinGame,加入,diff-key
+75Now you rush to face Mephisto. Don't give in to your hatred. That is his greatest weapon against you.,vo.json,A3Q6AfterInitNatalya,现在你要尽快去面对墨菲斯托了。不要被心中的憎恨压倒。那是他对付你最有力的武器。,diff-key
+75Now you rush to face Mephisto. Don't give in to your hatred. That is his greatest weapon against you.,vo.json,A3Q6AfterInitNatalyaVA,现在你要尽快去面对墨菲斯托。不要被心中的憎恨压倒。那是他用来对付你的最强大的武器。,diff-key
+Impossible.,vo.json,Playersubtitles00,行不通。,diff-key
+Impossible.,vo.json,ama_impossible,行不通。,diff-key
+Impossible.,vo.json,ass_impossible,行不通。,diff-key
+Impossible.,vo.json,bar_impossible,行不通。,diff-key
+Impossible.,vo.json,dru_impossible,行不通。,diff-key
+Impossible.,vo.json,nec_impossible,行不通。,diff-key
+Impossible.,vo.json,pal_impossible,不可能。,diff-key
+Impossible.,vo.json,sor_impossible,不可能。,diff-key
+Impossible.,vo.json,war_impossible,行不通。,diff-key
+Come on.,vo.json,Playersubtitles05,放马过来吧。,diff-key
+Come on.,vo.json,ama_comeon,来吧。,diff-key
+Come on.,vo.json,ass_comeon,来吧。,diff-key
+Come on.,vo.json,bar_comeon,来吧。,diff-key
+Come on.,vo.json,dru_comeon,来吧。,diff-key
+Come on.,vo.json,nec_comeon,放马过来。,diff-key
+Come on.,vo.json,pal_comeon,来吧。,diff-key
+Come on.,vo.json,sor_comeon,来吧。,diff-key
+Come on.,vo.json,war_comeon,来吧。,diff-key
+Thank you.,vo.json,Playersubtitles09,谢谢你。,diff-key
+Thank you.,vo.json,hirechat2,谢谢你。,diff-key
+Thank you.,vo.json,ama_thankyou,谢谢你。,diff-key
+Thank you.,vo.json,ass_thankyou,谢谢你。,diff-key
+Thank you.,vo.json,bar_thankyou,谢谢你。,diff-key
+Thank you.,vo.json,dru_thankyou,谢谢你。,diff-key
+Thank you.,vo.json,female_thankyou,谢谢你。,diff-key
+Thank you.,vo.json,male_thankyou1,谢谢你。,diff-key
+Thank you.,vo.json,male_thankyou2,谢谢你。,diff-key
+Thank you.,vo.json,male_thankyou3,谢谢。,diff-key
+Thank you.,vo.json,nec_thankyou,谢谢你。,diff-key
+Thank you.,vo.json,pal_thankyou,谢谢你。,diff-key
+Thank you.,vo.json,sor_thankyou,谢谢你。,diff-key
+Thank you.,vo.json,war_thankyou,谢谢你。,diff-key
+Oops.,vo.json,Playersubtitles11,喔，糟了。,diff-key
+Oops.,vo.json,bar_oops,糟了。,diff-key
+Oops.,vo.json,dru_oops,糟了。,diff-key
+Oops.,vo.json,nec_oops,糟了。,diff-key
+Oops.,vo.json,sor_oops,糟了。,diff-key
+Oops.,vo.json,war_oops,糟了。,diff-key
+Forgive me.,vo.json,Playersubtitles12,请宽恕我。,diff-key
+Forgive me.,vo.json,ama_forgiveme,请原谅。,diff-key
+Forgive me.,vo.json,ass_forgiveme,请原谅。,diff-key
+Forgive me.,vo.json,bar_forgiveme,请原谅。,diff-key
+Forgive me.,vo.json,dru_forgiveme,请原谅。,diff-key
+Forgive me.,vo.json,nec_forgiveme,请原谅。,diff-key
+Forgive me.,vo.json,pal_forgiveme,请原谅。,diff-key
+Forgive me.,vo.json,sor_forgiveme,请原谅。,diff-key
+Forgive me.,vo.json,war_forgiveme,请原谅。,diff-key
+Goodbye.,vo.json,Playersubtitles13,再见。,diff-key
+Goodbye.,vo.json,ama_goodbye,再见。,diff-key
+Goodbye.,vo.json,ass_goodbye,再见。,diff-key
+Goodbye.,vo.json,bar_goodbye,再见。,diff-key
+Goodbye.,vo.json,dru_goodbye,再见。,diff-key
+Goodbye.,vo.json,nec_goodbye,再见。,diff-key
+Goodbye.,vo.json,pal_goodbye,再见。,diff-key
+Goodbye.,vo.json,sor_goodbye,再会。,diff-key
+Goodbye.,vo.json,war_goodbye,再见。,diff-key
+Bye.,vo.json,Playersubtitles14,拜拜。,diff-key
+Bye.,vo.json,ama_bye,再会。,diff-key
+Bye.,vo.json,ass_bye,再会。,diff-key
+Bye.,vo.json,bar_bye,再见。,diff-key
+Bye.,vo.json,dru_bye,再见。,diff-key
+Bye.,vo.json,nec_bye,拜。,diff-key
+Bye.,vo.json,pal_bye,再见。,diff-key
+Bye.,vo.json,sor_bye,再见。,diff-key
+Bye.,vo.json,war_bye,再会。,diff-key
+I need mana.,vo.json,Playersubtitles18,我需要更多的法力。,diff-key
+I need mana.,vo.json,ama_needmana,我需要法力。,diff-key
+I need mana.,vo.json,ass_ineedmana,我需要法力。,diff-key
+I need mana.,vo.json,bar_needmana,我需要法力。,diff-key
+I need mana.,vo.json,dru_ineedmana,我需要法力。,diff-key
+I need mana.,vo.json,nec_needmana,我需要法力。,diff-key
+I need mana.,vo.json,pal_needmana,我需要法力。,diff-key
+I need mana.,vo.json,sor_ineedmana,我需要法力。,diff-key
+I need mana.,vo.json,war_needmana,我需要法力。,diff-key
+I can't use this yet.,vo.json,Playersubtitles21,我还不能使用。,diff-key
+I can't use this yet.,vo.json,ama_cantuseyet,我还不能使用。,diff-key
+I can't use this yet.,vo.json,ass_cantuseyet,我还不能使用。,diff-key
+I can't use this yet.,vo.json,bar_cantuse,我还不能使用。,diff-key
+I can't use this yet.,vo.json,dru_cantuseyet,我还不能使用。,diff-key
+I can't use this yet.,vo.json,nec_cantuseyet,我还不能使用。,diff-key
+I can't use this yet.,vo.json,pal_cantuseyet,我还不能使用它。,diff-key
+I can't use this yet.,vo.json,sor_cantuseyet,我还不能使用它。,diff-key
+I can't use this yet.,vo.json,war_cantuseyet,我还不能使用它。,diff-key
+I am overburdened.,vo.json,Playersubtitles22,我负重过多。,diff-key
+I am overburdened.,vo.json,ama_overburdened,已经背不动了。,diff-key
+I am overburdened.,vo.json,ass_overburdened,已经背不动了。,diff-key
+I am overburdened.,vo.json,bar_overburdened,已经背不动了。,diff-key
+I am overburdened.,vo.json,dru_overburdened,已经背不动了。,diff-key
+I am overburdened.,vo.json,nec_overburdened,已经背不动了。,diff-key
+I am overburdened.,vo.json,pal_overburdened,已经背不动了。,diff-key
+I am overburdened.,vo.json,sor_overburdened,已经背不动了。,diff-key
+I am overburdened.,vo.json,war_overburdened,已经背不动了。,diff-key
+I need a key.,vo.json,Playersubtitles28,我需要一把钥匙。,diff-key
+I need a key.,vo.json,ama_needkey,我需要钥匙。,diff-key
+I need a key.,vo.json,ass_needkey,我需要钥匙。,diff-key
+I need a key.,vo.json,bar_needkey,我需要钥匙。,diff-key
+I need a key.,vo.json,dru_needkey,我需要钥匙。,diff-key
+I need a key.,vo.json,nec_needkey,我需要钥匙。,diff-key
+I need a key.,vo.json,pal_needkey,我需要钥匙。,diff-key
+I need a key.,vo.json,sor_needkey,我需要钥匙。,diff-key
+I need a key.,vo.json,war_needkey,我需要钥匙。,diff-key
+"Goodbye, Izual.",vo.json,ama_act4_free_izual,再见了，衣卒尔。,diff-key
+"Goodbye, Izual.",vo.json,FreezingIzualAma2,再见，衣卒尔。,diff-key
+Run away!,vo.json,Playersubtitles30,快跑呀！,diff-key
+Run away!,vo.json,ama_runaway,快离开！,diff-key
+Run away!,vo.json,bar_runaway,快跑！,diff-key
+Run away!,vo.json,dru_runaway,快跑！,diff-key
+Run away!,vo.json,nec_runaway,快跑！,diff-key
+Run away!,vo.json,war_runaway,快跑！,diff-key
+Help me!,vo.json,hirehelp4,救我！,diff-key
+Help me!,vo.json,ama_helpme,救我！,diff-key
+Help me!,vo.json,ass_helpme,救我！,diff-key
+Help me!,vo.json,bar_helpme,救我！,diff-key
+Help me!,vo.json,dru_helpme,救我！,diff-key
+Help me!,vo.json,nec_helpme,救我！,diff-key
+Help me!,vo.json,pal_helpme,救救我！,diff-key
+Help me!,vo.json,sor_helpme,救救我！,diff-key
+Help me!,vo.json,war_helpme,救救我！,diff-key
+Good morning.,vo.json,hiregreets1,早上好。,diff-key
+Good morning.,vo.json,aka_goodmorning,早啊。,diff-key
+Good morning.,vo.json,alk_goodmorning,早上好。,diff-key
+Good morning.,vo.json,any_goodmorning,早上好。,diff-key
+Good morning.,vo.json,ash_goodmorning,早上好。,diff-key
+Good morning.,vo.json,atm_goodmorning,早上好。,diff-key
+Good morning.,vo.json,cain_goodmorning,早上好。,diff-key
+Good morning.,vo.json,cha_goodmorning,早上好。,diff-key
+Good morning.,vo.json,dro_goodmorning,早上好。,diff-key
+Good morning.,vo.json,elz_goodmorning,早上好。,diff-key
+Good morning.,vo.json,far_goodmorning,早上好。,diff-key
+Good morning.,vo.json,geg_goodmorning,早上好。,diff-key
+Good morning.,vo.json,ghe_goodmorning,早上好。,diff-key
+Good morning.,vo.json,gre_goodmorning,早上好。,diff-key
+Good morning.,vo.json,hra_goodmorning,早上好。,diff-key
+Good morning.,vo.json,jer_goodmorning,早上好。,diff-key
+Good morning.,vo.json,kas_goodmorning,早上好。,diff-key
+Good morning.,vo.json,lys_goodmorning,早上好。,diff-key
+Good morning.,vo.json,nat_goodmorning,早上好。,diff-key
+Good morning.,vo.json,orm_goodmorning,早上好。,diff-key
+Greetings.,vo.json,aka_greetings,向你问候。,diff-key
+Greetings.,vo.json,alk_greetings,你好。,diff-key
+Greetings.,vo.json,ash_greetings,你好啊。,diff-key
+Greetings.,vo.json,atm_greetings,你好啊。,diff-key
+Greetings.,vo.json,cain_greetings,你好。,diff-key
+Greetings.,vo.json,cha_greetings,你好。,diff-key
+Greetings.,vo.json,dro_greetings,你好。,diff-key
+Greetings.,vo.json,elz_greetings,你好。,diff-key
+Greetings.,vo.json,far_greetings,你好。,diff-key
+Greetings.,vo.json,ghe_greetings,你好啊。,diff-key
+Greetings.,vo.json,gre_greetings,你好。,diff-key
+Greetings.,vo.json,hra_greetings,你好。,diff-key
+Greetings.,vo.json,jam_greetings,你好。,diff-key
+Greetings.,vo.json,jer_greetings,你好。,diff-key
+Greetings.,vo.json,kas_greetings,你好。,diff-key
+Greetings.,vo.json,lys_greetings,你好。,diff-key
+Greetings.,vo.json,nat_greetings,你好。,diff-key
+Greetings.,vo.json,orm_greetings,你好。,diff-key
+Greetings.,vo.json,tyr_greetings,你好。,diff-key
+Yes?,vo.json,aka_yes,什么事？,diff-key
+Yes?,vo.json,any_yes,什么事？,diff-key
+Yes?,vo.json,cain_yes,怎么？,diff-key
+Yes?,vo.json,cha_yes,什么事？,diff-key
+Yes?,vo.json,geg_yes,什么事？,diff-key
+Yes?,vo.json,ghe_yes,嗯？,diff-key
+Yes?,vo.json,hra_yes,什么事？,diff-key
+Yes?,vo.json,jer_yes,嗯？,diff-key
+Yes?,vo.json,kas_yes,什么事？,diff-key
+Yes?,vo.json,nat_yes,什么事？,diff-key
+Yes?,vo.json,nih_yes,怎么？,diff-key
+Yes?,vo.json,orm_yes,什么事？,diff-key
+Yes?,vo.json,qua_yes,什么？,diff-key
+Yes?,vo.json,tyr_yes,何事？,diff-key
+Yes?,vo.json,war_yes,什么事？,diff-key
+What do you need?,vo.json,alk_whatdoyouneed,有什么需要吗？,diff-key
+What do you need?,vo.json,ash_whatdoyouneed,有什么需要吗？,diff-key
+What do you need?,vo.json,hal_whatdoyouneed,你有什么需要吗？,diff-key
+What do you need?,vo.json,jam_whatdoyouneed,你有什么需要吗？,diff-key
+What do you need?,vo.json,lar_whatdoyouneed,你需要什么？,diff-key
+What do you need?,vo.json,any_whatareneeds,你有什么需要吗？,diff-key
+What can I do for you?,vo.json,alk_whatcanidoforyou,需要帮忙吗？,diff-key
+What can I do for you?,vo.json,ash_whatcanidoforyou,我有什么能帮你的吗？,diff-key
+What can I do for you?,vo.json,cha_whatcanidoforyou,有什么我能帮你的吗？,diff-key
+Can I help you?,vo.json,any_canihelpyou,要帮忙吗？,diff-key
+Can I help you?,vo.json,lar_canihelpyou,有什么需要吗？,diff-key
+Can I help you?,vo.json,qua_canihelpyou,我能帮忙吗？,diff-key
+What'cha need?,vo.json,cha_whatchaneed,你需要什么？,diff-key
+What'cha need?,vo.json,elz_whatchaneed,有什么需要吗？,diff-key
+What'cha need?,vo.json,ghe_whatchaneed,你需要什么？,diff-key
+I can't use that.,vo.json,male_icantusethat1,无法使用。,diff-key
+I can't use that.,vo.json,male_icantusethat2,无法使用。,diff-key
+I can't use that.,vo.json,male_icantusethat3,我无法使用。,diff-key
+I can't use that.,vo.json,female_icantusethat,无法使用。,diff-key
+As you command.,vo.json,iron_asyoucommand1,听您的吩咐。,diff-key
+As you command.,vo.json,iron_asyoucommand2,听您的吩咐。,diff-key
+As you command.,vo.json,rog_asyoucommand1,听您吩咐。,diff-key
+As you command.,vo.json,rog_asyoucommand2,听您吩咐。,diff-key
+Done.,vo.json,iron_done,好的。,diff-key
+Done.,vo.json,rog_done1,搞定。,diff-key
+Done.,vo.json,rog_done2,好了。,diff-key
+Immediately.,vo.json,iron_immediately,这就动身。,diff-key
+Immediately.,vo.json,rog_immediately1,马上。,diff-key
+Immediately.,vo.json,rog_immediately2,马上。,diff-key
+Morning.,vo.json,lar_morning,早啊。,diff-key
+Morning.,vo.json,qua_morning,早上好。,diff-key
+Good to see you again.,vo.json,nat_goodtoseeyouagain,很高兴再见你。,diff-key
+Good to see you again.,vo.json,orm_goodtoseeyouagain,很高兴再次见到你。,diff-key
+Let us out!,vo.json,sol_letusout,快离开这里！,diff-key
+Let us out!,vo.json,sol_letusout_alt,快离开这儿！,diff-key

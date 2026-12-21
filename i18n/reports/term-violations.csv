@@ -1,0 +1,354 @@
+﻿term_en,official_zh,file,key,zhCN
+%+d%% Faster Hit Recovery,更快速打击回复,skills.json,wisdomhitspeedtotal,%+d%% 快速打击恢复与快速格挡（每 %d 点活力）
+%+d%% Faster Hit Recovery,更快速打击回复,skills.json,wisdomhitspeedcurrent,%+d%% 击中恢复与格挡速度
+%+d%% Faster Cast Rate,更快速施法,skills.json,wisdomcastspeedtotal,%+d%% 施法速度（每 %d 点能量）
+%+d%% Faster Cast Rate,更快速施法,skills.json,wisdomcastspeedcurrent,%+d%% 施法速度
+Unidentified,未辨识,ui.json,strCannotDoThisToUnknown,无法修复未鉴定的物品
+Charges:,充能:,item-modifiers.json,ItemStats1c,充能：
+Durability: %i of %i,耐久度:  /,item-modifiers.json,ItemStats1d,耐久度：%i / %i
+Required Strength: %d,需要力量:,item-modifiers.json,ItemStats1e,需要力量：%d
+Required Dexterity: %d,需要敏捷:,item-modifiers.json,ItemStats1f,需要敏捷：%d
+Quantity: %d of %d,数量: /,item-modifiers.json,ItemStats1i,数量：%d/%d
+Required Level: %d,需要等级:,item-modifiers.json,ItemStats1p,需要等级：%d
+Required Level: %d,需要等级:,skills.json,skilldesc3,需要等级：%d
+Socketed (%i),镶孔 (),item-modifiers.json,Socketable,镶孔（%i）
+Socketed (%i),镶孔 (),item-modifiers.json,strItemModEtherealSocketed,无形的（无法修复），镶孔（%i）
+Blades of Ice,寒冰刃,skills.json,chaosaura,"ÿc@此效果可以叠加
+分别依火焰之拳、冰之刃或雷电之爪的每个等级
+你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害"
+Burst of Speed,速度爆发,item-modifiers.json,of Burst of Speed,爆发速度之
+Claws of Thunder,雷电爪,skills.json,chaosaura,"ÿc@此效果可以叠加
+分别依火焰之拳、冰之刃或雷电之爪的每个等级
+你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害"
+Cloak of Shadows,暗影斗篷,item-modifiers.json,Tal Rasha Whisper Desc,"ÿc@魔影斗篷现在以两倍效果穿透元素抗性而非物理抗性
+每 4 点敏捷增加 3-4 点火焰、2-5 点冰寒、1-7 点闪电伤害至攻击中"
+Cyclone Armor,气旋护甲,item-modifiers.json,cyclonearmorenhancement,"ÿc@等同于生命恢复的速度法力再生加成
+飓风装甲的加成减半，但现在提供"
+Cyclone Armor,气旋护甲,item-modifiers.json,raindesc,旋风护甲效果加倍，但增加 10 秒冷却时间，并将持续时间设为 5 秒
+Cyclone Armor,气旋护甲,skills.json,elementalformcyclonesynergy,旋风护甲加成持续时间：%+d 秒
+Dragon Tail,神龙摆尾,skills.json,dragontailaoesynergy,"有 50% 几率效果范围加倍
+若「龙尾」与「武器精通」皆拥有 20 级："
+Fade,消隐,item-runes.json,Runeword777,消逝
+Fade,消隐,keybinds.json,CfgAutoMapFade,透视地图透明度
+Fade,消隐,ui.json,AutomapFadeSD,渐隐
+Fade,消隐,ui.json,BaseRemoveDesecratedFormat,腐化的余震从 %s 逐渐退去了。
+Fade,消隐,ui.json,DesecratedWarningDeactivatingTier2,腐化开始消退。
+Fire Claws,焰爪,skills.json,freezingclawsdoublehitssynergy,"有 10% 几率命中数加倍
+若「冰冻之爪」与「火焰之爪」皆拥有 20 级："
+Fire Claws,焰爪,skills.json,fireclawsdebuffsynergy,"火焰之爪减益敌人 3 秒，降低其元素抗性
+若「火焰之爪」与「带电利爪」皆拥有 20 级："
+Fists of Fire,烈焰拳,skills.json,mosaicrepeatchance,ÿc@烈火拳、雷电爪和寒冰刃，在释放时有 25% 几率触发两次
+Fists of Fire,烈焰拳,skills.json,fistsoffiredischarge1,烈火拳释放
+Fists of Fire,烈焰拳,skills.json,chaosaura,"ÿc@此效果可以叠加
+分别依火焰之拳、冰之刃或雷电之爪的每个等级
+你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害"
+Lycanthropy,变形术,skills.json,hungercooldownsynergy,"冷却时间缩短 3 秒。
+若「原始狂暴」与「狼人形态」皆拥有 20 级："
+Maul,猛槌,item-nameaffixes.json,maul,锤击
+Maul,猛槌,item-names.json,mau,大锤
+Maul,猛槌,item-names.json,gma,重锤
+Maul,猛槌,item-names.json,7m7,食肉魔锤
+Maul,猛槌,item-names.json,7gm,雷锤
+Maul,猛槌,item-names.json,Darth Maul,达斯·摩尔
+Maul,猛槌,item-names.json,0m0,古代巨锤
+Maul,猛槌,item-names.json,0gm,泰坦之锤
+Maul,猛槌,item-names.json,49f,"ÿc4（槌击，碎骨）
+古代兑换券"
+Maul,猛槌,item-names.json,70f,"ÿc4（巨型重锤，打钢锤）
+古代兑换券"
+Maul,猛槌,item-names.json,27h,"ÿc4（巨魔重锤，风之锤）
+古代兑换券"
+Maul,猛槌,item-names.json,29h,"ÿc4（雷霆重锤 I，撼地者）
+古代兑换券"
+Maul,猛槌,item-names.json,55h,"ÿc4（雷霆重锤 II，碎脑锤）
+古代兑换券"
+Maul,猛槌,item-names.json,Living Maul,活锤
+Maul,猛槌,item-names.json,m03,神话泰坦之槌
+Maul,猛槌,item-names.json,m45,神话太古碎地锤
+Maul,猛槌,skills.json,Skillld234,"在熊人形态下
+猛击敌人
+后续攻击造成
+越来越高的伤害"
+Mind Blast,心灵爆震,skills.json,psychichammerhitssynergy,"有 10% 几率使命中次数变为三倍
+若「心灵之锤」与「精神冲击」皆拥有 20 级："
+Mind Blast,心灵爆震,skills.json,mindblastcooldownsynergy,"有 10% 几率立即重置冷却
+若「精神冲击」与「心灵之锤」皆拥有 20 级："
+Phoenix Strike,凤凰攻击,item-modifiers.json,polaredgedesc,"ÿc@该武器触发的凤凰击总是释放冰霜充能。
+该武器触发的凤凰击受到武器精通加成影响"
+Psychic Hammer,心灵重锤,skills.json,psychichammerhitssynergy,"有 10% 几率使命中次数变为三倍
+若「心灵之锤」与「精神冲击」皆拥有 20 级："
+Psychic Hammer,心灵重锤,skills.json,mindblastcooldownsynergy,"有 10% 几率立即重置冷却
+若「精神冲击」与「心灵之锤」皆拥有 20 级："
+Shock Wave,震波,skills.json,summongrizzly3,召唤凶猛灰熊，以震撼波攻击敌人
+Shock Wave,震波,skills.json,devastatingshockwave1,毁灭冲击波
+Venom,涂毒,item-nameaffixes.json,of Venom,剧毒之
+Venom,涂毒,item-nameaffixes.json,venom,剧毒
+Venom,涂毒,item-names.json,Venomsward,毒液禁区
+Venom,涂毒,item-names.json,Venom Grip,剧毒之握
+Venom,涂毒,item-names.json,27c,"ÿc4（胸铠，毒之守御）
+古代兑换券"
+Venom,涂毒,item-names.json,04d,"ÿc4（魔皮手套，剧毒之握）
+古代兑换券"
+Venom,涂毒,item-runes.json,Runeword835,毒液
+Venom,涂毒,monsters.json,VenomLord,剧毒领主
+Venom,涂毒,skills.json,venomveil1,毒素之面纱
+Volcano,火山爆,skills.json,Skillld245,"召唤一座火山
+向敌人倾泄火焰与毁灭"
+Your Gold:,你的金币:,ui.json,TransactionMenu1a,     你的金币：
+Your Gold:,你的金币:,ui.json,ItemDesc1s,你的金币：%d     招募哪位佣兵？
+Gold:,金币:,ui.json,TransactionMenu1a,     你的金币：
+Gold:,金币:,ui.json,VerifyTransaction3,金币：
+Gold:,金币:,ui.json,ItemDesc1s,你的金币：%d     招募哪位佣兵？
+Life,生命,chinese-overlay.json,skillname96,献生
+Life,生命,chinese-overlay.json,skillan96,献生
+Life,生命,chinese-overlay.json,of Sacrifice,献生之
+Life,生命,item-nameaffixes.json,of Life Everlasting,永生之
+Life,生命,skills.json,etherspelldamagefifty,毒素/魔法/风系法术伤害（半血加成）：%+d%%
+Life,生命,vo.json,AkaraGossip11,"那些被腐化的流亡者曾是我们修女团中的一员，但需要消灭她们时你也无需犹豫，这是讨伐安达莉尔的必经之路。
+
+在击败了恶魔女王之后，我们的姐妹也许可以重生，但更大的可能性是，她们会永远被那不洁的契约束缚。"
+Life,生命,vo.json,CharsiGossip1,"你知道，我从记事起就和姐妹会生活在一起。但阿卡拉告诉我，我真正的父母是来自北方部族的野蛮人，在我很小的时候就被击败了。
+
+有时候我在想，如果我是被野蛮人养大的，又会拥有怎样的生活。
+
+我不知道。我热爱铁匠的工作……但有时候我真的很想走出去看看这个世界。你懂吗？"
+Life,生命,vo.json,GheedIntroGossip1,"多么美好的一天！我是基德。很容易就能看得出来，我会成为你在这个被遗弃的营地中最好的朋友。
+
+我只需要你不用的武器，或者一点金币，或者一颗小小的宝石，就可以给你提供足够的装备，让你可以完成未来遇到的所有任务！
+
+好吧，好吧……别害羞嘛，我所有的物品都终身保修，而且售出两天之内都可以退款！"
+Life,生命,vo.json,GheedIntroNecGossip1,"死灵法师！真没想到我还能再见到你们……看来，最近这里的麻烦事把什么人都引来了。好在不管怎样，你们的钱也是钱。
+
+我只需要你不用的武器，或者一点金币，或者一颗小小的宝石，就可以给你提供足够的装备，让你可以完成未来遇到的所有任务！
+
+好吧，好吧……别害羞嘛，我所有的物品都终身保修，而且售出两天之内都可以退款！"
+Life,生命,vo.json,A1Q6SuccessfulKashya,"安达莉尔的死给我们所有人带来了新生。我们仍要为死难的修女们哀悼，但现在，至少生活可以继续了。
+
+我也许……对你不太公平，外乡人。你是一位真正的英雄，展现出了正直的灵魂，你的事迹将激励我们一代代的修女团。
+
+再见了，我的朋友。"
+Life,生命,vo.json,FaraGossip5,瓦瑞夫可能已经不记得我了，但当我还是个年轻的圣骑士时曾帮过他。不用替我提醒他。荣誉的行为并不需要世俗的回报。
+Life,生命,vo.json,HratliGossip7,奥科是个药水商人，他总是沉浸在自己的研究里，时不时就会走神。
+Life,生命,vo.json,A4Q2SuccessfulCain,"我就知道你会成就一番伟业的，我的朋友。你完成了一件壮举。
+
+虽然我的祖辈们过去经常与三大魔神及其爪牙们交手，但我一直都过着深居简出的学者生活。我很高兴我的学识能帮到你。
+
+现在，我想离开这个地方。虽然天堂的大门壮美无比，但我希望在今后的许多年里都不要再见到它们了。"
+Life,生命,vo.json,A4Q2ExpansionSuccessCain,"我就知道你会成就一番伟业的，我的朋友。你完成了一件壮举。
+
+虽然我的祖辈们过去经常与三大魔神及其爪牙们交手，但我一直都过着深居简出的学者生活。我很高兴我的学识能帮到你。
+
+现在，我想离开这个地方。虽然天堂的大门壮美无比，但我希望在今后的许多年里都不要再见到它们了。
+
+和泰瑞尔谈谈，马上离开这里吧！"
+Life,生命,vo.json,MalahAct5IntroBarGossip1,"在外远行的游子终于回家了，野蛮人。唉……在你走之后，哈洛加斯发生了许多事情。无数的邪恶在游荡，整个家园已经变得面目全非。
+
+但我有幸活到了现在。我看得出来，你一定经历了不少磨难。能再次见到你——我内心宽慰了许多。我祈祷你能拯救我们脱离这场苦难。
+
+巴尔摧毁了我们的群山，以及山里的所有生灵。他的爪牙一刻不停地攻击着我们的城镇，而夸尔凯克和他的战士们已经完全无法与它们抗衡。巴尔仍在山里四处寻找着某种东西，但我不知道是什么。
+
+尼拉塞克是长老议会仅存的幸存者，但我感觉他最近变了很多。其他的长老牺牲了自己，给哈洛加斯竖起一道防护结界。如果尼拉塞克对你怠慢无礼，可能是他在为我们今天这个局面而自责吧。他不想再派我们更多的人去送死。
+
+自从你走后发生了这么多的变化，我觉得我们此生都没什么希望了。
+
+如果你需要治疗或是药水，请来找我。修理武器和护甲，你可以去找拉苏克。至于尼拉塞克，虽然他对你态度不恭，但在有些事情上也许能帮到你一些。最后一位要介绍的是我们的军官——夸尔凯克，他在负责率领余下的力量抵御巴尔大军。"
+Life,生命,vo.json,A5Q2AfterInitNihlathak,你已经证明了你能夺人性命，但你也能救人性命吗？
+Life,生命,vo.json,A5Q4InitAnya,"尼拉塞克跟我说，他为了保全哈洛加斯和巴尔做了一笔交易。为了乞求恶魔饶命，这个傻瓜将“先祖圣物”交给了巴尔，那可是我们最神圣的图腾啊！
+
+这么做可以让巴尔绕过先祖的挑战，直接进入亚瑞特山。我想要阻止尼拉塞克，但他把我囚禁到了那个冰窟窿里。
+
+必须阻止尼拉塞克，否则他会让整个世界万劫不复。我恨不得活活掐死他，只可惜我没有那个力量。
+
+你必须从我的这道传送门进去才能前往他的老巢，杀了他，然后把先祖圣物带回来。
+
+绝不能让尼拉塞克毁掉我们无数个纪元以来所保护的一切。"
+Life,生命,vo.json,alk_act3_q1_init,谁不梦想着获得永生呢？但传说有个人并不止是做梦而已。找到库伊莱的黄金鸟，或许你就能够得到永生的秘密！
+Damage,伤害,item-modifiers.json,exiledesc,你有 50% 的几率使重击的命中次数与冲锋的冲击波数量加倍
+Damage,伤害,skills.json,dodge3,被动：有几率闪避敌人攻击
+Damage,伤害,skills.json,cataclysmenhancement,ÿc@将灾变的岩石掉落率和冷却时间提高 50%
+Damage,伤害,skills.json,chargedamageshockwaves,%d 冲击波
+Drop Gold,掉落金币,ui.json,strGoldDrop,丢弃金币
+Experience,经验值,item-modifiers.json,Moditem2ExpG,%+d%% 获得的经验
+Experience,经验值,item-modifiers.json,ondalwisdomdesc,你的法术有 15% 几率造成暴击，且每有 1% 经验获取，总伤害提高 1%
+Experience,经验值,item-modifiers.json,elixirofknowledgedesc,45 秒内 %+d%% 获得经验
+Experience,经验值,shrines.json,ShrId15,经验魔坛
+Experience,经验值,skills.json,Skillld377,为所有技能等级与经验获取提供加成
+Experience,经验值,ui.json,panelexp,经验：%u / %u
+Experience,经验值,ui.json,ClassicDescription,体验《毁灭之王》之前的《暗黑破坏神 2》原版游戏。不推荐给新玩家。
+Experience,经验值,ui.json,StrHDHelpExperienceBar,经验条
+Experience,经验值,ui.json,GammaCalibrationText,调整到你喜欢的程度。想要获得最佳的体验，请调整到该标识几乎不可见为止。
+Experience,经验值,ui.json,BetaWelcomeDescriptionA,本轮内测更新了线上游戏体验，主机玩家可以参与线上多人游戏了，并提供了跨平台的进度支持。请注意，游戏目前仍在迭代开发中，所有内容都不保证会是最终版本。
+Experience,经验值,ui.json,BetaTerminatorHavingFun,我们希望你能喜欢《暗黑破坏神 2》：重制版的内测游戏体验！
+Experience,经验值,vo.json,RogueSignpostGossip1,赶快回去！我看得出你还经验不足，没法在前面的荒野里活下来。
+Experience,经验值,vo.json,LysanderGossip9,"噢……年轻的耶尔辛从我这买过一些爱情药剂，希望能赢得侍欢女子们的芳心。
+
+不过现在那些女孩都住在王宫里了，他也一直没有再来过这里。好吧……我早就说过，“炼金术并不能取代经验”。"
+Experience,经验值,vo.json,DrognanIntroSorGossip1,"欢迎来到鲁·高因，年轻的巫师。希望你的技能足以应对城墙之外潜藏的恐惧。像你这样经验有限的法师可能很难只身对抗如此强大的邪恶力量。
+
+我叫卓格楠，我知道你面对了什么，朋友。
+
+你可以看看我的货品，找找有没有想要交易的东西。"
+Experience,经验值,vo.json,CainAct2Gossip4,从堪杜拉斯出发穿越沙漠的一路上，我和瓦瑞夫聊了不少。他讲了许多惊奇有趣的沙漠故事。我想他的经验也许对你有用。
+Strength,力量,item-names.json,Girdle of Giant Strength,巨力之带
+Strength,力量,item-names.json,strenght1,远古之力
+Strength,力量,skills.json,stundoubledamage,"震晕对主要目标造成双倍伤害
+若「震晕」与「远古之力」皆拥有 20 级："
+Strength,力量,skills.json,stormoldgodsdoubledamagesynergy,"远古神灵之风暴有 10% 几率造成双倍伤害
+若「远古神灵之风暴」与「远古之力」皆拥有 20 级："
+Strength,力量,ui.json,ColorBlindStrength,色盲程度
+Strength,力量,ui.json,OptionsMenuColorBlindStrengthTooltip,调整颜色替换过滤的强度。
+Strength,力量,ui.json,OptionsMenuColorBlindTooltip,用来设置色盲模式及其强度
+Strength,力量,vo.json,WarrivAct2Gossip5,耶尔辛继承了他父亲的优点。他还很年轻，不过已经在靠智慧与仁爱治理这个地方了。我想他会成为一个优秀的苏丹……如果我们能在这场危机中活下来的话。
+Strength,力量,vo.json,A4Q1InitTyrael,"有一个备受折磨的黑暗灵魂，很久以前被困在了这个被遗忘的世界。他被凡人称作“衣卒尔”，在过去的无数个纪元里，他曾是我最信赖的副官。
+
+然而，他违抗了我的意愿，擅自向地狱熔炉发动了进攻。尽管衣卒尔实力强悍，但还是被魔神们俘获，遭到了扭曲。恶魔强迫他背叛了天使同袍，并说出了天堂最大的秘密。
+
+他变成了堕落的阴暗面——一个既不被天堂容纳，也不被地狱信任的堕天使。
+
+衣卒尔的灵魂被束缚在一个从冥渊里召唤而来的恐怖生物的形体里。他疯狂的灵魂已经在那饱受折磨的躯壳里停留了许多个纪元。
+
+对我来说，他受苦的时间已经够久了。我恳求你，找到衣卒尔，将他从残酷的囚禁中解脱出来。
+
+结束他的罪恶和痛苦。"
+Strength,力量,vo.json,A4Q1AfterInitTyrael,"尽管衣卒尔不再持有天使的符文剑——碧蓝怒火，但他的那副新躯体可能赋予了他其它的强大能力。
+
+他可能无法分辨出你是敌是友。如果你找到他，当心他对你的敌意。
+
+切勿掉以轻心。"
+Defense,防御,item-names.json,Defense of Atlantis,亚特兰蒂斯之防
+Defense,防御,item-names.json,Palashia's Defense,帕拉希娅之防
+Defense,防御,item-names.json,Aakta's Defense,阿克塔之防
+Defense,防御,item-names.json,Spartacus' Defense,斯巴达克斯之防
+Defense,防御,vo.json,JerhynGossip2,我愿意尽我所能回报协助我保护鲁·高因的人。只要能帮我守住城市，通往东方的道路、财富、名望，这些都不是问题。
+Energy,能量,vo.json,MalahAct5IntroSorGossip1,"一个巫师……来到了哈洛加斯？
+
+曾经，我还是个孩子的时候，以为自己注定要走上像你这样的道路。然而，在学会最简单的几个法术后，我的魔法能力就一直止步不前。尽管我能花费时间和精力治愈大多数类型的伤口，但在对抗巴尔这件事情上我几乎无能为力。
+
+你瞧我都说到哪儿去了……光顾着回忆都忘了基本礼仪了。
+
+我是马拉，欢迎来到哈洛加斯，这里是秩序力量在亚瑞特山的最后一处据点。如果你是来对付毁灭之王巴尔的，那你就来对地方了。
+
+巴尔摧毁了我们的群山，以及山里的所有生灵。他的爪牙一刻不停地攻击着我们的城镇，而夸尔凯克和他的战士们已经完全无法与它们抗衡。巴尔仍在山里四处寻找着某种东西，但我不知道是什么。
+
+除了尼拉塞克，所有长老都死了。他们牺牲了自己的生命，为哈洛加斯布下了防御的结界。
+
+这里的一些人，尤其是尼拉塞克，并不欢迎你的到来。我们是一支骄傲的民族，要让我们接受别人的帮助并不容易。不过，我本人对你的到来表示欢迎。
+
+如果你需要治疗或是药水，请来找我。修理武器和护甲，可以去找拉苏克。至于尼拉塞克，虽然他对你的看法有所保留，但他或许也可以帮你做一些事情。最后一位要介绍的是我们的军官——夸尔凯克，他在负责率领我们余下的力量抵御巴尔的大军。"
+Mana,法力,item-names.json,The Secret of Mana,玛娜之秘
+Damage to Undead,对亡灵的伤害,skills.json,sanctuary23,"激活时，攻击附加魔法伤害
+并根据对亡灵与恶魔的总伤害，降低附近敌人魔抗与移动速度"
+Damage to Undead,对亡灵的伤害,skills.json,magicmovementspeedperdamage,"每 1000%% 对亡灵或恶魔的伤害加成：-%d%%
+敌人魔法抗性与移动速度"
+Gold,金币,bnet.json,D2bnetHelp7,ÿc7金色文字ÿc4代表说话的玩家名字。
+Gold,金币,item-modifiers.json,SpecializationsArchaeologist2_2Title,淘金者
+Gold,金币,item-nameaffixes.json,Gold,金色
+Gold,金币,item-names.json,Gold Digger,掘金者
+Gold,金币,item-names.json,Creeping Gold,潜行金虫
+Gold,金币,item-runes.json,Runeword595,黄金
+Gold,金币,item-runes.json,Runeword901,黄金
+Gold,金币,item-runes.json,Runeword923,黄金
+Gold,金币,item-runes.json,Runeword967,黄金圣甲虫
+Gold,金币,ui.json,XboxPremiumService,Xbox Live Gold 付费用户
+Gold,金币,vo.json,GheedGossip4,"恰西是个好女孩……但毫无商业头脑！我知道她是出于好意，但她卖武器和盔甲的价格一点利润空间都没有。
+
+只要我继续用冒险故事给她洗脑，她就永远也不会发现我在利用她发大财这件事儿！"
+Gold,金币,vo.json,war_act1_complete_forgottentower,你奉献的黄金……和鲜血……我就笑纳了。
+Gold in Stash:,储藏箱中的金币:,ui.json,strGoldInStash,储藏箱中的金币：
+Durability,耐久度,item-modifiers.json,tyraelfeatherdesc,使用任何具有耐久性的武器进行转化，使其变为虚无。
+Level Difference,等级差异,bnet.json,D2bnetHelp42a,要想取消等级限制，点击此选项旁边的勾选框。此处显示的数字“4”代表着任何与您的角色相差不超过 4 级的角色都可以加入您的游戏。您可以点击此文本框旁边的上下箭头来改变等级差限制。
+Reach level 9,达到9级,ui.json,UnlockPVPDescription,达到 9 级
+Blocked,已阻止,commands.json,D2CommandsAccountIsBlocked,你屏蔽了 %s。
+Blocked,已阻止,objects.json,BlockedDoor,堵上的门
+Blocked,已阻止,ui.json,SendDeniedAlert,信息包含不当用语，已被屏蔽。
+Blocked,已阻止,vo.json,A5Q6EarlyReturnAnya,"巴尔阻挡了泰瑞尔进入世界之石大殿？这果然成了一场人间对抗地狱的大战。
+
+不管这是不是上天的旨意，现在这是属于你的战斗——你的命运。"
+Block,阻止,item-modifiers.json,ModStr4y,%+d%% 更快速格挡
+Block,阻止,item-modifiers.json,ItemStats1r,格挡几率：%+d%%
+Block,阻止,item-modifiers.json,19adesc,"10% 快速格挡概率
+附加
+->
+（此卷轴）
+ÿc9烹饪书ÿc0
+圣徽
+ÿc7锻造锤ÿc0
+ÿc3魔法ÿc0盾牌"
+Block,阻止,item-names.json,sinextrablock,格挡加成增加 25% 的几率
+Block,阻止,monsters.json,monphantomassassin,延迟闪现打击 • 格挡、闪避和暴击几率
+Block,阻止,skills.json,Skillname264,武器格挡
+Block,阻止,skills.json,Skillld264,被动：双持爪类武器或装备双手剑时，获得格挡几率
+Block,阻止,skills.json,SynFlurryChanceToBlock,%s：每级 %+d%% 格挡几率
+Block,阻止,skills.json,wisdomhitspeedtotal,%+d%% 快速打击恢复与快速格挡（每 %d 点活力）
+Block,阻止,skills.json,wisdomhitspeedcurrent,%+d%% 击中恢复与格挡速度
+Block,阻止,skills.json,StrSkill161,更快格挡：
+Block,阻止,skills.json,smiteblocksynergy,%s：惩击时每级 %+d%% 额外格挡几率
+Block,阻止,skills.json,smiteblocksynergydesc,惩击时格挡几率：%+d%%
+Block,阻止,ui.json,charmontohit2X,"格挡几率：%d%%
+%s 会击中你的平均几率：%d%%"
+Block,阻止,ui.json,LootFilterImportHelpTooltip,"在下方文本框粘贴配置代码
+以导入新配置"
+Block,阻止,ui.json,LootFilterExportHelpTooltip,复制下方代码块以导出选定配置。
+Block,阻止,vo.json,A1Q6AfterInitCain,"迪亚波罗正为了某个邪恶目的东行。而修道院大门是向东的必经之路。很明显，他召唤安达莉尔就是为了阻挡追兵。
+
+而安达莉尔，是想获得迪亚波罗的青睐……次级恶魔们绞尽脑汁，总想在邪恶的等级制度中觊觎更多权力！"
+Block,阻止,vo.json,A5Q5InitQualKehk,"每一次听到你的名字，都是更为传奇的事迹，勇士。
+
+但是要小心。你前方的道路通往亚瑞特山的最高峰，那是我从不敢冒险踏足的地方。那里的意义太过重大，是我们族人最神圣的地方。传说有上古之人在守卫，任何没资格踏足的人都会被他们拦下去路。
+
+你在城镇中的名望在那边毫无用处……只有上古之人才能决定你有没有资格。
+
+祝你好运。"
+Cursed,诅咒,vo.json,A1Q4TragedyOfTristramCain,"很遗憾，我没有任何办法能阻止崔斯特姆所遭受的这场劫难。看来我们最担心的事情发生了。迪亚波罗——恐惧之王，再一次被释放到了这个世界！
+
+你也知道，不久之前迪亚波罗就已经在崔斯特姆地下伏法。当我们的英雄从镇子下面的迷宫中凯旋后，我们举行了一个持续了好几天的盛大庆典。
+
+然而，几个星期后，我们的英雄变得越来越冷漠。他不跟镇子上的人来往，人也开始陷入阴沉、郁郁寡欢。我当时以为可能是他痛苦的经历给他的心灵带来了挥之不去的阴影。
+
+每过一天，英雄就变得更加痛苦。我记得他醒了很多次——在夜里尖叫——嘴里总念叨着“东方”二字。
+
+之后的某一天，他离开了。他走后不久，崔斯特姆就遭到了恶魔军团的袭击。很多人都死了，恶魔只留下我，任由我在那该死的笼子里等死。
+
+现在我相信，崔斯特姆的英雄就是那个在修道院沦陷前路过这里的黑暗流浪者。
+
+我的朋友，更让我担心的是……迪亚波罗可能已经占据了手刃他的英雄。如果真是这样，他会比以往更加强大。
+
+你必须阻止他，否则一切都结束了。"
+Cold Length: %d seconds,冰冷时间: 秒,skills.json,StrSkill13,冰冷时间：%d 秒
+Freeze Length: %d seconds,冻结时间: 秒,skills.json,StrSkill29,冻结时间：%d 秒
+Freeze Length: %d seconds,冻结时间: 秒,skills.json,coldandfreezelength,冰冻与冻结持续时间：%d 秒
+Stun Length: %d seconds,击晕时间: 秒,skills.json,StrSkill48,击晕时间：%d 秒
+Stun Length: %d seconds,击晕时间: 秒,skills.json,dragonfurycharge1,"震晕持续时间：%d 秒
+充能 1 - 震晕新星：100%% 武器伤害"
+Poison Damage: %d-%d,毒素伤害: -,skills.json,StrSkill8,毒素伤害：%d-%d
+Poison Damage: %d-%d,毒素伤害: -,skills.json,poisondamagepersecond,毒素伤害：每秒 %d-%d
+Poison Damage: %d-%d,毒素伤害: -,skills.json,instantpoisondamage,瞬间毒素伤害：%d-%d
+Resist All: %+d%%,所有抗性:,skills.json,StrSkill54,所有抗性：%+d%%
+Maul,大锤,item-nameaffixes.json,maul,锤击
+Maul,大锤,item-names.json,gma,重锤
+Maul,大锤,item-names.json,7m7,食肉魔锤
+Maul,大锤,item-names.json,7gm,雷锤
+Maul,大锤,item-names.json,Darth Maul,达斯·摩尔
+Maul,大锤,item-names.json,0m0,古代巨锤
+Maul,大锤,item-names.json,0gm,泰坦之锤
+Maul,大锤,item-names.json,49f,"ÿc4（槌击，碎骨）
+古代兑换券"
+Maul,大锤,item-names.json,70f,"ÿc4（巨型重锤，打钢锤）
+古代兑换券"
+Maul,大锤,item-names.json,27h,"ÿc4（巨魔重锤，风之锤）
+古代兑换券"
+Maul,大锤,item-names.json,29h,"ÿc4（雷霆重锤 I，撼地者）
+古代兑换券"
+Maul,大锤,item-names.json,55h,"ÿc4（雷霆重锤 II，碎脑锤）
+古代兑换券"
+Maul,大锤,item-names.json,Living Maul,活锤
+Maul,大锤,item-names.json,m03,神话泰坦之槌
+Maul,大锤,item-names.json,m45,神话太古碎地锤
+Maul,大锤,skills.json,Skillname234,猛槌
+Maul,大锤,skills.json,Skillld234,"在熊人形态下
+猛击敌人
+后续攻击造成
+越来越高的伤害"
+Maul,大锤,skills.json,Skillld243,当处于狼人或熊形态时，狂怒持续 3 秒，根据当前的野性狂暴或猛槌充能数量增加总物理伤害。
+Maul,大锤,skills.json,sharedsavagery,ÿc@野性狂暴和猛槌各自继承对方 50% 的效果
+Chance to Block,格挡几率,monsters.json,monphantomassassin,延迟闪现打击 • 格挡、闪避和暴击几率
