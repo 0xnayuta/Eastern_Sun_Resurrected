@@ -1,0 +1,446 @@
+﻿file,key,reason,status,owner,date
+item-modifiers.json,ModStr2h,mod 将 enUS 的 %d 改为 %+d，中文沿用官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr4c,mod 将 enUS 的 %d 改为 %+d，中文沿用官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ItemStatsrejuv2,mod 将治疗量由 100% 改为 50%，按 50% 翻译，非官方数值,accepted,,2026-12-21
+skills.json,MindBarrierRangedThornsDamage,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,ShadowMasteryAbyssDamageIncrease,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,ShadowMasteryMiasmaDamageIncrease,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillAbsorbMissile,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillAffixBaseFive,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillBaseFive,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillBonusAffixes,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillBonusSkillBerserk,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillBonusSkillFrenzy,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillDuplicates,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillEffectChanceToStun,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillEffectLength,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillEffectLengthSingular,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillEffectRadius,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillEffectRadiusSingular,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillExplode,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillFasterHitRecovery,官方缺 zhCN，保留自译（batch2 审查 revise）,accepted,,2026-12-21
+skills.json,StrSkillKnockbackChance,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillLifeCost,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillMiasmaChainsSplashRadius,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillMissileAbsorbChance,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillMitigationFromMonster,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillPull,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillPullChance,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillRequiredHealth,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,StrSkillShardDamage,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,SynCriticalStrikePerLevel,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,SynFlurryChanceToBlock,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+skills.json,SynMoveSpeedPerLevel,官方缺 zhCN，保留自译（batch2 审查 revise）,accepted,,2026-12-21
+skills.json,SynResistAllPerLevel,官方缺 zhCN，保留自译（batch2 审查 keep）,accepted,,2026-12-21
+vo.json,A1Q3AfterInitGheedAlt,官方缺 zhCN，保留自译（batch4 审查 review）,accepted,,2026-12-21
+vo.json,AlkorGossip5,官方缺 zhCN，保留自译（batch4 审查 review）,accepted,,2026-12-21
+vo.json,CompletingBeneathCityAss,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,CompletingBeneathCityBar,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,CompletingBeneathCityDru,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,CompletingBeneathCityNec,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,CompletingBeneathCityPal,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,CompletingBeneathCitySor,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,EnteringRadamentAma,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,EnteringRadamentAss,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,EnteringRadamentBar,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,EnteringRadamentDru,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,EnteringRadamentNec,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,EnteringRadamentPal,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,EnteringRadamentSor,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingBeneathCityAma,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingBeneathCityAss,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingBeneathCityBar,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingBeneathCityDru,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingBeneathCityNec,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingBeneathCityPal,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingBeneathCitySor,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingDrainLeverAma,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingDrainLeverAss,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingDrainLeverBar,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingDrainLeverDru,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingDrainLeverNec,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingDrainLeverPal,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingGuardianTowerAma,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingGuardianTowerAss,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingGuardianTowerBar,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingGuardianTowerNec,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingGuardianTowerPal,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingGuardianTowerSor,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingLamEsenAma,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingLamEsenAss,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingLamEsenBar,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingLamEsenDru,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingLamEsenNec,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingLamEsenPal,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingLamEsenSor,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingSummonerAma,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingSummonerAss,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingSummonerBar,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingSummonerDru,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingSummonerNec,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingSummonerPal,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingSummonerSor,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingTempleAma,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingTempleAss,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingTempleBar,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingTempleDru,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingTempleNec,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingTemplePal,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingTempleSor,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingTrueTombAma,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingTrueTombAss,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingTrueTombBar,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingTrueTombDru,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingTrueTombNec,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingTrueTombPal,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingTrueTombSor,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingdecoyTombAma,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingdecoyTombAss,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingdecoyTombBar,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingdecoyTombDru,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingdecoyTombNec,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FindingdecoyTombPal,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,FindingdecoyTombSor,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,FreezingIzualAma2,官方缺 zhCN，保留自译（batch4 审查 revise）,accepted,,2026-12-21
+vo.json,OrmusGossip2,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,Playersubtitles04,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,Playersubtitles07,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,Playersubtitles24,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,Playersubtitles25,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,Playersubtitles27,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,Playersubtitles28,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,hiredanger2,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,hiredanger5,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,hiredanger6,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,hirefeelstronger2,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,hiregreets1,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,hiregreets2,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,hirehelp1,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,hirehelp3,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+vo.json,hirepraise1,官方缺 zhCN，保留自译（batch4 审查 keep）,accepted,,2026-12-21
+item-modifiers.json,ChroniclePropertyGroupListBullet,官方缺 zhCN，现有中文为项目符号，保留,accepted,,2026-12-21
+ui.json,StrSklTree2,官方缺 zhCN，保留自译“选择”,accepted,,2026-12-21
+ui.json,StrSklTree28,官方缺 zhCN，保留自译“变换”,accepted,,2026-12-21
+item-modifiers.json,ItemStats1r,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ItemStatsrejuv1,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr1w,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr1x,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr2g,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr2i,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr3g,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr3r,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr3v,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr4g,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr5r,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModStr6e,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModitemAttratvsM,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,ModitemRedVendP,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-modifiers.json,Moditemdamvsm,mod 将 enUS 的 %d 改为 %+d，中文按官方术语并保留 %+d 占位符,accepted,,2026-12-21
+item-gems.json,gemeffect2,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-gems.json,gemeffect3,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-gems.json,gemeffect4,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-gems.json,gemeffect5,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-gems.json,gemeffect6,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,Charmdes,mod 新增“护身符背包”语义，保留现有译文,accepted,,2026-12-21
+item-modifiers.json,ItemExpansiveChanc1,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,ItemExpansiveChanc2,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,ItemExpansiveChancX,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,ModStrMagPierce,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,Moditem2allattrib,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,ModitemdamColdsk,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,ModitemdamFiresk,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,ModitemdamLtngsk,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,ModitemdamPoissk,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,Moditemenrescoldsk,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,Moditemenresfiresk,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,Moditemenresltngsk,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,Moditemenrespoissk,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,ModitemskonKill,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,ModitemskonLevel,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,Moditemskondeath,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,strModAllResistances,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,strModFireDamage,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,strModPoisonDamage,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+monsters.json,drains mana and stamina,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+monsters.json,eats and spits corpses,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,ApocalypseLongDesc,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,ApocalypseShortDesc,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,Corexpdam,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,Skillld265,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,Skillld268,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,Skillld277,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,StrSkill24,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,StrSkillAttackSpeedRange,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,StrSkillRunWalkRange,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,StrSkillSlayEnemies,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,SummonDefilerLongDesc,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,SummonDefilerShortDesc,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,SummonTaintedLongDesc,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,SummonTaintedShortDesc,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,skillld12,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,skillld120,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,skillld123,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,skillld26,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,skillld32,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,skillld47,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,skillld54,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,skillld58,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,skillld89,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+skills.json,skillld92,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+ui-controller.json,OptionsMenuSettingSwapThumbsticksTooltip_xbox,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+ui.json,DesecratedManyLevelsListEntryFormat,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+ui.json,DesecratedManyLevelsListLastFormat,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+ui.json,DesecratedSingleLevelFormat,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+ui.json,DesecratedTwoLevelsFormat,enUS 被 mod 微调，按规则套用官方简中,accepted,,2026-12-21
+item-modifiers.json,ItemExpcharmdesc,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ItemStats1q,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr1f,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr1g,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr1o,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr1p,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr1q,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr1r,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr1s,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr1t,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr2y,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr2z,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr4h,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr4i,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStr5b,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,ModStrDamPierce,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,UseTokenOfAbsolution,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,strModColdDamageRange,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,strModFireDamageRange,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,strModLightningDamageRange,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,strModMagicDamage,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,strModMagicDamageRange,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,strModMinDamage,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,strModMinDamageRange,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+item-modifiers.json,strModPoisonDamageRange,enUS 被 mod 改写（to Attacks 等），中文按官方术语与句式调整,accepted,,2026-12-21
+skills.json,AbyssLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,AbyssShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,AttSpeedplev,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,BaneHexLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,BaneHexShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,BindDemonName,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,BladeWarpLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,BladeWarpShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,BloodBoilLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,BloodBoilShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,DeathMarkLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,DeathMarkShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,DeathSigilLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,DeathSigilShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,Eskillphoenix3,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,LethargySigilLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,LethargySigilShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,PoisLenplev,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,PsychicWardLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,PsychicWardShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,RancorSigilLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,RancorSigilShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,SiphonHexLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,SiphonHexShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,Skillld226,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,Skillld236,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,Skillld243,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,Skillld264,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,Skillld272,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,Skillld279,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,Skillld281,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,Skillname243,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,StrSkill10,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,StrSkill33,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,StrSkill38,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,StrSkill4,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,StrSkill72,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,StrSkillDemonAllResist,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,StrSkillDemonicMasteryDemonDamage,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,StrSkillDemonicMasteryDemonLife,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,StrSkillPhysicalReductionDemon,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,SummonGoatmanLongDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,SummonGoatmanShortDesc,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld101,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld102,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld106,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld107,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld112,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld114,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld130,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld132,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld135,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld137,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld143,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld145,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld146,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld147,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld153,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld23,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld30,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld36,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld39,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld42,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld43,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld46,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld52,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld55,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld59,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld68,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld69,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld74,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld76,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld79,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillld93,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillld97,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillname135,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillname146,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillxld118,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+skills.json,skillxld27,enUS 被 mod 改写，中文按官方术语调整（skills review keep）,accepted,,2026-12-21
+skills.json,skillxld31,enUS 被 mod 改写，中文按官方术语调整（skills review fix）,accepted,,2026-12-21
+item-runes.json,r01,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r01L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r02,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r02L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r03,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r03L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r04,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r04L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r05,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r05L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r06,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r06L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r07,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r07L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r08,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r08L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r09,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r09L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r10,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r10L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r11,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r11L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r12,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r12L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r13,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r13L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r14,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r14L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r15,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r15L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r16,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r16L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r17,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r17L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r18,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r18L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r19,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r19L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r20,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r20L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r21,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r21L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r22,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r22L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r23,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r23L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r24,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r24L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r25,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r25L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r26,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r26L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r27,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r27L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r28,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r28L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r29,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r29L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r30,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r30L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r31,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r31L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r32,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r32L,mod 将符文名改为日文音节，按音译重译（keep）,accepted,,2026-12-21
+item-runes.json,r33,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-runes.json,r33L,mod 将符文名改为日文音节，按音译重译（fix）,accepted,,2026-12-21
+item-names.json,brz,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,eyz,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,flg,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,fng,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,gpb,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,gpg,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,gpr,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,gpv,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,gpw,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,gpy,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,gsv,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,gsy,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,hp1,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,hp2,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,hp3,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,hp4,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,hp5,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,hrn,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,hrt,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,isc,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,jaw,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,mp1,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,mp2,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,mp3,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,mp4,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,mp5,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,qll,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,rvl,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（fix）,accepted,,2026-12-21
+item-names.json,rvs,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（fix）,accepted,,2026-12-21
+item-names.json,scz,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,sku,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,skz,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,sol,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,spe,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,tal,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,tsc,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,um1,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,um2,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,um3,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,um4,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,um5,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,um6,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,vps,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,wms,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（keep）,accepted,,2026-12-21
+item-names.json,yps,enUS 被 mod 改写（颜色码/UI 简写），中文按实际语义处理（fix）,accepted,,2026-12-21
+item-gems.json,GemXp1,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+item-gems.json,GemXp2,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+item-gems.json,GemXp3,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+item-gems.json,GemXp4,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+monsters.json,raises Carvers,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+monsters.json,raises Dark Ones,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+monsters.json,raises Devilkin,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+monsters.json,raises Fallen,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+monsters.json,raises Fetishes,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+monsters.json,raises Flayers,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+monsters.json,raises Ratmen,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+monsters.json,raises Soul Killers,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+monsters.json,raises Stygian Dolls,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+monsters.json,raises Warped Fallen,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+monsters.json,raises undead,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+monsters.json,uniquemagicresistance,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+shrines.json,ShrId13,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+shrines.json,ShrMsg10,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+shrines.json,ShrMsg11,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+shrines.json,ShrMsg13,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+shrines.json,ShrMsg15,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+shrines.json,ShrMsg6,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+shrines.json,ShrMsg7,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+shrines.json,ShrMsg8,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+shrines.json,ShrMsg9,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+ui-controller.json,OptionsMenuSettingSwapThumbsticks_xbox,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+ui-controller.json,UseTokenOfAbsolutionController,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+ui.json,TooltipCharacterScreenSpendStatPoint,enUS 被 mod 改写，中文按官方术语处理（fix）,accepted,,2026-12-21
+ui.json,strhirespecial1,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+skills.json,StrSkillAffixes,enUS 被 mod 改写，中文按官方术语处理（keep）,accepted,,2026-12-21
+skills.json,skillxld1,占位条目，官方 zhCN 为空串，ESR 保留单个空格,accepted,,2026-12-21
+skills.json,skillxld2,占位条目，官方 zhCN 为空串，ESR 保留单个空格,accepted,,2026-12-21
+skills.json,skillxld3,占位条目，官方 zhCN 为空串，ESR 保留单个空格,accepted,,2026-12-21
+skills.json,skillxld6,占位条目，官方 zhCN 为空串，ESR 保留单个空格,accepted,,2026-12-21
+skills.json,skillxld12,占位条目，官方 zhCN 为空串，ESR 保留单个空格,accepted,,2026-12-21
+skills.json,skillxsname61,占位条目，官方 zhCN 为空串，ESR 保留单个空格,accepted,,2026-12-21

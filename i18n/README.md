@@ -1,0 +1,267 @@
+# 简体中文（zhCN）翻译规范与官方对照
+
+本目录只服务于本模组**游戏内文本的简体中文**：`Eastern_Sun_Resurrected.mpq/data/local/lng/strings/*.json` 的 `zhCN` 字段。
+
+- 不修改其他语言（`zhTW`、`enUS` 等）。
+- 不修改文档站 `docs/`、`LootFilters/`、`d2rloader/` 或其他资源。
+- 官方文本是**权威基线**：先对齐，再记录“官方待改进”项。
+
+## 1. 官方基线
+
+| 项 | 值 |
+|---|---|
+| 游戏版本 | Diablo II: Resurrected **3.4.95041**（`D2R.exe` FileVersion） |
+| 来源 | `E:\SteamLibrary\steamapps\common\Diablo II Resurrected`（只读，未修改） |
+| 路径 | `data/local/lng/strings` |
+| 文件 | 21 个 JSON，共 12260 条 |
+| 提取 | `D2RTextExtractor`（修改版）+ CascLib master（支持 Steam 3.2.1+ 新 CASC 格式） |
+| 清单 | `i18n/official/3.4.95041/MANIFEST.json`（逐文件 sha256、字节数、条目数） |
+
+基线目录是**只读快照**：
+
+- 不直接编辑 `i18n/official/` 下的文件。
+- D2R 升级后按新 build 新建目录（如 `i18n/official/3.5.xxxxx/`），保留旧目录以便追溯。
+- `MANIFEST.json` 用于校验复制完整性，不作为字符串表参与对照。
+
+## 2. 目录
+
+```text
+i18n/
+├─ official/3.4.95041/   官方基线（21 个 json + MANIFEST.json）
+├─ glossary.csv          术语表（唯一术语权威）
+├─ overrides.csv         有意偏离官方的条目登记
+├─ reports/
+│  ├─ official-vs-esr.csv 全量对照台账（脚本生成，不手工编辑）
+│  ├─ stats.csv           每文件统计
+│  ├─ check-report.csv    校验明细
+│  ├─ check-summary.csv   校验汇总
+│  ├─ todo-batch1..4.csv  分批复核清单
+│  ├─ manual-fix-batch1.csv 第一批自译清单
+│  ├─ manual-fix-batch2.csv / manual-fix-batch2-review.csv 第二批自译清单与审查表
+│  └─ percent-audit.csv   固定值 %% 审计（待润色）
+└─ README.md             本文件
+tools/
+├─ i18n_report.py        台账生成脚本
+├─ i18n_check.py         校验脚本
+├─ i18n_todo.py          分批次待改清单生成
+└─ i18n_apply.py         按清单批量替换 zhCN（保留编码/换行/缩进）
+```
+
+## 3. 台账
+
+生成：
+
+```bash
+python tools/i18n_report.py
+```
+
+输出 `i18n/reports/official-vs-esr.csv`，列：
+
+`file,key,status,enUS,official_zhCN,esr_zhCN`
+
+`status`：
+
+| 值 | 含义 | 处理 |
+|---|---|---|
+| `same` | 同 Key、同 enUS、同 zhCN | 无需处理 |
+| `translation_diff` | 同 Key、同 enUS、zhCN 不同 | **主要修正对象** |
+| `enus_changed` | 同 Key、enUS 被 mod 改动 | 不能直接套官方文本，按术语重译并登记 overrides |
+| `esr_only` | 仅 ESR 有 | 官方无基线，按术语表/参考译法处理 |
+| `official_only` | 仅官方有（ESR 删除或改名） | 评审是否为有意删除 |
+
+当前统计（21 文件，共用 Key 9379）：
+
+```text
+same            6255
+translation_diff 2802
+enus_changed     320
+esr_only         5937
+official_only    2877
+```
+
+注意：
+
+- `official_zhCN`/`esr_zhCN` 字段可能包含换行，CSV 的物理行数大于记录数。
+- 台账按 `Key` 去重。官方与 ESR 均存在少量重复 Key（`stats.csv` 的 `official_dup_keys`/`esr_dup_keys`），重复项已在统计中列出，修改前需确认游戏实际取哪一条。
+
+## 4. 裁定规则
+
+1. **官方优先**：Key 存在于官方且 `enUS` 相同 → 采用官方 `zhCN`。ESR 现行文本若需保留，必须在 `overrides.csv` 登记理由。
+2. **enUS 被改动**：`enus_changed` 条目以官方同术语为基础重译，登记 overrides，注明原 enUS 与 ESR enUS 的差异。
+3. **官方无 zhCN 或仅 ESR 有**：使用 `glossary.csv` 术语；官方缺失时可参考 d2r-reimagined 同 Key 文本（仅作风格参考，不作基线），并在 overrides 记录来源。
+4. **占位符**：`zhCN` 与 `enUS` 的 `%d/%i/%s/%%` 集合必须一致；数字格式、顺序按 enUS。
+5. **标点与空格**：按官方习惯，例如半角冒号加空格（`需要力量: %d`）、`%d/%d` 不带空格。
+6. **官方疑点**：官方译法可疑时先对齐（保持 `same`），在 `glossary.csv` 的 `note` 标 `official-issue`，另行评审。
+7. **重复 Key**：修改前确认游戏取首条还是末条；台账以最后出现的条目为准，与 Python 字典语义一致。
+
+## 5. 术语表 `glossary.csv`
+
+字段：`key,enUS,official_zhCN,esr_zhCN,status,match,note`
+
+`status`：
+
+- `locked`：已确认且当前值与官方一致，必须遵守；
+- `provisional`：待评审。
+
+`match` 为 `SAME`/`DIFF`，表示 ESR 当前值与官方是否一致；`note` 标记 `official-issue` 等评审说明。
+
+当前 36 条核心术语；后续按文件评审逐步扩充。禁用词（除非 overrides 登记）：
+
+- 非 Life 的“生命值”；
+- 非 Mana 的“魔法值”；
+- 非 Light Radius 的“光照半径”；
+- 非官方概念的“攻击评级”（官方为“命中值”）。
+
+## 6. 偏离登记 `overrides.csv`
+
+字段：`file,key,reason,status,owner,date`
+
+- `status`：`pending`（待批）或 `accepted`（已批准）。
+- 所有与官方不一致且需要保留的 `zhCN` 都必须有行记录；校验脚本将以此判定。
+
+## 7. 工作流
+
+1. **更新基线**：D2R 升级 → 重新提取 → 新 build 目录 → 更新 MANIFEST。
+2. **生成台账**：`python tools/i18n_report.py`。
+3. **分类评审**：按 `status` 分桶；先处理 `translation_diff`。
+4. **修改**：只改 `strings/*.json` 的 `zhCN`，不碰 `Key`/`id`/其他语言。
+   - 批量应用官方译文：`python tools/i18n_apply.py --changes i18n/reports/todo-batch1.csv --only-apply`
+   - 应用自译清单：`python tools/i18n_apply.py --changes i18n/reports/manual-fix-batch1.csv --escape-newlines`
+   - 加 `--dry-run` 只统计不改文件。
+5. **校验**：`python tools/i18n_check.py`（JSON、占位符、禁用词、锁定术语、override）。
+6. **游戏内抽查**：实际掉落/面板/技能说明截图确认。
+7. **提交**：按文件拆分提交，术语类与内容类分开。
+
+## 8. 修正优先级
+
+1. `ItemStats*`、`ModStr*`、`ui.json`/`ui-controller.json` 固定文本；
+2. 技能名与技能描述（`skills.json`）；
+3. 物品名、词缀名（`item-names.json`、`item-nameaffixes.json`）；
+4. 怪物、关卡、任务、对话、VO。
+
+## 9. 检查与待改清单
+
+### 检查
+
+```bash
+python tools/i18n_check.py
+```
+
+输出 `i18n/reports/check-report.csv`、`check-summary.csv`。检查项：
+
+| code | severity | 说明 |
+|---|---|---|
+| `json_parse_error` | error | 文件无法解析 |
+| `duplicate_key` | warning | 文件内重复 Key |
+| `missing_key` | error | Key 缺失 |
+| `missing_zhCN` | warning | 缺简中，回退英文 |
+| `placeholder_mismatch` | error | 占位符与官方/enUS 不一致 |
+| `official_placeholder_divergence` | warning | 官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式 |
+| `official_mismatch` | warning | 与官方简中不同，待评审 |
+| `banned_term` | error | 命中禁用词 |
+| `glossary_lock_violation` | error | 违反锁定术语 |
+| `override_target_missing` | error | override 指向不存在条目 |
+| `override_unused` | warning | override 已无必要 |
+
+当前基线结果（3.4.95041）：error 37（`banned_term` 7、`placeholder_mismatch` 30），warning 2929。
+
+### 待改清单
+
+```bash
+python tools/i18n_todo.py
+```
+
+只收录 `translation_diff`，按优先级分四批：
+
+| 批次 | 文件 | 条数 |
+|---|---|---|
+| `batch1` | `item-modifiers.json`、`ui.json`、`ui-controller.json` | 257 |
+| `batch2` | `skills.json` | 335 |
+| `batch3` | `item-names.json`、`item-nameaffixes.json` | 1351 |
+| `batch4` | 其余文件 | 859 |
+
+`action` 列：`apply_official`（可直接采用官方简中）/ `retranslate`（官方缺 `zhCN`，需自译）。
+
+### 已应用：batch1
+
+| 项 | 结果 |
+|---|---|
+| `apply_official` | 254 条（`item-modifiers` 146、`ui` 93、`ui-controller` 15） |
+| 自译清单 `manual-fix-batch1.csv` | 34 条（`item-modifiers` 33、`skills` 1） |
+| `same` | 6255 → 6509（+254） |
+| `translation_diff` | 2802 → 2548（−254） |
+| `banned_term` | 7 → 0 |
+| `placeholder_mismatch` | 30 → 0 |
+| `error` 总数 | 37 → 0 |
+
+`batch1` 剩余 3 条 `retranslate` 均为官方缺 `zhCN`，现有中文可用：`ChroniclePropertyGroupListBullet`（`• `）、`StrSklTree2`（`选择`）、`StrSklTree28`（`变换`）。
+
+`overrides.csv` 已登记 3 条 `enus_changed`：`ModStr2h`、`ModStr4c`、`ItemStatsrejuv2`。
+
+### 已应用：batch2
+
+| 项 | 结果 |
+|---|---|
+| `apply_official` | 299 条（`skills.json`） |
+| 自译 `manual-fix-batch2.csv` | 30 条（28 `keep`、2 `revise`），6 条空值跳过 |
+| `same` | 6509 → 6808（+299） |
+| `translation_diff` | 2548 → 2249（−299） |
+
+2 条 `revise`：`StrSkillFasterHitRecovery` → `+%d 更快速打击回复`；`SynMoveSpeedPerLevel` → `%s：每级 %+d%% 跑步/步行速度`。
+
+30 条自译已在 `overrides.csv` 登记（官方缺 `zhCN`，保留自译）。`tools/i18n_todo.py` 现跳过 override 条目与空值条目；`override_unused` 仅在官方有 `zhCN` 时判定。
+
+### 已应用：batch3
+
+| 项 | 结果 |
+|---|---|
+| `apply_official` | 1351 条（`item-names.json` 842、`item-nameaffixes.json` 509） |
+| `same` | 6808 → 8159（+1351） |
+| `translation_diff` | 2249 → 898（−1351） |
+
+### 已应用：batch4（官方部分）
+
+| 项 | 结果 |
+|---|---|
+| `apply_official` | 773 条（`bnet` 5、`chinese-overlay` 8、`commands` 11、`item-gems` 23、`levels` 242、`monsters` 388、`objects` 18、`quests` 6、`shrines` 26、`vo` 46） |
+| 自译待确认 | 86 条（`vo.json`），审查表 `manual-fix-batch4-review.csv` |
+
+自译审查：24 条建议统一官方专名/术语，2 条需人工决定，60 条保留。待确认后生成 `manual-fix-batch4.csv` 并应用。
+
+当前总计：`same` 8932、`translation_diff` 125、`enus_changed` 320、`esr_only` 5937、`official_only` 2877；`error` 0、`warning` 217。
+
+注意：`suit` 的官方简中为“束衣”，应用后截图中的“野兽衣装”会变为“野兽束衣”。如要保留“衣装”，需在 `overrides.csv` 登记。
+
+### 已处理：enus_changed 320 条
+
+`enUS` 被 mod 改写的条目，按“语义重译 + 官方术语”处理：
+
+| 类别 | 条数 | 处理 |
+|---|---|---|
+| `placeholder_only` | 17 | 采用官方句式，`%d`→`%+d` |
+| `minor` | 57 | 55 条套官方简中，2 条保留（`Charmdes`、`ItemStatsrejuv2`） |
+| `major` | 245 | 全部按官方术语重译或保留，登记 override |
+| 无官方 `zhCN` | 1 | `StrSkillAffixes` 保留现有译文 |
+
+主要术语修正：
+
+| 原 | 改 | 依据 |
+|---|---|---|
+| 刨肉沉沦魔 / 暗黑沉沦魔 / 魔妖沉沦魔 | 利刃魔 / 暗魔 / 小恶魔 | 官方 `Carver`、`DarkOne`、`Devilkin` |
+| 剥皮手 / 冥河鬼娃 / 扭曲沉沦魔 / 不死怪物 | 剥离者 / 冥河娃娃 / 扭曲魔 / 亡灵 | 官方 `Flayer`、`StygianDoll`、`WarpedFallen` |
+| 圣坛 | 魔坛 | 官方 `Shrine` |
+| 灵气 | 光环 | 官方 `skillsd98` |
+| 魔像 | 傀儡 | 官方 `FireGolem` 等 |
+| 集气 | 充能 | 官方 `skillname24` |
+| 雷电 / 冰冷 | 闪电 / 冰霜 | 官方 `ModStr1k`、`ModStr1j` |
+| 机率 / 准确率 | 几率 / 命中值 | 官方 `StrSkill10` |
+| 日文音节机翻（我、你好、妈等） | 音译（伊、约、真等） | `item-runes` 66 条，按五十音音译 |
+
+`ui-controller` 的 `UseTokenOfAbsolutionController` 保留 `\uE013` 手柄图标转义，勿写成普通空格。
+
+## 10. 待办
+
+- 润色 `percent-audit.csv` 的 20 个固定值 `%%` 条目：固定值改单 `%`，含占位符的格式化串保留 `%%`。
+- 扩充 `glossary.csv`，覆盖技能、UI、状态名。
+- 核对 `official_only` 中技能 1661 条的存留意图。
+- 处理官方与 ESR 的重复 Key，确认游戏实际生效条目。
