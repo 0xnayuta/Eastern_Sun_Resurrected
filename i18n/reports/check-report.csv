@@ -1,24 +1,5 @@
 ﻿file,key,code,severity,detail,official_zhCN,esr_zhCN
 commands.json,UnknownLeaderboardName,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
-item-modifiers.json,ItemStatsrejuv1,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,治愈 %d%% 生命和法力,治愈 %+d%% 生命和法力
-item-modifiers.json,ModStr2g,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,+%d%% 生命最大值,%+d%% 生命最大值
-item-modifiers.json,ModStr2h,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,+%d%% 法力最大值,%+d%% 法力最大值
-item-modifiers.json,ModStr2i,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,+%d%% 最大耐久度,%+d%% 最大耐久度
-item-modifiers.json,ModStr2y,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 击中时偷取法力,%+d%% 物理伤害吸取为法力
-item-modifiers.json,ModStr2z,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 击中时偷取生命,%+d%% 物理伤害转化为生命偷取
-item-modifiers.json,ModStr3g,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 格挡几率提高,%+d%% 格挡几率提高
-item-modifiers.json,ModStr3r,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,中毒时间缩短 %d%%,中毒时间缩短 %+d%%
-item-modifiers.json,ModStr3v,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,治愈耐力外加 %d%%,治愈耐力外加 %+d%%
-item-modifiers.json,ModStr4g,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 法力回复,%+d%% 法力回复
-item-modifiers.json,ModStr6e,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 降低耐力消耗,%+d%% 降低耐力消耗
-item-modifiers.json,ModitemRedVendP,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,所有商人的收费减少 %d%%,所有商人的收费减少 %+d%%
-item-modifiers.json,ModitemAttratvsM,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,"%d%% 提高命中值, 对",%+d%% 提高命中值，对
-item-modifiers.json,Moditemdamvsm,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,"%d%% 提高伤害, 对",%+d%% 提高伤害，对
-item-modifiers.json,ItemStats1r,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,格挡几率: %d%%,格挡几率：%+d%%
-item-modifiers.json,ModStr1w,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 怪物额外掉落金币,%+d%% 怪物额外掉落金币
-item-modifiers.json,ModStr1x,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 额外几率获得魔法物品,%+d%% 额外几率获得魔法物品
-item-modifiers.json,ModStr4c,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,%d%% 加成命中值,%+d%% 加成命中值
-item-modifiers.json,ModStr5r,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,使目标减速 %d%%,使目标减速 %+d%%
 item-nameaffixes.json,RndStone,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
 quests.json,qstsa1q13,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
 skills.json,StrSkill0,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
@@ -36,10 +17,6 @@ skills.json,strSkillRemainsTargetFor_2,missing_zhCN,warning,缺少 zhCN，将回
 skills.json,strSkillConverts_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
 skills.json,strSkillCurseReduction_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
 skills.json,strSkillStrafe_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
-skills.json,StrSkillDemonAllResist,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,恶魔所有抗性: +%d%%,恶魔所有抗性：%+d%%
-skills.json,StrSkillDemonicMasteryDemonDamage,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,伤害: +%d%%,恶魔伤害：%+d%%
-skills.json,StrSkillDemonicMasteryDemonLife,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,恶魔生命: +%d%%,恶魔总生命：%+d%%
-skills.json,StrSkillPhysicalReductionDemon,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,恶魔受到的物理伤害减少%d%%,恶魔物理与魔法抗性：%+d%%
 ui.json,CapsJoinMenu4,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
 ui.json,CapsJoinMenu5,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
 ui.json,Guild 1,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,

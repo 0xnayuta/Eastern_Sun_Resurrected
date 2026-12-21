@@ -1,4 +1,4 @@
-file,key,reason,status,owner,date
+﻿file,key,reason,status,owner,date
 item-modifiers.json,ModStr2h,mod 将 enUS 的 %d 改为 %+d，中文沿用官方术语并保留 %+d 占位符,accepted,,2026-12-21
 item-modifiers.json,ModStr4c,mod 将 enUS 的 %d 改为 %+d，中文沿用官方术语并保留 %+d 占位符,accepted,,2026-12-21
 item-modifiers.json,ItemStatsrejuv2,mod 将治疗量由 100% 改为 50%，按 50% 翻译，非官方数值,accepted,,2026-12-21
@@ -1931,3 +1931,39 @@ item-modifiers.json,genghiskhandesc,N2 空格规范：跨颜色码的数字与�
 item-modifiers.json,frozensoulbearerdesc,N2 空格规范：跨颜色码的数字与中文之间加空格,accepted,,2026-12-21
 ui.json,LadderSharedStashMessage,N2 空格规范：位置占位符与中文之间加空格,accepted,,2026-12-21
 ui.json,LadderSeasonEndsMessage,N2 空格规范：位置占位符与中文之间加空格,accepted,,2026-12-21
+item-modifiers.json,StrSklTabItem9,P2 占位符带符号格式,active,i18n,2026-12-21
+item-modifiers.json,StrSklTabItem22,P2 占位符带符号格式,active,i18n,2026-12-21
+item-modifiers.json,StrSklTabItem23,P2 占位符带符号格式,active,i18n,2026-12-21
+item-modifiers.json,StrSklTabItem24,P2 占位符带符号格式,active,i18n,2026-12-21
+item-modifiers.json,ModStrge9,P2 占位符带符号格式,active,i18n,2026-12-21
+item-modifiers.json,ChronicleRandomClassSkillLevel,P2 占位符带符号格式,active,i18n,2026-12-21
+monsters.json,InvisoSpawner,P1 英文残留改中文,active,i18n,2026-12-21
+vo.json,A3Q5EarlyReturnAlkor,P1 引号配对修正,active,i18n,2026-12-21
+skills.json,StrSkillCrushing,P2 占位符带符号格式,active,i18n,2026-12-21
+skills.json,StrSkillEnemyAttackRating,P2 占位符带符号格式,active,i18n,2026-12-21
+skills.json,StrSkillEnemyDefense,P2 占位符带符号格式,active,i18n,2026-12-21
+commands.json,D2CommandDesignateDescription,P3 行尾空格清理,active,i18n,2026-12-21
+item-names.json,Spineripper,P3 行尾空格清理,active,i18n,2026-12-21
+skills.json,skilldesc1,P3 行尾空格清理,active,i18n,2026-12-21
+skills.json,Skillld239,P3 行尾空格清理,active,i18n,2026-12-21
+skills.json,Eskillfinishmove,P3 行尾空格清理,active,i18n,2026-12-21
+ui.json,TargetHealthBarTextSeparator,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,AtmaGossip6,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,A2Q3EarlyReturnMeshif,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,HratliGossip10,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,nec_act2_complete_taintedsun,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,CainAct5Gossip3,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,CainAct5Gossip4,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,CainAct5Gossip5,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,CainAct5Gossip7,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,CainAct5Gossip8,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,CainAct5Gossip9,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,AnyaAct5IntroGossip1,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,AnyaGossip8,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,MalahAct5IntroGossip1,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,MalahAct5IntroSorGossip1,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,MalahAct5IntroBarGossip1,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,NihlathakAct5IntroGossip1,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,A5Q3AfterInitCain,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,A5Q4AfterInitCain,P3 行尾空格清理,active,i18n,2026-12-21
+vo.json,A5Q4EarlyReturnCain,P3 行尾空格清理,active,i18n,2026-12-21

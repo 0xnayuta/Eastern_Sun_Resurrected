@@ -44,6 +44,9 @@ def placeholders(text):
             c["%%"] += 1
         elif re.fullmatch(r"%\d+", tok):
             c["%pos"] += 1
+        elif tok == "%+d":
+            # enUS 常写字面加号，zhCN 用带符号格式，校验时视为同一占位符
+            c["%d"] += 1
         else:
             c[tok] += 1
     return c
