@@ -1,0 +1,42 @@
+﻿file,key,field,value,note
+item-modifiers.json,11adesc,zhCN,"完全修复的物品
+->
+（此卷轴）
+ÿc8霍 符文ÿc0
+2 颗ÿc4暗金ÿc0珠宝
+任何无形物品",Ho 未译
+item-modifiers.json,15adesc,zhCN,"普通无形物品（可以是超强的）
+->
+（此卷轴）
+ÿc;沃 符文ÿc0
+3 颗ÿc4暗金ÿc0珠宝
+任何白色武器/防具",Wo 未译
+item-modifiers.json,ModStre9u,zhCN,在 %1 秒内修复 %0 点耐久度,in 误译为“每”
+item-modifiers.json,SpecializationsJeweler3_2Desc,zhCN,掉落或打造的珠宝有 25% 的几率使其中一条属性的数值翻倍。,数值 15% 与 enUS 25% 不符
+item-modifiers.json,SpecializationsJeweler4_1Desc,zhCN,你只能佩戴一枚戒指，但其属性效果翻倍,错位：与 enUS 无关
+item-modifiers.json,SpecializationsJeweler4_2Desc,zhCN,你可以祝圣戒指和护身符。,错位：与 enUS 无关
+item-modifiers.json,allclasses,zhCN,%+d 至 %s（所有职业）,All Classes 未译
+item-modifiers.json,faminedaggerdesc,zhCN,击中敌人时，获得 15%-25% 流血伤害和 1 点生命，持续 1 秒，但每秒失去 0.5% 生命最大值。最多叠加：20,bleed damage 误译为强化伤害
+item-modifiers.json,genghiskhandesc,zhCN,"ÿc@达到 50 层时，释放一道造成 150% 武器伤害的毁灭性冲击波，并重置叠加层数
+近期每次击杀获得 5% 强化伤害、2% 粉碎打击与 2% 致命打击 ÿc611ÿc@",crushing blow 术语统一
+item-modifiers.json,hermesgiftdesc,zhCN,"ÿc@有千分之一的几率获得符文、护身符或兑换券大奖
+如果在移动或引导技能时击杀敌人，",措辞
+item-modifiers.json,judgementdesc,zhCN,"ÿc@每次击中敌人时，施加一层审判层数，持续 2 秒。
+叠满时，降低敌人的 100% 魔法与物理抗性。
+最大堆叠：50",补“持续 2 秒”
+item-modifiers.json,lilithteardesc,zhCN,"与所有其他精通叠加。
+与任何武器合成以增加法术精通",措辞
+item-modifiers.json,lucionfieryrelicdesc,zhCN,"珠宝只能被祝圣一次
+用珠宝与它合成以祝圣，赋予各种奖励。",措辞
+item-modifiers.json,mangsonglessondesc,zhCN,"你的最低元素法术伤害每有 1 点，获得 1 点生命和法力
+每有 1 点未使用的技能点数，获得 1% 总法术伤害",spell damage 术语
+item-modifiers.json,secretoftheoozedesc,zhCN,"ÿc@降低附近敌人的毒素抗性，最多可达 50%
+击杀后该效果重置为 0，5 秒内达到最大值
+受影响的敌人无法治疗",语义写反且缺句
+item-modifiers.json,tieronecompleted,zhCN,ÿc@第一阶级已耗尽,Tier 语境应为阶级
+item-modifiers.json,tiertwocompleted,zhCN,ÿc@第二阶级已耗尽,Tier 语境应为阶级
+item-modifiers.json,tierthreecompleted,zhCN,ÿc@第三阶级已耗尽,Tier 语境应为阶级
+item-modifiers.json,wizendrawdesc,zhCN,"每 8% 穿透获得 1% 投射物速度
+每 8% 穿透获得 2% 冰霜法术伤害和 1% 投射物速度",漏“投射物”
+item-modifiers.json,peasantcrowndesc,zhCN,"ÿc@储藏箱中每 10 万金币增加属性，上限为 200 万金币
+每 1 万金币获得 1 点生命最大值和法力值，以及 1% 所有属性",截断且混用 k

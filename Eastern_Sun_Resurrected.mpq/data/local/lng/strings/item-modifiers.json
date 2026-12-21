@@ -3668,7 +3668,7 @@
         "plPL": "Naprawia %d trwałości w %d sekund.",
         "ptBR": "Repara %d durabilidade em %d segundos",
         "ruRU": "Восстанавливает %d ед. прочности за %d сек.",
-        "zhCN": "每 %1 秒修复 %0 点耐久度",
+        "zhCN": "在 %1 秒内修复 %0 点耐久度",
         "zhTW": "在 %d 秒內修復 %d 耐久度"
     },
     {
@@ -6286,7 +6286,7 @@
         "plPL": "ÿc@Poziom 1 wyczerpany",
         "ptBR": "ÿc@Tier 1 esgotado",
         "ruRU": "ÿc@Ступень 1 исчерпана",
-        "zhCN": "ÿc@第一层已耗尽",
+        "zhCN": "ÿc@第一阶级已耗尽",
         "zhTW": "ÿc@等級 1 耗盡"
     },
     {
@@ -6303,7 +6303,7 @@
         "plPL": "ÿc@Poziom 2 wyczerpany",
         "ptBR": "ÿc@Tier 2 esgotado",
         "ruRU": "ÿc@Ступень 2 исчерпана",
-        "zhCN": "ÿc@第二层已耗尽",
+        "zhCN": "ÿc@第二阶级已耗尽",
         "zhTW": "ÿc@第二級已耗盡"
     },
     {
@@ -6320,7 +6320,7 @@
         "plPL": "ÿc@Poziom 3 wyczerpany",
         "ptBR": "ÿc@Tier 3 esgotado",
         "ruRU": "ÿc@Ступень 3 исчерпана",
-        "zhCN": "ÿc@第三层已耗尽",
+        "zhCN": "ÿc@第三阶级已耗尽",
         "zhTW": "ÿc@第3階段耗盡"
     },
     {
@@ -8275,7 +8275,7 @@
         "plPL": "ÿc@Za każdym razem, gdy trafisz wroga, nakładasz stos osądu.\nPrzy maksymalnych stosach zmniejsza odporność wroga na magię i obrażenia fizyczne o 100%.\nMaksymalne stosy: 50",
         "ptBR": "ÿc@Cada vez que você atinge um inimigo, aplica um acúmulo de julgamento.\nNo máximo de acúmulos, reduz a resistência mágica e física do inimigo em 100%.\nAcúmulos máximos: 50",
         "ruRU": "ÿc@физ. урону на 100%. Макс. эффектов: 50\nПри максимуме эффектов снижает сопротивление врага магии и\nПри каждом попадании по врагу накладывает эффект 'Правосудия' на 2 сек.",
-        "zhCN": "ÿc@每次击中敌人时，施加一层审判层数。\n叠满时，降低敌人的 100% 魔法与物理抗性。\n最大堆叠：50",
+        "zhCN": "ÿc@每次击中敌人时，施加一层审判层数，持续 2 秒。\n叠满时，降低敌人的 100% 魔法与物理抗性。\n最大堆叠：50",
         "zhTW": "ÿc@每次擊中敵人時，施加一層審判層數。\n疊滿時，降低敵人的 100% 魔法與物理抗性。\n最大堆疊：50"
     },
     {
@@ -8717,7 +8717,7 @@
         "plPL": "ÿc@aż zabijesz wroga\nDotknięci wrogowie nie mogą się leczyć. Efekt ten słabnie z czasem,\nZmniejsza odporność na truciznę pobliskich wrogów o maks. 50%",
         "ptBR": "ÿc@até que você mate um inimigo\nInimigos afetados não podem se curar. Este efeito diminui de poder ao longo do tempo\nReduce a resistência ao veneno dos inimigos próximos em até 50%",
         "ruRU": "ÿc@Пораженные враги не могут исцеляться\nЭффект сбрасывается до 0 после убийства и достигает максимума через 5 сек.\nСнижает сопротивление яду у ближайших врагов на величину до 50%",
-        "zhCN": "ÿc@降低附近敌人的毒素抗性，最多可达 50%\n受影响的敌人无法治疗。在击杀敌人前，该效果的威力随时间衰减",
+        "zhCN": "ÿc@降低附近敌人的毒素抗性，最多可达 50%\n击杀后该效果重置为 0，5 秒内达到最大值\n受影响的敌人无法治疗",
         "zhTW": "ÿc@該效果的威力隨時間衰減\n受影響的敵人無法治療。在擊殺敵人前，\n降低附近敵人的毒素抗性，最多可達 50%"
     },
     {
@@ -9057,7 +9057,7 @@
         "plPL": "ÿc@Przy 50 stosach wyzwalana jest druzgocąca fala uderzeniowa zadająca 150% obrażeń od broni, a stosy się resetują\nZyskujesz 5% wzmocnionych obrażeń oraz 2% druzgocącego uderzenia i śmiertelnego ciosu za każde niedawne zabójstwoÿc611ÿc@",
         "ptBR": "ÿc@Com 50 acúmulos, uma onda de choque devastadora com 150% de dano da arma é liberada e os acúmulos são reiniciados\nGanha 5% de dano aprimorado e 2% de golpe esmagador e golpe mortal para cada morte recenteÿc611ÿc@",
         "ruRU": "ÿc@На 50 эффектах выпускается разрушительная ударная волна на 150% урона оружия, и эффекты сбрасываются\nÿc611ÿc@Дает +5% к урону, +2% к сокрушительному и смертельному удару за каждое недавнее убийство",
-        "zhCN": "ÿc@达到 50 层时，释放一道造成 150% 武器伤害的毁灭性冲击波，并重置叠加层数\n近期每次击杀获得 5% 强化伤害、2% 压碎性打击与 2% 致命打击 ÿc611ÿc@",
+        "zhCN": "ÿc@达到 50 层时，释放一道造成 150% 武器伤害的毁灭性冲击波，并重置叠加层数\n近期每次击杀获得 5% 强化伤害、2% 粉碎打击与 2% 致命打击 ÿc611ÿc@",
         "zhTW": "ÿc@達到 50 層時，釋放一道造成 150% 武器傷害的毀滅性衝擊波，並重置疊加層數\n近期每次擊殺獲得 5% 強化傷害、2% 壓碎性打擊與 2% 致命打擊ÿc611ÿc@"
     },
     {
@@ -9380,7 +9380,7 @@
         "plPL": "ÿc@masz 1 šansę na 1000 na znalezienie kumulacji run, uroków lub kuponów\nJeśli zabijesz wroga podczas ruchu lub kanalizowania,",
         "ptBR": "ÿc@tem 1 chance em 1000 de encontrar um jackpot de runas, amuletos ou cupons\nSe você matar um inimigo enquanto se move ou canaliza,",
         "ruRU": "ÿc@шанс 1 к 1000 получить джекпот из рун, талисманов или купонов\nЕсли вы убиваете врага во время движения или поддержания, у вас есть",
-        "zhCN": "ÿc@有 1000 分之一的几率获得符文、护身符或兑换券大奖\n如果在移动或引导技能时击杀敌人，",
+        "zhCN": "ÿc@有千分之一的几率获得符文、护身符或兑换券大奖\n如果在移动或引导技能时击杀敌人，",
         "zhTW": "ÿc@有 1000 分之一的機率獲得符文、護身符或兌換券大獎\n如果在移動或引導技能時擊殺敵人，"
     },
     {
@@ -9873,7 +9873,7 @@
         "plPL": "ÿc@atrybutów na każde 100k złota w skrytce, do 2 milionów złota\nZyskaj 1 maksymalnego życia i many na każde 10k złota oraz 1% do wszystkich",
         "ptBR": "ÿc@atributos para cada 100k de ouro no baú, até 2 milhões de ouro\nGanha 1 de vida e mana máxima para cada 10k de ouro e 1% para todos os",
         "ruRU": "ÿc@характеристикам за каждые 100 тыс. золота в сундуке, до 2 млн золота\nДает +1 к макс. здоровью и мане за каждые 10 тыс. золота и +1% ко всем",
-        "zhCN": "ÿc@储藏箱中每 10 万金币增加属性，上限为 200 万金币\n每 10k 金币获得 1 点生命最大值和法力值，以及 1% 所有",
+        "zhCN": "ÿc@储藏箱中每 10 万金币增加属性，上限为 200 万金币\n每 1 万金币获得 1 点生命最大值和法力值，以及 1% 所有属性",
         "zhTW": "ÿc@儲藏箱中每 10 萬金幣增加屬性，上限為 200 萬金幣\n每 10k 金幣獲得 1 點最大生命值和法力值，以及 1% 所有"
     },
     {
@@ -10876,7 +10876,7 @@
         "plPL": "Zyskaj 1 życia i many za każdy punkt twoich najniższych obrażeń od czarów żywiołów\nZyskaj 1% całkowitych obrażeń od czarów za każdy niewykorzystany punkt umiejętności",
         "ptBR": "Ganhe 1 de vida e mana para cada ponto do seu menor dano de feitiço elemental\nGanhe 1% de dano de feitiço total para cada ponto de habilidade não gasto",
         "ruRU": "Получите 1 к здоровью и мане за каждую единицу вашего наименьшего урона заклинаний стихий\nПолучите 1% к общему урону заклинаний за каждое неиспользованное очко навыков",
-        "zhCN": "你的最低元素技能伤害每有 1 点，获得 1 点生命和法力\n每有 1 点未使用的技能点数，获得 1% 总法术伤害",
+        "zhCN": "你的最低元素法术伤害每有 1 点，获得 1 点生命和法力\n每有 1 点未使用的技能点数，获得 1% 总法术伤害",
         "zhTW": "你的最低元素技能傷害每有 1 點，獲得 1 點生命值和法力值\n每有 1 點未使用的技能點數，獲得 1% 總技能傷害"
     },
     {
@@ -14464,7 +14464,7 @@
         "jaJP": "すべての他のマスタリーとスタックします。  \n任意の武器とトランスミュートして、スペルマスタリーを追加します。",
         "ptBR": "que empilha com todas as outras maestrias.  \nTransmute com qualquer Arma para adicionar Maestria de Feitiço",
         "ruRU": "которое складывается со всеми прочими мастерствами\nСмешайте в кубе с любым оружием, чтобы добавить 'Мастерство заклинаний',",
-        "zhCN": "与所有其他精通叠加。\n与任何武器转化以增加法术精通"
+        "zhCN": "与所有其他精通叠加。\n与任何武器合成以增加法术精通"
     },
     {
         "id": 30487,
@@ -14498,7 +14498,7 @@
         "jaJP": "宝石は一度だけ聖別できます。  \n宝石を使って変換し、聖別することで、さまざまなボーナスを付与します。",
         "ptBR": "Joias só podem ser santificadas uma vez.  \nTransmute com uma joia para santificá-la, concedendo vários bônus.",
         "ruRU": "Драгоценный камень можно освятить только один раз\nСмешайте в кубе с драгоценным камнем, чтобы освятить его и получить бонусы",
-        "zhCN": "珠宝只能被祝圣一次\n用珠宝转化祝圣它，赋予各种奖励。"
+        "zhCN": "珠宝只能被祝圣一次\n用珠宝与它合成以祝圣，赋予各种奖励。"
     },
     {
         "id": 30489,
@@ -17507,7 +17507,7 @@
         "jaJP": "完全に修理されたアイテム\n->\n（この巻物）\nÿc8Ho ルーンÿc0\n2 ÿc4ユニークÿc0ジュエル\n任意のイーサリアルアイテム",
         "ptBR": "Item Totalmente Reparado\n->\n(este pergaminho)\nÿc8Runa Hoÿc0\n2 Jóias ÿc4Únicasÿc0\nQualquer Item Etéreo",
         "ruRU": "Полностью починенный предмет\n->\n(этот свиток)\nÿc8Руна Hoÿc0\n2 ÿc4Уникальныхÿc0 драг. камня\nЛюбой эфирный предмет",
-        "zhCN": "完全修复的物品\n->\n（此卷轴）\nÿc8Ho 符文ÿc0\n2 颗ÿc4暗金ÿc0珠宝\n任何无形物品"
+        "zhCN": "完全修复的物品\n->\n（此卷轴）\nÿc8霍 符文ÿc0\n2 颗ÿc4暗金ÿc0珠宝\n任何无形物品"
     },
     {
         "id": 30666,
@@ -17575,7 +17575,7 @@
         "jaJP": "ノーマル・イーサリアルアイテム（高級品も可）\n->\n（この巻物）\nÿc;Wo ルーンÿc0\n3 ÿc4ユニークÿc0ジュエル\n任意の白武器/防具",
         "ptBR": "Item Etéreo Normal (Pode ser Superior)\n->\n(este pergaminho)\nÿc;Runa Woÿc0\n3 Jóias ÿc4Únicasÿc0\nQualquer Arma/Armadura Branca",
         "ruRU": "Обычный эфирный предмет (может быть превосходным)\n->\n(этот свиток)\nÿc;Руна Woÿc0\n3 ÿc4Уникальныхÿc0 драг. камня\nЛюбое белое оружие/броня",
-        "zhCN": "普通无形物品（可以是超强的）\n->\n（此卷轴）\nÿc;Wo 符文ÿc0\n3 颗ÿc4暗金ÿc0珠宝\n任何白色武器/防具"
+        "zhCN": "普通无形物品（可以是超强的）\n->\n（此卷轴）\nÿc;沃 符文ÿc0\n3 颗ÿc4暗金ÿc0珠宝\n任何白色武器/防具"
     },
     {
         "id": 30670,
@@ -19410,7 +19410,7 @@
         "plPL": "%+d do %s (All Classes)",
         "ptBR": "%+d para %s (All Classes)",
         "ruRU": "%+d к умению '%s' (все классы)",
-        "zhCN": "%+d 至 %s（All Classes）",
+        "zhCN": "%+d 至 %s（所有职业）",
         "zhTW": "%+d 到 %s (All Classes)"
     },
     {
@@ -21264,7 +21264,7 @@
         "jaJP": "ドロップまたは作成されたジュエルは15%の確率で特性のひとつの数値が倍になる。",
         "ptBR": "Joias saqueadas ou criadas têm 15% de chance de ter um de seus modificadores com magnitude dobrada.",
         "ruRU": "Драгоценные камни с вероятностью 25% получают удвоенную силу одного из своих модификаторов.",
-        "zhCN": "掉落或打造的珠宝有 15% 的几率使其中一条属性的数值翻倍。"
+        "zhCN": "掉落或打造的珠宝有 25% 的几率使其中一条属性的数值翻倍。"
     },
     {
         "id": 30888,
@@ -21332,7 +21332,7 @@
         "jaJP": "マジックの指輪とアミュレットの特性の効果が25%、レアの指輪とアミュレットの特性の効果が15%増加する。",
         "ptBR": "Aumenta o efeito dos modificadores dos seus anéis e amuletos mágicos em 25% e o efeito dos modificadores de anéis e amuletos raros em 15%.",
         "ruRU": "Вы можете носить только одно кольцо, но его модификаторы удваиваются.",
-        "zhCN": "你的魔法戒指和护身符的属性效果提高 25%，稀有戒指和护身符的属性效果提高 15%。"
+        "zhCN": "你只能佩戴一枚戒指，但其属性效果翻倍"
     },
     {
         "id": 30892,
@@ -21366,7 +21366,7 @@
         "jaJP": "ユニークの指輪とアミュレットの特性の効果が10%増加する。",
         "ptBR": "Aumenta o efeito dos modificadores de anéis e amuletos únicos em 10%.",
         "ruRU": "Вы можете освящать кольца и амулеты.",
-        "zhCN": "暗金戒指和护身符的属性效果提高 10%。"
+        "zhCN": "你可以祝圣戒指和护身符。"
     },
     {
         "id": 30894,
@@ -23304,7 +23304,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "0,5% от максимального здоровья в секунду. Макс. эффектов: 20\nпри ударе на 1 сек. при попадании по врагу, но теряете\nДает 15%–25% урона кровотечением за 1 сек. и +1 к здоровью",
-        "zhCN": "击中敌人时获得 15%-25% 强化伤害，持续 1 秒，但每秒失去 0.5% 生命最大值。最多叠加：20"
+        "zhCN": "击中敌人时，获得 15%-25% 流血伤害和 1 点生命，持续 1 秒，但每秒失去 0.5% 生命最大值。最多叠加：20"
     },
     {
         "id": 30986,
@@ -25411,7 +25411,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "每 8% 穿透获得 1% 速度\n每 8% 穿透获得 2% 冰霜法术伤害和 1% 投射物速度",
+        "zhCN": "每 8% 穿透获得 1% 投射物速度\n每 8% 穿透获得 2% 冰霜法术伤害和 1% 投射物速度",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
