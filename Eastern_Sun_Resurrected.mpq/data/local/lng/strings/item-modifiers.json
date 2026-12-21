@@ -4216,23 +4216,6 @@
         "zhCN": "北方世界之石碎片"
     },
     {
-        "id": 27602,
-        "Key": "WarOnly",
-        "enUS": "(Warlock Only)",
-        "zhTW": "（只限術士）",
-        "deDE": "(Nur Hexenmeister)",
-        "esES": "(Solo brujo)",
-        "frFR": "(Démoniste uniquement)",
-        "itIT": "(Solo Stregone)",
-        "koKR": "(악마술사 전용)",
-        "plPL": "(Tylko czarnoksiężnicy)",
-        "esMX": "(Solo para Conjurador)",
-        "jaJP": "（ウォーロックのみ）",
-        "ptBR": "(Somente Bruxo)",
-        "ruRU": "(Только для чернокнижников)",
-        "zhCN": "（仅限术士）"
-    },
-    {
         "id": 27679,
         "Key": "ModStrMagPierce",
         "enUS": "-%d%% to Enemy Magic Resist",

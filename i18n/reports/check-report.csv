@@ -1,8 +1,6 @@
 ﻿file,key,code,severity,detail,official_zhCN,esr_zhCN
-commands.json,D2CommandsFriendsRevoke,duplicate_key,warning,重复 1 次，游戏取哪条未验证,,
 commands.json,D2CommandFriendsRevokeDescription,duplicate_key,warning,重复 1 次，游戏取哪条未验证,,
 commands.json,UnknownLeaderboardName,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
-item-modifiers.json,WarOnly,duplicate_key,warning,重复 1 次，游戏取哪条未验证,,
 item-modifiers.json,ItemStatsrejuv1,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,治愈 %d%% 生命和法力,治愈 %+d%% 生命和法力
 item-modifiers.json,ModStr2g,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,+%d%% 生命最大值,%+d%% 生命最大值
 item-modifiers.json,ModStr2h,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,+%d%% 法力最大值,%+d%% 法力最大值
@@ -43,7 +41,6 @@ skills.json,StrSkillDemonAllResist,official_placeholder_divergence,warning,官�
 skills.json,StrSkillDemonicMasteryDemonDamage,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,伤害: +%d%%,恶魔伤害：%+d%%
 skills.json,StrSkillDemonicMasteryDemonLife,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,恶魔生命: +%d%%,恶魔总生命：%+d%%
 skills.json,StrSkillPhysicalReductionDemon,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,恶魔受到的物理伤害减少%d%%,恶魔物理与魔法抗性：%+d%%
-ui.json,ChronicleRewardsTitle,duplicate_key,warning,重复 1 次，游戏取哪条未验证,,
 ui.json,CapsJoinMenu4,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
 ui.json,CapsJoinMenu5,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
 ui.json,Guild 1,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,

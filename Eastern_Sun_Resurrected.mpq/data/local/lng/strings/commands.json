@@ -2992,23 +2992,6 @@
     "zhCN": "此账号目前正在审核过程中，聊天功能暂时无法使用。请等待几小时，重新启动应用程序后再进行尝试。在此期间，此账号仍可正常进行游戏。"
   },
   {
-    "id": 25179,
-    "Key": "D2CommandsFriendsRevoke",
-    "enUS": "revoke",
-    "zhTW": "撤回",
-    "deDE": "Zurückziehen",
-    "esES": "revoke",
-    "frFR": "revoke",
-    "itIT": "revoke",
-    "koKR": "revoke",
-    "plPL": "cofnij",
-    "esMX": "anular",
-    "jaJP": "revoke",
-    "ptBR": "cancelar",
-    "ruRU": "отозвать",
-    "zhCN": "撤回"
-  },
-  {
     "id": 25181,
     "Key": "D2CommandsFriendsResponseRevokedInvite",
     "enUS": "Friend request revoked.",
