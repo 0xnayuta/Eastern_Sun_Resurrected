@@ -1,0 +1,13 @@
+﻿file,key,field,value,note
+item-modifiers.json,eternalreigndesc,zhCN,"击杀后持续 2 秒。最多叠加：50
+获得 20% 强化伤害、2% 生命最大值和 1% 魔法穿透",P4 ISSUE：按 enUS 重译
+item-modifiers.json,goldstrikearchdesc,zhCN,"ÿc@如果你的物品栏中没有金币，则获得 200% 攻击速度
+被击中的敌人有 10% 的几率掉落金币，不受金币获取率影响",P4 ISSUE：修正主语
+item-modifiers.json,s83,zhCN,"输出：ÿc;佐德ÿc0
+放入方块以选择输出
+与钥匙一同放入方块以提取
+与符文一同放入方块以存储",P4 ISSUE：Zod 未译
+item-modifiers.json,s25,zhCN,"输出：ÿc@多ÿc0
+放入方块以选择输出
+与钥匙一同放入方块以提取
+与符文一同放入方块以存储",P4 ISSUE：Ta 未译

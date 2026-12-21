@@ -7935,7 +7935,7 @@
     "plPL": "ÿc2Cześć Rune",
     "ptBR": "ÿc2Oi Rune",
     "ruRU": "ÿc2Руна Хи",
-    "zhCN": "希 符文",
+    "zhCN": "ÿc2希 符文",
     "zhTW": "ÿc2嗨 符文"
   },
   {
@@ -7952,7 +7952,7 @@
     "plPL": "ÿc2Mo Runy",
     "ptBR": "ÿc2Mo Rune",
     "ruRU": "ÿc2Руна Мо",
-    "zhCN": "摩 符文",
+    "zhCN": "ÿc2摩 符文",
     "zhTW": "ÿc2摩符"
   },
   {
@@ -7969,7 +7969,7 @@
     "plPL": "ÿc4Brak runy",
     "ptBR": "ÿc4Sem Runa",
     "ruRU": "ÿc4Руна Но",
-    "zhCN": "诺 符文",
+    "zhCN": "ÿc4诺 符文",
     "zhTW": "ÿc4沒有符文"
   },
   {
@@ -8003,7 +8003,7 @@
     "plPL": "ÿc4Runa Ro",
     "ptBR": "ÿc4Rune Ro",
     "ruRU": "ÿc4Руна Ро",
-    "zhCN": "罗 符文",
+    "zhCN": "ÿc4罗 符文",
     "zhTW": "ÿc4羅符"
   },
   {
@@ -8020,7 +8020,7 @@
     "plPL": "ÿc4Runy So",
     "ptBR": "ÿc4Runa So",
     "ruRU": "ÿc4Руна Со",
-    "zhCN": "索 符文",
+    "zhCN": "ÿc4索 符文",
     "zhTW": "ÿc4索 rune"
   },
   {
@@ -8054,7 +8054,7 @@
     "plPL": "ÿc4Nie Runa",
     "ptBR": "ÿc4Rune Ne",
     "ruRU": "ÿc4Руна Не",
-    "zhCN": "尼 符文",
+    "zhCN": "ÿc4尼 符文",
     "zhTW": "ÿc4聖符文"
   },
   {
@@ -8088,7 +8088,7 @@
     "plPL": "ÿc;Runy",
     "ptBR": "ÿc;A Runa",
     "ruRU": "ÿc;Руна Хе",
-    "zhCN": "赫 符文",
+    "zhCN": "ÿc;赫 符文",
     "zhTW": "ÿc;赫 rune"
   },
   {
@@ -8105,7 +8105,7 @@
     "plPL": "ÿc;Rune Nu",
     "ptBR": "ÿc;Runa Nu",
     "ruRU": "ÿc;Руна Ну",
-    "zhCN": "怒 符文",
+    "zhCN": "ÿc;怒 符文",
     "zhTW": "ÿc;努符"
   },
   {
@@ -8667,7 +8667,7 @@
     "jaJP": "ÿcN火のルーン",
     "ptBR": "ÿcNRuna de Fogo",
     "ruRU": "ÿcNРуна Огня",
-    "zhCN": "火符文"
+    "zhCN": "ÿcN火符文"
   },
   {
     "id": 46784,
@@ -8684,7 +8684,7 @@
     "jaJP": "ÿcN水のルーン",
     "ptBR": "ÿcNRuna de Água",
     "ruRU": "ÿcNРуна Воды",
-    "zhCN": "水符文"
+    "zhCN": "ÿcN水符文"
   },
   {
     "id": 46785,
@@ -8701,7 +8701,7 @@
     "jaJP": "ÿcNウッドルーン",
     "ptBR": "ÿcNRuna de Madeira",
     "ruRU": "ÿcNРуна Дерева",
-    "zhCN": "木符文"
+    "zhCN": "ÿcN木符文"
   },
   {
     "id": 46786,
@@ -8752,7 +8752,7 @@
     "jaJP": "ÿcN太陽ルーン",
     "ptBR": "ÿcNRuna do Sol",
     "ruRU": "ÿcNРуна Солнца",
-    "zhCN": "太阳符文"
+    "zhCN": "ÿcN太阳符文"
   },
   {
     "id": 46789,
@@ -8769,7 +8769,7 @@
     "jaJP": "ÿcN雷のルーン",
     "ptBR": "ÿcNRuna do Trovão",
     "ruRU": "ÿcNРуна Грома",
-    "zhCN": "雷霆符文"
+    "zhCN": "ÿcN雷霆符文"
   },
   {
     "id": 46790,
@@ -8786,7 +8786,7 @@
     "jaJP": "風のルーン",
     "ptBR": "ÿcNRuna do Vento",
     "ruRU": "ÿcNРуна Ветра",
-    "zhCN": "风符文"
+    "zhCN": "ÿcN风符文"
   },
   {
     "id": 46792,
@@ -8803,7 +8803,7 @@
     "jaJP": "ÿcNライフルーン",
     "ptBR": "ÿcNRuna da Vida",
     "ruRU": "ÿcNРуна Жизни",
-    "zhCN": "生命符文"
+    "zhCN": "ÿcN生命符文"
   },
   {
     "id": 46793,
@@ -8820,7 +8820,7 @@
     "jaJP": "ÿcN死のルーン",
     "ptBR": "ÿcNRuna da Morte",
     "ruRU": "ÿcNРуна Смерти",
-    "zhCN": "死亡符文"
+    "zhCN": "ÿcN死亡符文"
   },
   {
     "id": 46794,
@@ -8837,7 +8837,7 @@
     "jaJP": "ÿcN天のルーン",
     "ptBR": "ÿcNRuna do Paraíso",
     "ruRU": "ÿcNРуна Неба",
-    "zhCN": "天之符文"
+    "zhCN": "ÿcN天之符文"
   },
   {
     "id": 46795,
@@ -8854,7 +8854,7 @@
     "jaJP": "ÿcN神のルーン",
     "ptBR": "ÿcNRuna de Deus",
     "ruRU": "ÿcNРуна Бога",
-    "zhCN": "神之符文"
+    "zhCN": "ÿcN神之符文"
   },
   {
     "id": 40024,
@@ -8870,7 +8870,7 @@
     "plPL": "ÿc;Runa Su",
     "ptBR": "ÿc;Runa Su",
     "ruRU": "ÿc;Руна Су",
-    "zhCN": "苏 符文",
+    "zhCN": "ÿc;苏 符文",
     "zhTW": "ÿc;蘇魯恩"
   },
   {
@@ -9245,7 +9245,7 @@
     "jaJP": "ÿc@中程度のデカールポイント",
     "ptBR": "ÿc@Pontos de Decalque Médio",
     "ruRU": "ÿc@Очки средних декалей",
-    "zhCN": "中型贴花点数"
+    "zhCN": "ÿc@中型贴花点数"
   },
   {
     "id": 41019,

@@ -1,0 +1,11 @@
+﻿file,key,field,value,note
+item-modifiers.json,hornofbalordesc,zhCN,每超过上限 5% 的火焰抗性，获得 1% 火焰法术伤害,错位占位“圣化（饰品）”，按 enUS 重译
+item-modifiers.json,faminedaggerdesc,zhCN,击中敌人时获得 15%-25% 强化伤害，持续 1 秒，但每秒失去 0.5% 生命最大值。最多叠加：20,错位占位，按 enUS 重译并重排
+item-modifiers.json,morguedesc,zhCN,每次击杀后获得 2-4 攻击物理伤害，持续 2 秒。最多叠加：50,错位占位，按 enUS 重译并重排
+item-modifiers.json,battlehymndesc,zhCN,击中时获得 4% 攻击速度和 10% 强化伤害，持续 2 秒。最多叠加：25,错位占位，按 enUS 重译并重排
+item-modifiers.json,darkknightdreaddesc,zhCN,你的飞斧乱舞和幻影飞斧现在将所有物理伤害转化为冰霜伤害,错位占位，按 enUS 重译并重排
+item-modifiers.json,thescalperdesc,zhCN,击杀后获得 25%-50% 流血伤害，持续 1 秒。最多叠加：10,错位占位，按 enUS 重译并重排
+item-modifiers.json,mobydemisedesc,zhCN,"按其当前生命的每 4% 计算，持续 5 秒
+使目标的物理抗性降低 3%",去掉 enUS 中没有的 ÿc@
+skills.json,guardianangel,zhCN,"ÿc@效果冷却时间：300 秒
+受到致命打击时恢复满生命与法力，并获得 1 秒无敌效果",去掉 enUS 中没有的末尾 ÿc0

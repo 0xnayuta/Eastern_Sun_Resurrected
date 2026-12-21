@@ -7068,7 +7068,7 @@
         "plPL": "ÿc@Przemień z doskonałym klejnotem i co najmniej 10.000 zabójstw dla bonusu",
         "ptBR": "ÿc@Transmute com uma Joia Perfeita e pelo menos 10.000 mortes para um bônus",
         "ruRU": "ÿc@Смешайте в кубе с совершенным самоцветом при не менее 10 000 убийствах для получения бонуса",
-        "zhCN": "ÿc@使用完美宝石和至少 10，000 次击杀来变换以获得奖励",
+        "zhCN": "ÿc@使用完美宝石和至少 10,000 次击杀来变换以获得奖励",
         "zhTW": "ÿc@與一顆完美寶石及至少 10,000 次擊殺進行轉化以獲得獎勵"
     },
     {
@@ -7085,7 +7085,7 @@
         "plPL": "ÿc@Transmutuj z 2 idealnymi klejnotami i co najmniej 50.000 zabójstw dla bonusu",
         "ptBR": "ÿc@Transmute com 2 Gemas Perfeitas e pelo menos 50.000 mortes para um bônus",
         "ruRU": "ÿc@Смешайте в кубе с 2 совершенными самоцветами при не менее 50 000 убийствах для получения бонуса",
-        "zhCN": "ÿc@使用 2 个完美宝石和至少 50，000 次击杀来变换以获得奖励",
+        "zhCN": "ÿc@使用 2 个完美宝石和至少 50,000 次击杀来变换以获得奖励",
         "zhTW": "ÿc@用2顆完美寶石和至少50,000次擊殺進行轉化以獲得獎勵"
     },
     {
@@ -7102,7 +7102,7 @@
         "plPL": "ÿc@Transmutuj z 3 Perfekcyjnymi Klejnotami i co najmniej 100.000 zabójstw dla bonusu",
         "ptBR": "ÿc@Transmute com 3 Gemas Perfeitas e pelo menos 100.000 mortes para um bônus",
         "ruRU": "ÿc@Смешайте в кубе с 3 совершенными самоцветами при не менее 100 000 убийствах для получения бонуса",
-        "zhCN": "ÿc@使用 3 个完美宝石和至少 100，000 次击杀来变换以获得奖励",
+        "zhCN": "ÿc@使用 3 个完美宝石和至少 100,000 次击杀来变换以获得奖励",
         "zhTW": "ÿc@用3顆完美寶石和至少100,000次擊殺進行轉化以獲得獎勵"
     },
     {
@@ -7119,7 +7119,7 @@
         "plPL": "ÿc@Transmutuj z 4 Doskonałymi Klejnotami i co najmniej 1.000.000 zabójstw dla bonusu",
         "ptBR": "ÿc@Transmute com 4 Gemas Perfeitas e pelo menos 1.000.000 mortes para um bônus",
         "ruRU": "ÿc@Смешайте в кубе с 4 совершенными самоцветами при не менее 1 000 000 убийствах для получения бонуса",
-        "zhCN": "ÿc@使用 4 个完美宝石和至少 1，000，000 次击杀来变换以获得奖励",
+        "zhCN": "ÿc@使用 4 个完美宝石和至少 1,000,000 次击杀来变换以获得奖励",
         "zhTW": "ÿc@用 4 顆完美寶石和至少 1,000,000 次擊殺進行轉化以獲得獎勵"
     },
     {
@@ -7136,7 +7136,7 @@
         "plPL": "ÿc@Przemień za pomocą Liścia Klonowego i przynajmniej 10.000.000 zabójstw, aby otrzymać bonus",
         "ptBR": "ÿc@Transmute com uma Folha de Bordo e pelo menos 10.000.000 mortes para um bônus",
         "ruRU": "ÿc@Смешайте в кубе с Кленовым листом при не менее 10 000 000 убийствах для получения бонуса",
-        "zhCN": "ÿc@使用枫叶和至少 10，000，000 次击杀来变换以获得奖励",
+        "zhCN": "ÿc@使用枫叶和至少 10,000,000 次击杀来变换以获得奖励",
         "zhTW": "ÿc@用楓葉和至少 10,000,000 次擊殺進行轉化以獲得獎勵"
     },
     {
@@ -8208,7 +8208,7 @@
         "jaJP": "5秒間、対象の現在のライフの4%ごとに\nÿc@物理耐性を3%低下させる",
         "ptBR": "4% de sua vida atual por 5 segundos\nÿc@Reduce a resistência física do alvo em 3% a cada",
         "ruRU": "4% ее текущего здоровья на 5 сек.\nСнижает сопротивление физ. урону цели на 3% за каждые",
-        "zhCN": "按其当前生命的每 4% 计算，持续 5 秒\nÿc@使目标的物理抗性降低 3%"
+        "zhCN": "按其当前生命的每 4% 计算，持续 5 秒\n使目标的物理抗性降低 3%"
     },
     {
         "id": 30118,
@@ -9856,7 +9856,7 @@
         "plPL": "ÿc@Zyskaj 200% prędkości ataku, jeśli nie masz złota w ekwipunku\nWrogowie mają 10% szansy na upuszczenie złota przy uderzeniu, na co nie wpływa znajdowanie złota",
         "ptBR": "ÿc@Ganha 200% de velocidade de ataque se você não tiver ouro no seu inventário\nInimigos têm 10% de chance de soltar ouro ao serem atingidos, o que não é afetado pelo encontro de ouro",
         "ruRU": "ÿc@Дает +200% к скорости атаки, если в вашем инвентаре нет золота\nВраги с вероятностью 10% роняют золото при ударе (поиск золота не влияет)",
-        "zhCN": "ÿc@如果你的物品栏中没有金币，则获得 200% 攻击速度\n击中敌人时有 10% 的几率掉落金币，不受金币获取率影响",
+        "zhCN": "ÿc@如果你的物品栏中没有金币，则获得 200% 攻击速度\n被击中的敌人有 10% 的几率掉落金币，不受金币获取率影响",
         "zhTW": "ÿc@如果你的物品欄中沒有金幣，則獲得 200% 攻擊速度\n擊中敵人時有 10% 的機率掉落金幣，不受金幣獲取率影響"
     },
     {
@@ -10876,7 +10876,7 @@
         "plPL": "Zyskaj 1 życia i many za każdy punkt twoich najniższych obrażeń od czarów żywiołów\nZyskaj 1% całkowitych obrażeń od czarów za każdy niewykorzystany punkt umiejętności",
         "ptBR": "Ganhe 1 de vida e mana para cada ponto do seu menor dano de feitiço elemental\nGanhe 1% de dano de feitiço total para cada ponto de habilidade não gasto",
         "ruRU": "Получите 1 к здоровью и мане за каждую единицу вашего наименьшего урона заклинаний стихий\nПолучите 1% к общему урону заклинаний за каждое неиспользованное очко навыков",
-        "zhCN": "你的最低元素技能伤害每有 1 点，获得 1 点生命和法力值\n每有 1 点未使用的技能点数，获得 1% 总技能伤害",
+        "zhCN": "你的最低元素技能伤害每有 1 点，获得 1 点生命和法力\n每有 1 点未使用的技能点数，获得 1% 总法术伤害",
         "zhTW": "你的最低元素技能傷害每有 1 點，獲得 1 點生命值和法力值\n每有 1 點未使用的技能點數，獲得 1% 總技能傷害"
     },
     {
@@ -11029,7 +11029,7 @@
         "plPL": "Maksymalnie do 5 milionów wartości ataku\nZyskaj +1 do maksymalnych obrażeń za każde 5000 wartości ataku,",
         "ptBR": "Até um máximo de 5 milhões de índice de ataque\nGanhe +1 de dano máximo para cada 5000 de índice de ataque,",
         "ruRU": "Вплоть до 5 миллионов рейтинга атаки\nПолучайте +1 к максимальному урону за каждые 5000 рейтинга атаки,",
-        "zhCN": "攻击命中率上限为 500 万点\n每 5000 点攻击命中率获得 +1 最大伤害，",
+        "zhCN": "命中值上限为 500 万点\n每 5000 点命中值获得 +1 最大伤害，",
         "zhTW": "最多 500 萬點攻擊命中率\n每 5000 點攻擊命中率獲得 +1 最大傷害，"
     },
     {
@@ -14668,7 +14668,7 @@
         "jaJP": "出力: I\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: I\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: I\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：I\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：伊\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30499,
@@ -14685,7 +14685,7 @@
         "jaJP": "出力: U\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: U\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: U\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：U\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：宇\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30500,
@@ -14702,7 +14702,7 @@
         "jaJP": "出力: Shi\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Shi\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Shi\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Shi\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：石\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30501,
@@ -14719,7 +14719,7 @@
         "jaJP": "出力: Ka\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Ka\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Ka\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Ka\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：卡\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30502,
@@ -14736,7 +14736,7 @@
         "jaJP": "出力: N\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: N\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: N\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：N\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：恩\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30503,
@@ -14753,7 +14753,7 @@
         "jaJP": "出力: Ku\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Ku\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Ku\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Ku\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：库\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30504,
@@ -14770,7 +14770,7 @@
         "jaJP": "出力: Yo\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Yo\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Yo\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Yo\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：约\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30505,
@@ -14787,7 +14787,7 @@
         "jaJP": "出力: ÿc1Kiÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc1Kiÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc1Kiÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc1Kiÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc1气ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30506,
@@ -14804,7 +14804,7 @@
         "jaJP": "出力: ÿc1Riÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc1Riÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc1Riÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc1Riÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc1瑞ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30507,
@@ -14821,7 +14821,7 @@
         "jaJP": "出力: ÿc1Miÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc1Miÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc1Miÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc1Miÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc1米ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30508,
@@ -14838,7 +14838,7 @@
         "jaJP": "出力: ÿc1Yaÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc1Yaÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc1Yaÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc1Yaÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc1雅ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30509,
@@ -14855,7 +14855,7 @@
         "jaJP": "出力: ÿc1Aÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc1Aÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc1Aÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc1Aÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc1阿ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30510,
@@ -14872,7 +14872,7 @@
         "jaJP": "出力: ÿc1Tsuÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc1Tsuÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc1Tsuÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc1Tsuÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc1津ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30511,
@@ -14889,7 +14889,7 @@
         "jaJP": "出力: ÿc1Chiÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc1Chiÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc1Chiÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc1Chiÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc1智ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30512,
@@ -14906,7 +14906,7 @@
         "jaJP": "出力: ÿc9Saÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc9Saÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc9Saÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc9Saÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc9萨ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30513,
@@ -14923,7 +14923,7 @@
         "jaJP": "出力: ÿc9Yuÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc9Yuÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc9Yuÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc9Yuÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc9余ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30514,
@@ -14940,7 +14940,7 @@
         "jaJP": "出力: ÿc9Keÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc9Keÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc9Keÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc9Keÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc9凯ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30515,
@@ -14957,7 +14957,7 @@
         "jaJP": "出力: ÿc9Eÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc9Eÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc9Eÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc9Eÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc9依ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30516,
@@ -14974,7 +14974,7 @@
         "jaJP": "出力: ÿc9Koÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc9Koÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc9Koÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc9Koÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc9科ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30517,
@@ -14991,7 +14991,7 @@
         "jaJP": "出力: ÿc9Raÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc9Raÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc9Raÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc9Raÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc9拉ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30518,
@@ -15008,7 +15008,7 @@
         "jaJP": "出力: ÿc9Oÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc9Oÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc9Oÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc9Oÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc9奥ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30519,
@@ -15025,7 +15025,7 @@
         "jaJP": "出力: ÿc@Hoÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Hoÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Hoÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Hoÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@霍ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30520,
@@ -15042,7 +15042,7 @@
         "jaJP": "出力: ÿc@Meÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Meÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Meÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Meÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@目ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30521,
@@ -15059,7 +15059,7 @@
         "jaJP": "出力: ÿc@Ruÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Ruÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Ruÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Ruÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@鲁ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30522,
@@ -15076,7 +15076,7 @@
         "jaJP": "出力: ÿc@Taÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Taÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Taÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Taÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@多ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30523,
@@ -15093,7 +15093,7 @@
         "jaJP": "出力: ÿc@Toÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Toÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Toÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Toÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@托ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30524,
@@ -15110,7 +15110,7 @@
         "jaJP": "出力: ÿc@Waÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Waÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Waÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Waÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@瓦ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30525,
@@ -15127,7 +15127,7 @@
         "jaJP": "出力: ÿc@Haÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Haÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Haÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Haÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@哈ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30526,
@@ -15144,7 +15144,7 @@
         "jaJP": "出力: ÿc2Naÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc2Naÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc2Naÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc2Naÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc2纳ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30527,
@@ -15161,7 +15161,7 @@
         "jaJP": "出力: ÿc2Niÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc2Niÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc2Niÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc2Niÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc2仁ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30528,
@@ -15178,7 +15178,7 @@
         "jaJP": "出力: ÿc2Seÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc2Seÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc2Seÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc2Seÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc2世ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30529,
@@ -15195,7 +15195,7 @@
         "jaJP": "出力: ÿc2Fuÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc2Fuÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc2Fuÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc2Fuÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc2福ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30530,
@@ -15212,7 +15212,7 @@
         "jaJP": "出力: ÿc2Maÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc2Maÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc2Maÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc2Maÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc2真ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30531,
@@ -15229,7 +15229,7 @@
         "jaJP": "出力: ÿc2Hiÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc2Hiÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc2Hiÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc2Hiÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc2希ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30532,
@@ -15246,7 +15246,7 @@
         "jaJP": "出力: ÿc2Moÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc2Moÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc2Moÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc2Moÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc2摩ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30533,
@@ -15263,7 +15263,7 @@
         "jaJP": "出力: ÿc4Noÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc4Noÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc4Noÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc4Noÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc4诺ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30534,
@@ -15280,7 +15280,7 @@
         "jaJP": "出力: ÿc4Teÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc4Teÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc4Teÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc4Teÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc4特ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30535,
@@ -15297,7 +15297,7 @@
         "jaJP": "出力: ÿc4Roÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc4Roÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc4Roÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc4Roÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc4罗ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30536,
@@ -15314,7 +15314,7 @@
         "jaJP": "出力: ÿc4Soÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc4Soÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc4Soÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc4Soÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc4索ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30537,
@@ -15331,7 +15331,7 @@
         "jaJP": "出力: ÿc4Muÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc4Muÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc4Muÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc4Muÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc4穆ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30538,
@@ -15348,7 +15348,7 @@
         "jaJP": "出力: ÿc4Neÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc4Neÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc4Neÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc4Neÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc4尼ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30539,
@@ -15365,7 +15365,7 @@
         "jaJP": "出力: ÿc4Reÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc4Reÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc4Reÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc4Reÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc4雷ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30540,
@@ -15382,7 +15382,7 @@
         "jaJP": "出力: ÿc;Suÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Suÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Suÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Suÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;苏ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30541,
@@ -15399,7 +15399,7 @@
         "jaJP": "出力: ÿc;Heÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Heÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Heÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Heÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;赫ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30542,
@@ -15416,7 +15416,7 @@
         "jaJP": "出力: ÿc;Nuÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Nuÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Nuÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Nuÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;怒ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30543,
@@ -15433,7 +15433,7 @@
         "jaJP": "出力: ÿc;Woÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Woÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Woÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Woÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;沃ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30544,
@@ -15467,7 +15467,7 @@
         "jaJP": "出力: El\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: El\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: El\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：El\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：艾尔\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30546,
@@ -15484,7 +15484,7 @@
         "jaJP": "出力: Eld\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Eld\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Eld\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Eld\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：艾德\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30547,
@@ -15501,7 +15501,7 @@
         "jaJP": "出力: Tir\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Tir\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Tir\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Tir\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：提尔\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30548,
@@ -15518,7 +15518,7 @@
         "jaJP": "出力: Nef\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Nef\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Nef\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Nef\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：奈夫\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30549,
@@ -15535,7 +15535,7 @@
         "jaJP": "出力: Eth\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Eth\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Eth\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Eth\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：艾斯\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30550,
@@ -15552,7 +15552,7 @@
         "jaJP": "出力: Ith\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Ith\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Ith\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Ith\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：伊司\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30551,
@@ -15569,7 +15569,7 @@
         "jaJP": "出力: Tal\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Tal\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Tal\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Tal\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：塔尔\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30552,
@@ -15586,7 +15586,7 @@
         "jaJP": "出力: Ral\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Ral\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Ral\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Ral\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：拉尔\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30553,
@@ -15603,7 +15603,7 @@
         "jaJP": "出力: Ort\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Ort\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Ort\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Ort\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：欧特\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30554,
@@ -15620,7 +15620,7 @@
         "jaJP": "出力: Thul\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Thul\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Thul\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Thul\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：图尔\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30555,
@@ -15637,7 +15637,7 @@
         "jaJP": "出力: Amn\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: Amn\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: Amn\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：Amn\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：安姆\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30556,
@@ -15654,7 +15654,7 @@
         "jaJP": "出力: ÿc@Solÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Solÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Solÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Solÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@索尔ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30557,
@@ -15671,7 +15671,7 @@
         "jaJP": "出力: ÿc@Shaelÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Shaelÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Shaelÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Shaelÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@沙伊ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30558,
@@ -15688,7 +15688,7 @@
         "jaJP": "出力: ÿc@Dolÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Dolÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Dolÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Dolÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@多尔ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30559,
@@ -15705,7 +15705,7 @@
         "jaJP": "出力: ÿc@Helÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Helÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Helÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Helÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@海尔ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30560,
@@ -15722,7 +15722,7 @@
         "jaJP": "出力: ÿc@Ioÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Ioÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Ioÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Ioÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@艾欧ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30561,
@@ -15739,7 +15739,7 @@
         "jaJP": "出力: ÿc@Lumÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Lumÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Lumÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Lumÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@卢姆ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30562,
@@ -15756,7 +15756,7 @@
         "jaJP": "出力: ÿc@Koÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Koÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Koÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Koÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@科ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30563,
@@ -15773,7 +15773,7 @@
         "jaJP": "出力: ÿc@Falÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Falÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Falÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Falÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@法尔ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30564,
@@ -15790,7 +15790,7 @@
         "jaJP": "出力: ÿc@Lemÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Lemÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Lemÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Lemÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@兰姆ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30565,
@@ -15807,7 +15807,7 @@
         "jaJP": "出力: ÿc@Pulÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Pulÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Pulÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Pulÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@普尔ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30566,
@@ -15824,7 +15824,7 @@
         "jaJP": "出力: ÿc@Umÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc@Umÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc@Umÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc@Umÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc@乌姆ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30567,
@@ -15841,7 +15841,7 @@
         "jaJP": "出力: ÿc;Malÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Malÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Malÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Malÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;玛尔ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30568,
@@ -15858,7 +15858,7 @@
         "jaJP": "出力: ÿc;Istÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Istÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Istÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Istÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;伊司特ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30569,
@@ -15875,7 +15875,7 @@
         "jaJP": "出力: ÿc;Gulÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Gulÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Gulÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Gulÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;古尔ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30570,
@@ -15892,7 +15892,7 @@
         "jaJP": "出力: ÿc;Vexÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Vexÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Vexÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Vexÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;伐克斯ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30571,
@@ -15909,7 +15909,7 @@
         "jaJP": "出力: ÿc;Ohmÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Ohmÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Ohmÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Ohmÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;欧姆ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30572,
@@ -15926,7 +15926,7 @@
         "jaJP": "出力: ÿc;Loÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Loÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Loÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Loÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;罗ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30573,
@@ -15943,7 +15943,7 @@
         "jaJP": "出力: ÿc;Surÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Surÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Surÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Surÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;瑟ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30574,
@@ -15960,7 +15960,7 @@
         "jaJP": "出力: ÿc;Berÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Berÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Berÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Berÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;贝ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30575,
@@ -15977,7 +15977,7 @@
         "jaJP": "出力: ÿc;Jahÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Jahÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Jahÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Jahÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;扎哈ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30576,
@@ -15994,7 +15994,7 @@
         "jaJP": "出力: ÿc;Chamÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Chamÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Chamÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Chamÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;查姆ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30577,
@@ -16011,7 +16011,7 @@
         "jaJP": "出力: ÿc;Zodÿc0\nキューブで出力の選択\n鍵と一緒にキューブに入れて取り出し\nルーンと一緒にキューブに入れて保管",
         "ptBR": "resultado: ÿc;Zodÿc0\nCombine no cubo para selecionar o resultado\nCombine no cubo com uma chave para extrair\nCombine no cubo com uma runa para armazenar",
         "ruRU": "результат: ÿc;Zodÿc0\nПоместите в куб для выбора результата\nПоместите в куб с ключом для извлечения\nПоместите в куб с руной для хранения",
-        "zhCN": "输出：ÿc;Zodÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
+        "zhCN": "输出：ÿc;佐德ÿc0\n放入方块以选择输出\n与钥匙一同放入方块以提取\n与符文一同放入方块以存储"
     },
     {
         "id": 30578,
@@ -17524,7 +17524,7 @@
         "jaJP": "ソケットを1つ追加\n->\n（この巻物）\nÿc9アイÿc0\nエリクサー\n任意のジュエル\nÿc3マジックÿc0/ÿc9レアÿc0/ÿc@クラフトÿc0指輪",
         "ptBR": "adiciona 1 engaste\n->\n(este pergaminho)\nÿc9Olhoÿc0\nElixir\nQualquer Jóia\nAnel ÿc3Mágicoÿc0/ÿc9Raroÿc0/ÿc@Artesanalÿc0",
         "ruRU": "добавляет 1 гнездо\n->\n(этот свиток)\nÿc9Глазÿc0\nЭликсир\nЛюбой драг. камень\nÿc3Магическоеÿc0/ÿc9Редкоеÿc0/ÿc@Крафтовоеÿc0 кольцо",
-        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc9眼睛ÿc0\n仙药\n任何珠宝\nÿc3魔法ÿc0/\uF004稀有\uF005/\uF006手工\uF007戒指"
+        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc9眼睛ÿc0\n仙药\n任何珠宝\nÿc3魔法ÿc0/ÿc9稀有ÿc0/ÿc@手工ÿc0戒指"
     },
     {
         "id": 30667,
@@ -17541,7 +17541,7 @@
         "jaJP": "ソケットを1つ追加\n->\n（この巻物）\nÿc1ブレインÿc0\nエリクサー\n任意のジュエル\nÿc3マジックÿc0/ÿc9レアÿc0/ÿc@クラフトÿc0魔除け",
         "ptBR": "adiciona 1 engaste\n->\n(este pergaminho)\nÿc1Cérebroÿc0\nElixir\nQualquer Jóia\nAmuleto ÿc3Mágicoÿc0/ÿc9Raroÿc0/ÿc@Artesanalÿc0",
         "ruRU": "добавляет 1 гнездо\n->\n(этот свиток)\nÿc1Мозгÿc0\nЭликсир\nЛюбой драг. камень\nÿc3Магическийÿc0/ÿc9Редкийÿc0/ÿc@Крафтовыйÿc0 амулет",
-        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc1大脑ÿc0\n仙药\n任何珠宝\nÿc3魔法ÿc0/\uF004稀有\uF005/\uF006手工\uF007项链"
+        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc1大脑ÿc0\n仙药\n任何珠宝\nÿc3魔法ÿc0/ÿc9稀有ÿc0/ÿc@手工ÿc0项链"
     },
     {
         "id": 30668,
@@ -17847,7 +17847,7 @@
         "jaJP": "同じモッドのグローブ\n->\n(この巻物)\nÿc1欠けたルビーÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 ベルト\n\n同じモッドのグローブ\n->\n(この巻物)\nÿc1欠けたルビーÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 ベルト",
         "ptBR": "Luvas com os mesmos mods\n->\n(este pergaminho)\nÿc1Rubi Lascadoÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nÿc4Cinto Únicoÿc0\n\nLuvas com os mesmos mods\n->\n(este pergaminho)\nÿc1Rubi Lascadoÿc0\n2 Elixires\nÿc9Cinto Raroÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanalÿc0",
         "ruRU": "Перчатки с теми же свойствами\n->\n(этот свиток)\nÿc1Надколотый рубинÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныйÿc0 пояс\n\nПерчатки с теми же свойствами\n->\n(этот свиток)\nÿc1Надколотый рубинÿc0\n2 Эликсира\nÿc9Редкийÿc0/ÿc2Комплектныйÿc0/ÿc@Крафтовыйÿc0 пояс",
-        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc1碎裂的红宝石ÿc0\n2 个 ÿc4枫叶ÿc0\n2 个 灵药\nÿc4暗金ÿc0 腰带\n\n相同属性的手套\n->\n（此卷轴）\nÿc1碎裂的红宝石ÿc0\n2 个 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 腰带"
+        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc1碎裂的红宝石ÿc0\n2 个 ÿc4枫叶ÿc0\n2 个 灵药\nÿc4暗金ÿc0 腰带\n\n相同属性的手套\n->\n（此卷轴）\nÿc1碎裂的红宝石ÿc0\n2 个 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 腰带"
     },
     {
         "id": 30686,
@@ -17864,7 +17864,7 @@
         "jaJP": "同じモッドの手袋\n->\n（この巻物）\nÿc2欠けたエメラルドÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 ブーツ\n\n同じモッドの手袋\n->\n（この巻物）\nÿc2欠けたエメラルドÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 ブーツ",
         "ptBR": "Luvas com os mesmos mods\n->\n(este pergaminho)\nÿc2Esmeralda Lascadaÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nBotas ÿc4Únicasÿc0\n\nLuvas com os mesmos mods\n->\n(este pergaminho)\nÿc2Esmeralda Lascadaÿc0\n2 Elixires\nBotas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Перчатки с теми же свойствами\n->\n(этот свиток)\nÿc2Надколотый изумрудÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 сапоги\n\nПерчатки с теми же свойствами\n->\n(этот свиток)\nÿc2Надколотый изумрудÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 сапоги",
-        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的翡翠ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 靴子\n\n相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的翡翠ÿc0\n2 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 靴子"
+        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的翡翠ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 靴子\n\n相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的翡翠ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 靴子"
     },
     {
         "id": 30687,
@@ -17881,7 +17881,7 @@
         "jaJP": "同じモッドのベルト\n->\n（この巻物）\nÿc9欠けたトパーズÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 手袋\n\n同じモッドのベルト\n->\n（この巻物）\nÿc9欠けたトパーズÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 手袋",
         "ptBR": "Cinto com os mesmos mods\n->\n(este pergaminho)\nÿc9Topázio Lascadoÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nLuvas ÿc4Únicasÿc0\n\nCinto com os mesmos mods\n->\n(este pergaminho)\nÿc9Topázio Lascadoÿc0\n2 Elixires\nLuvas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Пояс с теми же свойствами\n->\n(этот свиток)\nÿc9Надколотый топазÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 перчатки\n\nПояс с теми же свойствами\n->\n(этот свиток)\nÿc9Надколотый топазÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 перчатки",
-        "zhCN": "相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄玉ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄玉ÿc0\n2 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 手套"
+        "zhCN": "相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄玉ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄玉ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 手套"
     },
     {
         "id": 30688,
@@ -17898,7 +17898,7 @@
         "jaJP": "同じモッドのベルト\n->\n（この巻物）\nÿcQ欠けたサファイアÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 ブーツ\n\n同じモッドのベルト\n->\n（この巻物）\nÿcQ欠けたサファイアÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 ブーツ",
         "ptBR": "Cinto com os mesmos mods\n->\n(este pergaminho)\nÿcQSafira Lascadaÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nBotas ÿc4Únicasÿc0\n\nCinto com os mesmos mods\n->\n(este pergaminho)\nÿcQSafira Lascadaÿc0\n2 Elixires\nBotas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Пояс с теми же свойствами\n->\n(этот свиток)\nÿcQНадколотый сапфирÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 сапоги\n\nПояс с теми же свойствами\n->\n(этот свиток)\nÿcQНадколотый сапфирÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 сапоги",
-        "zhCN": "相同属性的腰带\n->\n（此卷轴）\nÿcQ碎裂的蓝宝石ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 靴子\n\n相同属性的腰带\n->\n（此卷轴）\nÿcQ碎裂的蓝宝石ÿc0\n2 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 靴子"
+        "zhCN": "相同属性的腰带\n->\n（此卷轴）\nÿcQ碎裂的蓝宝石ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 靴子\n\n相同属性的腰带\n->\n（此卷轴）\nÿcQ碎裂的蓝宝石ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 靴子"
     },
     {
         "id": 30689,
@@ -17915,7 +17915,7 @@
         "jaJP": "同じモッドのブーツ\n->\n（この巻物）\nÿc;欠けたアメジストÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 手袋\n\n同じモッドのブーツ\n->\n（この巻物）\nÿc;欠けたアメジストÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 手袋",
         "ptBR": "Botas com os mesmos mods\n->\n(este pergaminho)\nÿc;Ametista Lascadaÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nLuvas ÿc4Únicasÿc0\n\nBotas com os mesmos mods\n->\n(este pergaminho)\nÿc;Ametista Lascadaÿc0\n2 Elixires\nLuvas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Сапоги с теми же свойствами\n->\n(этот свиток)\nÿc;Надколотый аметистÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 перчатки\n\nСапоги с теми же свойствами\n->\n(этот свиток)\nÿc;Надколотый аметистÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 перчатки",
-        "zhCN": "相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫水晶ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫水晶ÿc0\n2 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 手套"
+        "zhCN": "相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫水晶ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫水晶ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 手套"
     },
     {
         "id": 30690,
@@ -17932,7 +17932,7 @@
         "jaJP": "同じモッドのブーツ\n->\n（この巻物）\n欠けたダイヤモンド\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 ベルト\n\n同じモッドのブーツ\n->\n（この巻物）\n欠けたダイヤモンド\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 ベルト",
         "ptBR": "Botas com os mesmos mods\n->\n(este pergaminho)\nDiamante Lascado\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nCinto ÿc4Únicoÿc0\n\nBotas com os mesmos mods\n->\n(este pergaminho)\nDiamante Lascado\n2 Elixires\nCinto ÿc9Raroÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanalÿc0",
         "ruRU": "Сапоги с теми же свойствами\n->\n(этот свиток)\nНадколотый алмаз\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныйÿc0 пояс\n\nСапоги с теми же свойствами\n->\n(этот свиток)\nНадколотый алмаз\n2 Эликсира\nÿc9Редкийÿc0/ÿc2Комплектныйÿc0/ÿc@Крафтовыйÿc0 пояс",
-        "zhCN": "相同属性的靴子\n->\n（此卷轴）\n碎裂的钻石\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 腰带\n\n相同属性的靴子\n->\n（此卷轴）\n碎裂的钻石\n2 灵药\nÿc9稀有ÿc0/\uF006套装\uF007/\uF008手工\uF009 腰带"
+        "zhCN": "相同属性的靴子\n->\n（此卷轴）\n碎裂的钻石\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 腰带\n\n相同属性的靴子\n->\n（此卷轴）\n碎裂的钻石\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 腰带"
     },
     {
         "id": 30691,
@@ -23287,7 +23287,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "Дает +1% к урону заклинаний огня за каждые 5% сопротивления огню сверх предела",
-        "zhCN": "ÿc@圣化（饰品）"
+        "zhCN": "每超过上限 5% 的火焰抗性，获得 1% 火焰法术伤害"
     },
     {
         "id": 30985,
@@ -23304,7 +23304,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "0,5% от максимального здоровья в секунду. Макс. эффектов: 20\nпри ударе на 1 сек. при попадании по врагу, но теряете\nДает 15%–25% урона кровотечением за 1 сек. и +1 к здоровью",
-        "zhCN": "ÿc@圣化（饰品）"
+        "zhCN": "击中敌人时获得 15%-25% 强化伤害，持续 1 秒，但每秒失去 0.5% 生命最大值。最多叠加：20"
     },
     {
         "id": 30986,
@@ -23321,7 +23321,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "после каждого убийства. Макс. эффектов: 50\nДает 2–4 ед. физического урона к атакам на 2 сек.",
-        "zhCN": "ÿc@圣化（饰品）"
+        "zhCN": "每次击杀后获得 2-4 攻击物理伤害，持续 2 秒。最多叠加：50"
     },
     {
         "id": 30987,
@@ -23372,7 +23372,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "при ударе на 2 сек. Макс. эффектов: 25\nДает +4% к скорости атаки и +10% к урону",
-        "zhCN": "ÿc@圣化（饰品）"
+        "zhCN": "击中时获得 4% 攻击速度和 10% 强化伤害，持续 2 秒。最多叠加：25"
     },
     {
         "id": 30990,
@@ -23389,7 +23389,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "весь физический урон в урон холодом\n'Шквал топориков' и 'Призрачные топорики' теперь преобразуют",
-        "zhCN": "ÿc@圣化（饰品）"
+        "zhCN": "你的飞斧乱舞和幻影飞斧现在将所有物理伤害转化为冰霜伤害"
     },
     {
         "id": 30991,
@@ -23406,7 +23406,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "на 1 сек. при убийстве. Макс. эффектов: 10\nДает 25%–50% урона кровотечением за 1 сек.",
-        "zhCN": "ÿc@圣化（饰品）"
+        "zhCN": "击杀后获得 25%-50% 流血伤害，持续 1 秒。最多叠加：10"
     },
     {
         "id": 30992,
@@ -25258,7 +25258,7 @@
         "plPL": "Bonus Króla Lisza: zgładź Króla Lisza na poziomie trudności Piekło przy /players 8, aby zwiększyć efekty skalowania statystyk z 3. i 4. kręgu o 10%",
         "ptBR": "Bônus do Rei Lich: mate o Rei Lich na dificuldade Inferno com /players 8 para aumentar em 10% os efeitos de escalonamento de atributos dos seus tiers 3 e 4",
         "ruRU": "Бонус Короля-лича: убейте Короля-лича на сложности «Ад» при /players 8, чтобы увеличить эффекты масштабирования характеристик 3 и 4 ступени на 10%",
-        "zhCN": "巫妖王加成：在地狱难度、/players 8 下击杀巫妖王，使你第 3 和第 4 阶级的属性成长效果提高 10%",
+        "zhCN": "施法或引导时每秒获得 25% 冰霜法术伤害，最多可达 100%",
         "zhTW": "巫妖王加成：在地獄難度、/players 8 下擊殺巫妖王，使你第 3 與第 4 階級的屬性成長效果提高 10%"
     },
     {
@@ -25275,7 +25275,7 @@
         "plPL": "Bonus Króla Lisza: zgładź Króla Lisza na poziomie trudności Piekło przy /players 8, aby zwiększyć efekty skalowania statystyk z 3. i 4. kręgu o 10%",
         "ptBR": "Bônus do Rei Lich: mate o Rei Lich na dificuldade Inferno com /players 8 para aumentar em 10% os efeitos de escalonamento de atributos dos seus tiers 3 e 4",
         "ruRU": "Бонус Короля-лича: убейте Короля-лича на сложности «Ад» при /players 8, чтобы увеличить эффекты масштабирования характеристик 3 и 4 ступени на 10%",
-        "zhCN": "巫妖王加成：在地狱难度、/players 8 下击杀巫妖王，使你第 3 和第 4 阶级的属性成长效果提高 10%",
+        "zhCN": "击杀后持续 2 秒。最多叠加：50\n获得 20% 强化伤害、2% 生命最大值和 1% 魔法穿透",
         "zhTW": "巫妖王加成：在地獄難度、/players 8 下擊殺巫妖王，使你第 3 與第 4 階級的屬性成長效果提高 10%"
     },
     {
@@ -25292,7 +25292,7 @@
         "plPL": "Bonus Króla Lisza: zgładź Króla Lisza na poziomie trudności Piekło przy /players 8, aby zwiększyć efekty skalowania statystyk z 3. i 4. kręgu o 10%",
         "ptBR": "Bônus do Rei Lich: mate o Rei Lich na dificuldade Inferno com /players 8 para aumentar em 10% os efeitos de escalonamento de atributos dos seus tiers 3 e 4",
         "ruRU": "Бонус Короля-лича: убейте Короля-лича на сложности «Ад» при /players 8, чтобы увеличить эффекты масштабирования характеристик 3 и 4 ступени на 10%",
-        "zhCN": "巫妖王加成：在地狱难度、/players 8 下击杀巫妖王，使你第 3 和第 4 阶级的属性成长效果提高 10%",
+        "zhCN": "击杀后获得 10% 强化伤害和 2 点物理与魔法伤害减免，持续 10 秒。最多叠加：25",
         "zhTW": "巫妖王加成：在地獄難度、/players 8 下擊殺巫妖王，使你第 3 與第 4 階級的屬性成長效果提高 10%"
     },
     {
@@ -25309,7 +25309,7 @@
         "plPL": "Bonus Króla Lisza: zgładź Króla Lisza na poziomie trudności Piekło przy /players 8, aby zwiększyć efekty skalowania statystyk z 3. i 4. kręgu o 10%",
         "ptBR": "Bônus do Rei Lich: mate o Rei Lich na dificuldade Inferno com /players 8 para aumentar em 10% os efeitos de escalonamento de atributos dos seus tiers 3 e 4",
         "ruRU": "Бонус Короля-лича: убейте Короля-лича на сложности «Ад» при /players 8, чтобы увеличить эффекты масштабирования характеристик 3 и 4 ступени на 10%",
-        "zhCN": "巫妖王加成：在地狱难度、/players 8 下击杀巫妖王，使你第 3 和第 4 阶级的属性成长效果提高 10%",
+        "zhCN": "近战攻击和受击时获得 4% 法术伤害，持续 2 秒。最多叠加：25",
         "zhTW": "巫妖王加成：在地獄難度、/players 8 下擊殺巫妖王，使你第 3 與第 4 階級的屬性成長效果提高 10%"
     },
     {
@@ -25326,7 +25326,7 @@
         "plPL": "Bonus Króla Lisza: zgładź Króla Lisza na poziomie trudności Piekło przy /players 8, aby zwiększyć efekty skalowania statystyk z 3. i 4. kręgu o 10%",
         "ptBR": "Bônus do Rei Lich: mate o Rei Lich na dificuldade Inferno com /players 8 para aumentar em 10% os efeitos de escalonamento de atributos dos seus tiers 3 e 4",
         "ruRU": "Бонус Короля-лича: убейте Короля-лича на сложности «Ад» при /players 8, чтобы увеличить эффекты масштабирования характеристик 3 и 4 ступени на 10%",
-        "zhCN": "巫妖王加成：在地狱难度、/players 8 下击杀巫妖王，使你第 3 和第 4 阶级的属性成长效果提高 10%",
+        "zhCN": "你击中的生命低于 15% 的敌人会立即死亡",
         "zhTW": "巫妖王加成：在地獄難度、/players 8 下擊殺巫妖王，使你第 3 與第 4 階級的屬性成長效果提高 10%"
     },
     {
@@ -25343,7 +25343,7 @@
         "plPL": "Bonus Króla Lisza: zgładź Króla Lisza na poziomie trudności Piekło przy /players 8, aby zwiększyć efekty skalowania statystyk z 3. i 4. kręgu o 10%",
         "ptBR": "Bônus do Rei Lich: mate o Rei Lich na dificuldade Inferno com /players 8 para aumentar em 10% os efeitos de escalonamento de atributos dos seus tiers 3 e 4",
         "ruRU": "Бонус Короля-лича: убейте Короля-лича на сложности «Ад» при /players 8, чтобы увеличить эффекты масштабирования характеристик 3 и 4 ступени на 10%",
-        "zhCN": "巫妖王加成：在地狱难度、/players 8 下击杀巫妖王，使你第 3 和第 4 阶级的属性成长效果提高 10%",
+        "zhCN": "沙暴改为降低火焰抗性而非物理抗性\n龙卷风、沙暴和灾变改为造成火焰伤害",
         "zhTW": "巫妖王加成：在地獄難度、/players 8 下擊殺巫妖王，使你第 3 與第 4 階級的屬性成長效果提高 10%"
     },
     {
@@ -25360,7 +25360,7 @@
         "plPL": "Bonus Króla Lisza: zgładź Króla Lisza na poziomie trudności Piekło przy /players 8, aby zwiększyć efekty skalowania statystyk z 3. i 4. kręgu o 10%",
         "ptBR": "Bônus do Rei Lich: mate o Rei Lich na dificuldade Inferno com /players 8 para aumentar em 10% os efeitos de escalonamento de atributos dos seus tiers 3 e 4",
         "ruRU": "Бонус Короля-лича: убейте Короля-лича на сложности «Ад» при /players 8, чтобы увеличить эффекты масштабирования характеристик 3 и 4 ступени на 10%",
-        "zhCN": "巫妖王加成：在地狱难度、/players 8 下击杀巫妖王，使你第 3 和第 4 阶级的属性成长效果提高 10%",
+        "zhCN": "你不能再直接使用狂热挥击",
         "zhTW": "巫妖王加成：在地獄難度、/players 8 下擊殺巫妖王，使你第 3 與第 4 階級的屬性成長效果提高 10%"
     },
     {

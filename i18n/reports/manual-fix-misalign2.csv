@@ -1,0 +1,18 @@
+﻿file,key,field,value,note
+item-modifiers.json,keeperofthetidesdesc,zhCN,施法或引导时每秒获得 25% 冰霜法术伤害，最多可达 100%,错位占位“巫妖王加成”，按 enUS 重译
+item-modifiers.json,soulharvest,zhCN,击杀后获得 10% 强化伤害和 2 点物理与魔法伤害减免，持续 10 秒。最多叠加：25,错位占位，按 enUS 重译并重排
+item-modifiers.json,thebattlebranchdesc,zhCN,近战攻击和受击时获得 4% 法术伤害，持续 2 秒。最多叠加：25,错位占位，按 enUS 重译并重排
+item-modifiers.json,cullingstrike15,zhCN,你击中的生命低于 15% 的敌人会立即死亡,错位占位，按 enUS 重译
+item-modifiers.json,burningsandsdesc,zhCN,"沙暴改为降低火焰抗性而非物理抗性
+龙卷风、沙暴和灾变改为造成火焰伤害",错位占位，按 enUS 重译
+item-modifiers.json,dragonstaffdesc,zhCN,你不能再直接使用狂热挥击,错位占位，按 enUS 重译
+skills.json,divinitylightradiusbonus,zhCN,照亮范围加成：%+d,light radius 统一为照亮范围
+item-modifiers.json,widowmakerdesc,zhCN,"命中值上限为 500 万点
+每 5000 点命中值获得 +1 最大伤害，",attack rating 统一为命中值
+item-modifiers.json,mangsonglessondesc,zhCN,"你的最低元素技能伤害每有 1 点，获得 1 点生命和法力
+每有 1 点未使用的技能点数，获得 1% 总法术伤害",法力值→法力；spell damage→法术伤害
+item-modifiers.json,ledgertier3,zhCN,"ÿc@使用完美宝石和至少 10,000 次击杀来变换以获得奖励",千分位改用半角逗号
+item-modifiers.json,ledgertier4,zhCN,"ÿc@使用 2 个完美宝石和至少 50,000 次击杀来变换以获得奖励",千分位改用半角逗号
+item-modifiers.json,ledgertier5,zhCN,"ÿc@使用 3 个完美宝石和至少 100,000 次击杀来变换以获得奖励",千分位改用半角逗号
+item-modifiers.json,ledgertier6,zhCN,"ÿc@使用 4 个完美宝石和至少 1,000,000 次击杀来变换以获得奖励",千分位改用半角逗号
+item-modifiers.json,ledgertier7,zhCN,"ÿc@使用枫叶和至少 10,000,000 次击杀来变换以获得奖励",千分位改用半角逗号
