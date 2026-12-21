@@ -107,11 +107,24 @@ official_only    2877
 `status`：
 
 - `locked`：已确认且当前值与官方一致，必须遵守；
-- `provisional`：待评审。
+- `provisional`：待评审（含 mod 改名、mod 新增技能）。
 
-`match` 为 `SAME`/`DIFF`，表示 ESR 当前值与官方是否一致；`note` 标记 `official-issue` 等评审说明。
+`match` 为 `SAME`/`DIFF`，表示 ESR 当前值与官方是否一致。
 
-当前 36 条核心术语；后续按文件评审逐步扩充。禁用词（除非 overrides 登记）：
+当前 158 条，按 `note` 分类：
+
+| note | 条数 | 说明 |
+|---|---|---|
+| （空） | 33 | 核心属性与资源术语 |
+| `技能名` | 38 | 官方技能名；2 条与官方译名不同（雷电爪/闪电爪、雷电网/闪电网） |
+| `mod 新增技能` | 27 | ESR 独有技能，`status=provisional` |
+| `mod 改名，官方译名不适用` | 1 | `Hunger` 改为 `Primal Savagery`（原始狂暴） |
+| `UI 标签` | 48 | 生命、法力、力量、属性、抗性等界面固定词 |
+| `状态名` | 8 | 冰冷时间、冻结时间、击晕时间、毒素伤害、减速、诅咒、所有抗性 |
+
+状态名以 `StrSkill*` 与 `monsters` 的短词条为来源；`Burning`、`Knockback` 等已由核心术语或词缀条目覆盖。
+
+禁用词（除非 overrides 登记）：
 
 - 非 Life 的“生命值”；
 - 非 Mana 的“魔法值”；
