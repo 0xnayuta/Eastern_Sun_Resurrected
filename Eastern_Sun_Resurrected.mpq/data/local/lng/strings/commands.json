@@ -779,7 +779,7 @@
     "jaJP": "チャンネル「%s」の参加者:",
     "ptBR": "Membros no canal [%s]:",
     "ruRU": "Участники канала [%s]:",
-    "zhCN": "频道中的成员[%s]:"
+    "zhCN": "频道中的成员[%s]："
   },
   {
     "id": 25046,
@@ -1884,7 +1884,7 @@
     "jaJP": "あなたは%s（%s）です。",
     "ptBR": "Você é %s (%s).",
     "ruRU": "Вы – %s (%s).",
-    "zhCN": "你是%s (%s)。"
+    "zhCN": "你是%s（%s）。"
   },
   {
     "id": 25114,
@@ -1901,7 +1901,7 @@
     "jaJP": "入力した情報「%s」に一致するユーザーが複数見つかりました。BattleTagを省略なしで入力してください。",
     "ptBR": "Vários usuários corresponderam ao nome %s. Use uma BattleTag completa.",
     "ruRU": "Найдено несколько пользователей с таким именем. Пожалуйста, укажите полный BattleTag.",
-    "zhCN": "有多名用户匹配名称, %s。请使用一个完整的战网昵称。"
+    "zhCN": "有多名用户匹配名称，%s。请使用一个完整的战网昵称。"
   },
   {
     "id": 25115,
@@ -2700,7 +2700,7 @@
     "jaJP": "チャンネル%sへの%sからの招待を拒否しました。",
     "ptBR": "Você recusou um convite de %s para o canal %s.",
     "ruRU": "Вы отклонили приглашение в канал %s от игрока %s.",
-    "zhCN": "你拒绝了%s频道的邀请 (来自%s)。"
+    "zhCN": "你拒绝了%s频道的邀请（来自%s）。"
   },
   {
     "id": 25162,
@@ -2717,7 +2717,7 @@
     "jaJP": "チャンネル%sへの%sからの招待を拒否できませんでした。",
     "ptBR": "Não foi possível recusar o convite de %s para o canal %s.",
     "ruRU": "Не удалось отклонить приглашение в канал %s от игрока %s.",
-    "zhCN": "无法拒绝%s频道的邀请 (来自%s)。"
+    "zhCN": "无法拒绝%s频道的邀请（来自%s）。"
   },
   {
     "id": 25163,
@@ -2734,7 +2734,7 @@
     "jaJP": "チャンネル%sへの%sからの招待を承諾しました。",
     "ptBR": "Você aceitou um convite de %s para o canal %s.",
     "ruRU": "Вы приняли приглашение в канал %s от игрока %s.",
-    "zhCN": "你接受了%s频道的邀请 (来自%s)。"
+    "zhCN": "你接受了%s频道的邀请（来自%s）。"
   },
   {
     "id": 25164,
@@ -2751,7 +2751,7 @@
     "jaJP": "チャンネル%sへの%sからの招待を承諾できませんでした。",
     "ptBR": "Não foi possível aceitar o convite de %s para o canal %s.",
     "ruRU": "Не удалось принять приглашение в канал %s от игрока %s.",
-    "zhCN": "无法接受%s频道的邀请 (来自%s)。"
+    "zhCN": "无法接受%s频道的邀请（来自%s）。"
   },
   {
     "id": 25165,
@@ -3193,7 +3193,7 @@
     "jaJP": "%Y/%m/%d %I:%M%p",
     "ptBR": "%d/%m/%Y %H:%M",
     "ruRU": "%I:%M %p %d/%m/%Y",
-    "zhCN": "%Y/%m/%d %I:%M%p"
+    "zhCN": "%Y/%m/%d %I：%M%p"
   },
   {
     "id": 25192,
@@ -3465,7 +3465,7 @@
     "jaJP": "FPS: %d",
     "ptBR": "FPS: %d",
     "ruRU": "FPS: %d",
-    "zhCN": "FPS: %d"
+    "zhCN": "FPS：%d"
   },
   {
     "id": 26386,
@@ -3482,7 +3482,7 @@
     "jaJP": "Ping: %d",
     "ptBR": "Ping: %d",
     "ruRU": "Ping: %d",
-    "zhCN": "Ping: %d"
+    "zhCN": "Ping：%d"
   },
   {
     "id": 26387,
@@ -3499,7 +3499,7 @@
     "jaJP": "Phys: %u / %u m",
     "ptBR": "Memória física: %u / %u m",
     "ruRU": "Phys: %u / %u m",
-    "zhCN": "Phys: %u / %u m"
+    "zhCN": "Phys：%u / %u m"
   },
   {
     "id": 26388,
@@ -3516,7 +3516,7 @@
     "jaJP": "Page: %u / %u m",
     "ptBR": "Página: %u / %u m",
     "ruRU": "Page: %u / %u m",
-    "zhCN": "Page: %u / %u m"
+    "zhCN": "Page：%u / %u m"
   },
   {
     "id": 26389,
@@ -3533,7 +3533,7 @@
     "jaJP": "Video: %s",
     "ptBR": "Vídeo: %s",
     "ruRU": "Video: %s",
-    "zhCN": "Video: %s"
+    "zhCN": "Video：%s"
   },
   {
     "id": 26390,
@@ -3618,7 +3618,7 @@
     "jaJP": "Tile Cache: (%.2fK) %3.2f%%, Misses: %d, %d percent utilized",
     "ptBR": "Cache de Bloco: (%.2fK) %3.2f%%, Perdas: %d, %d% utilizado",
     "ruRU": "Tile Cache: (%.2fK) %3.2f%%, Misses: %d, %d percent utilized",
-    "zhCN": "Tile Cache: (%.2fK) %3.2f%%, Misses: %d, %d percent utilized"
+    "zhCN": "Tile Cache：（%.2fK）%3.2f%%，Misses：%d，%d percent utilized"
   },
   {
     "id": 27001,

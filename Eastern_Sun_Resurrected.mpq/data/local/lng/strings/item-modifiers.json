@@ -30,7 +30,7 @@
         "plPL": "Wkładka (%i)",
         "ptBR": "Ensocketado (%i)",
         "ruRU": "Гнезд: %i",
-        "zhCN": "镶孔 (%i)",
+        "zhCN": "镶孔（%i）",
         "zhTW": "插槽 (%i)"
     },
     {
@@ -81,7 +81,7 @@
         "plPL": "Naładowania:",
         "ptBR": "Cargas:",
         "ruRU": "Зарядов:",
-        "zhCN": "充能:",
+        "zhCN": "充能：",
         "zhTW": "充能："
     },
     {
@@ -98,7 +98,7 @@
         "plPL": "Trwałość: %i z %i",
         "ptBR": "Durabilidade: %i de %i",
         "ruRU": "Прочность: %i из %i",
-        "zhCN": "耐久度: %i / %i",
+        "zhCN": "耐久度：%i / %i",
         "zhTW": "耐久度：%i / %i"
     },
     {
@@ -115,7 +115,7 @@
         "plPL": "Wymagana Siła: %d",
         "ptBR": "Força Requerida: %d",
         "ruRU": "Требуемая сила: %d",
-        "zhCN": "需要力量: %d",
+        "zhCN": "需要力量：%d",
         "zhTW": "所需力量: %d"
     },
     {
@@ -132,7 +132,7 @@
         "plPL": "Wymagana Zręczność: %d",
         "ptBR": "Destreza Requerida: %d",
         "ruRU": "Требуемая ловкость: %d",
-        "zhCN": "需要敏捷: %d",
+        "zhCN": "需要敏捷：%d",
         "zhTW": "所需敏捷: %d"
     },
     {
@@ -149,7 +149,7 @@
         "plPL": "Obrażenia:",
         "ptBR": "Dano:",
         "ruRU": "Урон:",
-        "zhCN": "伤害:",
+        "zhCN": "伤害：",
         "zhTW": "傷害："
     },
     {
@@ -166,7 +166,7 @@
         "plPL": "Obrona: %d",
         "ptBR": "Defesa: %d",
         "ruRU": "Защита: %d",
-        "zhCN": "防御: %d",
+        "zhCN": "防御：%d",
         "zhTW": "防禦: %d"
     },
     {
@@ -183,7 +183,7 @@
         "plPL": "Ilość: %d z %d",
         "ptBR": "Quantidade: %d de %d",
         "ruRU": "Количество: %d из %d",
-        "zhCN": "数量: %d/%d",
+        "zhCN": "数量：%d/%d",
         "zhTW": "數量：%d 的 %d"
     },
     {
@@ -234,7 +234,7 @@
         "plPL": "Obrażenia jednoręczne: %d do %d",
         "ptBR": "Dano com uma Mão: %d a %d",
         "ruRU": "Одноручный урон: %d–%d",
-        "zhCN": "单手伤害: %d - %d",
+        "zhCN": "单手伤害：%d - %d",
         "zhTW": "單手傷害：%d 到 %d"
     },
     {
@@ -251,7 +251,7 @@
         "plPL": "Obrażenia dwuręczne: %d do %d",
         "ptBR": "Dano de Duas Mãos: %d a %d",
         "ruRU": "Двуручный урон: %d–%d",
-        "zhCN": "双手伤害: %d - %d",
+        "zhCN": "双手伤害：%d - %d",
         "zhTW": "雙手傷害：%d 到 %d"
     },
     {
@@ -268,7 +268,7 @@
         "plPL": "Zadawane obrażenia rzutem: %d",
         "ptBR": "Dano de Arremesso: %d",
         "ruRU": "Урон при метании: %d",
-        "zhCN": "投掷伤害: %d",
+        "zhCN": "投掷伤害：%d",
         "zhTW": "投擲傷害：%d"
     },
     {
@@ -285,7 +285,7 @@
         "plPL": "Obrażenia od Uderzenia: %d do %d",
         "ptBR": "Dano de Golpe: %d a %d",
         "ruRU": "Урон от Возмездия: %d–%d",
-        "zhCN": "盾击伤害: %d - %d",
+        "zhCN": "盾击伤害：%d - %d",
         "zhTW": "擊打傷害：%d 到 %d"
     },
     {
@@ -302,7 +302,7 @@
         "plPL": "Wymagany poziom: %d",
         "ptBR": "Nível Requerido: %d",
         "ruRU": "Требуемый уровень: %d",
-        "zhCN": "需要等级: %d",
+        "zhCN": "需要等级：%d",
         "zhTW": "所需等级：%d"
     },
     {
@@ -2886,7 +2886,7 @@
         "plPL": "(Tylko Amazonka)",
         "ptBR": "(Apenas Amazon)",
         "ruRU": "(Только для амазонок)",
-        "zhCN": "(仅限亚马逊)",
+        "zhCN": "（仅限亚马逊）",
         "zhTW": "（亞馬遜專用）"
     },
     {
@@ -2903,7 +2903,7 @@
         "plPL": "(Tylko dla Czarodziejki)",
         "ptBR": "(Somente para Feiticeira)",
         "ruRU": "(Только для волшебниц)",
-        "zhCN": "(仅限巫师)",
+        "zhCN": "（仅限巫师）",
         "zhTW": "（只有女巫）"
     },
     {
@@ -2920,7 +2920,7 @@
         "plPL": "(Tylko dla Nekromanty)",
         "ptBR": "(Somente Necromante)",
         "ruRU": "(Только для некромантов)",
-        "zhCN": "(仅限死灵法师)",
+        "zhCN": "（仅限死灵法师）",
         "zhTW": "（只限死靈法師）"
     },
     {
@@ -2937,7 +2937,7 @@
         "plPL": "(Tylko dla Paladyna)",
         "ptBR": "(Somente Paladino)",
         "ruRU": "(Только для паладинов)",
-        "zhCN": "(仅限圣骑士)",
+        "zhCN": "（仅限圣骑士）",
         "zhTW": "（僧侶專用）"
     },
     {
@@ -2954,7 +2954,7 @@
         "plPL": "(Tylko dla Barbarzyńcy)",
         "ptBR": "(Apenas para Bárbaro)",
         "ruRU": "(Только для варваров)",
-        "zhCN": "(仅限野蛮人)",
+        "zhCN": "（仅限野蛮人）",
         "zhTW": "（僅限野蠻人）"
     },
     {
@@ -2971,7 +2971,7 @@
         "plPL": "(Tylko dla Druida)",
         "ptBR": "(Apenas Druida)",
         "ruRU": "(Только для друидов)",
-        "zhCN": "(仅限德鲁伊)",
+        "zhCN": "（仅限德鲁伊）",
         "zhTW": "（僧侶專用）"
     },
     {
@@ -2988,7 +2988,7 @@
         "plPL": "(Tylko dla Zabójcy)",
         "ptBR": "(Somente para Assassina)",
         "ruRU": "(Только для ассасинов)",
-        "zhCN": "(仅限猎法者)",
+        "zhCN": "（仅限猎法者）",
         "zhTW": "（僧侶專用）"
     },
     {
@@ -3124,7 +3124,7 @@
         "plPL": "%+d%% do Oceny Ataku przeciwko",
         "ptBR": "%+d%% para Classificação de Ataque contra",
         "ruRU": "%+d%% к рейтингу атаки против",
-        "zhCN": "%+d%% 提高命中值, 对",
+        "zhCN": "%+d%% 提高命中值，对",
         "zhTW": "%+d%% 攻擊評價對於"
     },
     {
@@ -3141,7 +3141,7 @@
         "plPL": "%+d%% do obrażeń przeciwko",
         "ptBR": "%+d%% de Dano contra",
         "ruRU": "%+d%% к урону против",
-        "zhCN": "%+d%% 提高伤害, 对",
+        "zhCN": "%+d%% 提高伤害，对",
         "zhTW": "%+d%% 對於傷害"
     },
     {
@@ -3379,7 +3379,7 @@
         "plPL": "Szansa na Blok: %+d%%",
         "ptBR": "Chance de Bloqueio: %+d%%",
         "ruRU": "Вероятность блока: %+d%%",
-        "zhCN": "格挡几率: %+d%%",
+        "zhCN": "格挡几率：%+d%%",
         "zhTW": "格擋機率：%+d%%"
     },
     {
@@ -3515,7 +3515,7 @@
         "plPL": "(W oparciu o poziom postaci)",
         "ptBR": "(Baseado no Nível do Personagem)",
         "ruRU": "(зависит от уровня персонажа)",
-        "zhCN": "(基于角色等级)",
+        "zhCN": "（基于角色等级）",
         "zhTW": "（基於角色等級）"
     },
     {
@@ -3702,7 +3702,7 @@
         "plPL": "Poziom %d %s (%d/%d Naładowań)",
         "ptBR": "Nível %d %s (%d/%d Cargas)",
         "ruRU": "Ур. %d: %s (%d/%d зарядов)",
-        "zhCN": "%d级%s (%d/%d 次充能)",
+        "zhCN": "%d级%s（%d/%d 次充能）",
         "zhTW": "等級 %d %s (%d/%d 次數)"
     },
     {
@@ -3770,7 +3770,7 @@
         "plPL": "Obrażenia od kopnięcia: %d-%d",
         "ptBR": "Dano de chute: %d a %d",
         "ruRU": "Урон от удара ногой: %d–%d",
-        "zhCN": "脚踢伤害: %d - %d",
+        "zhCN": "脚踢伤害：%d - %d",
         "zhTW": "踢擊傷害：%d - %d 點"
     },
     {
@@ -3889,7 +3889,7 @@
         "plPL": "Eteryczny (Nie można naprawić)",
         "ptBR": "Etéreo (Não Pode Ser Reparado)",
         "ruRU": "Эфирный (нельзя починить)",
-        "zhCN": "无形的 (无法修复)",
+        "zhCN": "无形的（无法修复）",
         "zhTW": "虛無的（無法修復）"
     },
     {
@@ -3957,7 +3957,7 @@
         "plPL": "Eteryczny (Nie można naprawić), Włożony (%i)",
         "ptBR": "Etereo (Não Pode Ser Reparado), Encaixotado (%i)",
         "ruRU": "Эфирный (нельзя починить), гнезд: %i",
-        "zhCN": "无形的 (无法修复), 镶孔 (%i)",
+        "zhCN": "无形的（无法修复），镶孔（%i）",
         "zhTW": "虛無 (無法修復)，鑲嵌 (%i)"
     },
     {
@@ -3974,7 +3974,7 @@
         "plPL": "Zadawane obrażenia rzutem: %d do %d",
         "ptBR": "Dano de Lançamento: %d a %d",
         "ruRU": "Урон при метании: %d–%d",
-        "zhCN": "投掷伤害: %d - %d",
+        "zhCN": "投掷伤害：%d - %d",
         "zhTW": "投擲傷害：%d 到 %d"
     },
     {
@@ -4349,7 +4349,7 @@
         "jaJP": "ÿcU(%s-%s)ÿc3",
         "ptBR": "ÿcU(%s-%s)ÿc3",
         "ruRU": "ÿcU(%s-%s)ÿc3",
-        "zhCN": "ÿcU(%s-%s)ÿc3"
+        "zhCN": "ÿcU（%s-%s）ÿc3"
     },
     {
         "id": 27998,
@@ -4366,7 +4366,7 @@
         "jaJP": "防御力: ÿcU(%d-%d)ÿc3",
         "ptBR": "Defesa: ÿcU(%d-%d)ÿc3",
         "ruRU": "Защита: ÿcU(%d-%d)ÿc3",
-        "zhCN": "防御: ÿcU(%d-%d)ÿc3"
+        "zhCN": "防御：ÿcU（%d-%d）ÿc3"
     },
     {
         "id": 28014,
@@ -4434,7 +4434,7 @@
         "jaJP": "以下のうち%s: ",
         "ptBR": "%s do seguinte:",
         "ruRU": "%s из следующих свойств:",
-        "zhCN": "以下属性中的%s: "
+        "zhCN": "以下属性中的%s："
     },
     {
         "id": 28084,
@@ -7034,7 +7034,7 @@
         "plPL": "ÿc@Całkowite zabójstwa:",
         "ptBR": "ÿc@Total de Mortes:",
         "ruRU": "ÿc@Всего убийств:",
-        "zhCN": "ÿc@总击杀数:",
+        "zhCN": "ÿc@总击杀数：",
         "zhTW": "ÿc@總擊殺："
     },
     {
@@ -7085,7 +7085,7 @@
         "plPL": "ÿc@Przemień z doskonałym klejnotem i co najmniej 10.000 zabójstw dla bonusu",
         "ptBR": "ÿc@Transmute com uma Joia Perfeita e pelo menos 10.000 mortes para um bônus",
         "ruRU": "ÿc@Смешайте в кубе с совершенным самоцветом при не менее 10 000 убийствах для получения бонуса",
-        "zhCN": "ÿc@使用完美宝石和至少 10,000 次击杀来变换以获得奖励",
+        "zhCN": "ÿc@使用完美宝石和至少 10，000 次击杀来变换以获得奖励",
         "zhTW": "ÿc@與一顆完美寶石及至少 10,000 次擊殺進行轉化以獲得獎勵"
     },
     {
@@ -7102,7 +7102,7 @@
         "plPL": "ÿc@Transmutuj z 2 idealnymi klejnotami i co najmniej 50.000 zabójstw dla bonusu",
         "ptBR": "ÿc@Transmute com 2 Gemas Perfeitas e pelo menos 50.000 mortes para um bônus",
         "ruRU": "ÿc@Смешайте в кубе с 2 совершенными самоцветами при не менее 50 000 убийствах для получения бонуса",
-        "zhCN": "ÿc@使用 2 个完美宝石和至少 50,000 次击杀来变换以获得奖励",
+        "zhCN": "ÿc@使用 2 个完美宝石和至少 50，000 次击杀来变换以获得奖励",
         "zhTW": "ÿc@用2顆完美寶石和至少50,000次擊殺進行轉化以獲得獎勵"
     },
     {
@@ -7119,7 +7119,7 @@
         "plPL": "ÿc@Transmutuj z 3 Perfekcyjnymi Klejnotami i co najmniej 100.000 zabójstw dla bonusu",
         "ptBR": "ÿc@Transmute com 3 Gemas Perfeitas e pelo menos 100.000 mortes para um bônus",
         "ruRU": "ÿc@Смешайте в кубе с 3 совершенными самоцветами при не менее 100 000 убийствах для получения бонуса",
-        "zhCN": "ÿc@使用 3 个完美宝石和至少 100,000 次击杀来变换以获得奖励",
+        "zhCN": "ÿc@使用 3 个完美宝石和至少 100，000 次击杀来变换以获得奖励",
         "zhTW": "ÿc@用3顆完美寶石和至少100,000次擊殺進行轉化以獲得獎勵"
     },
     {
@@ -7136,7 +7136,7 @@
         "plPL": "ÿc@Transmutuj z 4 Doskonałymi Klejnotami i co najmniej 1.000.000 zabójstw dla bonusu",
         "ptBR": "ÿc@Transmute com 4 Gemas Perfeitas e pelo menos 1.000.000 mortes para um bônus",
         "ruRU": "ÿc@Смешайте в кубе с 4 совершенными самоцветами при не менее 1 000 000 убийствах для получения бонуса",
-        "zhCN": "ÿc@使用 4 个完美宝石和至少 1,000,000 次击杀来变换以获得奖励",
+        "zhCN": "ÿc@使用 4 个完美宝石和至少 1，000，000 次击杀来变换以获得奖励",
         "zhTW": "ÿc@用 4 顆完美寶石和至少 1,000,000 次擊殺進行轉化以獲得獎勵"
     },
     {
@@ -7153,7 +7153,7 @@
         "plPL": "ÿc@Przemień za pomocą Liścia Klonowego i przynajmniej 10.000.000 zabójstw, aby otrzymać bonus",
         "ptBR": "ÿc@Transmute com uma Folha de Bordo e pelo menos 10.000.000 mortes para um bônus",
         "ruRU": "ÿc@Смешайте в кубе с Кленовым листом при не менее 10 000 000 убийствах для получения бонуса",
-        "zhCN": "ÿc@使用枫叶和至少 10,000,000 次击杀来变换以获得奖励",
+        "zhCN": "ÿc@使用枫叶和至少 10，000，000 次击杀来变换以获得奖励",
         "zhTW": "ÿc@用楓葉和至少 10,000,000 次擊殺進行轉化以獲得獎勵"
     },
     {
@@ -7255,7 +7255,7 @@
         "plPL": "ÿc@Złapane Kamienie Dusz Pradawnych: 1/10",
         "ptBR": "ÿc@Almas Primordiais Capturadas: 1/10",
         "ruRU": "ÿc@Собрано Первородных камней душ: 1/10",
-        "zhCN": "ÿc@原始灵魂石捕获: 1/10",
+        "zhCN": "ÿc@原始灵魂石捕获：1/10",
         "zhTW": "ÿc@捕獲的原始靈魂石：1/10"
     },
     {
@@ -7272,7 +7272,7 @@
         "plPL": "ÿc@Złapane Kamienie Duszy Pradawnych: 2/10",
         "ptBR": "ÿc@Almas Primordiais Capturadas: 2/10",
         "ruRU": "ÿc@Собрано Первородных камней душ: 2/10",
-        "zhCN": "ÿc@原始灵魂石捕获: 2/10",
+        "zhCN": "ÿc@原始灵魂石捕获：2/10",
         "zhTW": "ÿc@捕獲的原始靈魂石：2/10"
     },
     {
@@ -7289,7 +7289,7 @@
         "plPL": "ÿc@Złapane Kamienie Duszy Pradawnych: 3/10",
         "ptBR": "ÿc@Almas Primordiais Capturadas: 3/10",
         "ruRU": "ÿc@Собрано Первородных камней душ: 3/10",
-        "zhCN": "ÿc@原始灵魂石捕获: 3/10",
+        "zhCN": "ÿc@原始灵魂石捕获：3/10",
         "zhTW": "ÿc@捕獲的原始靈魂石：3/10"
     },
     {
@@ -7306,7 +7306,7 @@
         "plPL": "ÿc@Złapane Kamienie Dusz Pradawnych: 4/10",
         "ptBR": "ÿc@Almas Primordiais Capturadas: 4/10",
         "ruRU": "ÿc@Собрано Первородных камней душ: 4/10",
-        "zhCN": "ÿc@原始灵魂石捕获: 4/10",
+        "zhCN": "ÿc@原始灵魂石捕获：4/10",
         "zhTW": "ÿc@捕獲的原始靈魂石：4/10"
     },
     {
@@ -7323,7 +7323,7 @@
         "plPL": "ÿc@Złapane Kamienie Duszy Pradawnych: 5/10",
         "ptBR": "ÿc@Almas Primordiais Capturadas: 5/10",
         "ruRU": "ÿc@Собрано Первородных камней душ: 5/10",
-        "zhCN": "ÿc@原始灵魂石捕获: 5/10",
+        "zhCN": "ÿc@原始灵魂石捕获：5/10",
         "zhTW": "ÿc@捕獲的原始靈魂石：5/10"
     },
     {
@@ -7340,7 +7340,7 @@
         "plPL": "ÿc@Złapane Kamienie Duszy Pradawnych: 6/10",
         "ptBR": "ÿc@Almas Primordiais Capturadas: 6/10",
         "ruRU": "ÿc@Собрано Первородных камней душ: 6/10",
-        "zhCN": "ÿc@原始灵魂石捕获: 6/10",
+        "zhCN": "ÿc@原始灵魂石捕获：6/10",
         "zhTW": "ÿc@原始靈魂石 捕獲：6/10"
     },
     {
@@ -7357,7 +7357,7 @@
         "plPL": "ÿc@Złapane Kamienie Duszy Pradawnych: 7/10",
         "ptBR": "ÿc@Almas Primordiais Capturadas: 7/10",
         "ruRU": "ÿc@Собрано Первородных камней душ: 7/10",
-        "zhCN": "ÿc@原始灵魂石捕获: 7/10",
+        "zhCN": "ÿc@原始灵魂石捕获：7/10",
         "zhTW": "ÿc@捕獲的原始靈魂石：7/10"
     },
     {
@@ -7374,7 +7374,7 @@
         "plPL": "ÿc@Złapane Kamienie Duszy Pradawnych: 8/10",
         "ptBR": "ÿc@Almas Primordiais Capturadas: 8/10",
         "ruRU": "ÿc@Собрано Первородных камней душ: 8/10",
-        "zhCN": "ÿc@原始灵魂石捕获: 8/10",
+        "zhCN": "ÿc@原始灵魂石捕获：8/10",
         "zhTW": "ÿc@捕獲的原始靈魂石：8/10"
     },
     {
@@ -7391,7 +7391,7 @@
         "plPL": "ÿc@Złapane Kamienie Duszy Pradawnych: 9/10",
         "ptBR": "ÿc@Almas Primordiais Capturadas: 9/10",
         "ruRU": "ÿc@Собрано Первородных камней душ: 9/10",
-        "zhCN": "ÿc@原始灵魂石捕获: 9/10",
+        "zhCN": "ÿc@原始灵魂石捕获：9/10",
         "zhTW": "ÿc@捕獲的原始靈魂石：9/10"
     },
     {
@@ -7408,7 +7408,7 @@
         "plPL": "ÿc@Złapane Kamienie Duszy Pramaterii: 10/10",
         "ptBR": "ÿc@Almas Primordiais Capturadas: 10/10",
         "ruRU": "ÿc@Собрано Первородных камней душ: 10/10",
-        "zhCN": "ÿc@原始灵魂石捕获: 10/10",
+        "zhCN": "ÿc@原始灵魂石捕获：10/10",
         "zhTW": "ÿc@捕獲的原始靈魂石：10/10"
     },
     {
@@ -13359,7 +13359,7 @@
         "jaJP": "ÿc5ゾーンをリフレッシュするにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換すると、エンドゲームエリアへの恒久的なポータルが開きます    \n\nÿc0ÿc9トレジャーゴブリンを含む可能性があります    \n\nÿc0ドロップバイアス: クラブとハンマー ÿc4古代クーポンÿc0、 ÿc5シャドウクォーツÿc0鉱石    \nモンスター レベル: ÿc2100",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Pode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de queda: Clava e Martelo ÿc4Cupons Antigosÿc0, ÿc5Minérios de Quartzo Sombrioÿc0    \nNível do Monstro: ÿc2100",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Могут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: дубины и молоты — ÿc4Древние купоныÿc0, руды ÿc5Теневого кварцаÿc0\nУровень монстров: ÿc2100",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 棍棒和大锤 ÿc4古代兑换券ÿc0, ÿc5暗影石英ÿc0 矿石\n怪物等级： ÿc2100"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 棍棒和大锤 ÿc4古代兑换券ÿc0，ÿc5暗影石英ÿc0 矿石\n怪物等级： ÿc2100"
     },
     {
         "id": 30421,
@@ -13376,7 +13376,7 @@
         "jaJP": "ÿc5ゾーンをリフレッシュするにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自身と変換することで、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc0ボスルームにはランダムなティア1ボスが2体含まれています    \nÿc9トレジャーゴブリンが含まれる可能性があります    \n\nÿc0ドロップバイアス: 投擲武器 ÿc4古代クーポンÿc0、ÿc4脈動するオパールÿc0鉱石    \nÿc0モンスターのレベル: ÿc9102",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0A sala do chefe contém dois chefes aleatórios de nível 1    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de Drop: Arma de Arremesso ÿc4Cupons Antigosÿc0, ÿc4Minérios de Opala Pulsanteÿc0    \nÿc0Nível do Monstro: ÿc9102",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0В зале босса находятся два случайных босса 1-й ступени\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: метательное оружие — ÿc4Древние купоныÿc0, руды ÿc4Пульсирующего опалаÿc0\nÿc0Уровень монстров: ÿc9102",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间包含两个随机的一阶首领\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 投掷武器 ÿc4古代兑换券ÿc0, ÿc4脉动蛋白ÿc0 矿石\nÿc0怪物等级： ÿc9102"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间包含两个随机的一阶首领\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 投掷武器 ÿc4古代兑换券ÿc0，ÿc4脉动蛋白ÿc0 矿石\nÿc0怪物等级： ÿc9102"
     },
     {
         "id": 30422,
@@ -13393,7 +13393,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じ地図を開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自身と変換することで、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc0ÿc9トレジャーゴブリンを含む可能性があります    \n\nÿc0ドロップバイアス: ポールアームとスピア ÿc4古代クーポンÿc0、ÿc3ダークアジュライトÿc0鉱石    \nÿc0モンスター レベル: ÿc2100",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade Inferno do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Pode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de queda: Arma de haste e Lança ÿc4Cupons Antigosÿc0, ÿc3Minérios de Azurite Sombriaÿc0    \nÿc0Nível do Monstro: ÿc2100",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Могут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: древковое оружие и копья — ÿc4Древние купоныÿc0, руды ÿc3Темного азуритаÿc0\nÿc0Уровень монстров: ÿc2100",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 长柄武器和长矛 ÿc4古代兑换券ÿc0, ÿc3暗苍晶石ÿc0 矿石\nÿc0怪物等级： ÿc2100"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 长柄武器和长矛 ÿc4古代兑换券ÿc0，ÿc3暗苍晶石ÿc0 矿石\nÿc0怪物等级： ÿc2100"
     },
     {
         "id": 30423,
@@ -13410,7 +13410,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じ地図を開くとマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換すると、エンドゲームエリアへの永久ポータルが開きます    \n\nÿc0マップボスは含まれていません    \n通常のボスパックが100%%増加します    \nÿc9トレジャーゴブリンを含む可能性があります    \n\nÿc0ドロップバイアス: 斧とナイフ ÿc4古代クーポンÿc0、ÿc;汚染されたトルマリンÿc0鉱石    \nÿc0モンスターレベル: ÿc2100",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Não contém um chefe de mapa    \nContém 100%% mais pacotes de chefes regulares    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de Drop: Machado e Faca ÿc4Cupons Antigosÿc0, ÿc;Minérios de Turmalina Corrompidaÿc0    \nÿc0Nível do Monstro: ÿc2100",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Без босса карты\nНа 100%% больше обычных групп боссов\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: топоры и ножи — ÿc4Древние купоныÿc0, руды ÿc;Оскверненного турмалинаÿc0\nÿc0Уровень монстров: ÿc2100",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0没有地图首领\n普通精英怪群数量增加 100%\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 斧和匕首 ÿc4古代兑换券ÿc0, ÿc;污染碧玺ÿc0 矿石\nÿc0怪物等级： ÿc2100"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0没有地图首领\n普通精英怪群数量增加 100%\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 斧和匕首 ÿc4古代兑换券ÿc0，ÿc;污染碧玺ÿc0 矿石\nÿc0怪物等级： ÿc2100"
     },
     {
         "id": 30424,
@@ -13427,7 +13427,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換することで、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc1ポータルの位置は混沌としています    \nÿc0モンスターの密度が増加しています    \nマップボスは含まれていません    \n通常のボスパックが200%%増加しています    \nトレジャーゴブリンが3倍います    \n常にÿc9トレジャーゴブリンが含まれています    \n\nÿc0ドロップバイアス: ボディアーマー ÿc4古代のクーポンÿc0、ÿc@ストームアンバーÿc0鉱石    \nÿc0モンスターのレベル: ÿc1106",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc1Localização do portal é caótica    \nÿc0Densidade de monstros aumentada    \nNão contém um chefe de mapa    \nContém 200%% mais pacotes de chefes regulares    \nGoblin do Tesouro são três vezes mais numerosos    \nSempre contém ÿc9goblins do tesouro    \n\nÿc0Viés de Drop: Armadura Corporal ÿc4Cupons Antigosÿc0, ÿc@Âmbar Tempestuosoÿc0 Minérios    \nÿc0Nível do Monstro: ÿc1106",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc1Расположение портала хаотично\nÿc0Повышенная плотность монстров\nБез босса карты\nНа 200%% больше обычных групп боссов\nСокровищных гоблинов в три раза больше\nВсегда есть ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: нательная броня — ÿc4Древние купоныÿc0, руды ÿc@Штормового янтаряÿc0\nÿc0Уровень монстров: ÿc1106",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc1传送门位置随机\nÿc0怪物密度提高\n没有地图首领\n普通精英怪群数量增加 200%\n寻宝哥布林数量提高至三倍\n必定出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 盔甲 ÿc4古代兑换券ÿc0, ÿc@风暴琥珀ÿc0 矿石\nÿc0怪物等级： ÿc1106"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc1传送门位置随机\nÿc0怪物密度提高\n没有地图首领\n普通精英怪群数量增加 200%\n寻宝哥布林数量提高至三倍\n必定出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 盔甲 ÿc4古代兑换券ÿc0，ÿc@风暴琥珀ÿc0 矿石\nÿc0怪物等级： ÿc1106"
     },
     {
         "id": 30425,
@@ -13444,7 +13444,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換すると、エンドゲームエリアへの永久ポータルが開きます    \n\nÿc0モンスターの密度が増加    \n通常のボスパックが150%%増加します    \nマップボスは含まれていません    \nトレジャーゴブリンが2倍います    \n常にÿc9トレジャーゴブリンが含まれています    \n\nÿc0ドロップバイアス: ベルト ÿc4古代のクーポンÿc0, ÿc1流血の石ÿc0鉱石    \nÿc0モンスターのレベル: ÿc@104",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Aumento na densidade de monstros    \nContém 150%% mais pacotes de chefes regulares    \nNão contém um chefe de mapa    \nOs Goblins do Tesouro são o dobro    \nSempre contém ÿc9goblins do tesouro    \n\nÿc0Tendência de Drop: Cinto ÿc4Cupons Antigosÿc0, ÿc1Minérios de Pedra Sangrentaÿc0    \nÿc0Nível do Monstro: ÿc@104",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Повышенная плотность монстров\nНа 150%% больше обычных групп боссов\nБез босса карты\nСокровищных гоблинов вдвое больше\nВсегда есть ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: пояса — ÿc4Древние купоныÿc0, руды ÿc1Кровоточащего камняÿc0\nÿc0Уровень монстров: ÿc@104",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0怪物密度提高\n普通精英怪群数量增加 150%\n没有地图首领\n寻宝哥布林数量提高至两倍\n必定出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 腰带 ÿc4古代兑换券ÿc0, ÿc1绯血原石ÿc0 矿石\nÿc0怪物等级： ÿc@104"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0怪物密度提高\n普通精英怪群数量增加 150%\n没有地图首领\n寻宝哥布林数量提高至两倍\n必定出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 腰带 ÿc4古代兑换券ÿc0，ÿc1绯血原石ÿc0 矿石\nÿc0怪物等级： ÿc@104"
     },
     {
         "id": 30426,
@@ -13461,7 +13461,7 @@
         "jaJP": "ÿc5ゾーンをリフレッシュするにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換すると、エンドゲームエリアへの永久ポータルが開きます    \n\nÿc0ボスルームには通常のボスパックが200%%多く含まれています    \n10レベルを含むことができます    \nÿc9トレジャーゴブリンを含むことができます    \n\nÿc0ドロップバイアス: ÿc9ゴールドÿc0, ÿc;オルガンÿc0    \nÿc0モンスター レベル: ÿc@104",
         "ptBR": "ÿc5Uma reinicialização da sessão é necessária para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0A sala do chefe contém 200%% mais pacotes de chefes regulares    \nContém 10 níveis    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Viés de Drop: ÿc9Ouroÿc0, ÿc;Órgãosÿc0    \nÿc0Nível do Monstro: ÿc@104",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0В зале босса на 200%% больше обычных групп боссов\nСодержит 10 уровней\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: ÿc9золотоÿc0, ÿc;органыÿc0\nÿc0Уровень монстров: ÿc@104",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间的普通精英怪群数量增加 200%\n包含 10 层\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： ÿc9金币ÿc0, ÿc;器官ÿc0\nÿc0怪物等级： ÿc@104"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间的普通精英怪群数量增加 200%\n包含 10 层\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： ÿc9金币ÿc0，ÿc;器官ÿc0\nÿc0怪物等级： ÿc@104"
     },
     {
         "id": 30427,
@@ -13478,7 +13478,7 @@
         "jaJP": "ÿc5ゾーンをリフレッシュするにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換することで、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc0インスタンスごとに異なるモンスター選択    \nモンスター密度が増加    \n通常のボスパックが200%%増加    \nボスは特別なÿc;アノインメント試薬をドロップします    \nÿc0特別なボス遭遇が3つ含まれています    \n宝物ゴブリンは出現したマップで3倍の数がいます    \nÿc9宝物ゴブリンを含むことがあります    \n\nÿc0セプターとメイス ÿc4古代クーポンÿc0、ÿc1謎めいた辰砂ÿc0鉱石    \nブーツ ÿc4古代クーポンÿc0、ÿc9燃える硫黄ÿc0鉱石    \nヘルム ÿc4古代クーポンÿc0、ÿc0固体水銀鉱石    \nクラスアイテム ÿc4古代クーポンÿc0、ÿc;ドラゴンストーンÿc0    \n潜在的なドロップバイアス    \nÿc0モンスターレベル: ÿc;108",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Seleção de monstros diferente para cada instância    \nDensidade de monstros aumentada    \nContém 200%% mais pacotes de chefes regulares    \nChefes soltam reagentes especiais de ÿc;Unção    \nÿc0Contém três encontros especiais com chefes    \nGoblins do Tesouro aparecem três vezes mais em mapas onde surgiram    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Cetro e Maça ÿc4Cupons Antigosÿc0, ÿc1Cinnabar Enigmáticoÿc0 Minérios    \nBotas ÿc4Cupons Antigosÿc0, ÿc9Enxofre Ardenteÿc0 Minérios    \nCapacete ÿc4Cupons Antigosÿc0, ÿc0Mercúrio Sólido Minérios    \nItem de Classe ÿc4Cupons Antigosÿc0, ÿc;Pedras de Dragãoÿc0    \nTendências de Queda Potencial    \nÿc0Nível do Monstro: ÿc;108",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Разный набор монстров при каждом открытии\nПовышенная плотность монстров\nНа 200%% больше обычных групп боссов\nС боссов выпадают особые ÿc;реагенты помазания\nÿc0Содержит три особых боя с боссами\nВ три раза больше сокровищных гоблинов на картах, где они появились\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Скипетры и булавы — ÿc4Древние купоныÿc0, руды ÿc1Загадочной киновариÿc0\nСапоги — ÿc4Древние купоныÿc0, руды ÿc9Горящей серыÿc0\nШлемы — ÿc4Древние купоныÿc0, ÿc0руды Твердой ртути\nКлассовые предметы — ÿc4Древние купоныÿc0, ÿc;Драконьи камниÿc0\nВозможные повышенные шансы выпадения:\nÿc0Уровень монстров: ÿc;108",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0每次游戏的怪物组合不同\n怪物密度提高\n普通精英怪群数量增加 200%\n首领掉落特殊的 ÿc;祝圣材料\nÿc0包含三场特殊首领战\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0权杖和钉锤 ÿc4古代兑换券ÿc0, ÿc1神秘朱砂ÿc0 矿石\n靴子 ÿc4古代兑换券ÿc0, ÿc9燃烧硫磺ÿc0 矿石\n头盔 ÿc4古代兑换券ÿc0, ÿc0固态水银 矿石\n职业专属物品 ÿc4古代兑换券ÿc0, ÿc;龙石ÿc0\n可能的偏向掉落\nÿc0怪物等级： ÿc;108"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0每次游戏的怪物组合不同\n怪物密度提高\n普通精英怪群数量增加 200%\n首领掉落特殊的 ÿc;祝圣材料\nÿc0包含三场特殊首领战\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0权杖和钉锤 ÿc4古代兑换券ÿc0，ÿc1神秘朱砂ÿc0 矿石\n靴子 ÿc4古代兑换券ÿc0，ÿc9燃烧硫磺ÿc0 矿石\n头盔 ÿc4古代兑换券ÿc0，ÿc0固态水银 矿石\n职业专属物品 ÿc4古代兑换券ÿc0，ÿc;龙石ÿc0\n可能的偏向掉落\nÿc0怪物等级： ÿc;108"
     },
     {
         "id": 30428,
@@ -13495,7 +13495,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換することで、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc0通常のボスパックが100%%増加します    \nボスルームには通常のボスパックが400%%増加します    \nÿc1ボスルームではテレポートスキルを使用できません    \nÿc0ボスルームが2つ含まれています    \nÿc9トレジャーゴブリンが含まれる可能性があります    \n\nÿc0ドロップバイアス: 手袋 ÿc4古代のクーポンÿc0、 ÿc3凍った魂ÿc0 鉱石    \nÿc0モンスターのレベル: ÿc@104",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Contém 100%% mais pacotes de chefes regulares    \nAs salas dos chefes contêm 400%% mais pacotes de chefes regulares    \nÿc1Você não pode usar habilidades de teletransporte nas salas dos chefes    \nÿc0Contém duas salas de chefes    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de queda: Luvas ÿc4Cupons Antigosÿc0, ÿc3Almas Congeladasÿc0 Minérios    \nÿc0Nível do Monstro: ÿc@104",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0На 100%% больше обычных групп боссов\nВ залах боссов на 400%% больше обычных групп боссов\nÿc1В залах боссов нельзя использовать умения телепортации\nÿc0Содержит два зала боссов\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: перчатки — ÿc4Древние купоныÿc0, руды ÿc3Замерзшей душиÿc0\nÿc0Уровень монстров: ÿc@104",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0普通精英怪群数量增加 100%\n首领房间的普通精英怪群数量增加 400%\nÿc1首领房间内不能使用传送技能\nÿc0包含两个首领房间\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 手套 ÿc4古代兑换券ÿc0, ÿc3冰冻之魂ÿc0 矿石\nÿc0怪物等级： ÿc@104"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0普通精英怪群数量增加 100%\n首领房间的普通精英怪群数量增加 400%\nÿc1首领房间内不能使用传送技能\nÿc0包含两个首领房间\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 手套 ÿc4古代兑换券ÿc0，ÿc3冰冻之魂ÿc0 矿石\nÿc0怪物等级： ÿc@104"
     },
     {
         "id": 30429,
@@ -13512,7 +13512,7 @@
         "jaJP": "ÿc5ゾーンをリフレッシュするにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換することで、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc0インスタンスごとに異なるモンスター選択    \nモンスターの密度が増加    \n通常のボスパックが200%%増加    \nボスはさまざまなユニークな報酬をドロップ    \n特別なボス遭遇が2つ含まれています    \nトレジャーゴブリンは出現したマップで3倍の数がいます    \nÿc9トレジャーゴブリンを含むことがあります    \n\nÿc9ゴールドÿc0、ÿc;臓器ÿc0    \nÿc0ポールアームと槍 ÿc4古代クーポンÿc0、ÿc3ダークアズライトÿc0鉱石    \n投擲武器 ÿc4古代クーポンÿc0、ÿc4パルシングオパールÿc0鉱石    \n弓とクロスボウ ÿc4古代クーポンÿc0、ÿc0パーフェクトジェム    \n潜在的なドロップバイアス    \nÿc0モンスターのレベル: ÿc;108",
         "ptBR": "ÿc5Uma reinicialização da sessão é necessária para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Seleção de monstros diferente para cada instância    \nDensidade de monstros aumentada    \nContém 200%% mais pacotes de chefes regulares    \nOs chefes soltam várias recompensas únicas    \nContém dois encontros especiais com chefes    \nGoblin do Tesouro aparecem três vezes mais em mapas onde eles surgiram    \nPode conter ÿc9goblins do tesouro    \n\nÿc9Ouroÿc0, ÿc;Órgãosÿc0    \nÿc0Arma de haste e Lança ÿc4Cupons Antigosÿc0, ÿc3Minérios de Azurite Sombriaÿc0    \nArma de arremesso ÿc4Cupons Antigosÿc0, ÿc4Minérios de Opala Pulsanteÿc0    \nArco e Balestra ÿc4Cupons Antigosÿc0, ÿc0Joias Perfeitas    \nTendências de queda potencial    \nÿc0Nível do Monstro: ÿc;108",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Разный набор монстров при каждом открытии\nПовышенная плотность монстров\nНа 200%% больше обычных групп боссов\nС боссов выпадают различные уникальные награды\nСодержит два особых боя с боссами\nВ три раза больше сокровищных гоблинов на картах, где они появились\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc9Золотоÿc0, ÿc;органыÿc0\nÿc0Древковое оружие и копья — ÿc4Древние купоныÿc0, руды ÿc3Темного азуритаÿc0\nМетательное оружие — ÿc4Древние купоныÿc0, руды ÿc4Пульсирующего опалаÿc0\nЛуки и арбалеты — ÿc4Древние купоныÿc0, ÿc0совершенные самоцветы\nВозможные повышенные шансы выпадения:\nÿc0Уровень монстров: ÿc;108",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0每次游戏的怪物组合不同\n怪物密度提高\n普通精英怪群数量增加 200%\n首领掉落各种暗金奖励\n包含两场特殊首领战\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc9金币ÿc0, ÿc;器官ÿc0\nÿc0长柄武器和长矛 ÿc4古代兑换券ÿc0, ÿc3暗苍晶石ÿc0 矿石\n投掷武器 ÿc4古代兑换券ÿc0, ÿc4脉动蛋白ÿc0 矿石\n弓和弩 ÿc4古代兑换券ÿc0, ÿc0完美宝石\n可能的偏向掉落\nÿc0怪物等级： ÿc;108"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0每次游戏的怪物组合不同\n怪物密度提高\n普通精英怪群数量增加 200%\n首领掉落各种暗金奖励\n包含两场特殊首领战\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc9金币ÿc0，ÿc;器官ÿc0\nÿc0长柄武器和长矛 ÿc4古代兑换券ÿc0，ÿc3暗苍晶石ÿc0 矿石\n投掷武器 ÿc4古代兑换券ÿc0，ÿc4脉动蛋白ÿc0 矿石\n弓和弩 ÿc4古代兑换券ÿc0，ÿc0完美宝石\n可能的偏向掉落\nÿc0怪物等级： ÿc;108"
     },
     {
         "id": 30430,
@@ -13529,7 +13529,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換すると、エンドゲームエリアへの永久ポータルが開きます    \n\nÿc0モンスターの密度が増加    \nマップボスは含まれていません    \n通常のボスパックが150%%増加    \nトレジャーゴブリンが3倍います    \n必ずÿc9トレジャーゴブリンが含まれています    \n\nÿc0ドロップバイアス: 弓とクロスボウ ÿc4古代のクーポンÿc0、ÿc0完璧な宝石    \nモンスターのレベル: ÿc1106",
         "ptBR": "ÿc5Uma reinicialização da sessão é necessária para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Densidade de monstros aumentada    \nNão contém um chefe de mapa    \nContém 150%% mais pacotes de chefes regulares    \nGoblin do Tesouro são três vezes mais numerosos    \nSempre contém ÿc9goblins do tesouro    \n\nÿc0Tendência de Drop: Arco e Besta ÿc4Cupons Antigosÿc0, ÿc0Joias Perfeitas    \nNível do Monstro: ÿc1106",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Повышенная плотность монстров\nБез босса карты\nНа 150%% больше обычных групп боссов\nСокровищных гоблинов в три раза больше\nВсегда есть ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: луки и арбалеты — ÿc4Древние купоныÿc0, ÿc0совершенные самоцветы\nУровень монстров: ÿc1106",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0怪物密度提高\n没有地图首领\n普通精英怪群数量增加 150%\n寻宝哥布林数量提高至三倍\n必定出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 弓和弩 ÿc4古代兑换券ÿc0, ÿc0完美宝石\n怪物等级： ÿc1106"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0怪物密度提高\n没有地图首领\n普通精英怪群数量增加 150%\n寻宝哥布林数量提高至三倍\n必定出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 弓和弩 ÿc4古代兑换券ÿc0，ÿc0完美宝石\n怪物等级： ÿc1106"
     },
     {
         "id": 30431,
@@ -13546,7 +13546,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自身と変換することで、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc0モンスターのバリエーションが減少しました    \nトレジャーゴブリンは、出現したマップで3倍の数になります    \nÿc9トレジャーゴブリンを含むことがあります    \n\nÿc0ドロップバイアス: 剣と盾 ÿc4古代クーポンÿc0、ÿc:ビター・ペリドットÿc0鉱石    \nÿc0モンスターのレベル: ÿc9102",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Variedade de monstros reduzida    \nOs Goblins do Tesouro são três vezes mais numerosos em mapas onde eles apareceram    \nPodem conter ÿc9goblins do tesouro    \n\nÿc0Tendência de Drop: Espada e Escudo ÿc4Cupons Antigosÿc0, ÿc:Peridoto Amargoÿc0 Minérios    \nÿc0Nível do Monstro: ÿc9102",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Уменьшенное разнообразие монстров\nВ три раза больше сокровищных гоблинов на картах, где они появились\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: мечи и щиты — ÿc4Древние купоныÿc0, руды ÿc:Горького перидотаÿc0\nÿc0Уровень монстров: ÿc9102",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0怪物种类减少\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 剑和盾牌 ÿc4古代兑换券ÿc0, ÿc:苦橄榄石ÿc0 矿石\nÿc0怪物等级： ÿc9102"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0怪物种类减少\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 剑和盾牌 ÿc4古代兑换券ÿc0，ÿc:苦橄榄石ÿc0 矿石\nÿc0怪物等级： ÿc9102"
     },
     {
         "id": 30432,
@@ -13563,7 +13563,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換することで、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc0ボスルームには通常のボスパックが200%%増加しています    \nモンスターの密度が増加しました    \nモンスターのバラエティが減少しました    \nÿc9トレジャーゴブリンが含まれる場合があります    \n\nÿc0ドロップバイアス: ブーツ ÿc4古代のクーポンÿc0, ÿc9燃える硫黄ÿc0鉱石    \nÿc0モンスターのレベル: ÿc9102",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0A sala do chefe contém 200%% mais pacotes de chefes regulares    \nDensidade de monstros aumentada    \nVariedade de monstros diminuída    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de queda: Botas ÿc4Cupons Antigosÿc0, ÿc9Minérios de Enxofre Ardenteÿc0    \nÿc0Nível do Monstro: ÿc9102",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0В зале босса на 200%% больше обычных групп боссов\nПовышенная плотность монстров\nУменьшенное разнообразие монстров\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: сапоги — ÿc4Древние купоныÿc0, руды ÿc9Горящей серыÿc0\nÿc0Уровень монстров: ÿc9102",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间的普通精英怪群数量增加 200%\n怪物密度提高\n怪物种类减少\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 靴子 ÿc4古代兑换券ÿc0, ÿc9燃烧硫磺ÿc0 矿石\nÿc0怪物等级： ÿc9102"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间的普通精英怪群数量增加 200%\n怪物密度提高\n怪物种类减少\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 靴子 ÿc4古代兑换券ÿc0，ÿc9燃烧硫磺ÿc0 矿石\nÿc0怪物等级： ÿc9102"
     },
     {
         "id": 30433,
@@ -13580,7 +13580,7 @@
         "jaJP": "ÿc5ゾーンをリフレッシュするにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換して、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc0ボスルームには通常のボスパックが100%%増加しています    \nÿc9トレジャーゴブリンが含まれる可能性があります    \n\nÿc0ドロップバイアス: セプターとメイス ÿc4古代クーポンÿc0、ÿc1謎めいた辰砂ÿc0鉱石    \nÿc0モンスター レベル: ÿc2100",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0A sala do chefe contém 100%% mais pacotes de chefes regulares    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de Drop: Cetro e Maça ÿc4Cupons Antigosÿc0, ÿc1Cinnabar Enigmáticoÿc0 Minérios    \nÿc0Nível do Monstro: ÿc2100",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0В зале босса на 100%% больше обычных групп боссов\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: скипетры и булавы — ÿc4Древние купоныÿc0, руды ÿc1Загадочной киновариÿc0\nÿc0Уровень монстров: ÿc2100",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间的普通精英怪群数量增加 100%\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 权杖和钉锤 ÿc4古代兑换券ÿc0, ÿc1神秘朱砂ÿc0 矿石\nÿc0怪物等级： ÿc2100"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间的普通精英怪群数量增加 100%\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 权杖和钉锤 ÿc4古代兑换券ÿc0，ÿc1神秘朱砂ÿc0 矿石\nÿc0怪物等级： ÿc2100"
     },
     {
         "id": 30434,
@@ -13597,7 +13597,7 @@
         "jaJP": "ÿc5ゾーンをリフレッシュするにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自身と変換することで、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc0インスタンスごとに異なるモンスターの選択    \nモンスターの密度が増加    \n通常のボスパックが200%%増加    \n排出される特別なボス遭遇が1つあり、排出されるのは独占的なÿc@クラフト用試薬ÿc0    \n出現したマップではトレジャーゴブリンが3倍います    \nÿc9トレジャーゴブリンを含む可能性があります    \n\nÿc0クラブとハンマーのÿc4古代クーポンÿc0、ÿc5シャドウクォーツÿc0鉱石    \nスタッフ、ワンド、オーブのÿc4古代クーポンÿc0、ÿc2トゥームジェイドÿc0鉱石    \nベルトのÿc4古代クーポンÿc0、ÿc1流血の石ÿc0鉱石    \nボディアーマーのÿc4古代クーポンÿc0、ÿc@ストームアンバーÿc0鉱石    \n潜在的なドロップバイアス    \nÿc0モンスターのレベル: ÿc;108",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Seleção de monstros diferente para cada instância    \nDensidade de monstros aumentada    \nContém 200%% mais pacotes de chefes regulares    \nContém um encontro especial com um chefe que solta um exclusivo ÿc@Reagente de Criaçãoÿc0    \nGoblins do Tesouro são três vezes mais numerosos em mapas onde eles apareceram    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Clube e Martelo ÿc4Cupons Antigosÿc0, ÿc5Minérios de Quartzo Sombrioÿc0    \nCajado, Varinha e Orbe ÿc4Cupons Antigosÿc0, ÿc2Minérios de Jade de Tumbaÿc0    \nCinto ÿc4Cupons Antigosÿc0, ÿc1Minérios de Pedra Sangrentaÿc0    \nArmadura Corporal ÿc4Cupons Antigosÿc0, ÿc@Minérios de Âmbar Tempestuosoÿc0    \nTendências de Queda Potencial    \nÿc0Nível do Monstro: ÿc;108",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Разный набор монстров при каждом открытии\nПовышенная плотность монстров\nНа 200%% больше обычных групп боссов\nСодержит особый бой с боссом, с которого падает эксклюзивный ÿc@реагент для крафтаÿc0\nВ три раза больше сокровищных гоблинов на картах, где они появились\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Дубины и молоты — ÿc4Древние купоныÿc0, руды ÿc5Теневого кварцаÿc0\nПосохи, жезлы и сферы — ÿc4Древние купоныÿc0, руды ÿc2Гробничного нефритаÿc0\nПояса — ÿc4Древние купоныÿc0, руды ÿc1Кровоточащего камняÿc0\nНательная броня — ÿc4Древние купоныÿc0, руды ÿc@Штормового янтаряÿc0\nВозможные повышенные шансы выпадения:\nÿc0Уровень монстров: ÿc;108",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0每次游戏的怪物组合不同\n怪物密度提高\n普通精英怪群数量增加 200%\n包含一场特殊首领战，掉落专属的 ÿc@手工材料ÿc0\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0棍棒和大锤 ÿc4古代兑换券ÿc0, ÿc5暗影石英ÿc0 矿石\n法杖、魔杖和法珠 ÿc4古代兑换券ÿc0, ÿc2古墓玉石ÿc0 矿石\n腰带 ÿc4古代兑换券ÿc0, ÿc1绯血原石ÿc0 矿石\n盔甲 ÿc4古代兑换券ÿc0, ÿc@风暴琥珀ÿc0 矿石\n可能的偏向掉落\nÿc0怪物等级： ÿc;108"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0每次游戏的怪物组合不同\n怪物密度提高\n普通精英怪群数量增加 200%\n包含一场特殊首领战，掉落专属的 ÿc@手工材料ÿc0\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0棍棒和大锤 ÿc4古代兑换券ÿc0，ÿc5暗影石英ÿc0 矿石\n法杖、魔杖和法珠 ÿc4古代兑换券ÿc0，ÿc2古墓玉石ÿc0 矿石\n腰带 ÿc4古代兑换券ÿc0，ÿc1绯血原石ÿc0 矿石\n盔甲 ÿc4古代兑换券ÿc0，ÿc@风暴琥珀ÿc0 矿石\n可能的偏向掉落\nÿc0怪物等级： ÿc;108"
     },
     {
         "id": 30435,
@@ -13614,7 +13614,7 @@
         "jaJP": "ÿc5ゾーンをリフレッシュするにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換すると、エンドゲームエリアへの永久ポータルが開きます    \n\nÿc0ボスルームには通常のボスパックが200%%多く含まれています    \n通常のボスパックが100%%多く含まれています    \n4つのレベルがあります    \nトレジャーゴブリンは出現したマップで3倍の数がいます    \nÿc9トレジャーゴブリンを含むことがあります    \n\nÿc0ドロップバイアス: ジュエリー ÿc4古代クーポンÿc0、ÿc@伝説の消耗品ÿc0およびルーン    \nÿc0モンスターのレベル: ÿc1106",
         "ptBR": "ÿc5Uma reinicialização da sessão é necessária para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0A sala do chefe contém 200%% mais pacotes de chefes regulares    \nContém 100%% mais pacotes de chefes regulares    \nContém 4 níveis    \nGoblins do Tesouro são três vezes mais numerosos em mapas onde eles apareceram    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de Drop: Joias ÿc4Cupons Antigosÿc0, ÿc@Consumíveis Lendáriosÿc0 e Runas    \nÿc0Nível do Monstro: ÿc1106",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0В зале босса на 200%% больше обычных групп боссов\nНа 100%% больше обычных групп боссов\nСодержит 4 уровня\nВ три раза больше сокровищных гоблинов на картах, где они появились\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: бижутерия — ÿc4Древние купоныÿc0, ÿc@легендарные расходникиÿc0 и руны\nÿc0Уровень монстров: ÿc1106",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间的普通精英怪群数量增加 200%\n普通精英怪群数量增加 100%\n包含 4 层\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 首饰 ÿc4古代兑换券ÿc0, ÿc@传奇消耗品ÿc0及符文\nÿc0怪物等级： ÿc1106"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0首领房间的普通精英怪群数量增加 200%\n普通精英怪群数量增加 100%\n包含 4 层\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 首饰 ÿc4古代兑换券ÿc0，ÿc@传奇消耗品ÿc0及符文\nÿc0怪物等级： ÿc1106"
     },
     {
         "id": 30436,
@@ -13631,7 +13631,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と転換することで、エンドゲームエリアへの永久ポータルを開きます    \n\nÿc0インスタンスごとに異なるモンスターの選択    \nモンスターの密度が増加    \n通常のボスパックが200%%増加    \n排出される特別なボス遭遇が1つあり、排出されるのは独占的なÿc4ユニークチャームÿc0    \n出現したマップではトレジャーゴブリンが3倍います    \nÿc9トレジャーゴブリンを含む可能性があります    \n\nÿc0斧とナイフのÿc4古代クーポンÿc0、ÿc;汚染されたトルマリンÿc0鉱石    \n剣と盾のÿc4古代クーポンÿc0、ÿc:苦いペリドットÿc0鉱石    \n手袋のÿc4古代クーポンÿc0、ÿc3凍った魂ÿc0鉱石    \nジュエリーのÿc4古代クーポンÿc0、ÿc@伝説の消耗品ÿc0とルーン    \n潜在的なドロップバイアス    \nÿc0モンスターのレベル: ÿc;108",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será reiniciada ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Seleção de monstros diferente para cada instância    \nDensidade de monstros aumentada    \nContém 200%% mais pacotes de chefes regulares    \nContém um encontro especial com um chefe que solta um exclusivo ÿc4Charm Únicoÿc0    \nGoblin do Tesouro aparecem três vezes mais em mapas onde eles surgiram    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Machado e Faca ÿc4Cupons Antigosÿc0, ÿc;Turmalina Corrompidaÿc0 Minérios    \nEspada e Escudo ÿc4Cupons Antigosÿc0, ÿc:Peridoto Amargoÿc0 Minérios    \nLuvas ÿc4Cupons Antigosÿc0, ÿc3Almas Congeladasÿc0 Minérios    \nJoias ÿc4Cupons Antigosÿc0, ÿc@Consumíveis Lendáriosÿc0 e Runas    \nTendências de Queda Potencial    \nÿc0Nível do Monstro: ÿc;108",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Разный набор монстров при каждом открытии\nПовышенная плотность монстров\nНа 200%% больше обычных групп боссов\nСодержит особый бой с боссом, с которого падает эксклюзивный ÿc4уникальный талисманÿc0\nВ три раза больше сокровищных гоблинов на картах, где они появились\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Топоры и ножи — ÿc4Древние купоныÿc0, руды ÿc;Оскверненного турмалинаÿc0\nМечи и щиты — ÿc4Древние купоныÿc0, руды ÿc:Горького перидотаÿc0\nПерчатки — ÿc4Древние купоныÿc0, руды ÿc3Замерзшей душиÿc0\nБижутерия — ÿc4Древние купоныÿc0, ÿc@легендарные расходникиÿc0 и руны\nВозможные повышенные шансы выпадения:\nÿc0Уровень монстров: ÿc;108",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0每次游戏的怪物组合不同\n怪物密度提高\n普通精英怪群数量增加 200%\n包含一场特殊首领战，掉落专属的 ÿc4暗金护身符ÿc0\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0斧和匕首 ÿc4古代兑换券ÿc0, ÿc;污染碧玺ÿc0 矿石\n剑和盾牌 ÿc4古代兑换券ÿc0, ÿc:苦橄榄石ÿc0 矿石\n手套 ÿc4古代兑换券ÿc0, ÿc3冰冻之魂ÿc0 矿石\n首饰 ÿc4古代兑换券ÿc0, ÿc@传奇消耗品ÿc0及符文\n可能的偏向掉落\nÿc0怪物等级： ÿc;108"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0每次游戏的怪物组合不同\n怪物密度提高\n普通精英怪群数量增加 200%\n包含一场特殊首领战，掉落专属的 ÿc4暗金护身符ÿc0\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0斧和匕首 ÿc4古代兑换券ÿc0，ÿc;污染碧玺ÿc0 矿石\n剑和盾牌 ÿc4古代兑换券ÿc0，ÿc:苦橄榄石ÿc0 矿石\n手套 ÿc4古代兑换券ÿc0，ÿc3冰冻之魂ÿc0 矿石\n首饰 ÿc4古代兑换券ÿc0，ÿc@传奇消耗品ÿc0及符文\n可能的偏向掉落\nÿc0怪物等级： ÿc;108"
     },
     {
         "id": 30437,
@@ -13648,7 +13648,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換すると、エンドゲームエリアへの永久ポータルが開きます    \n\nÿc0モンスター密度が増加    \n通常のボスパックが150%%増加します    \nボスルームには通常のボスパックが5倍含まれています    \nトレジャーゴブリンは出現したマップで3倍の数がいます    \nÿc9トレジャーゴブリンを含むことがあります    \n\nÿc0ドロップバイアス: クラスアイテム ÿc4古代クーポンÿc0、ÿc;ドラゴンストーン    \nÿc0モンスターのレベル: ÿc1106",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Aumento da densidade de monstros    \nContém 150%% mais pacotes de chefes regulares    \nA sala do chefe contém 5 vezes mais pacotes de chefes regulares    \nOs Goblins do Tesouro são três vezes mais numerosos em mapas onde eles apareceram    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de Drop: Item de Classe ÿc4Cupons Antigosÿc0, ÿc;Pedras de Dragão    \nÿc0Nível do Monstro: ÿc1106",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Повышенная плотность монстров\nНа 150%% больше обычных групп боссов\nВ зале босса в 5 раз больше обычных групп боссов\nВ три раза больше сокровищных гоблинов на картах, где они появились\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: классовые предметы — ÿc4Древние купоныÿc0, ÿc;Драконьи камни\nÿc0Уровень монстров: ÿc1106",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0怪物密度提高\n普通精英怪群数量增加 150%\n首领房间的普通精英怪群数量增加五倍\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 职业专属物品 ÿc4古代兑换券ÿc0, ÿc;龙石\nÿc0怪物等级： ÿc1106"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0怪物密度提高\n普通精英怪群数量增加 150%\n首领房间的普通精英怪群数量增加五倍\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 职业专属物品 ÿc4古代兑换券ÿc0，ÿc;龙石\nÿc0怪物等级： ÿc1106"
     },
     {
         "id": 30438,
@@ -13665,7 +13665,7 @@
         "jaJP": "ÿc5ゾーンを更新するにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換すると、エンドゲームエリアへの永久ポータルが開きます    \n\nÿc0通常のボスパックが100%%増加します    \nマップボスは含まれていません    \nトレジャーゴブリンは出現したマップで3倍の数がいます    \nÿc9トレジャーゴブリンを含むことがあります    \n\nÿc0ドロップバイアス: ヘルム ÿc4古代クーポンÿc0, ÿc0固体水銀鉱石    \nÿc0モンスターのレベル: ÿc@104",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Contém 100%% mais pacotes de chefes regulares    \nNão contém um chefe de mapa    \nOs Goblins do Tesouro são três vezes mais numerosos em mapas onde eles surgiram    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de Drop: Capacete ÿc4Cupons Antigosÿc0, ÿc0Minérios de Mercúrio Sólido    \nÿc0Nível do Monstro: ÿc@104",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0На 100%% больше обычных групп боссов\nБез босса карты\nВ три раза больше сокровищных гоблинов на картах, где они появились\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: шлемы — ÿc4Древние купоныÿc0, ÿc0руды Твердой ртути\nÿc0Уровень монстров: ÿc@104",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0普通精英怪群数量增加 100%\n没有地图首领\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 头盔 ÿc4古代兑换券ÿc0, ÿc0固态水银 矿石\nÿc0怪物等级： ÿc@104"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0普通精英怪群数量增加 100%\n没有地图首领\n出现寻宝哥布林的地图中，其数量提高至三倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 头盔 ÿc4古代兑换券ÿc0，ÿc0固态水银 矿石\nÿc0怪物等级： ÿc@104"
     },
     {
         "id": 30439,
@@ -13682,7 +13682,7 @@
         "jaJP": "ÿc5ゾーンをリフレッシュするにはセッションの再起動が必要です    \n同じマップを開いてもマップゾーンはリセットされません    \nマップはアクト5の地獄難易度でのみ開くことができます    \nこのアイテムを自分自身と変換することで、エンドゲームエリアへの永久ポータルを開くことができます    \n\nÿc0マップボスは含まれていません    \n通常のボスパックが50%%多く含まれています    \nトレジャーゴブリンは出現したマップで2倍の数います    \nÿc9トレジャーゴブリンを含むことがあります    \n\nÿc0ドロップバイアス: スタッフ、ワンド、オーブ    \nÿc4古代のクーポンÿc0、ÿc2墓の翡翠ÿc0鉱石    \nÿc0モンスターのレベル: ÿc9102",
         "ptBR": "ÿc5É necessário reiniciar a sessão para atualizar a zona    \nA zona do mapa não será redefinida ao abrir outro mapa idêntico    \nOs mapas só podem ser abertos na dificuldade infernal do ato 5    \nTransmute este item consigo mesmo para abrir um portal permanente para uma área de final de jogo    \n\nÿc0Não contém um chefe de mapa    \nContém 50%% mais pacotes de chefes regulares    \nOs Goblins do Tesouro são o dobro nas mapas onde eles apareceram    \nPode conter ÿc9goblins do tesouro    \n\nÿc0Tendência de Drop: Cajado, Varinha e Orbe ÿc4Cupons Antigosÿc0, ÿc2Jade do Túmuloÿc0 Minérios    \nÿc0Nível do Monstro: ÿc9102",
         "ruRU": "ÿc5Для обновления зоны требуется перезапуск игры\nЗона карты не сбросится при открытии другой такой же карты\nКарты можно открывать только в 5-м акте на сложности 'Ад'\nСмешайте этот предмет в кубе с самим собой, чтобы открыть постоянный портал в эндгейм-зону\n\nÿc0Без босса карты\nНа 50%% больше обычных групп боссов\nВдвое больше сокровищных гоблинов на картах, где они появились\nМогут встретиться ÿc9сокровищные гоблины\n\nÿc0Повышенный шанс: посохи, жезлы и сферы — ÿc4Древние купоныÿc0, руды ÿc2Гробничного нефритаÿc0\nÿc0Уровень монстров: ÿc9102",
-        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0没有地图首领\n普通精英怪群数量增加 50%\n出现寻宝哥布林的地图中，其数量提高至两倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 法杖、魔杖和法珠 ÿc4古代兑换券ÿc0, ÿc2古墓玉石ÿc0 矿石\nÿc0怪物等级： ÿc9102"
+        "zhCN": "ÿc5退出并重新进入游戏后，区域才会刷新\n再次开启相同地图不会重置该区域\n仅可在地狱难度第五幕开启地图\n将此物品单独放入方块合成，开启通往终局区域的永久传送门\n\nÿc0没有地图首领\n普通精英怪群数量增加 50%\n出现寻宝哥布林的地图中，其数量提高至两倍\n可能出现 ÿc9寻宝哥布林\n\nÿc0偏向掉落： 法杖、魔杖和法珠 ÿc4古代兑换券ÿc0，ÿc2古墓玉石ÿc0 矿石\nÿc0怪物等级： ÿc9102"
     },
     {
         "id": 30440,
@@ -14277,7 +14277,7 @@
         "jaJP": "(1ポイント必要)\n現在の出力: 欠けた宝石/クリスタル\nキューブで出力サイズを選択",
         "ptBR": "(precisa de 1 pt)  \nSaída Atual: Joia/Crystalline Lascada  \nCubo para selecionar o tamanho da saída",
         "ruRU": "(требуется 1 очко)\nТекущий результат: Надколотый самоцвет/кристалл\nПоместите в куб для выбора размера",
-        "zhCN": "(需要 1 点)\n当前输出：碎裂宝石/水晶\n立方体选择输出大小"
+        "zhCN": "（需要 1 点）\n当前输出：碎裂宝石/水晶\n立方体选择输出大小"
     },
     {
         "id": 30475,
@@ -14294,7 +14294,7 @@
         "jaJP": "（クリスタルには5ポイント必要）\n（3ポイント必要）\n現在の出力：欠陥のある宝石/クリスタル\nキューブで出力サイズを選択",
         "ptBR": "(precisa de 5 pts para cristais)  \n(precisa de 3 pts)  \nSaída Atual: Joia/Cristal Imperfeito  \nCubo para selecionar o tamanho da saída",
         "ruRU": "(требуется 5 очков для кристаллов)\n(требуется 3 очка)\nТекущий результат: Мутный самоцвет/кристалл\nПоместите в куб для выбора размера",
-        "zhCN": "(需要5点用于水晶)  \n(需要3点)  \n当前输出：瑕疵宝石/水晶  \n立方体选择输出大小"
+        "zhCN": "（需要5点用于水晶）\n（需要3点）\n当前输出：瑕疵宝石/水晶  \n立方体选择输出大小"
     },
     {
         "id": 30476,
@@ -14311,7 +14311,7 @@
         "jaJP": "(クリスタルには50ポイントが必要)\n(9ポイントが必要)\n現在の出力: 標準宝石/クリスタル\nキューブで出力サイズを選択",
         "ptBR": "(precisa de 50 pts para cristais)  \n(precisa de 9 pts)  \nSaída Atual: Joia/Cristal Padrão  \nCubo para selecionar o tamanho da saída",
         "ruRU": "(требуется 50 очков для кристаллов)\n(требуется 9 очков)\nТекущий результат: Обычный самоцвет/кристалл\nПоместите в куб для выбора размера",
-        "zhCN": "(需要 50 点用于水晶)\n(需要 9 点)\n当前输出：标准宝石/水晶\n立方体选择输出大小"
+        "zhCN": "（需要 50 点用于水晶）\n（需要 9 点）\n当前输出：标准宝石/水晶\n立方体选择输出大小"
     },
     {
         "id": 30477,
@@ -14328,7 +14328,7 @@
         "jaJP": "(27ポイント必要)\n現在の出力: 完璧な宝石\nキューブで出力サイズを選択",
         "ptBR": "(needs 27 pts)    \nSaída Atual: Joia Impecável    \nCubo para selecionar o tamanho da saída",
         "ruRU": "(требуется 27 очков)\nТекущий результат: Безупречный самоцвет\nПоместите в куб для выбора размера",
-        "zhCN": "(需要27点)\n当前输出：完美宝石\n立方体选择输出大小"
+        "zhCN": "（需要27点）\n当前输出：完美宝石\n立方体选择输出大小"
     },
     {
         "id": 30478,
@@ -14345,7 +14345,7 @@
         "jaJP": "(81 ポイント必要)\n現在の出力: 汚れた宝石\nキューブで出力サイズを選択",
         "ptBR": "(needs 81 pts)\nSaída Atual: Joia Manchada\nCubo para selecionar o tamanho da saída",
         "ruRU": "(требуется 81 очко)\nТекущий результат: Дефектный самоцвет\nПоместите в куб для выбора размера",
-        "zhCN": "(需要 81 点)\n当前输出：瑕疵宝石\n立方体选择输出大小"
+        "zhCN": "（需要 81 点）\n当前输出：瑕疵宝石\n立方体选择输出大小"
     },
     {
         "id": 30479,
@@ -14362,7 +14362,7 @@
         "jaJP": "（243ポイント必要）\n現在の出力：完璧な宝石\nキューブで出力サイズを選択",
         "ptBR": "(necesita 243 pts)    \nSaída Atual: Joia Perfeita    \nCubo para selecionar o tamanho da saída",
         "ruRU": "(требуется 243 очка)\nТекущий результат: Совершенный самоцвет\nПоместите в куб для выбора размера",
-        "zhCN": "(需要 243 点)\n当前输出：完美宝石\n立方体选择输出大小"
+        "zhCN": "（需要 243 点）\n当前输出：完美宝石\n立方体选择输出大小"
     },
     {
         "id": 30480,
@@ -14379,7 +14379,7 @@
         "jaJP": "宝石を保存するためのキューブ  \n抽出するためのオープナー付きキューブ  \n出力宝石を選択するためのキューブ  \n出力: ÿc1ルビーÿc0",
         "ptBR": "Cubos com uma gema para armazenar  \nCubos com um abridor para extrair  \nCubos para selecionar a gema de saída  \nsaída: ÿc1Rubíÿc0",
         "ruRU": "Поместите в куб с самоцветом для хранения\nПоместите в куб с открывалкой для извлечения\nПоместите в куб для выбора самоцвета\nрезультат: ÿc1Рубинÿc0",
-        "zhCN": "用宝石合成的立方体  \n用开启器提取的立方体  \n选择输出宝石的立方体  \n输出: ÿc1红宝石ÿc0"
+        "zhCN": "用宝石合成的立方体  \n用开启器提取的立方体  \n选择输出宝石的立方体  \n输出：ÿc1红宝石ÿc0"
     },
     {
         "id": 30481,
@@ -14566,7 +14566,7 @@
         "jaJP": "ÿc5もしかしたら、あなたはそれを使う方法を見つけられるかもしれません...\n神秘的な力を放つ元素の神秘的なオーブÿc0",
         "ptBR": "ÿc5Talvez você consiga encontrar um uso para isso...\nUm orbe mítico dos elementos irradiando um poder misteriosoÿc0",
         "ruRU": "ÿc5Возможно, вы найдете ему применение...\nМифическая сфера стихий, излучающая таинственную силуÿc0",
-        "zhCN": "ÿc5也许你可以找到它的用处...\n一颗散发着神秘力量的元素神秘球ÿc0"
+        "zhCN": "ÿc5也许你可以找到它的用处……\n一颗散发着神秘力量的元素神秘球ÿc0"
     },
     {
         "id": 30492,
@@ -16317,7 +16317,7 @@
         "jaJP": "(7pt必要)\n出力: ÿc3マジックÿc0 -> ÿc9レアÿc0 ス몰チャーム\nキューブで出力の選択\nアマゾンの指輪など\nクモの糸と一緒にキューブに入れて\nÿc4古代の巻物 27ÿc0 と一緒にキューブに入れてリロール\n指輪/アミュレット/ジュエル/チャーム\nマジック/レアと一緒にキューブに入れて",
         "ptBR": "(precisa de 7 pts)\nresultado: ÿc3Mágicoÿc0 -> ÿc9Raroÿc0 SC\nCombine no cubo para selecionar o resultado\num anel de amazona e assim por diante\nCombine no cubo com seda de aranha para\nCombine no cubo com ÿc4Pergaminho Antigo 27ÿc0 para rerolar\nanel/amuleto/joia/patuá\nCombine no cubo com um mágico/raro",
         "ruRU": "(требуется 7 очков)\nрезультат: ÿc3Магич.ÿc0 -> ÿc9Редк.ÿc0 малый талисман\nПоместите в куб для выбора результата\nкольцо амазонки и так далее\nПоместите в куб с паучьим шелком, чтобы получить\nПоместите в куб с ÿc4Древним свитком 27ÿc0 для переброса\nкольцом/амулетом/драг. камнем/талисманом\nПоместите в куб с магическим или редким",
-        "zhCN": "(需要 7 点)\n输出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 小护身符\n放入方块以选择输出\n一个亚马逊戒指等等\n与蜘蛛丝一同放入方块以\n与 ÿc4古老卷轴 27ÿc0 一同放入方块以重掷\n戒指/护身符/珠宝/小护身符\n与魔法/稀有一同放入方块"
+        "zhCN": "（需要 7 点）\n输出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 小护身符\n放入方块以选择输出\n一个亚马逊戒指等等\n与蜘蛛丝一同放入方块以\n与 ÿc4古老卷轴 27ÿc0 一同放入方块以重掷\n戒指/护身符/珠宝/小护身符\n与魔法/稀有一同放入方块"
     },
     {
         "id": 30595,
@@ -16368,7 +16368,7 @@
         "jaJP": "(7pt必要)\n出力: ÿc3マジックÿc0 -> ÿc9レアÿc0 ラージチャーム\nキューブで出力の選択\nアマゾンの指輪など\nクモの糸と一緒にキューブに入れて\nÿc4古代の巻物 27ÿc0 と一緒にキューブに入れてリロール\n指輪/アミュレット/ジュエル/チャーム\nマジック/レアと一緒にキューブに入れて",
         "ptBR": "(precisa de 7 pts)\nresultado: ÿc3Mágicoÿc0 -> ÿc9Raroÿc0 LC\nCombine no cubo para selecionar o resultado\num anel de amazona e assim por diante\nCombine no cubo com seda de aranha para\nCombine no cubo com ÿc4Pergaminho Antigo 27ÿc0 para rerolar\nanel/amuleto/joia/patuá\nCombine no cubo com um mágico/raro",
         "ruRU": "(требуется 7 очков)\nрезультат: ÿc3Магич.ÿc0 -> ÿc9Редк.ÿc0 средний талисман\nПоместите в куб для выбора результата\nкольцо амазонки и так далее\nПоместите в куб с паучьим шелком, чтобы получить\nПоместите в куб с ÿc4Древним свитком 27ÿc0 для переброса\nкольцом/амулетом/драг. камнем/талисманом\nПоместите в куб с магическим или редким",
-        "zhCN": "(需要 7 点)\n输出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 大型护身符\n放入方块以选择输出\n一个亚马逊戒指等等\n与蜘蛛丝一同放入方块以\n与 ÿc4古老卷轴 27ÿc0 一同放入方块以重掷\n戒指/护身符/珠宝/大型护身符\n与魔法/稀有一同放入方块"
+        "zhCN": "（需要 7 点）\n输出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 大型护身符\n放入方块以选择输出\n一个亚马逊戒指等等\n与蜘蛛丝一同放入方块以\n与 ÿc4古老卷轴 27ÿc0 一同放入方块以重掷\n戒指/护身符/珠宝/大型护身符\n与魔法/稀有一同放入方块"
     },
     {
         "id": 30598,
@@ -16419,7 +16419,7 @@
         "jaJP": "(7pt必要)\n出力: ÿc3マジックÿc0 -> ÿc9レアÿc0 グランドチャーム\nキューブで出力の選択\nアマゾンの指輪など\nクモの糸と一緒にキューブに入れて\nÿc4古代の巻物 27ÿc0 と一緒にキューブに入れてリロール\n指輪/アミュレット/ジュエル/チャーム\nマジック/レアと一緒にキューブに入れて",
         "ptBR": "(precisa de 7 pts)\nresultado: ÿc3Mágicoÿc0 -> ÿc9Raroÿc0 GC\nCombine no cubo para selecionar o resultado\num anel de amazona e assim por diante\nCombine no cubo com seda de aranha para\nCombine no cubo com ÿc4Pergaminho Antigo 27ÿc0 para rerolar\nanel/amuleto/joia/patuá\nCombine no cubo com um mágico/raro",
         "ruRU": "(требуется 7 очков)\nрезультат: ÿc3Магич.ÿc0 -> ÿc9Редк.ÿc0 великий талисман\nПоместите в куб для выбора результата\nкольцо амазонки и так далее\nПоместите в куб с паучьим шелком, чтобы получить\nПоместите в куб с ÿc4Древним свитком 27ÿc0 для переброса\nкольцом/амулетом/драг. камнем/талисманом\nПоместите в куб с магическим или редким",
-        "zhCN": "(需要 7 点)\n输出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 超大护身符\n放入方块以选择输出\n一个亚马逊戒指等等\n与蜘蛛丝一同放入方块以\n与 ÿc4古老卷轴 27ÿc0 一同放入方块以重掷\n戒指/护身符/珠宝/超大护身符\n与魔法/稀有一同放入方块"
+        "zhCN": "（需要 7 点）\n输出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 超大护身符\n放入方块以选择输出\n一个亚马逊戒指等等\n与蜘蛛丝一同放入方块以\n与 ÿc4古老卷轴 27ÿc0 一同放入方块以重掷\n戒指/护身符/珠宝/超大护身符\n与魔法/稀有一同放入方块"
     },
     {
         "id": 30601,
@@ -17507,7 +17507,7 @@
         "jaJP": "呪いの持続時間 5-10%短縮\nÿc9レアÿc0指輪と\n->\n（この巻物）\n2 ÿc7顎骨ÿc0, 2 ÿc;脾臓ÿc0, 2 ÿc:頭皮ÿc0\n\n+5-10% 取得経験値\nÿc9レアÿc0魔除けと\n->\n（この巻物）\n3 ÿc1ブレインÿc0, 2 ÿc8尻尾ÿc0, 5 ÿcQソウルÿc0",
         "ptBR": "Duração da Maldição Reduzida em 5-10%\nAnel ÿc9Raroÿc0 com\n->\n(este pergaminho)\n2 ÿc7Mandíbulasÿc0, 2 ÿc;Baçosÿc0, 2 ÿc:Escalposÿc0\n\n+5-10% de Experiência Adquirida\nAmuleto ÿc9Raroÿc0 com\n->\n(este pergaminho)\n3 ÿc1Cérebroÿc0, 2 ÿc8Caudasÿc0, 5 ÿcQAlmasÿc0",
         "ruRU": "Длительность проклятий снижена на 5–10%\nÿc9Редкоеÿc0 кольцо с\n->\n(этот свиток)\n2 ÿc7Челюстиÿc0, 2 ÿc;Селезенкиÿc0, 2 ÿc:Скальпаÿc0\n\n+5–10% к получаемому опыту\nÿc9Редкийÿc0 амулет с\n->\n(этот свиток)\n3 ÿc1Мозгаÿc0, 2 ÿc8Хвостаÿc0, 5 ÿcQДушÿc0",
-        "zhCN": "诅咒持续时间缩短 5-10%\nÿc9稀有ÿc0戒指与\n->\n（此卷轴）\n2 ÿc7颚骨ÿc0, 2 ÿc;脾脏ÿc0, 2 ÿc:头皮ÿc0\n\n+5-10% 获得的经验值\nÿc9稀有ÿc0项链与\n->\n（此卷轴）\n3 ÿc1大脑ÿc0, 2 ÿc8尾巴ÿc0, 5 ÿcQ灵魂ÿc0"
+        "zhCN": "诅咒持续时间缩短 5-10%\nÿc9稀有ÿc0戒指与\n->\n（此卷轴）\n2 ÿc7颚骨ÿc0，2 ÿc;脾脏ÿc0，2 ÿc:头皮ÿc0\n\n+5-10% 获得的经验值\nÿc9稀有ÿc0项链与\n->\n（此卷轴）\n3 ÿc1大脑ÿc0，2 ÿc8尾巴ÿc0，5 ÿcQ灵魂ÿc0"
     },
     {
         "id": 30665,
@@ -17541,7 +17541,7 @@
         "jaJP": "ソケットを1つ追加\n->\n（この巻物）\nÿc9アイÿc0\nエリクサー\n任意のジュエル\nÿc3マジックÿc0/ÿc9レアÿc0/ÿc@クラフトÿc0指輪",
         "ptBR": "adiciona 1 engaste\n->\n(este pergaminho)\nÿc9Olhoÿc0\nElixir\nQualquer Jóia\nAnel ÿc3Mágicoÿc0/ÿc9Raroÿc0/ÿc@Artesanalÿc0",
         "ruRU": "добавляет 1 гнездо\n->\n(этот свиток)\nÿc9Глазÿc0\nЭликсир\nЛюбой драг. камень\nÿc3Магическоеÿc0/ÿc9Редкоеÿc0/ÿc@Крафтовоеÿc0 кольцо",
-        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc9眼睛ÿc0\n仙药\n任何珠宝\nÿc3魔法ÿc0/ÿc9稀有ÿc0/ÿc@手工ÿc0戒指"
+        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc9眼睛ÿc0\n仙药\n任何珠宝\nÿc3魔法ÿc0/\uF004稀有\uF005/\uF006手工\uF007戒指"
     },
     {
         "id": 30667,
@@ -17558,7 +17558,7 @@
         "jaJP": "ソケットを1つ追加\n->\n（この巻物）\nÿc1ブレインÿc0\nエリクサー\n任意のジュエル\nÿc3マジックÿc0/ÿc9レアÿc0/ÿc@クラフトÿc0魔除け",
         "ptBR": "adiciona 1 engaste\n->\n(este pergaminho)\nÿc1Cérebroÿc0\nElixir\nQualquer Jóia\nAmuleto ÿc3Mágicoÿc0/ÿc9Raroÿc0/ÿc@Artesanalÿc0",
         "ruRU": "добавляет 1 гнездо\n->\n(этот свиток)\nÿc1Мозгÿc0\nЭликсир\nЛюбой драг. камень\nÿc3Магическийÿc0/ÿc9Редкийÿc0/ÿc@Крафтовыйÿc0 амулет",
-        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc1大脑ÿc0\n仙药\n任何珠宝\nÿc3魔法ÿc0/ÿc9稀有ÿc0/ÿc@手工ÿc0项链"
+        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc1大脑ÿc0\n仙药\n任何珠宝\nÿc3魔法ÿc0/\uF004稀有\uF005/\uF006手工\uF007项链"
     },
     {
         "id": 30668,
@@ -17643,7 +17643,7 @@
         "jaJP": "10% 高速移動/走る\n->\n(この巻物)\nÿc9料理本ÿc0\nÿc5クモの糸ÿc0\nÿc7鍛造ハンマーÿc0\nÿc3マジックÿc0 ブーツ",
         "ptBR": "10% Correr/Caminhar mais rápido\n->\n(este pergaminho)\nÿc9Livro de Receitasÿc0\nÿc5Seda de Aranhaÿc0\nÿc7Martelo de Forjaÿc0\nÿc3Botas Mágicasÿc0",
         "ruRU": "+10% к скорости бега/ходьбы\n->\n(этот свиток)\nÿc9Кулинарная книгаÿc0\nÿc5Паучий шелкÿc0\nÿc7Кузнечный молотÿc0\nÿc3Магическиеÿc0 сапоги",
-        "zhCN": "10% 快速移动/跑步\n->\n(此卷轴)\nÿc9烹饪书ÿc0\nÿc5蜘蛛丝ÿc0\nÿc7锻造锤ÿc0\nÿc3魔法ÿc0靴子"
+        "zhCN": "10% 快速移动/跑步\n->\n（此卷轴）\nÿc9烹饪书ÿc0\nÿc5蜘蛛丝ÿc0\nÿc7锻造锤ÿc0\nÿc3魔法ÿc0靴子"
     },
     {
         "id": 30673,
@@ -17660,7 +17660,7 @@
         "jaJP": "10% 高速ブロック速度\n追加\n->\n(この巻物)\nÿc9料理本ÿc0\n聖なるシンボル\nÿc7鍛造ハンマーÿc0\nÿc3マジックÿc0 盾",
         "ptBR": "10% Taxa de Bloqueio mais rápida\nadiciona\n->\n(este pergaminho)\nÿc9Livro de Receitasÿc0\nSímbolo Sagrado\nÿc7Martelo de Forjaÿc0\nÿc3Escudo Mágicoÿc0",
         "ruRU": "+10% к скорости блока\nдобавляет\n->\n(этот свиток)\nÿc9Кулинарная книгаÿc0\nСвященный символ\nÿc7Кузнечный молотÿc0\nÿc3Магическийÿc0 щит",
-        "zhCN": "10% 快速格挡概率\n附加\n->\n(此卷轴)\nÿc9烹饪书ÿc0\n圣徽\nÿc7锻造锤ÿc0\nÿc3魔法ÿc0盾牌"
+        "zhCN": "10% 快速格挡概率\n附加\n->\n（此卷轴）\nÿc9烹饪书ÿc0\n圣徽\nÿc7锻造锤ÿc0\nÿc3魔法ÿc0盾牌"
     },
     {
         "id": 30674,
@@ -17677,7 +17677,7 @@
         "jaJP": "10% 攻撃速度上昇\n追加\n->\n(この巻物)\nÿc9料理本ÿc0\nÿc;ドラゴンストーンÿc0\nÿc7鍛造ハンマーÿc0\nÿc3マジックÿc0 武器",
         "ptBR": "10% Aumento de Velocidade de Ataque\nadiciona\n->\n(este pergaminho)\nÿc9Livro de Receitasÿc0\nÿc;Pedra de Dragãoÿc0\nÿc7Martelo de Forjaÿc0\nÿc3Arma Mágicaÿc0",
         "ruRU": "+10% к скорости атаки\nдобавляет\n->\n(этот свиток)\nÿc9Кулинарная книгаÿc0\nÿc;Драконий каменьÿc0\nÿc7Кузнечный молотÿc0\nÿc3Магическоеÿc0 оружие",
-        "zhCN": "10% 增加攻击速度\n附加\n->\n(此卷轴)\nÿc9烹饪书ÿc0\nÿc;龙之石ÿc0\nÿc7锻造锤ÿc0\nÿc3魔法ÿc0武器"
+        "zhCN": "10% 增加攻击速度\n附加\n->\n（此卷轴）\nÿc9烹饪书ÿc0\nÿc;龙之石ÿc0\nÿc7锻造锤ÿc0\nÿc3魔法ÿc0武器"
     },
     {
         "id": 30675,
@@ -17694,7 +17694,7 @@
         "jaJP": "10% 高速キャスト速度\n追加\n->\n(この巻物)\nÿc9料理本ÿc0\nÿc1ブラックムーアÿc0\nÿc7鍛造ハンマーÿc0\nÿc3マジックÿc0 グローブ",
         "ptBR": "10% Taxa de Conjuração mais rápida\nadiciona\n->\n(este pergaminho)\nÿc9Livro de Receitasÿc0\nÿc1Blackmoorÿc0\nÿc7Martelo de Forjaÿc0\nÿc3Luvas Mágicasÿc0",
         "ruRU": "+10% к скорости применения умений\nдобавляет\n->\n(этот свиток)\nÿc9Кулинарная книгаÿc0\nÿc1Блэкмурÿc0\nÿc7Кузнечный молотÿc0\nÿc3Магическиеÿc0 перчатки",
-        "zhCN": "10% 快速施法速度\n附加\n->\n(此卷轴)\nÿc9烹饪书ÿc0\nÿc1黑沼石ÿc0\nÿc7锻造锤ÿc0\nÿc3魔法ÿc0手套"
+        "zhCN": "10% 快速施法速度\n附加\n->\n（此卷轴）\nÿc9烹饪书ÿc0\nÿc1黑沼石ÿc0\nÿc7锻造锤ÿc0\nÿc3魔法ÿc0手套"
     },
     {
         "id": 30676,
@@ -17711,7 +17711,7 @@
         "jaJP": "-10 Tinkeringポイント\n必要レベル +2\nスーパーチャージされたTinkeringボーナスを追加\n->\n(この巻物)\n3 ÿc1ハートÿc0、3 ÿcQソウルÿc0 またはその他の器官1個\n任意の武器/防具",
         "ptBR": "-10 Pontos de Engenharia\nRequisito de Nível +2\nadiciona um bônus de engenharia turbinado\n->\n(este pergaminho)\n3 ÿc1Coraçõesÿc0, 3 ÿcQAlmasÿc0 ou qualquer outro 1 Órgão\nQualquer Arma/Armadura",
         "ruRU": "-10 очков модификации\nТребуемый уровень +2\nдобавляет усиленный бонус модификации\n->\n(этот свиток)\n3 ÿc1Сердцаÿc0, 3 ÿcQДушиÿc0 или 1 любой другой орган\nЛюбое оружие/броня",
-        "zhCN": "-10 巧手点数\n等级需求 +2\n附加额外强化的巧手奖励\n->\n(此卷轴)\n3个 ÿc1心脏ÿc0，3个 ÿcQ灵魂ÿc0 或任何其他 1个 器官\n任何武器/防具"
+        "zhCN": "-10 巧手点数\n等级需求 +2\n附加额外强化的巧手奖励\n->\n（此卷轴）\n3个 ÿc1心脏ÿc0，3个 ÿcQ灵魂ÿc0 或任何其他 1个 器官\n任何武器/防具"
     },
     {
         "id": 30677,
@@ -17728,7 +17728,7 @@
         "jaJP": "ÿc4ユニークÿc0 武器/防具\n->\n(この巻物)\nÿc;ドラゴンストーンÿc0\nÿc;アンビルストーンÿc0\nエリクサー\nÿc@クラフトÿc0 武器/防具 (エクセプショナル)",
         "ptBR": "ÿc4Arma/Armadura Únicaÿc0\n->\n(este pergaminho)\nÿc;Pedra de Dragãoÿc0\nÿc;Pedra de Bigornaÿc0\nElixir\nÿc@Arma/Armadura Artesanalÿc0 (exc)",
         "ruRU": "ÿc4Уникальноеÿc0 оружие/броня\n->\n(этот свиток)\nÿc;Драконий каменьÿc0\nÿc;Камень наковальниÿc0\nЭликсир\nÿc@Крафтовоеÿc0 оружие/броня (искл.)",
-        "zhCN": "ÿc4暗金ÿc0 武器/防具\n->\n(此卷轴)\nÿc;龙之石ÿc0\nÿc;铁砧石ÿc0\n灵药\nÿc@手工ÿc0 武器/防具 (卓越)"
+        "zhCN": "ÿc4暗金ÿc0 武器/防具\n->\n（此卷轴）\nÿc;龙之石ÿc0\nÿc;铁砧石ÿc0\n灵药\nÿc@手工ÿc0 武器/防具（卓越）"
     },
     {
         "id": 30678,
@@ -17745,7 +17745,7 @@
         "jaJP": "ÿc2セットÿc0 武器/防具\n->\n(この巻物)\nÿc7鍛造ハンマーÿc0\nÿc;アンビルストーンÿc0\nエリクサー\nÿc@クラフトÿc0 武器/防具 (エクセプショナル)",
         "ptBR": "ÿc2Arma/Armadura de Conjuntoÿc0\n->\n(este pergaminho)\nÿc7Martelo de Forjaÿc0\nÿc;Pedra de Bigornaÿc0\nElixir\nÿc@Arma/Armadura Artesanalÿc0 (exc)",
         "ruRU": "ÿc2Комплектноеÿc0 оружие/броня\n->\n(этот свиток)\nÿc7Кузнечный молотÿc0\nÿc;Камень наковальниÿc0\nЭликсир\nÿc@Крафтовоеÿc0 оружие/броня (искл.)",
-        "zhCN": "ÿc2套装ÿc0 武器/防具\n->\n(此卷轴)\nÿc7锻造锤ÿc0\nÿc;铁砧石ÿc0\n灵药\nÿc@手工ÿc0 武器/防具 (卓越)"
+        "zhCN": "ÿc2套装ÿc0 武器/防具\n->\n（此卷轴）\nÿc7锻造锤ÿc0\nÿc;铁砧石ÿc0\n灵药\nÿc@手工ÿc0 武器/防具（卓越）"
     },
     {
         "id": 30679,
@@ -17779,7 +17779,7 @@
         "jaJP": "ÿc4カエデの葉ÿc0\n->\n(この巻物)\n16 完璧な宝石\n16 ÿc;ドラゴンストーンÿc0",
         "ptBR": "ÿc4Folha de Bordoÿc0\n->\n(este pergaminho)\n16 Gemas Perfeitas\n16 ÿc;Pedras de Dragãoÿc0",
         "ruRU": "ÿc4Кленовый листÿc0\n->\n(этот свиток)\n16 Совершенных самоцветов\n16 ÿc;Драконьих камнейÿc0",
-        "zhCN": "ÿc4枫叶ÿc0\n->\n(此卷轴)\n16个 完美宝石\n16个 ÿc;龙之石ÿc0"
+        "zhCN": "ÿc4枫叶ÿc0\n->\n（此卷轴）\n16个 完美宝石\n16个 ÿc;龙之石ÿc0"
     },
     {
         "id": 30681,
@@ -17796,7 +17796,7 @@
         "jaJP": "同じサイズの ÿc9レアÿc0 チャーム\n->\n(この巻物)\n7個の 同じサイズの ÿc3マジックÿc0 チャーム",
         "ptBR": "ÿc9Auleto Raroÿc0 do mesmo tamanho\n->\n(este pergaminho)\n7 ÿc3Amuletos Mágicosÿc0 do mesmo tamanho",
         "ruRU": "ÿc9Редкийÿc0 талисман того же размера\n->\n(этот свиток)\n7 ÿc3Магическихÿc0 талисманов того же размера",
-        "zhCN": "同尺寸的 ÿc9稀有ÿc0 护身符\n->\n(此卷轴)\n7个 同尺寸的 ÿc3魔法ÿc0 护身符"
+        "zhCN": "同尺寸的 ÿc9稀有ÿc0 护身符\n->\n（此卷轴）\n7个 同尺寸的 ÿc3魔法ÿc0 护身符"
     },
     {
         "id": 30682,
@@ -17813,7 +17813,7 @@
         "jaJP": "同じサイズの ÿc9レアÿc0 チャーム\n->\n(この巻物)\n4 完璧な宝石\nÿc9レアÿc0 チャーム",
         "ptBR": "ÿc9Auleto Raroÿc0 do mesmo tamanho\n->\n(este pergaminho)\n4 Gemas Perfeitas\nÿc9Amuletto Raroÿc0",
         "ruRU": "ÿc9Редкийÿc0 талисман того же размера\n->\n(этот свиток)\n4 Совершенных самоцвета\nÿc9Редкийÿc0 талисман",
-        "zhCN": "同尺寸的 ÿc9稀有ÿc0 护身符\n->\n(此卷轴)\n4个 完美宝石\nÿc9稀有ÿc0 护身符"
+        "zhCN": "同尺寸的 ÿc9稀有ÿc0 护身符\n->\n（此卷轴）\n4个 完美宝石\nÿc9稀有ÿc0 护身符"
     },
     {
         "id": 30683,
@@ -17830,7 +17830,7 @@
         "jaJP": "ÿc9レアÿc0 ジュエル\n->\n(この巻物)\n2個の ÿc4ユニークÿc0 リング/アミュレット",
         "ptBR": "ÿc9Jóia Raraÿc0\n->\n(este pergaminho)\n2 ÿc4Anéis/Amuletos Únicosÿc0",
         "ruRU": "ÿc9Редкийÿc0 драгоценный камень\n->\n(этот свиток)\n2 ÿc4Уникальныхÿc0 кольца/амулета",
-        "zhCN": "ÿc9稀有ÿc0 珠宝\n->\n(此卷轴)\n2个 ÿc4暗金ÿc0 戒指/护身符"
+        "zhCN": "ÿc9稀有ÿc0 珠宝\n->\n（此卷轴）\n2个 ÿc4暗金ÿc0 戒指/护身符"
     },
     {
         "id": 30684,
@@ -17847,7 +17847,7 @@
         "jaJP": "ÿc4ユニークÿc0 ジュエル/クィヴァー\n->\n(この巻物)\n7個の ÿc4ユニークÿc0 ジュエル/クィヴァー",
         "ptBR": "ÿc4Jóia/Aljava Únicaÿc0\n->\n(este pergaminho)\n7 ÿc4Jóias/Aljavas Únicasÿc0",
         "ruRU": "ÿc4Уникальныйÿc0 драгоценный камень/колчан\n->\n(этот свиток)\n7 ÿc4Уникальныхÿc0 драг. камней/колчанов",
-        "zhCN": "ÿc4暗金ÿc0 珠宝/箭袋\n->\n(此卷轴)\n7个 ÿc4暗金ÿc0 珠宝/箭袋"
+        "zhCN": "ÿc4暗金ÿc0 珠宝/箭袋\n->\n（此卷轴）\n7个 ÿc4暗金ÿc0 珠宝/箭袋"
     },
     {
         "id": 30685,
@@ -17864,7 +17864,7 @@
         "jaJP": "同じモッドのグローブ\n->\n(この巻物)\nÿc1欠けたルビーÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 ベルト\n\n同じモッドのグローブ\n->\n(この巻物)\nÿc1欠けたルビーÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 ベルト",
         "ptBR": "Luvas com os mesmos mods\n->\n(este pergaminho)\nÿc1Rubi Lascadoÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nÿc4Cinto Únicoÿc0\n\nLuvas com os mesmos mods\n->\n(este pergaminho)\nÿc1Rubi Lascadoÿc0\n2 Elixires\nÿc9Cinto Raroÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanalÿc0",
         "ruRU": "Перчатки с теми же свойствами\n->\n(этот свиток)\nÿc1Надколотый рубинÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныйÿc0 пояс\n\nПерчатки с теми же свойствами\n->\n(этот свиток)\nÿc1Надколотый рубинÿc0\n2 Эликсира\nÿc9Редкийÿc0/ÿc2Комплектныйÿc0/ÿc@Крафтовыйÿc0 пояс",
-        "zhCN": "相同属性的手套\n->\n(此卷轴)\nÿc1碎裂的红宝石ÿc0\n2个 ÿc4枫叶ÿc0\n2个 灵药\nÿc4暗金ÿc0 腰带\n\n相同属性的手套\n->\n(此卷轴)\nÿc1碎裂的红宝石ÿc0\n2个 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 腰带"
+        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc1碎裂的红宝石ÿc0\n2个 ÿc4枫叶ÿc0\n2个 灵药\nÿc4暗金ÿc0 腰带\n\n相同属性的手套\n->\n（此卷轴）\nÿc1碎裂的红宝石ÿc0\n2个 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 腰带"
     },
     {
         "id": 30686,
@@ -17881,7 +17881,7 @@
         "jaJP": "同じモッドの手袋\n->\n（この巻物）\nÿc2欠けたエメラルドÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 ブーツ\n\n同じモッドの手袋\n->\n（この巻物）\nÿc2欠けたエメラルドÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 ブーツ",
         "ptBR": "Luvas com os mesmos mods\n->\n(este pergaminho)\nÿc2Esmeralda Lascadaÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nBotas ÿc4Únicasÿc0\n\nLuvas com os mesmos mods\n->\n(este pergaminho)\nÿc2Esmeralda Lascadaÿc0\n2 Elixires\nBotas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Перчатки с теми же свойствами\n->\n(этот свиток)\nÿc2Надколотый изумрудÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 сапоги\n\nПерчатки с теми же свойствами\n->\n(этот свиток)\nÿc2Надколотый изумрудÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 сапоги",
-        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的翡翠ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 靴子\n\n相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的翡翠ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 靴子"
+        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的翡翠ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 靴子\n\n相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的翡翠ÿc0\n2 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 靴子"
     },
     {
         "id": 30687,
@@ -17898,7 +17898,7 @@
         "jaJP": "同じモッドのベルト\n->\n（この巻物）\nÿc9欠けたトパーズÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 手袋\n\n同じモッドのベルト\n->\n（この巻物）\nÿc9欠けたトパーズÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 手袋",
         "ptBR": "Cinto com os mesmos mods\n->\n(este pergaminho)\nÿc9Topázio Lascadoÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nLuvas ÿc4Únicasÿc0\n\nCinto com os mesmos mods\n->\n(este pergaminho)\nÿc9Topázio Lascadoÿc0\n2 Elixires\nLuvas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Пояс с теми же свойствами\n->\n(этот свиток)\nÿc9Надколотый топазÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 перчатки\n\nПояс с теми же свойствами\n->\n(этот свиток)\nÿc9Надколотый топазÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 перчатки",
-        "zhCN": "相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄玉ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄玉ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 手套"
+        "zhCN": "相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄玉ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄玉ÿc0\n2 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 手套"
     },
     {
         "id": 30688,
@@ -17915,7 +17915,7 @@
         "jaJP": "同じモッドのベルト\n->\n（この巻物）\nÿcQ欠けたサファイアÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 ブーツ\n\n同じモッドのベルト\n->\n（この巻物）\nÿcQ欠けたサファイアÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 ブーツ",
         "ptBR": "Cinto com os mesmos mods\n->\n(este pergaminho)\nÿcQSafira Lascadaÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nBotas ÿc4Únicasÿc0\n\nCinto com os mesmos mods\n->\n(este pergaminho)\nÿcQSafira Lascadaÿc0\n2 Elixires\nBotas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Пояс с теми же свойствами\n->\n(этот свиток)\nÿcQНадколотый сапфирÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 сапоги\n\nПояс с теми же свойствами\n->\n(этот свиток)\nÿcQНадколотый сапфирÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 сапоги",
-        "zhCN": "相同属性的腰带\n->\n（此卷轴）\nÿcQ碎裂的蓝宝石ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 靴子\n\n相同属性的腰带\n->\n（此卷轴）\nÿcQ碎裂的蓝宝石ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 靴子"
+        "zhCN": "相同属性的腰带\n->\n（此卷轴）\nÿcQ碎裂的蓝宝石ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 靴子\n\n相同属性的腰带\n->\n（此卷轴）\nÿcQ碎裂的蓝宝石ÿc0\n2 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 靴子"
     },
     {
         "id": 30689,
@@ -17932,7 +17932,7 @@
         "jaJP": "同じモッドのブーツ\n->\n（この巻物）\nÿc;欠けたアメジストÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 手袋\n\n同じモッドのブーツ\n->\n（この巻物）\nÿc;欠けたアメジストÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 手袋",
         "ptBR": "Botas com os mesmos mods\n->\n(este pergaminho)\nÿc;Ametista Lascadaÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nLuvas ÿc4Únicasÿc0\n\nBotas com os mesmos mods\n->\n(este pergaminho)\nÿc;Ametista Lascadaÿc0\n2 Elixires\nLuvas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Сапоги с теми же свойствами\n->\n(этот свиток)\nÿc;Надколотый аметистÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 перчатки\n\nСапоги с теми же свойствами\n->\n(этот свиток)\nÿc;Надколотый аметистÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 перчатки",
-        "zhCN": "相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫水晶ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫水晶ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 手套"
+        "zhCN": "相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫水晶ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫水晶ÿc0\n2 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 手套"
     },
     {
         "id": 30690,
@@ -17949,7 +17949,7 @@
         "jaJP": "同じモッドのブーツ\n->\n（この巻物）\n欠けたダイヤモンド\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 ベルト\n\n同じモッドのブーツ\n->\n（この巻物）\n欠けたダイヤモンド\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 ベルト",
         "ptBR": "Botas com os mesmos mods\n->\n(este pergaminho)\nDiamante Lascado\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nCinto ÿc4Únicoÿc0\n\nBotas com os mesmos mods\n->\n(este pergaminho)\nDiamante Lascado\n2 Elixires\nCinto ÿc9Raroÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanalÿc0",
         "ruRU": "Сапоги с теми же свойствами\n->\n(этот свиток)\nНадколотый алмаз\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныйÿc0 пояс\n\nСапоги с теми же свойствами\n->\n(этот свиток)\nНадколотый алмаз\n2 Эликсира\nÿc9Редкийÿc0/ÿc2Комплектныйÿc0/ÿc@Крафтовыйÿc0 пояс",
-        "zhCN": "相同属性的靴子\n->\n（此卷轴）\n碎裂的钻石\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 腰带\n\n相同属性的靴子\n->\n（此卷轴）\n碎裂的钻石\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 腰带"
+        "zhCN": "相同属性的靴子\n->\n（此卷轴）\n碎裂的钻石\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 腰带\n\n相同属性的靴子\n->\n（此卷轴）\n碎裂的钻石\n2 灵药\nÿc9稀有ÿc0/\uF006套装\uF007/\uF008手工\uF009 腰带"
     },
     {
         "id": 30691,
@@ -18051,7 +18051,7 @@
         "jaJP": "ソケットを1つ追加\n->\n(このスクロール)\nÿc1脳ÿc0\nエリクサー\nÿc9レアÿc0ジュエル\nÿc2セットÿc0アミュレット",
         "ptBR": "Adiciona 1 engaste\n->\n(este pergaminho)\nÿc1Cérebroÿc0\nElixir\nJóia ÿc9raraÿc0\nAmuleto de ÿc2conjuntoÿc0",
         "ruRU": "добавляет 1 гнездо\n->\n(этот свиток)\nÿc1Мозгÿc0\nЭликсир\nÿc9Редкийÿc0 драг. камень\nÿc2Комплектныйÿc0 амулет",
-        "zhCN": "增加1个插槽\n->\n(此卷轴)\nÿc1大脑ÿc0\n灵药\nÿc9稀有ÿc0珠宝\nÿc2套装ÿc0项链"
+        "zhCN": "增加1个插槽\n->\n（此卷轴）\nÿc1大脑ÿc0\n灵药\nÿc9稀有ÿc0珠宝\nÿc2套装ÿc0项链"
     },
     {
         "id": 30697,
@@ -18068,7 +18068,7 @@
         "jaJP": "ソケットを1つ追加\n->\n(このスクロール)\nÿc9目ÿc0\nエリクサー\nÿc4ユニークÿc0ジュエル\nÿc4ユニークÿc0リング",
         "ptBR": "Adiciona 1 engaste\n->\n(este pergaminho)\nÿc9Olhoÿc0\nElixir\nJóia ÿc4únicaÿc0\nAnel ÿc4únicoÿc0",
         "ruRU": "добавляет 1 гнездо\n->\n(этот свиток)\nÿc9Глазÿc0\nЭликсир\nÿc4Уникальныйÿc0 драг. камень\nÿc4Уникальноеÿc0 кольцо",
-        "zhCN": "增加1个插槽\n->\n(此卷轴)\nÿc9眼睛ÿc0\n灵药\nÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0戒指"
+        "zhCN": "增加1个插槽\n->\n（此卷轴）\nÿc9眼睛ÿc0\n灵药\nÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0戒指"
     },
     {
         "id": 30698,
@@ -18085,7 +18085,7 @@
         "jaJP": "ソケットを1つ追加\n->\n(このスクロール)\nÿc1脳ÿc0\nエリクサー\nÿc4ユニークÿc0ジュエル\nÿc4ユニークÿc0アミュレット",
         "ptBR": "Adiciona 1 engaste\n->\n(este pergaminho)\nÿc1Cérebroÿc0\nElixir\nJóia ÿc4únicaÿc0\nAmuleto ÿc4únicoÿc0",
         "ruRU": "добавляет 1 гнездо\n->\n(этот свиток)\nÿc1Мозгÿc0\nЭликсир\nÿc4Уникальныйÿc0 драг. камень\nÿc4Уникальныйÿc0 амулет",
-        "zhCN": "增加1个插槽\n->\n(此卷轴)\nÿc1大脑ÿc0\n灵药\nÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0项链"
+        "zhCN": "增加1个插槽\n->\n（此卷轴）\nÿc1大脑ÿc0\n灵药\nÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0项链"
     },
     {
         "id": 30699,
@@ -18102,7 +18102,7 @@
         "jaJP": "ソケット1つ付き\n同じモッドのスクエアチャーム\n->\n(このスクロール)\n2個の ÿc1ステーキÿc0\n2個の エリクサー\n2個の ÿc3マジックÿc0ジュエル\nÿc3マジックÿc0スモールチャーム",
         "ptBR": "com 1 engaste\nPatinu quadrado com as mesmas mods\n->\n(este pergaminho)\n2 ÿc1Bifesÿc0\n2 Elixires\n2 Jóias ÿc3mágicasÿc0\nPequeno patinu ÿc3mágicoÿc0",
         "ruRU": "с 1 гнездом\nКвадратный талисман с теми же свойствами\n->\n(этот свиток)\n2 ÿc1Стейкаÿc0\n2 Эликсира\n2 ÿc3Магическихÿc0 драг. камня\nÿc3Магическийÿc0 малый талисман",
-        "zhCN": "带有1个插槽\n相同属性的方形护身符\n->\n(此卷轴)\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc3魔法ÿc0珠宝\nÿc3魔法ÿc0小型护身符"
+        "zhCN": "带有1个插槽\n相同属性的方形护身符\n->\n（此卷轴）\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc3魔法ÿc0珠宝\nÿc3魔法ÿc0小型护身符"
     },
     {
         "id": 30700,
@@ -18119,7 +18119,7 @@
         "jaJP": "ソケット1つ付き\n同じモッドのオッドチャーム\n->\n(このスクロール)\n2個の ÿc1ステーキÿc0\n2個の エリクサー\n2個の ÿc3マジックÿc0ジュエル\nÿc3マジックÿc0グランドチャーム",
         "ptBR": "com 1 engaste\nPatinu estranho com as mesmas mods\n->\n(este pergaminho)\n2 ÿc1Bifesÿc0\n2 Elixires\n2 Jóias ÿc3mágicasÿc0\nGrande patinu ÿc3mágicoÿc0",
         "ruRU": "с 1 гнездом\nНеобычный талисман с теми же свойствами\n->\n(этот свиток)\n2 ÿc1Стейкаÿc0\n2 Эликсира\n2 ÿc3Магическихÿc0 драг. камня\nÿc3Магическийÿc0 великий талисман",
-        "zhCN": "带有1个插槽\n相同属性的奇特护身符\n->\n(此卷轴)\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc3魔法ÿc0珠宝\nÿc3魔法ÿc0超大护身符"
+        "zhCN": "带有1个插槽\n相同属性的奇特护身符\n->\n（此卷轴）\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc3魔法ÿc0珠宝\nÿc3魔法ÿc0超大护身符"
     },
     {
         "id": 30701,
@@ -18136,7 +18136,7 @@
         "jaJP": "ソケット1つ付き\n同じモッドのスクエアチャーム\n->\n(このスクロール)\n2個の ÿc1ステーキÿc0\n2個の エリクサー\n2個の ÿc4ユニークÿc0ジュエル\nÿc4ユニークÿc0スモールチャーム",
         "ptBR": "com 1 engaste\nPatinu quadrado com as mesmas mods\n->\n(este pergaminho)\n2 ÿc1Bifesÿc0\n2 Elixires\n2 Jóias ÿc4únicasÿc0\nPequeno patinu ÿc4únicoÿc0",
         "ruRU": "с 1 гнездом\nКвадратный талисман с теми же свойствами\n->\n(этот свиток)\n2 ÿc1Стейкаÿc0\n2 Эликсира\n2 ÿc4Уникальныхÿc0 драг. камня\nÿc4Уникальныйÿc0 малый талисман",
-        "zhCN": "带有1个插槽\n相同属性的方形护身符\n->\n(此卷轴)\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0小型护身符"
+        "zhCN": "带有1个插槽\n相同属性的方形护身符\n->\n（此卷轴）\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0小型护身符"
     },
     {
         "id": 30702,
@@ -18153,7 +18153,7 @@
         "jaJP": "ソケット1つ付き\n同じモッドのオッドチャーム\n->\n(このスクロール)\n2個の ÿc1ステーキÿc0\n2個の エリクサー\n2個の ÿc4ユニークÿc0ジュエル\nÿc4ユニークÿc0グランド/オッドチャーム",
         "ptBR": "com 1 engaste\nPatinu estranho com as mesmas mods\n->\n(este pergaminho)\n2 ÿc1Bifesÿc0\n2 Elixires\n2 Jóias ÿc4únicasÿc0\nGrande/Estranho patinu ÿc4únicoÿc0",
         "ruRU": "с 1 гнездом\nНеобычный талисман с теми же свойствами\n->\n(этот свиток)\n2 ÿc1Стейкаÿc0\n2 Эликсира\n2 ÿc4Уникальныхÿc0 драг. камня\nÿc4Уникальныйÿc0 великий/необычный талисман",
-        "zhCN": "带有1个插槽\n相同属性的奇特护身符\n->\n(此卷轴)\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0超大/奇特护身符"
+        "zhCN": "带有1个插槽\n相同属性的奇特护身符\n->\n（此卷轴）\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0超大/奇特护身符"
     },
     {
         "id": 30703,
@@ -18170,7 +18170,7 @@
         "jaJP": "ベテランのオッドチャーム\n->\n(このスクロール)\nÿc4カエデの葉ÿc0\nエリクサー\n7個の ÿc9レアÿc0チャーム\n初心者のオッドチャーム",
         "ptBR": "Patinu estranho de veterano\n->\n(este pergaminho)\nÿc4Folha de bordoÿc0\nElixir\n7 Patinus ÿc9rarosÿc0\nPatinu estranho de novato",
         "ruRU": "Необычный талисман ветерана\n->\n(этот свиток)\nÿc4Кленовый листÿc0\nЭликсир\n7 ÿc9Редкихÿc0 талисманов\nНеобычный талисман новичка",
-        "zhCN": "老兵的奇特护身符\n->\n(此卷轴)\nÿc4枫叶ÿc0\n灵药\n7个 ÿc9稀有ÿc0护身符\n菜鸟的奇特护身符"
+        "zhCN": "老兵的奇特护身符\n->\n（此卷轴）\nÿc4枫叶ÿc0\n灵药\n7个 ÿc9稀有ÿc0护身符\n菜鸟的奇特护身符"
     },
     {
         "id": 30704,
@@ -18187,7 +18187,7 @@
         "plPL": "o 2 dla innych\no 1 dla broni\nusuwa wymaganego poziomu\n->\n(ten zwój)\nIdealny klejnot\nÿc4Liść klonuÿc0\nPrzedmiot z karą do wymaganego poziomu",
         "ptBR": "em 2 para outros\nem 1 para armas\nremove req de nível\n->\n(este pergaminho)\nGema Perfeita\nÿc4Folha de bordoÿc0\nItem com penalidade de req de nível",
         "ruRU": "на 2 для прочих предметов\nна 1 для оружия\nснижает требование к уровню\n->\n(этот свиток)\nСовершенный самоцвет\nÿc4Кленовый листÿc0\nПредмет со штрафом требования к уровню",
-        "zhCN": "其他物品降低2点\n武器降低1点\n移除等级需求\n->\n(此卷轴)\n完美宝石\nÿc4枫叶ÿc0\n具有等级需求惩罚的物品"
+        "zhCN": "其他物品降低2点\n武器降低1点\n移除等级需求\n->\n（此卷轴）\n完美宝石\nÿc4枫叶ÿc0\n具有等级需求惩罚的物品"
     },
     {
         "id": 30705,
@@ -19427,7 +19427,7 @@
         "plPL": "%+d do %s (All Classes)",
         "ptBR": "%+d para %s (All Classes)",
         "ruRU": "%+d к умению '%s' (все классы)",
-        "zhCN": "%+d 至%s (All Classes)",
+        "zhCN": "%+d 至%s（All Classes）",
         "zhTW": "%+d 到 %s (All Classes)"
     },
     {
@@ -23287,7 +23287,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "ÿc@Освященный (бижутерия)",
-        "zhCN": "ÿc@圣化 (饰品)"
+        "zhCN": "ÿc@圣化（饰品）"
     },
     {
         "id": 30984,
@@ -23304,7 +23304,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "Дает +1% к урону заклинаний огня за каждые 5% сопротивления огню сверх предела",
-        "zhCN": "ÿc@圣化 (饰品)"
+        "zhCN": "ÿc@圣化（饰品）"
     },
     {
         "id": 30985,
@@ -23321,7 +23321,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "0,5% от максимального здоровья в секунду. Макс. эффектов: 20\nпри ударе на 1 сек. при попадании по врагу, но теряете\nДает 15%–25% урона кровотечением за 1 сек. и +1 к здоровью",
-        "zhCN": "ÿc@圣化 (饰品)"
+        "zhCN": "ÿc@圣化（饰品）"
     },
     {
         "id": 30986,
@@ -23338,7 +23338,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "после каждого убийства. Макс. эффектов: 50\nДает 2–4 ед. физического урона к атакам на 2 сек.",
-        "zhCN": "ÿc@圣化 (饰品)"
+        "zhCN": "ÿc@圣化（饰品）"
     },
     {
         "id": 30987,
@@ -23389,7 +23389,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "при ударе на 2 сек. Макс. эффектов: 25\nДает +4% к скорости атаки и +10% к урону",
-        "zhCN": "ÿc@圣化 (饰品)"
+        "zhCN": "ÿc@圣化（饰品）"
     },
     {
         "id": 30990,
@@ -23406,7 +23406,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "весь физический урон в урон холодом\n'Шквал топориков' и 'Призрачные топорики' теперь преобразуют",
-        "zhCN": "ÿc@圣化 (饰品)"
+        "zhCN": "ÿc@圣化（饰品）"
     },
     {
         "id": 30991,
@@ -23423,7 +23423,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "на 1 сек. при убийстве. Макс. эффектов: 10\nДает 25%–50% урона кровотечением за 1 сек.",
-        "zhCN": "ÿc@圣化 (饰品)"
+        "zhCN": "ÿc@圣化（饰品）"
     },
     {
         "id": 30992,
@@ -23661,7 +23661,7 @@
         "jaJP": "次のティア: 原始のソウルストーンを獲得する (%d/10)",
         "ptBR": "Próximo tier: capture Pedras de Alma Primordiais (%d/10)",
         "ruRU": "Следующая ступень: соберите Первородные камни душ (%d/10)",
-        "zhCN": "下一阶级：收集原始灵魂石 (%d/10)"
+        "zhCN": "下一阶级：收集原始灵魂石（%d/10)"
     },
     {
         "id": 31006,
@@ -24205,7 +24205,7 @@
         "jaJP": "+20 エレメンタル・フューリー (全クラス)\n+5% すべての最大耐性",
         "ptBR": "+20 de Fúria Elemental (Todas as Classes)\n+5% a Todas as Resistências Máximas",
         "ruRU": "+20 к 'Ярости стихий' (все классы)\n+5% ко всем максимальным сопротивлениям",
-        "zhCN": "+20 元素狂怒 (所有职业)\n+5% 所有上限抗性"
+        "zhCN": "+20 元素狂怒（所有职业）\n+5% 所有上限抗性"
     },
     {
         "id": 31039,
@@ -24375,7 +24375,7 @@
         "jaJP": "+20 パワー・オーバーウェルミング (全クラス)\n毒の効果時間が +75% 短縮",
         "ptBR": "+20 de Poder Esmagador (Todas as Classes)\nDuração do Veneno Reduzida em +75%",
         "ruRU": "+20 к 'Подавляющей мощи' (все классы)\nДлительность отравления снижена на +75%",
-        "zhCN": "+20 压倒性力量 (所有职业)\n中毒持续时间缩短 +75%"
+        "zhCN": "+20 压倒性力量（所有职业）\n中毒持续时间缩短 +75%"
     },
     {
         "id": 31051,
@@ -24477,7 +24477,7 @@
         "jaJP": "+3 クラススキルレベル\n2% 命中時にレベル40のインナー・サイトを発動\n+25 シャープ・フォーカス (全クラス)",
         "ptBR": "+3 aos Níveis de Habilidades de Classe\n2% de Chance de Causar Visão Interior (Nível 40) ao Acertar\n+25 de Foco Afiado (Todas as Classes)",
         "ruRU": "+3 к уровню классовых умений\n2% шанс применить 'Внутреннее зрение' 40-го ур. при ударе\n+25 к 'Обостренной концентрации' (все классы)",
-        "zhCN": "+3 职业技能等级\n2% 击中时施放 40 级内视\n+25 敏锐专注 (所有职业)"
+        "zhCN": "+3 职业技能等级\n2% 击中时施放 40 级内视\n+25 敏锐专注（所有职业）"
     },
     {
         "id": 31059,
@@ -24545,7 +24545,7 @@
         "jaJP": "+20 オムニポテンス (全クラス)\n+25% すべての速度",
         "ptBR": "+20 de Onipotência (Todas as Classes)\n+25% a Todas as Velocidades",
         "ruRU": "+20 к 'Всемогуществу' (все классы)\n+25% ко всем скоростям",
-        "zhCN": "+20 全能 (所有职业)\n+25% 所有速度"
+        "zhCN": "+20 全能（所有职业）\n+25% 所有速度"
     },
     {
         "id": 31063,
@@ -25038,7 +25038,7 @@
         "jaJP": "+30 最小ダメージ\n+20 ピアース (全クラス)",
         "ptBR": "+30 de Dano Mínimo\n+20 de Perfuração (Todas as Classes)",
         "ruRU": "+30 к минимальному урону\n+20 к 'Пронзанию' (все классы)",
-        "zhCN": "+30 最小伤害\n+20 穿透 (所有职业)"
+        "zhCN": "+30 最小伤害\n+20 穿透（所有职业）"
     },
     {
         "id": 31096,
@@ -25055,7 +25055,7 @@
         "jaJP": "+75% 移動速度向上\n+20 回避 (全クラス)",
         "ptBR": "+75% de Corrida/Caminhada mais Rápida\n+20 de Esquiva (Todas as Classes)",
         "ruRU": "+75% к скорости бега/ходьбы\n+20 к 'Уклонению' (все классы)",
-        "zhCN": "+75% 更快跑步/步行速度\n+20 闪避 (所有职业)"
+        "zhCN": "+75% 更快跑步/步行速度\n+20 闪避（所有职业）"
     },
     {
         "id": 31097,
@@ -25140,7 +25140,7 @@
         "jaJP": "+20 エナジーシールド (全クラス)\n+10% 最大毒耐性",
         "ptBR": "+20 de Escudo de Energia (Todas as Classes)\n+10% de Resistência Máxima ao Veneno",
         "ruRU": "+20 к 'Энергетическому щиту' (все классы)\n+10% к максимальному сопротивлению яду",
-        "zhCN": "+20 能量护盾 (所有职业)\n+10% 最大毒素抗性"
+        "zhCN": "+20 能量护盾（所有职业）\n+10% 最大毒素抗性"
     },
     {
         "id": 31102,

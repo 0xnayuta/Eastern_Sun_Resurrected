@@ -20803,7 +20803,7 @@
     "koKR": "ÿc;*** 제작된 (장비) ***",
     "plPL": "ÿc;*** Wykute (Wyposażenie) ***",
     "ptBR": "ÿc;*** Forjado (Equipamento) ***",
-    "zhCN": "ÿc;* 已锻造(装备) *",
+    "zhCN": "ÿc;* 已锻造（装备）*",
     "zhTW": "ÿc;*** 鍛造 (裝備) ***",
     "ruRU": "ÿc;*** Кованое (снаряжение) ***"
   },
@@ -26091,7 +26091,7 @@
     "esMX": "Arco de la Pícara-N (solo merc)",
     "jaJP": "ローグの弓-N（雇い専用）",
     "ptBR": "Arco da Ladina-N (somente merc)",
-    "zhCN": "盗贼之弓-N(仅佣兵)",
+    "zhCN": "盗贼之弓-N（仅佣兵）",
     "ruRU": "Лук разбойницы (Обычн., только наемник)"
   },
   {
@@ -26108,7 +26108,7 @@
     "esMX": "Traje de Pícaro-N (solo merc)",
     "jaJP": "ローグのスーツ-N（雇い専用）",
     "ptBR": "Traje da Ladina-N (apenas merc)",
-    "zhCN": "盗贼套装-N(仅佣兵)",
+    "zhCN": "盗贼套装-N（仅佣兵）",
     "ruRU": "Облачение разбойницы (Обычн., только наемник)"
   },
   {
@@ -26125,7 +26125,7 @@
     "esMX": "Gorro de Pícaro-N (solo merc)",
     "jaJP": "ローグのキャップ-N（傭兵専用）",
     "ptBR": "Capuz da Ladina-N (somente merc)",
-    "zhCN": "盗贼之帽-N(仅佣兵)",
+    "zhCN": "盗贼之帽-N（仅佣兵）",
     "ruRU": "Шапка разбойницы (Обычн., только наемник)"
   },
   {
@@ -26142,7 +26142,7 @@
     "esMX": "Pica del Mercenario-N (solo merc)",
     "jaJP": "傭兵のパイク-N（傭兵専用）",
     "ptBR": "Lança do Mercenário-N (somente merc)",
-    "zhCN": "佣兵长矛-N(仅佣兵)",
+    "zhCN": "佣兵长矛-N（仅佣兵）",
     "ruRU": "Пика наемника (Обычн., только наемник)"
   },
   {
@@ -26159,7 +26159,7 @@
     "esMX": "Fajas del Mercenario-N (solo merc)",
     "jaJP": "傭兵のラップ-N (傭兵専用)",
     "ptBR": "Ataduras do Mercenário-N (somente merc)",
-    "zhCN": "佣兵裹布-N(仅佣兵)",
+    "zhCN": "佣兵裹布-N（仅佣兵）",
     "ruRU": "Покров наемника (Обычн., только наемник)"
   },
   {
@@ -26176,7 +26176,7 @@
     "esMX": "Shiek-N del Mercenario (solo merc)",
     "jaJP": "傭兵のシーク-N (傭兵専用)",
     "ptBR": "Shiek-N do Mercenário (somente merc)",
-    "zhCN": "佣兵之盾-N(仅佣兵)",
+    "zhCN": "佣兵之盾-N（仅佣兵）",
     "ruRU": "Тюрбан наемника (Обычн., только наемник)"
   },
   {
@@ -26193,7 +26193,7 @@
     "esMX": "Espada Ancha de Lobo de Hierro-N (solo merc)",
     "jaJP": "アイアンウルフのブロードソード-N（マーシー専用）",
     "ptBR": "Espada Larga do Lobo de Ferro-N (apenas merc)",
-    "zhCN": "铁狼的宽剑-N(仅佣兵)",
+    "zhCN": "铁狼的宽剑-N（仅佣兵）",
     "ruRU": "Палаш Железного Волка (Обычн., только наемник)"
   },
   {
@@ -26210,7 +26210,7 @@
     "esMX": "Togas del Lobo de Hierro-N (solo merc)",
     "jaJP": "アイアンウルフのローブ-N（雇い専用）",
     "ptBR": "Roupas do Lobo de Ferro-N (somente merc)",
-    "zhCN": "铁狼长袍-N(仅佣兵)",
+    "zhCN": "铁狼长袍-N（仅佣兵）",
     "ruRU": "Одеяние Железного Волка (Обычн., только наемник)"
   },
   {
@@ -26227,7 +26227,7 @@
     "esMX": "Coifa de Lobo de Hierro-N (solo merc)",
     "jaJP": "アイアンウルフのコイフ-N（傭兵専用）",
     "ptBR": "Cofia do Lobo de Ferro-N (somente merc)",
-    "zhCN": "铁狼之冠-N(仅佣兵)",
+    "zhCN": "铁狼之冠-N（仅佣兵）",
     "ruRU": "Шлем Железного Волка (Обычн., только наемник)"
   },
   {
@@ -26244,7 +26244,7 @@
     "esMX": "Guardia del Lobo de Hierro-N (solo merc)",
     "jaJP": "アイアンウルフの守護者-N (傭兵専用)",
     "ptBR": "Guarda do Lobo de Ferro-N (apenas merc)",
-    "zhCN": "铁狼之卫-N(仅佣兵)",
+    "zhCN": "铁狼之卫-N（仅佣兵）",
     "ruRU": "Щит Железного Волка (Обычн., только наемник)"
   },
   {
@@ -26261,7 +26261,7 @@
     "esMX": "Punto del Bárbaro-N (solo merc)",
     "jaJP": "バーバリアンのポイント-N（雇い専用）",
     "ptBR": "Ponto do Bárbaro-N (apenas merc)",
-    "zhCN": "野蛮人尖刺-N(仅佣兵)",
+    "zhCN": "野蛮人尖刺-N（仅佣兵）",
     "ruRU": "Острие варвара (Обычн., только наемник)"
   },
   {
@@ -26278,7 +26278,7 @@
     "esMX": "Refugio del Bárbaro-N (solo merc)",
     "jaJP": "バーバリアンのシェルター-N（雇い専用）",
     "ptBR": "Abrigo do Bárbaro-N (apenas merc)",
-    "zhCN": "野蛮人庇护-N(仅佣兵)",
+    "zhCN": "野蛮人庇护-N（仅佣兵）",
     "ruRU": "Доспех варвара (Обычн., только наемник)"
   },
   {
@@ -26295,7 +26295,7 @@
     "esMX": "Visage de Bárbaro-N (solo merc)",
     "jaJP": "バーバリアンの顔-N（雇いのみ）",
     "ptBR": "Visage do Bárbaro-N (somente merc)",
-    "zhCN": "野蛮人面甲-N(仅佣兵)",
+    "zhCN": "野蛮人面甲-N（仅佣兵）",
     "ruRU": "Лик варвара (Обычн., только наемник)"
   },
   {
@@ -26312,7 +26312,7 @@
     "esMX": "Arco de la Pícaro-NM (solo merc)",
     "jaJP": "ローグの弓-NM（雇い手専用）",
     "ptBR": "Arco da Ladra-NM (somente merc)",
-    "zhCN": "盗贼之弓-NM(仅佣兵)",
+    "zhCN": "盗贼之弓-NM（仅佣兵）",
     "ruRU": "Лук разбойницы (Кошмар, только наемник)"
   },
   {
@@ -26329,7 +26329,7 @@
     "esMX": "Traje de Pícaro-NM (solo merc)",
     "jaJP": "ローグのスーツ-NM（雇い手専用）",
     "ptBR": "Traje da Ladina-NM (apenas merc)",
-    "zhCN": "盗贼套装-NM(仅佣兵)",
+    "zhCN": "盗贼套装-NM（仅佣兵）",
     "ruRU": "Облачение разбойницы (Кошмар, только наемник)"
   },
   {
@@ -26346,7 +26346,7 @@
     "esMX": "Capucha de Pícaro-NM (solo merc)",
     "jaJP": "ローグのキャップ-NM（雇い専用）",
     "ptBR": "Capuz da Ladina-NM (somente merc)",
-    "zhCN": "盗贼之帽-NM(仅佣兵)",
+    "zhCN": "盗贼之帽-NM（仅佣兵）",
     "ruRU": "Шапка разбойницы (Кошмар, только наемник)"
   },
   {
@@ -26363,7 +26363,7 @@
     "esMX": "Pica del Mercenario-NM (solo merc)",
     "jaJP": "傭兵のパイク-NM (傭兵専用)",
     "ptBR": "Pique do Mercenário-NM (apenas merc)",
-    "zhCN": "佣兵长矛-NM(仅佣兵)",
+    "zhCN": "佣兵长矛-NM（仅佣兵）",
     "ruRU": "Пика наемника (Кошмар, только наемник)"
   },
   {
@@ -26380,7 +26380,7 @@
     "esMX": "Envolturas de Mercenario-NM (solo merc)",
     "jaJP": "傭兵のラップ-NM (傭兵専用)",
     "ptBR": "Envoltórios do Mercenário-NM (apenas merc)",
-    "zhCN": "佣兵裹布-NM(仅佣兵)",
+    "zhCN": "佣兵裹布-NM（仅佣兵）",
     "ruRU": "Покров наемника (Кошмар, только наемник)"
   },
   {
@@ -26397,7 +26397,7 @@
     "esMX": "Mercenario's Shiek-NM (solo merc)",
     "jaJP": "傭兵のシーク-NM (傭兵専用)",
     "ptBR": "Mercenário's Shiek-NM (apenas merc)",
-    "zhCN": "佣兵之盾-NM(仅佣兵)",
+    "zhCN": "佣兵之盾-NM（仅佣兵）",
     "ruRU": "Тюрбан наемника (Кошмар, только наемник)"
   },
   {
@@ -26414,7 +26414,7 @@
     "esMX": "Togas del Lobo de Hierro-NM (solo merc)",
     "jaJP": "アイアンウルフのローブ-NM（マーシー専用）",
     "ptBR": "Roupas do Lobo de Ferro-NM (apenas merc)",
-    "zhCN": "铁狼长袍-NM(仅佣兵)",
+    "zhCN": "铁狼长袍-NM（仅佣兵）",
     "ruRU": "Одеяние Железного Волка (Кошмар, только наемник)"
   },
   {
@@ -26431,7 +26431,7 @@
     "esMX": "Coifa de Lobo de Hierro-NM (solo merc)",
     "jaJP": "アイアンウルフのコイフ-NM（傭兵専用）",
     "ptBR": "Coifa do Lobo de Ferro-NM (apenas merc)",
-    "zhCN": "铁狼之冠-NM(仅佣兵)",
+    "zhCN": "铁狼之冠-NM（仅佣兵）",
     "ruRU": "Шлем Железного Волка (Кошмар, только наемник)"
   },
   {
@@ -26448,7 +26448,7 @@
     "esMX": "Guardia del Lobo de Hierro-NM (solo merc)",
     "jaJP": "アイアンウルフの守護者-NM（傭兵専用）",
     "ptBR": "Guarda do Lobo de Ferro-NM (apenas merc)",
-    "zhCN": "铁狼之卫-NM(仅佣兵)",
+    "zhCN": "铁狼之卫-NM（仅佣兵）",
     "ruRU": "Щит Железного Волка (Кошмар, только наемник)"
   },
   {
@@ -26465,7 +26465,7 @@
     "esMX": "Punto del Bárbaro-NM (solo merc)",
     "jaJP": "バーバリアンのポイント-NM（雇いのみ）",
     "ptBR": "Ponto do Bárbaro-NM (apenas merc)",
-    "zhCN": "野蛮人尖刺-NM(仅佣兵)",
+    "zhCN": "野蛮人尖刺-NM（仅佣兵）",
     "ruRU": "Острие варвара (Кошмар, только наемник)"
   },
   {
@@ -26482,7 +26482,7 @@
     "esMX": "Refugio del Bárbaro-NM (solo merc)",
     "jaJP": "バーバリアンのシェルター-NM（雇い専用）",
     "ptBR": "Abrigo do Bárbaro-NM (somente merc)",
-    "zhCN": "野蛮人庇护-NM(仅佣兵)",
+    "zhCN": "野蛮人庇护-NM（仅佣兵）",
     "ruRU": "Доспех варвара (Кошмар, только наемник)"
   },
   {
@@ -26499,7 +26499,7 @@
     "esMX": "Visage del Bárbaro-NM (solo merc)",
     "jaJP": "バーバリアンの顔-NM（雇い専用）",
     "ptBR": "Visage do Bárbaro-NM (apenas merc)",
-    "zhCN": "野蛮人面甲-NM(仅佣兵)",
+    "zhCN": "野蛮人面甲-NM（仅佣兵）",
     "ruRU": "Лик варвара (Кошмар, только наемник)"
   },
   {
@@ -26516,7 +26516,7 @@
     "esMX": "Arco de la Pícaro-H (solo merc)",
     "jaJP": "ローグの弓-H（傭兵専用）",
     "ptBR": "Arco da Ladina-H (somente merc)",
-    "zhCN": "盗贼之弓-H(仅佣兵)",
+    "zhCN": "盗贼之弓-H（仅佣兵）",
     "ruRU": "Лук разбойницы (Ад, только наемник)"
   },
   {
@@ -26533,7 +26533,7 @@
     "esMX": "Traje de Pícaro-H (solo merc)",
     "jaJP": "ローグのスーツ-H（雇い専用）",
     "ptBR": "Traje da Ladina-H (apenas merc)",
-    "zhCN": "盗贼套装-H(仅佣兵)",
+    "zhCN": "盗贼套装-H（仅佣兵）",
     "ruRU": "Облачение разбойницы (Ад, только наемник)"
   },
   {
@@ -26550,7 +26550,7 @@
     "esMX": "Capucha de la Pícaro-H (solo merc)",
     "jaJP": "ローグのキャップ-H（雇い専用）",
     "ptBR": "Capuz da Ladina-H (somente merc)",
-    "zhCN": "盗贼之帽-H(仅佣兵)",
+    "zhCN": "盗贼之帽-H（仅佣兵）",
     "ruRU": "Шапка разбойницы (Ад, только наемник)"
   },
   {
@@ -26567,7 +26567,7 @@
     "esMX": "Pica de Mercenario-H (solo merc)",
     "jaJP": "傭兵のパイク-H（傭兵専用）",
     "ptBR": "Lança do Mercenário-H (somente merc)",
-    "zhCN": "佣兵长矛-H(仅佣兵)",
+    "zhCN": "佣兵长矛-H（仅佣兵）",
     "ruRU": "Пика наемника (Ад, только наемник)"
   },
   {
@@ -26584,7 +26584,7 @@
     "esMX": "Fajas del Mercenario-H (solo merc)",
     "jaJP": "傭兵のラップ-H (傭兵専用)",
     "ptBR": "Ataduras do Mercenário-H (somente merc)",
-    "zhCN": "佣兵裹布-H(仅佣兵)",
+    "zhCN": "佣兵裹布-H（仅佣兵）",
     "ruRU": "Покров наемника (Ад, только наемник)"
   },
   {
@@ -26601,7 +26601,7 @@
     "esMX": "Shiek-H del Mercenario (solo merc)",
     "jaJP": "傭兵のシーク-H（傭兵専用）",
     "ptBR": "Shiek-H do Mercenário (apenas merc)",
-    "zhCN": "佣兵之盾-H(仅佣兵)",
+    "zhCN": "佣兵之盾-H（仅佣兵）",
     "ruRU": "Тюрбан наемника (Ад, только наемник)"
   },
   {
@@ -26618,7 +26618,7 @@
     "esMX": "Espada Ancha de Lobo de Hierro-H (solo merc)",
     "jaJP": "アイアンウルフのブロードソード-H（雇い専用）",
     "ptBR": "Espada Larga do Lobo de Ferro-H (somente merc)",
-    "zhCN": "铁狼的宽剑-H(仅佣兵)",
+    "zhCN": "铁狼的宽剑-H（仅佣兵）",
     "ruRU": "Палаш Железного Волка (Ад, только наемник)"
   },
   {
@@ -26635,7 +26635,7 @@
     "esMX": "Togas del Lobo de Hierro-H (solo merc)",
     "jaJP": "アイアンウルフのローブ-H（マーシー専用）",
     "ptBR": "Roupas do Lobo de Ferro-H (apenas merc)",
-    "zhCN": "铁狼长袍-H(仅佣兵)",
+    "zhCN": "铁狼长袍-H（仅佣兵）",
     "ruRU": "Одеяние Железного Волка (Ад, только наемник)"
   },
   {
@@ -26652,7 +26652,7 @@
     "esMX": "Coifa de Lobo de Hierro-H (solo merc)",
     "jaJP": "アイアンウルフのコイフ-H（雇い専用）",
     "ptBR": "Coifa de Lobo de Ferro-H (somente merc)",
-    "zhCN": "铁狼之冠-H(仅佣兵)",
+    "zhCN": "铁狼之冠-H（仅佣兵）",
     "ruRU": "Шлем Железного Волка (Ад, только наемник)"
   },
   {
@@ -26669,7 +26669,7 @@
     "esMX": "Guardia de Lobo de Hierro-H (solo merc)",
     "jaJP": "アイアンウルフの守護者-H（雇い専用）",
     "ptBR": "Guarda de Lobo de Ferro-H (somente merc)",
-    "zhCN": "铁狼之卫-H(仅佣兵)",
+    "zhCN": "铁狼之卫-H（仅佣兵）",
     "ruRU": "Щит Железного Волка (Ад, только наемник)"
   },
   {
@@ -26686,7 +26686,7 @@
     "esMX": "Punto del Bárbaro-H (solo merc)",
     "jaJP": "バーバリアンのポイント-H（雇い専用）",
     "ptBR": "Ponto do Bárbaro-H (apenas merc)",
-    "zhCN": "野蛮人尖刺-H(仅佣兵)",
+    "zhCN": "野蛮人尖刺-H（仅佣兵）",
     "ruRU": "Острие варвара (Ад, только наемник)"
   },
   {
@@ -26703,7 +26703,7 @@
     "esMX": "Refugio del Bárbaro-H (solo merc)",
     "jaJP": "バーバリアンのシェルター-H（雇い専用）",
     "ptBR": "Abrigo do Bárbaro-H (somente merc)",
-    "zhCN": "野蛮人庇护-H(仅佣兵)",
+    "zhCN": "野蛮人庇护-H（仅佣兵）",
     "ruRU": "Доспех варвара (Ад, только наемник)"
   },
   {
@@ -26720,7 +26720,7 @@
     "esMX": "Visage de Bárbaro-H (solo merc)",
     "jaJP": "バーバリアンの顔-H（雇い専用）",
     "ptBR": "Visage do Bárbaro-H (somente merc)",
-    "zhCN": "野蛮人面甲-H(仅佣兵)",
+    "zhCN": "野蛮人面甲-H（仅佣兵）",
     "ruRU": "Лик варвара (Ад, только наемник)"
   },
   {
@@ -43601,7 +43601,7 @@
     "esMX": "ÿc1Cupón (ni)",
     "jaJP": "ÿc1クーポン (nor)",
     "ptBR": "ÿc1Cupom (ou)",
-    "zhCN": "ÿc1兑换券(普通)",
+    "zhCN": "ÿc1兑换券（普通）",
     "ruRU": "ÿc1Купон (обычн.)"
   },
   {
@@ -43737,7 +43737,7 @@
     "esMX": "ÿc4(Cetro, Golpe de la Campana)\nCupón Antiguo",
     "jaJP": "ÿc4(セプター, 鐘の打撃者)\n古代のクーポン",
     "ptBR": "ÿc4(Cetro, Golpe do Sinos)\nCupom Antigo",
-    "zhCN": "ÿc4(权杖, 丧钟打击者)\n古代优惠券",
+    "zhCN": "ÿc4（权杖，丧钟打击者）\n古代优惠券",
     "ruRU": "ÿc4(Скипетр, Похоронный звон)\nДревний купон"
   },
   {
@@ -44162,7 +44162,7 @@
     "esMX": "ÿc4(Gran Cetro, Mango Oxidado)\nCupón Antiguo",
     "jaJP": "ÿc4(グランドセプター, サビの取っ手)\n古代のクーポン",
     "ptBR": "ÿc4(Cetro Grande, Punho de Ferrugem)\nCupom Antigo",
-    "zhCN": "ÿc4(大权杖, 锈柄)\n古代优惠券",
+    "zhCN": "ÿc4（大权杖，锈柄）\n古代优惠券",
     "ruRU": "ÿc4(Большой скипетр, Ржавая рукоять)\nДревний купон"
   },
   {
@@ -44349,7 +44349,7 @@
     "esMX": "ÿc4(Pico Militar, Divisor de Cráneos)\nCupón Antiguo",
     "jaJP": "ÿc4(軍用ピック, スカルスプリッター)\n古代のクーポン",
     "ptBR": "ÿc4(Picareta Militar, Divisor de Crânios)\nCupom Antigo",
-    "zhCN": "ÿc4(军用镐, 骷髅劈砍者)\n古代优惠券",
+    "zhCN": "ÿc4（军用镐，骷髅劈砍者）\n古代优惠券",
     "ruRU": "ÿc4(Клевец, Череполом)\nДревний купон"
   },
   {
@@ -44400,7 +44400,7 @@
     "esMX": "ÿc4(Cetro de Guerra, Ojo de Tormenta)\nCupón Antiguo",
     "jaJP": "ÿc4(戦争のセプター, ストームアイ)\n古代のクーポン",
     "ptBR": "ÿc4(Cetro de Guerra, Olho da Tempestade)\nCupom Antigo",
-    "zhCN": "ÿc4(战争权杖, 风暴之眼)\n古代优惠券",
+    "zhCN": "ÿc4（战争权杖，风暴之眼）\n古代优惠券",
     "ruRU": "ÿc4(Боевой скипетр, Око бури)\nДревний купон"
   },
   {
@@ -44774,7 +44774,7 @@
     "esMX": "ÿc4(Guadaña de Guerra, El Segador Grimorio)\nCupón Antiguo",
     "jaJP": "ÿc4(戦鎌, 死神)\n古代のクーポン",
     "ptBR": "ÿc4(Foice de Guerra, O Ceifador)\nCupom Antigo",
-    "zhCN": "ÿc4(战争镰刀, 死神)\n古代优惠券",
+    "zhCN": "ÿc4（战争镰刀，死神）\n古代优惠券",
     "ruRU": "ÿc4(Боевая коса, Мрачный жнец)\nДревний купон"
   },
   {
@@ -45318,7 +45318,7 @@
     "esMX": "ÿc4(Cetro de Runa, La Mano de Zakarum)\nCupón Antiguo",
     "jaJP": "ÿc4(ルーンセプター, ザカラムの手)\n古代のクーポン",
     "ptBR": "ÿc4(Cetro Rúnico, Mão de Zakarum)\nCupom Antigo",
-    "zhCN": "ÿc4(符文权杖, 扎卡伦之手)\n古代优惠券",
+    "zhCN": "ÿc4（符文权杖，扎卡伦之手）\n古代优惠券",
     "ruRU": "ÿc4(Рунический скипетр, Длань Закарума)\nДревний купон"
   },
   {
@@ -45369,7 +45369,7 @@
     "esMX": "ÿc4(Aspersor de Agua Sagrada, El Aspersor Fétido)\nCupón Antiguo",
     "jaJP": "ÿc4(聖水スプリンクラー, 腐臭のスプリンクラー)\n古代のクーポン",
     "ptBR": "ÿc4(Sprinkler de Água Sagrada, O Sprinkler Fétido)\nCupom Antigo",
-    "zhCN": "ÿc4(圣水喷洒器, 腐臭洒水器)\n古代优惠券",
+    "zhCN": "ÿc4（圣水喷洒器，腐臭洒水器）\n古代优惠券",
     "ruRU": "ÿc4(Кропило, Зловонное кропило)\nДревний купон"
   },
   {
@@ -45709,7 +45709,7 @@
     "esMX": "ÿc4(Cetro Divino, Mano de Luz Bendita)\nCupón Antiguo",
     "jaJP": "ÿc4(神聖なセプター, 祝福された光の手)\n古代のクーポン",
     "ptBR": "ÿc4(Cetro Divino, Mão da Luz Abençoada)\nCupom Antigo",
-    "zhCN": "ÿc4(神圣权杖, 祝福之光之手)\n古代优惠券",
+    "zhCN": "ÿc4（神圣权杖，祝福之光之手）\n古代优惠券",
     "ruRU": "ÿc4(Божественный скипетр, Длань благословенного света)\nДревний купон"
   },
   {
@@ -45760,7 +45760,7 @@
     "esMX": "ÿc4(Guadaña de Batalla, La Ira de Atenea)\nCupón Antiguo",
     "jaJP": "ÿc4(バトルサイズ, アテナの怒り)\n古代のクーポン",
     "ptBR": "ÿc4(Foice de Batalha, Ira de Athena)\nCupom Antigo",
-    "zhCN": "ÿc4(战斗镰刀, 雅典娜的愤怒)\n古代优惠券",
+    "zhCN": "ÿc4（战斗镰刀，雅典娜的愤怒）\n古代优惠券",
     "ruRU": "ÿc4(Сечевая коса, Гнев Афины)\nДревний купон"
   },
   {
@@ -45964,7 +45964,7 @@
     "esMX": "ÿc4(Guadaña Tenebrosa, Los Muertos Ardientes de Grim)\nCupón Antiguo",
     "jaJP": "ÿc4(グリムサイズ, グリムの燃える死者)\n古代のクーポン",
     "ptBR": "ÿc4(Foice Sombria, Mortos Ardentes de Grim)\nCupom Antigo",
-    "zhCN": "ÿc4(grim scythe, 格里姆的燃烧亡灵)\n古代优惠券",
+    "zhCN": "ÿc4（grim scythe，格里姆的燃烧亡灵）\n古代优惠券",
     "ruRU": "ÿc4(Мрачная коса, Пылающий мертвец Грима)\nДревний купон"
   },
   {
@@ -46032,7 +46032,7 @@
     "esMX": "ÿc4(Martillo de Cuervo, La Ira de Pompeya)\nCupón Antiguo",
     "jaJP": "ÿc4(クロウビル, ポンペイの怒り)\n古代のクーポン",
     "ptBR": "ÿc4(Cotovelo de Corvo, Ira de Pompéia)\nCupom Antigo",
-    "zhCN": "ÿc4(乌鸦锤, 庞贝的愤怒)\n古代优惠券",
+    "zhCN": "ÿc4（乌鸦锤，庞贝的愤怒）\n古代优惠券",
     "ruRU": "ÿc4(Вороний клюв, Гнев Помпеев)\nДревний купон"
   },
   {
@@ -46253,7 +46253,7 @@
     "esMX": "ÿc4(Caduceo, El Escudo de Hierro de Astreon)\nCupón Antiguo",
     "jaJP": "ÿc4(カドゥケウス, アストレオンの鉄の守り)\n古代のクーポン",
     "ptBR": "ÿc4(Caduceu, A Armadura de Ferro de Astreon)\nCupom Antigo",
-    "zhCN": "ÿc4(杖头蛇, 阿斯特里昂的铁卫)\n古代优惠券",
+    "zhCN": "ÿc4（杖头蛇，阿斯特里昂的铁卫）\n古代优惠券",
     "ruRU": "ÿc4(Кадуцей, Железный оберег Астреона)\nДревний купон"
   },
   {
@@ -46287,7 +46287,7 @@
     "esMX": "ÿc4(Cetro Poderoso I, Luz del Cielo)\nCupón Antiguo",
     "jaJP": "ÿc4(マイティセプター I, 天の光)\n古代のクーポン",
     "ptBR": "ÿc4(Cetro Poderoso I, Luz do Céu)\nCupom Antigo",
-    "zhCN": "ÿc4(强大的权杖 I, 天之光)\n古代优惠券",
+    "zhCN": "ÿc4（强大的权杖 I，天之光）\n古代优惠券",
     "ruRU": "ÿc4(Могучий скипетр I, Свет небес)\nДревний купон"
   },
   {
@@ -46389,7 +46389,7 @@
     "esMX": "ÿc4(Pico de Guerra, Pico de Grúa)\nCupón Antiguo",
     "jaJP": "ÿc4(ウォースパイク, クランビーク)\n古代のクーポン",
     "ptBR": "ÿc4(Pico de Guerra, Bico de Garça)\nCupom Antigo",
-    "zhCN": "ÿc4(战争尖刺, 鹤嘴)\n古代优惠券",
+    "zhCN": "ÿc4（战争尖刺，鹤嘴）\n古代优惠券",
     "ruRU": "ÿc4(Боевой клевец, Журавлиный клюв)\nДревний купон"
   },
   {
@@ -46831,7 +46831,7 @@
     "esMX": "ÿc4(Cosechadora Gigante, Torres de Tormenta)\nCupón Antiguo",
     "jaJP": "ÿc4(ジャイアントスレッシャー, ストームスパイア)\n古代のクーポン",
     "ptBR": "ÿc4(Ceifador Gigante, Pico da Tempestade)\nCupom Antigo",
-    "zhCN": "ÿc4(巨型收割者, 风暴尖塔)\n古代优惠券",
+    "zhCN": "ÿc4（巨型收割者，风暴尖塔）\n古代优惠券",
     "ruRU": "ÿc4(Гигантская молотилка, Грозовой шпиль)\nДревний купон"
   },
   {
@@ -46967,7 +46967,7 @@
     "esMX": "ÿc4(Cetro Poderoso II, El Redentor)\nCupón Antiguo",
     "jaJP": "ÿc4(マイティセプター II, 贖い手)\n古代のクーポン",
     "ptBR": "ÿc4(Cetro Poderoso II, O Redentor)\nCupom Antigo",
-    "zhCN": "ÿc4(强大的权杖 II, 救赎者)\n古代优惠券",
+    "zhCN": "ÿc4（强大的权杖 II，救赎者）\n古代优惠券",
     "ruRU": "ÿc4(Могучий скипетр II, Искупитель)\nДревний купон"
   },
   {
@@ -47324,7 +47324,7 @@
     "esMX": "ÿc4Amuleto I (Relicario de Nokozan)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット I (ノコザンの遺物)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto I (Relíquia Nokozan)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 I (诺科赞遗物)\n古代优惠券",
+    "zhCN": "ÿc4护身符 I（诺科赞遗物）\n古代优惠券",
     "ruRU": "ÿc4Амулет I (Реликвия Нокозана)\nДревний купон"
   },
   {
@@ -47341,7 +47341,7 @@
     "esMX": "ÿc4Amuleto II (El Ojo de Etlich)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット II (エトリックの目)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto II (O Olho de Etlich)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 II (埃特利奇之眼)\n古代优惠券",
+    "zhCN": "ÿc4护身符 II（埃特利奇之眼）\n古代优惠券",
     "ruRU": "ÿc4Амулет II (Око Этлиха)\nДревний купон"
   },
   {
@@ -47358,7 +47358,7 @@
     "esMX": "ÿc4Amuleto III (El Curio Mahim-Oak)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット III (マヒム・オークの好奇心)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto III (O Curio Mahim-Oak)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 III (马希姆-橡树好物)\n古代优惠券",
+    "zhCN": "ÿc4护身符 III（马希姆-橡树好物）\n古代优惠券",
     "ruRU": "ÿc4Амулет III (Диковинка Махим-Оук)\nДревний купон"
   },
   {
@@ -47375,7 +47375,7 @@
     "esMX": "ÿc4Amuleto IV (Oportunidad del Saraceno)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット IV (サラセンのチャンス)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto IV (Chance do Saraceno)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 IV (萨拉森的机会)\n古代优惠券",
+    "zhCN": "ÿc4护身符 IV（萨拉森的机会）\n古代优惠券",
     "ruRU": "ÿc4Амулет IV (Шанс сарацина)\nДревний купон"
   },
   {
@@ -47392,7 +47392,7 @@
     "esMX": "ÿc4Amuleto V (El Ojo del Gato)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット V (猫の目)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto V (O Olho do Gato)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 V (猫眼)\n古代优惠券",
+    "zhCN": "ÿc4护身符 V（猫眼）\n古代优惠券",
     "ruRU": "ÿc4Амулет V (Кошачий глаз)\nДревний купон"
   },
   {
@@ -47409,7 +47409,7 @@
     "esMX": "ÿc4Amuleto VI (Luna Creciente)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット VI (三日月)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto VI (Lua Crescente)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 VI (新月)\n古代优惠券",
+    "zhCN": "ÿc4护身符 VI（新月）\n古代优惠券",
     "ruRU": "ÿc4Амулет VI (Полумесяц)\nДревний купон"
   },
   {
@@ -47426,7 +47426,7 @@
     "esMX": "ÿc4Amuleto VII (Escarabajo de Atma)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット VII (アトマのスカラベ)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto VII (Escaravelho de Atma)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 VII (阿特玛的圣甲虫)\n古代优惠券",
+    "zhCN": "ÿc4护身符 VII（阿特玛的圣甲虫）\n古代优惠券",
     "ruRU": "ÿc4Амулет VII (Скарабей Атмы)\nДревний купон"
   },
   {
@@ -47443,7 +47443,7 @@
     "esMX": "ÿc4Amuleto VIII (El Sol Naciente)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット VIII (昇る太陽)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto VIII (O Sol Nascente)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 VIII (旭日)\n古代优惠券",
+    "zhCN": "ÿc4护身符 VIII（旭日）\n古代优惠券",
     "ruRU": "ÿc4Амулет VIII (Восходящее солнце)\nДревний купон"
   },
   {
@@ -47460,7 +47460,7 @@
     "esMX": "ÿc4Amuleto IX (Ira del Alto Señor)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット IX (ハイロードの怒り)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto IX (Ira do Alto Senhor)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 IX (高领主的愤怒)\n古代优惠券",
+    "zhCN": "ÿc4护身符 IX（高领主的愤怒）\n古代优惠券",
     "ruRU": "ÿc4Амулет IX (Гнев верховного владыки)\nДревний купон"
   },
   {
@@ -47477,7 +47477,7 @@
     "esMX": "ÿc4Amuleto X (El Caleidoscopio de Mara)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット X (マラの万華鏡)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto X (Kaleidoscópio de Mara)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 X (玛拉的万花筒)\n古代优惠券",
+    "zhCN": "ÿc4护身符 X（玛拉的万花筒）\n古代优惠券",
     "ruRU": "ÿc4Амулет X (Калейдоскоп Мары)\nДревний купон"
   },
   {
@@ -47494,7 +47494,7 @@
     "esMX": "ÿc4Amuleto XI (Himno de los Serafines)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット XI (セラフの賛歌)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto XI (Hino do Serafim)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 XI (天使的赞歌)\n古代优惠券",
+    "zhCN": "ÿc4护身符 XI（天使的赞歌）\n古代优惠券",
     "ruRU": "ÿc4Амулет XI (Гимн серафима)\nДревний купон"
   },
   {
@@ -47511,7 +47511,7 @@
     "esMX": "ÿc4Amuleto XII (Metalgrilla)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット XII (メタルグリッド)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto XII (Metalgrid)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 XII (金属格子)\n古代优惠券",
+    "zhCN": "ÿc4护身符 XII（金属格子）\n古代优惠券",
     "ruRU": "ÿc4Амулет XII (Металлическая решетка)\nДревний купон"
   },
   {
@@ -47528,7 +47528,7 @@
     "esMX": "ÿc4Amuleto XIII (Relicario entrópico)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット XIII (エントロピー・ロケット)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto XIII (Amuleto Entrópico)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 XIII (熵之护符)\n古代优惠券",
+    "zhCN": "ÿc4护身符 XIII（熵之护符）\n古代优惠券",
     "ruRU": "ÿc4Амулет XIII (Медальон энтропии)\nДревний купон"
   },
   {
@@ -47545,7 +47545,7 @@
     "esMX": "ÿc4Anillo I (Anillo de Nagel)\nCupón Antiguo",
     "jaJP": "ÿc4リング I (ナゲルリング)\n古代のクーポン",
     "ptBR": "ÿc4Anel I (Nagelring)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 I (纳戈尔之戒)\n古代优惠券",
+    "zhCN": "ÿc4戒指 I（纳戈尔之戒）\n古代优惠券",
     "ruRU": "ÿc4Кольцо I (Кольцо Нагеля)\nДревний купон"
   },
   {
@@ -47562,7 +47562,7 @@
     "esMX": "ÿc4Anillo II (Manald Heal)\nCupón Antiguo",
     "jaJP": "ÿc4リング II (マナルドヒール)\n古代のクーポン",
     "ptBR": "ÿc4Anel II (Manald Heal)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 II (曼纳德之愈)\n古代优惠券",
+    "zhCN": "ÿc4戒指 II（曼纳德之愈）\n古代优惠券",
     "ruRU": "ÿc4Кольцо II (Исцеление Манальда)\nДревний купон"
   },
   {
@@ -47579,7 +47579,7 @@
     "esMX": "ÿc4Anillo III (La Piedra de Jordan)\nCupón Antiguo",
     "jaJP": "ÿc4リング III (ジョルダンの石)\n古代のクーポン",
     "ptBR": "ÿc4Anel III (A Pedra de Jordan)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 III (乔丹之石)\n古代优惠券",
+    "zhCN": "ÿc4戒指 III（乔丹之石）\n古代优惠券",
     "ruRU": "ÿc4Кольцо III (Камень Джордана)\nДревний купон"
   },
   {
@@ -47596,7 +47596,7 @@
     "esMX": "ÿc4Anillo IV (Estrella Enana)\nCupón Antiguo",
     "jaJP": "ÿc4リング IV (ドワーフスター)\n古代のクーポン",
     "ptBR": "ÿc4Anel IV (Estrela Anã)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 IV (矮星)\n古代优惠券",
+    "zhCN": "ÿc4戒指 IV（矮星）\n古代优惠券",
     "ruRU": "ÿc4Кольцо IV (Звезда карлика)\nДревний купон"
   },
   {
@@ -47613,7 +47613,7 @@
     "esMX": "ÿc4Anillo V (Raven Frost)\nCupón Antiguo",
     "jaJP": "ÿc4リング V (レイヴンフロスト)\n古代のクーポン",
     "ptBR": "ÿc4Anel V (Raven Frost)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 V (乌鸦之霜)\n古代优惠券",
+    "zhCN": "ÿc4戒指 V（乌鸦之霜）\n古代优惠券",
     "ruRU": "ÿc4Кольцо V (Морозный ворон)\nДревний купон"
   },
   {
@@ -47630,7 +47630,7 @@
     "esMX": "ÿc4Anillo VI (Anillo de Boda de Bul-Kathos)\nCupón Antiguo",
     "jaJP": "ÿc4リング VI (ブルカトスの結婚指輪)\n古代のクーポン",
     "ptBR": "ÿc4Anel VI (Anel de Casamento de Bul-Kathos)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 VI (布尔-卡索的婚戒)\n古代优惠券",
+    "zhCN": "ÿc4戒指 VI（布尔-卡索的婚戒）\n古代优惠券",
     "ruRU": "ÿc4Кольцо VI (Обручальное кольцо Бул-Катоса)\nДревний купон"
   },
   {
@@ -47647,7 +47647,7 @@
     "esMX": "ÿc4Anillo VII (Viento de Carroña)\nCupón Antiguo",
     "jaJP": "ÿc4リング VII (キャリオンウィンド)\n古代のクーポン",
     "ptBR": "ÿc4Anel VII (Vento de Carniça)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 VII (腐尸之风)\n古代优惠券",
+    "zhCN": "ÿc4戒指 VII（腐尸之风）\n古代优惠券",
     "ruRU": "ÿc4Кольцо VII (Ветер падали)\nДревний купон"
   },
   {
@@ -47664,7 +47664,7 @@
     "esMX": "ÿc4Anillo VIII (Paz de la Naturaleza)\nCupón Antiguo",
     "jaJP": "ÿc4リング VIII (自然の平和)\n古代のクーポン",
     "ptBR": "ÿc4Anel VIII (Paz da Natureza)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 VIII (自然的宁静)\n古代优惠券",
+    "zhCN": "ÿc4戒指 VIII（自然的宁静）\n古代优惠券",
     "ruRU": "ÿc4Кольцо VIII (Покой природы)\nДревний купон"
   },
   {
@@ -47681,7 +47681,7 @@
     "esMX": "ÿc4Anillo IX (Proyector de Luz)\nCupón Antiguo",
     "jaJP": "ÿc4リング IX (ウィスププロジェクター)\n古代のクーポン",
     "ptBR": "ÿc4Anel IX (Projetor de Vaga-lume)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 IX (幽灵投影仪)\n古代优惠券",
+    "zhCN": "ÿc4戒指 IX（幽灵投影仪）\n古代优惠券",
     "ruRU": "ÿc4Кольцо IX (Проектор огонька)\nДревний купон"
   },
   {
@@ -47698,7 +47698,7 @@
     "esMX": "ÿc4Anillo X (Anillo Constrictor)\nCupón Antiguo",
     "jaJP": "ÿc4リング X (収縮の指輪)\n古代のクーポン",
     "ptBR": "ÿc4Anel X (Anel Constritor)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 X (束缚之戒)\n古代优惠券",
+    "zhCN": "ÿc4戒指 X（束缚之戒）\n古代优惠券",
     "ruRU": "ÿc4Кольцо X (Сжимающее кольцо)\nДревний купон"
   },
   {
@@ -47715,7 +47715,7 @@
     "esMX": "ÿc4Anillo XI (Vena opalina)\nCupón Antiguo",
     "jaJP": "ÿc4リング XI (オパールヴェイン)\n古代のクーポン",
     "ptBR": "ÿc4Anel XI (Veia de Opala)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 XI (蛋白石脉)\n古代优惠券",
+    "zhCN": "ÿc4戒指 XI（蛋白石脉）\n古代优惠券",
     "ruRU": "ÿc4Кольцо XI (Опаловая жила)\nДревний купон"
   },
   {
@@ -47732,7 +47732,7 @@
     "esMX": "ÿc4Anillo XII (Honda)\nCupón Antiguo",
     "jaJP": "ÿc4リング XII (投石具)\n古代のクーポン",
     "ptBR": "ÿc4Anel XII (Arremessador)\nCupom Antigo",
-    "zhCN": "ÿc4戒指 XII (投石索)\n古代优惠券",
+    "zhCN": "ÿc4戒指 XII（投石索）\n古代优惠券",
     "ruRU": "ÿc4Кольцо XII (Праща)\nДревний купон"
   },
   {
@@ -47902,7 +47902,7 @@
     "esMX": "(I -> El)\nÿc4Calcomanía Antigua",
     "jaJP": "(I -> El)\nÿc4古代のデカール",
     "ptBR": "(I -> El)\nÿc4Decal Antigo",
-    "zhCN": "(I -> El)\nÿc4古老的贴花",
+    "zhCN": "（I -> El）\nÿc4古老的贴花",
     "ruRU": "(И -> Эль)\nÿc4Древняя декаль"
   },
   {
@@ -47919,7 +47919,7 @@
     "esMX": "(U -> Eld)\nÿc4Calcomanía Antigua",
     "jaJP": "(U -> Eld)\nÿc4古代のデカール",
     "ptBR": "(U -> Eld)\nÿc4Decal Antigo",
-    "zhCN": "(U -> Eld)\nÿc4古老的贴花",
+    "zhCN": "（U -> Eld）\nÿc4古老的贴花",
     "ruRU": "(У -> Эльд)\nÿc4Древняя декаль"
   },
   {
@@ -47936,7 +47936,7 @@
     "esMX": "(Shi -> Tir)\nÿc4Calcomanía Antigua",
     "jaJP": "(Shi -> Tir)\nÿc4古代のデカール",
     "ptBR": "(Shi -> Tir)\nÿc4Decal Antigo",
-    "zhCN": "(Shi -> Tir)\nÿc4古老的贴花",
+    "zhCN": "（Shi -> Tir）\nÿc4古老的贴花",
     "ruRU": "(Си -> Тир)\nÿc4Древняя декаль"
   },
   {
@@ -47953,7 +47953,7 @@
     "esMX": "(Ka -> Nef)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ka -> Nef)\nÿc4古代のデカール",
     "ptBR": "(Ka -> Nef)\nÿc4Decal Antigo",
-    "zhCN": "(Ka -> Nef)\nÿc4古老的贴花",
+    "zhCN": "（Ka -> Nef）\nÿc4古老的贴花",
     "ruRU": "(Ка -> Неф)\nÿc4Древняя декаль"
   },
   {
@@ -47970,7 +47970,7 @@
     "esMX": "(N -> Eth)\nÿc4Calcomanía Antigua",
     "jaJP": "(N -> Eth)\nÿc4古代のデカール",
     "ptBR": "(N -> Eth)\nÿc4Decal Antigo",
-    "zhCN": "(N -> Eth)\nÿc4古老的贴花",
+    "zhCN": "（N -> Eth）\nÿc4古老的贴花",
     "ruRU": "(Н -> Эт)\nÿc4Древняя декаль"
   },
   {
@@ -47987,7 +47987,7 @@
     "esMX": "(Ku -> Ith)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ku -> Ith)\nÿc4古代のデカール",
     "ptBR": "(Ku -> Ith)\nÿc4Decal Antigo",
-    "zhCN": "(Ku -> Ith)\nÿc4古老的贴花",
+    "zhCN": "（Ku -> Ith）\nÿc4古老的贴花",
     "ruRU": "(Ку -> Ит)\nÿc4Древняя декаль"
   },
   {
@@ -48004,7 +48004,7 @@
     "esMX": "(Yo -> Tal)\nÿc4Calcomanía Antigua",
     "jaJP": "(Yo -> Tal)\nÿc4古代のデカール",
     "ptBR": "(Yo -> Tal)\nÿc4Decal Antigo",
-    "zhCN": "(Yo -> Tal)\nÿc4古老的贴花",
+    "zhCN": "（Yo -> Tal）\nÿc4古老的贴花",
     "ruRU": "(Ё -> Тал)\nÿc4Древняя декаль"
   },
   {
@@ -48021,7 +48021,7 @@
     "esMX": "(Ki -> Ral)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ki -> Ral)\nÿc4古代のデカール",
     "ptBR": "(Ki -> Ral)\nÿc4Decal Antigo",
-    "zhCN": "(Ki -> Ral)\nÿc4古老的贴花",
+    "zhCN": "（Ki -> Ral）\nÿc4古老的贴花",
     "ruRU": "(Ки -> Рал)\nÿc4Древняя декаль"
   },
   {
@@ -48038,7 +48038,7 @@
     "esMX": "(Ri -> Ort)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ri -> Ort)\nÿc4古代のデカール",
     "ptBR": "(Ri -> Ort)\nÿc4Decal Antigo",
-    "zhCN": "(Ri -> Ort)\nÿc4古老的贴花",
+    "zhCN": "（Ri -> Ort）\nÿc4古老的贴花",
     "ruRU": "(Ри -> Орт)\nÿc4Древняя декаль"
   },
   {
@@ -48055,7 +48055,7 @@
     "esMX": "(Mi -> Thul)\nÿc4Calcomanía Antigua",
     "jaJP": "(Mi -> Thul)\nÿc4古代のデカール",
     "ptBR": "(Mi -> Thul)\nÿc4Decal Antigo",
-    "zhCN": "(Mi -> Thul)\nÿc4古老的贴花",
+    "zhCN": "（Mi -> Thul）\nÿc4古老的贴花",
     "ruRU": "(Ми -> Тул)\nÿc4Древняя декаль"
   },
   {
@@ -48072,7 +48072,7 @@
     "esMX": "(Ya -> Amn)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ya -> Amn)\nÿc4古代のデカール",
     "ptBR": "(Ya -> Amn)\nÿc4Decal Antigo",
-    "zhCN": "(Ya -> Amn)\nÿc4古老的贴花",
+    "zhCN": "（Ya -> Amn）\nÿc4古老的贴花",
     "ruRU": "(Я -> Амн)\nÿc4Древняя декаль"
   },
   {
@@ -48089,7 +48089,7 @@
     "esMX": "(A -> Sol)\nÿc4Calcomanía Antigua",
     "jaJP": "(A -> Sol)\nÿc4古代のデカール",
     "ptBR": "(A -> Sol)\nÿc4Decal Antigo",
-    "zhCN": "(A -> Sol)\nÿc4古老的贴花",
+    "zhCN": "（A -> Sol）\nÿc4古老的贴花",
     "ruRU": "(А -> Сол)\nÿc4Древняя декаль"
   },
   {
@@ -48106,7 +48106,7 @@
     "esMX": "(Tsu -> Shael)\nÿc4Calcomanía Antigua",
     "jaJP": "(Tsu -> Shael)\nÿc4古代のデカール",
     "ptBR": "(Tsu -> Shael)\nÿc4Decal Antigo",
-    "zhCN": "(Tsu -> Shael)\nÿc4古老的贴花",
+    "zhCN": "（Tsu -> Shael）\nÿc4古老的贴花",
     "ruRU": "(Цу -> Шаэль)\nÿc4Древняя декаль"
   },
   {
@@ -48123,7 +48123,7 @@
     "esMX": "(Chi -> Dol)\nÿc4Calcomanía Antigua",
     "jaJP": "(Chi -> Dol)\nÿc4古代のデカール",
     "ptBR": "(Chi -> Dol)\nÿc4Decal Antigo",
-    "zhCN": "(Chi -> Dol)\nÿc4古老的贴花",
+    "zhCN": "（Chi -> Dol）\nÿc4古老的贴花",
     "ruRU": "(Ти -> Дол)\nÿc4Древняя декаль"
   },
   {
@@ -48140,7 +48140,7 @@
     "esMX": "(Sa -> Hel)\nÿc4Calcomanía Antigua",
     "jaJP": "(Sa -> Hel)\nÿc4古代のデカール",
     "ptBR": "(Sa -> Hel)\nÿc4Decal Antigo",
-    "zhCN": "(Sa -> Hel)\nÿc4古老的贴花",
+    "zhCN": "（Sa -> Hel）\nÿc4古老的贴花",
     "ruRU": "(Са -> Хель)\nÿc4Древняя декаль"
   },
   {
@@ -48157,7 +48157,7 @@
     "esMX": "(Yu -> Io)\nÿc4Calcomanía Antigua",
     "jaJP": "(Yu -> Io)\nÿc4古代のデカール",
     "ptBR": "(Yu -> Io)\nÿc4Decal Antigo",
-    "zhCN": "(Yu -> Io)\nÿc4古老的贴花",
+    "zhCN": "（Yu -> Io）\nÿc4古老的贴花",
     "ruRU": "(Ю -> Ио)\nÿc4Древняя декаль"
   },
   {
@@ -48174,7 +48174,7 @@
     "esMX": "(Ke -> Lum)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ke -> Lum)\nÿc4古代のデカール",
     "ptBR": "(Ke -> Lum)\nÿc4Decal Antigo",
-    "zhCN": "(Ke -> Lum)\nÿc4古老的贴花",
+    "zhCN": "（Ke -> Lum）\nÿc4古老的贴花",
     "ruRU": "(Кэ -> Лум)\nÿc4Древняя декаль"
   },
   {
@@ -48191,7 +48191,7 @@
     "esMX": "(E -> Ko)\nÿc4Calcomanía Antigua",
     "jaJP": "(E -> Ko)\nÿc4古代のデカール",
     "ptBR": "(E -> Ko)\nÿc4Decal Antigo",
-    "zhCN": "(E -> Ko)\nÿc4古老的贴花",
+    "zhCN": "（E -> Ko）\nÿc4古老的贴花",
     "ruRU": "(Э -> Ко)\nÿc4Древняя декаль"
   },
   {
@@ -48208,7 +48208,7 @@
     "esMX": "(Ko -> Fal)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ko -> Fal)\nÿc4古代のデカール",
     "ptBR": "(Ko -> Fal)\nÿc4Decal Antigo",
-    "zhCN": "(Ko -> Fal)\nÿc4古老的贴花",
+    "zhCN": "（Ko -> Fal）\nÿc4古老的贴花",
     "ruRU": "(Ко -> Фал)\nÿc4Древняя декаль"
   },
   {
@@ -48225,7 +48225,7 @@
     "esMX": "(Ra -> Lem)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ra -> Lem)\nÿc4古代のデカール",
     "ptBR": "(Ra -> Lem)\nÿc4Decal Antigo",
-    "zhCN": "(Ra -> Lem)\nÿc4古老的贴花",
+    "zhCN": "（Ra -> Lem）\nÿc4古老的贴花",
     "ruRU": "(Ра -> Лем)\nÿc4Древняя декаль"
   },
   {
@@ -48242,7 +48242,7 @@
     "esMX": "(Ho -> Pul)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ho -> Pul)\nÿc4古代のデカール",
     "ptBR": "(Ho -> Pul)\nÿc4Decal Antigo",
-    "zhCN": "(Ho -> Pul)\nÿc4古老的贴花",
+    "zhCN": "（Ho -> Pul）\nÿc4古老的贴花",
     "ruRU": "(Хо -> Пул)\nÿc4Древняя декаль"
   },
   {
@@ -48259,7 +48259,7 @@
     "esMX": "(Ru -> Um)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ru -> Um)\nÿc4古代のデカール",
     "ptBR": "(Ru -> Um)\nÿc4Decal Antigo",
-    "zhCN": "(Ru -> Um)\nÿc4古老的贴花",
+    "zhCN": "（Ru -> Um）\nÿc4古老的贴花",
     "ruRU": "(Ру -> Ум)\nÿc4Древняя декаль"
   },
   {
@@ -48276,7 +48276,7 @@
     "esMX": "(To -> Mal)\nÿc4Calcomanía Antigua",
     "jaJP": "(To -> Mal)\nÿc4古代のデカール",
     "ptBR": "(To -> Mal)\nÿc4Decal Antigo",
-    "zhCN": "(To -> Mal)\nÿc4古老的贴花",
+    "zhCN": "（To -> Mal）\nÿc4古老的贴花",
     "ruRU": "(То -> Мал)\nÿc4Древняя декаль"
   },
   {
@@ -48293,7 +48293,7 @@
     "esMX": "(Ha -> Ist)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ha -> Ist)\nÿc4古代のデカール",
     "ptBR": "(Ha -> Ist)\nÿc4Decal Antigo",
-    "zhCN": "(Ha -> Ist)\nÿc4古老的贴花",
+    "zhCN": "（Ha -> Ist）\nÿc4古老的贴花",
     "ruRU": "(Ха -> Ист)\nÿc4Древняя декаль"
   },
   {
@@ -48310,7 +48310,7 @@
     "esMX": "(Ni -> Gul)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ni -> Gul)\nÿc4古代のデカール",
     "ptBR": "(Ni -> Gul)\nÿc4Decal Antigo",
-    "zhCN": "(Ni -> Gul)\nÿc4古老的贴花",
+    "zhCN": "（Ni -> Gul）\nÿc4古老的贴花",
     "ruRU": "(Ни -> Гул)\nÿc4Древняя декаль"
   },
   {
@@ -48327,7 +48327,7 @@
     "esMX": "(Fu -> Vex)\nÿc4Calcomanía Antigua",
     "jaJP": "(Fu -> Vex)\nÿc4古代のデカール",
     "ptBR": "(Fu -> Vex)\nÿc4Decal Antigo",
-    "zhCN": "(Fu -> Vex)\nÿc4古老的贴花",
+    "zhCN": "（Fu -> Vex）\nÿc4古老的贴花",
     "ruRU": "(Фу -> Векс)\nÿc4Древняя декаль"
   },
   {
@@ -48344,7 +48344,7 @@
     "esMX": "(Hi -> Ohm)\nÿc4Calcomanía Antigua",
     "jaJP": "(Hi -> Ohm)\nÿc4古代のデカール",
     "ptBR": "(Hi -> Ohm)\nÿc4Decal Antigo",
-    "zhCN": "(Hi -> Ohm)\nÿc4古老的贴花",
+    "zhCN": "（Hi -> Ohm）\nÿc4古老的贴花",
     "ruRU": "(Хи -> Ом)\nÿc4Древняя декаль"
   },
   {
@@ -48361,7 +48361,7 @@
     "esMX": "(No -> Lo)\nÿc4Calcomanía Antigua",
     "jaJP": "(No -> Lo)\nÿc4古代のデカール",
     "ptBR": "(No -> Lo)\nÿc4Decal Antigo",
-    "zhCN": "(No -> Lo)\nÿc4古老的贴花",
+    "zhCN": "（No -> Lo）\nÿc4古老的贴花",
     "ruRU": "(Но -> Ло)\nÿc4Древняя декаль"
   },
   {
@@ -48378,7 +48378,7 @@
     "esMX": "(Ro -> Sur)\nÿc4Calcomanía Antigua",
     "jaJP": "(Ro -> Sur)\nÿc4古代のデカール",
     "ptBR": "(Ro -> Sur)\nÿc4Decal Antigo",
-    "zhCN": "(Ro -> Sur)\nÿc4古老的贴花",
+    "zhCN": "（Ro -> Sur）\nÿc4古老的贴花",
     "ruRU": "(Ро -> Сур)\nÿc4Древняя декаль"
   },
   {
@@ -48395,7 +48395,7 @@
     "esMX": "(Mu -> Ber)\nÿc4Calcomanía Antigua",
     "jaJP": "(Mu -> Ber)\nÿc4古代のデカール",
     "ptBR": "(Mu -> Ber)\nÿc4Decal Antigo",
-    "zhCN": "(Mu -> Ber)\nÿc4古老的贴花",
+    "zhCN": "（Mu -> Ber）\nÿc4古老的贴花",
     "ruRU": "(Му -> Бер)\nÿc4Древняя декаль"
   },
   {
@@ -48412,7 +48412,7 @@
     "esMX": "(Re -> Jah)\nÿc4Calcomanía Antigua",
     "jaJP": "(Re -> Jah)\nÿc4古代のデカール",
     "ptBR": "(Re -> Jah)\nÿc4Decal Antigo",
-    "zhCN": "(Re -> Jah)\nÿc4古老的贴花",
+    "zhCN": "（Re -> Jah）\nÿc4古老的贴花",
     "ruRU": "(Рэ -> Джа)\nÿc4Древняя декаль"
   },
   {
@@ -48429,7 +48429,7 @@
     "esMX": "(He -> Cham)\nÿc4Calcomanía Antigua",
     "jaJP": "(He -> Cham)\nÿc4古代のデカール",
     "ptBR": "(He -> Cham)\nÿc4Decal Antigo",
-    "zhCN": "(He -> Cham)\nÿc4古老的贴花",
+    "zhCN": "（He -> Cham）\nÿc4古老的贴花",
     "ruRU": "(Хэ -> Чам)\nÿc4Древняя декаль"
   },
   {
@@ -48446,7 +48446,7 @@
     "esMX": "(Wo -> Zod)\nÿc4Calcomanía Antigua",
     "jaJP": "(Wo -> Zod)\nÿc4古代のデカール",
     "ptBR": "(Wo -> Zod)\nÿc4Decal Antigo",
-    "zhCN": "(Wo -> Zod)\nÿc4古老的贴花",
+    "zhCN": "（Wo -> Zod）\nÿc4古老的贴花",
     "ruRU": "(Во -> Зод)\nÿc4Древняя декаль"
   },
   {
@@ -49279,7 +49279,7 @@
     "esMX": "ÿc5Cupón (exc)",
     "jaJP": "ÿc5クーポン (除外)",
     "ptBR": "ÿc5Cupom (exc)",
-    "zhCN": "ÿc5兑换券(优秀)",
+    "zhCN": "ÿc5兑换券（优秀）",
     "ruRU": "ÿc5Купон (исключ.)"
   },
   {
@@ -49296,7 +49296,7 @@
     "esMX": "ÿc4Piedra Única (exc)",
     "jaJP": "ÿc4ユニークストーン (エクセ)",
     "ptBR": "ÿc4Pedra Única (exc)",
-    "zhCN": "ÿc4独特之石(优秀)",
+    "zhCN": "ÿc4独特之石（优秀）",
     "ruRU": "ÿc4Уникальный камень (исключ.)"
   },
   {
@@ -49313,7 +49313,7 @@
     "esMX": "ÿc4Piedra Única (eli)",
     "jaJP": "ÿc4ユニークストーン (eli)",
     "ptBR": "ÿc4Pedra Única (eli)",
-    "zhCN": "ÿc4独特之石(精华)",
+    "zhCN": "ÿc4独特之石（精华）",
     "ruRU": "ÿc4Уникальный камень (элит.)"
   },
   {
@@ -50214,7 +50214,7 @@
     "esMX": "ÿc4Piedra Única (nor)",
     "jaJP": "ÿc4ユニークストーン (nor)",
     "ptBR": "ÿc4Pedra Única (nor)",
-    "zhCN": "ÿc4独特之石(普通)",
+    "zhCN": "ÿc4独特之石（普通）",
     "ruRU": "ÿc4Уникальный камень (обычн.)"
   },
   {
@@ -50758,7 +50758,7 @@
     "esMX": "Defensores:",
     "jaJP": "ディフェンダー:",
     "ptBR": "Defensores:",
-    "zhCN": "防卫者:",
+    "zhCN": "防卫者：",
     "ruRU": "Защитники: "
   },
   {
@@ -50861,7 +50861,7 @@
     "jaJP": "失われた農場（エンドゲームゾーン）",
     "ptBR": "Fazenda Perdida (Zona Final)",
     "ruRU": "Затерянная ферма (эндгейм-зона)",
-    "zhCN": "失落农场 (终局区域)"
+    "zhCN": "失落农场（终局区域）"
   },
   {
     "id": 63709,
@@ -51234,7 +51234,7 @@
     "esMX": "Espada Ancha del Lobo de Hierro-NM (solo merc)",
     "jaJP": "アイアンウルフのブロードソード-NM（マーシー専用）",
     "ptBR": "Espada Larga do Lobo de Ferro-NM (somente merc)",
-    "zhCN": "铁狼的宽剑-NM(仅佣兵)",
+    "zhCN": "铁狼的宽剑-NM（仅佣兵）",
     "ruRU": "Палаш Железного Волка (Кошмар, только наемник)"
   },
   {
@@ -51268,7 +51268,7 @@
     "esMX": "ÿc;*** Forjado (Joya) ***",
     "jaJP": "ÿc;*** 鍛造された (宝石) ***",
     "ptBR": "ÿc;*** Forjado (Jóia) ***",
-    "zhCN": "ÿc;* 已锻造(珠宝) *",
+    "zhCN": "ÿc;* 已锻造（珠宝）*",
     "ruRU": "ÿc;*** Кованый (самоцвет) ***"
   },
   {
@@ -51506,7 +51506,7 @@
     "esMX": ": +0.20 Segundos por Nivel",
     "jaJP": ": レベルごとに +0.20 秒",
     "ptBR": ": +0,20 Segundos por Nível",
-    "zhCN": ":+每等级 0.20 秒",
+    "zhCN": "：+每等级 0.20 秒",
     "ruRU": ": +0,20 сек. за уровень"
   },
   {
@@ -51523,7 +51523,7 @@
     "esMX": "Misiles:",
     "jaJP": "ミサイル:",
     "ptBR": "Mísseis:",
-    "zhCN": "飞弹:",
+    "zhCN": "飞弹：",
     "ruRU": "Снаряды: "
   },
   {
@@ -52475,7 +52475,7 @@
     "esMX": "Valkirias:",
     "jaJP": "ヴァルキリー:",
     "ptBR": "Valkírias:",
-    "zhCN": "女武神:",
+    "zhCN": "女武神：",
     "ruRU": "Валькирии: "
   },
   {
@@ -52509,7 +52509,7 @@
     "esMX": ": +1 Defensor por cada 20 Niveles",
     "jaJP": ": 20レベルごとに+1ディフェンダー",
     "ptBR": ": +1 Defensor a cada 20 Níveis",
-    "zhCN": ": 每20等级增加1个防卫者",
+    "zhCN": "：每20等级增加1个防卫者",
     "ruRU": ": +1 защитник за каждые 20 уровней"
   },
   {
@@ -52543,7 +52543,7 @@
     "esMX": "Sombras:",
     "jaJP": "影:",
     "ptBR": "Sombras:",
-    "zhCN": "阴影:",
+    "zhCN": "阴影：",
     "ruRU": "Тени: "
   },
   {
@@ -52696,7 +52696,7 @@
     "esMX": "Resistencia a Veneno:",
     "jaJP": "毒抵抗:",
     "ptBR": "Resistência a Veneno:",
-    "zhCN": "毒抗:",
+    "zhCN": "毒抗：",
     "ruRU": "Сопротивление яду: "
   },
   {
@@ -52713,7 +52713,7 @@
     "esMX": "Resistencia a la Magia:",
     "jaJP": "魔法抵抗:",
     "ptBR": "Resistência à Magia:",
-    "zhCN": "魔抗:",
+    "zhCN": "魔抗：",
     "ruRU": "Сопротивление магии: "
   },
   {
@@ -54328,7 +54328,7 @@
     "esMX": "Todas las habilidades (Total):",
     "jaJP": "すべてのスキル（合計）：",
     "ptBR": "Todas as Habilidades (Total):",
-    "zhCN": "所有技能(总计):",
+    "zhCN": "所有技能（总计）：",
     "ruRU": "Все умения (итого): "
   },
   {
@@ -55365,7 +55365,7 @@
     "esMX": "ÿc4Cámara del Dolor (Nivel 1)",
     "jaJP": "ÿc4痛みの地下室 (ティア 1)",
     "ptBR": "ÿc4Câmara da Dor (Tier 1)",
-    "zhCN": "ÿc4痛苦地窖(第一阶)",
+    "zhCN": "ÿc4痛苦地窖（第一阶）",
     "ruRU": "ÿc4Подвал боли (уровень 1)"
   },
   {
@@ -55382,7 +55382,7 @@
     "esMX": "ÿc4Cárcamo de Horrores (Nivel 1)",
     "jaJP": "ÿc4恐怖の奈落 (ティア 1)",
     "ptBR": "ÿc4Abismo dos Horrores (Nível 1)",
-    "zhCN": "ÿc4恐惧深渊(第一阶)",
+    "zhCN": "ÿc4恐惧深渊（第一阶）",
     "ruRU": "ÿc4Пропасть ужасов (уровень 1)"
   },
   {
@@ -55399,7 +55399,7 @@
     "esMX": "ÿc4Necrópolis (Nivel 1)",
     "jaJP": "ÿc4ネクロポリス (ティア 1)",
     "ptBR": "ÿc4Necropolis (Nível 1)",
-    "zhCN": "ÿc4死者之城(第一阶)",
+    "zhCN": "ÿc4死者之城（第一阶）",
     "ruRU": "ÿc4Некрополь (уровень 1)"
   },
   {
@@ -55416,7 +55416,7 @@
     "esMX": "ÿc4Tumba Antigua (Nivel 2)",
     "jaJP": "ÿc4古代の墓 (ティア 2)",
     "ptBR": "ÿc4Tumba Antiga (Tier 2)",
-    "zhCN": "ÿc4远古陵墓(第二阶)",
+    "zhCN": "ÿc4远古陵墓（第二阶）",
     "ruRU": "ÿc4Древняя гробница (уровень 2)"
   },
   {
@@ -55433,7 +55433,7 @@
     "esMX": "ÿc4Ruptura del Caos (Nivel 2)",
     "jaJP": "ÿc4混沌の亀裂 (ティア 2)",
     "ptBR": "ÿc4Fenda do Caos (Tier 2)",
-    "zhCN": "ÿc4混乱裂隙(第二阶)",
+    "zhCN": "ÿc4混乱裂隙（第二阶）",
     "ruRU": "ÿc4Разлом Хаоса (уровень 2)"
   },
   {
@@ -55450,7 +55450,7 @@
     "esMX": "ÿc4Guarida Infestada (Nivel 2)",
     "jaJP": "ÿc4感染した巣 (ティア 2)",
     "ptBR": "ÿc4Covil Infestado (Nível 2)",
-    "zhCN": "ÿc4感染巢穴(第二阶)",
+    "zhCN": "ÿc4感染巢穴（第二阶）",
     "ruRU": "ÿc4Зараженное логово (уровень 2)"
   },
   {
@@ -55467,7 +55467,7 @@
     "esMX": "ÿc4Labertinto del Sufrimiento (Nivel 2)",
     "jaJP": "ÿc4苦悶の迷宮 (ティア 2)",
     "ptBR": "ÿc4Labirinto do Sofrimento (Nível 2)",
-    "zhCN": "ÿc4苦痛迷宫(第二阶)",
+    "zhCN": "ÿc4苦痛迷宫（第二阶）",
     "ruRU": "ÿc4Лабиринт страданий (уровень 2)"
   },
   {
@@ -55484,7 +55484,7 @@
     "esMX": "ÿc4Profundidades En Descomposición (Nivel 3)",
     "jaJP": "ÿc4腐敗した深淵 (ティア 3)",
     "ptBR": "ÿc4Profundezas Decompostas (Tier 3)",
-    "zhCN": "ÿc4腐朽深渊(第三阶)",
+    "zhCN": "ÿc4腐朽深渊（第三阶）",
     "ruRU": "ÿc4Гниющие глубины (уровень 3)"
   },
   {
@@ -55501,7 +55501,7 @@
     "esMX": "ÿc4Abismo Infinito (Nivel 3)",
     "jaJP": "ÿc4無限の深淵 (ティア 3)",
     "ptBR": "ÿc4Abismo Sem Fim (Nível 3)",
-    "zhCN": "ÿc4无尽深渊(第三阶)",
+    "zhCN": "ÿc4无尽深渊（第三阶）",
     "ruRU": "ÿc4Бескрайняя бездна (уровень 3)"
   },
   {
@@ -55518,7 +55518,7 @@
     "esMX": "ÿc4Tierras Heladas (Nivel 3)",
     "jaJP": "ÿc4凍てついた荒野 (ティア 3)",
     "ptBR": "ÿc4Terras Congeladas (Tier 3)",
-    "zhCN": "ÿc4冰封荒原(第三阶)",
+    "zhCN": "ÿc4冰封荒原（第三阶）",
     "ruRU": "ÿc4Мерзлые пустоши (уровень 3)"
   },
   {
@@ -55535,7 +55535,7 @@
     "esMX": "ÿc4Labertinto Torcido (Nivel 3)",
     "jaJP": "ÿc4ねじれた迷路 (ティア 3)",
     "ptBR": "ÿc4Labirinto Torcido (Tier 3)",
-    "zhCN": "ÿc4扭曲迷宫(第三阶)",
+    "zhCN": "ÿc4扭曲迷宫（第三阶）",
     "ruRU": "ÿc4Искаженный лабиринт (уровень 3)"
   },
   {
@@ -55552,7 +55552,7 @@
     "esMX": "ÿc4Nexo Infernal (Nivel 4)",
     "jaJP": "ÿc4地獄のネクサス (ティア 4)",
     "ptBR": "ÿc4Nexus Infernal (Nível 4)",
-    "zhCN": "ÿc4炼狱连结(第四阶)",
+    "zhCN": "ÿc4炼狱连结（第四阶）",
     "ruRU": "ÿc4Инфернальный нексус (уровень 4)"
   },
   {
@@ -55569,7 +55569,7 @@
     "esMX": "ÿc4Reliquario de Almas (Nivel 4)",
     "jaJP": "ÿc4魂の聖遺物 (ティア 4)",
     "ptBR": "ÿc4Relicário de Almas (Tier 4)",
-    "zhCN": "ÿc4灵魂圣骨堂(第四阶)",
+    "zhCN": "ÿc4灵魂圣骨堂（第四阶）",
     "ruRU": "ÿc4Реликварий душ (уровень 4)"
   },
   {
@@ -55586,7 +55586,7 @@
     "esMX": "ÿc4Santuario de Destrucción (Nivel 4)",
     "jaJP": "ÿc4破壊の神殿 (ティア 4)",
     "ptBR": "ÿc4Santuário da Destruição (Nível 4)",
-    "zhCN": "ÿc4毁灭神殿(第四阶)",
+    "zhCN": "ÿc4毁灭神殿（第四阶）",
     "ruRU": "ÿc4Святилище разрушения (уровень 4)"
   },
   {
@@ -55603,7 +55603,7 @@
     "esMX": "ÿc4El Ojo de la Tormenta (Nivel 5)",
     "jaJP": "ÿc4嵐の目 (ティア 5)",
     "ptBR": "ÿc4O Olho da Tempestade (Tier 5)",
-    "zhCN": "ÿc4风暴之眼(第五阶)",
+    "zhCN": "ÿc4风暴之眼（第五阶）",
     "ruRU": "ÿc4Око бури (уровень 5)"
   },
   {
@@ -55620,7 +55620,7 @@
     "esMX": "ÿc4La Ciudadela de la Corona de Hielo (Nivel 5)",
     "jaJP": "ÿc4アイスクラウン城 (ティア 5)",
     "ptBR": "ÿc4A Cidadela do Coroa de Gelo (Nível 5)",
-    "zhCN": "ÿc4寒冰皇冠城堡(第五阶)",
+    "zhCN": "ÿc4寒冰皇冠城堡（第五阶）",
     "ruRU": "ÿc4Цитадель Ледяной Короны (уровень 5)"
   },
   {
@@ -56827,7 +56827,7 @@
     "esMX": "Almacén de Runas (22-47)",
     "jaJP": "ルーンストッカー (22-47)",
     "ptBR": "Armazenador de Runas (22-47)",
-    "zhCN": "符文储存器 (22-47)",
+    "zhCN": "符文储存器（22-47）",
     "ruRU": "Хранилище рун (22–47)"
   },
   {
@@ -56844,7 +56844,7 @@
     "esMX": "ÿc9Cupón (eli)",
     "jaJP": "ÿc9クーポン (eli)",
     "ptBR": "ÿc9Cupom (eli)",
-    "zhCN": "ÿc9兑换券(精华)",
+    "zhCN": "ÿc9兑换券（精华）",
     "ruRU": "ÿc9Купон (элит.)"
   },
   {
@@ -56912,7 +56912,7 @@
     "esMX": "ÿc4Cripta de la Condenación (Nivel 1)",
     "jaJP": "ÿc4呪われた者の地下墓所 (ティア 1)",
     "ptBR": "ÿc4Cripta da Condenação (Tier 1)",
-    "zhCN": "ÿc4诅咒墓穴(第一阶)",
+    "zhCN": "ÿc4诅咒墓穴（第一阶）",
     "ruRU": "ÿc4Склеп проклятия (уровень 1)"
   },
   {
@@ -56929,7 +56929,7 @@
     "esMX": "ÿc4Osario Maldito (Nivel 4)",
     "jaJP": "ÿc4呪われた納骨堂 (ティア 4)",
     "ptBR": "ÿc4Ossuário Maldito (Nível 4)",
-    "zhCN": "ÿc4诅咒纳骨堂(第四阶)",
+    "zhCN": "ÿc4诅咒纳骨堂（第四阶）",
     "ruRU": "ÿc4Проклятый оссуарий (уровень 4)"
   },
   {
@@ -58681,7 +58681,7 @@
     "jaJP": "ÿc4偽りの光の聖遺物 (ティア 5)",
     "ptBR": "ÿc4O Relicário da Luz Falsa (Tier 5)",
     "ruRU": "ÿc4Реликварий ложного света (уровень 5)",
-    "zhCN": "ÿc4虚光圣物库 (第五阶)"
+    "zhCN": "ÿc4虚光圣物库（第五阶）"
   },
   {
     "id": 28236,
@@ -58902,7 +58902,7 @@
     "jaJP": "ÿc4死者の聖域 (ティア 5)",
     "ptBR": "ÿc4O Santuário dos Mortos (Nível 5)",
     "ruRU": "ÿc4Святилище мертвых (уровень 5)",
-    "zhCN": "ÿc4亡者圣所 (第五阶)"
+    "zhCN": "ÿc4亡者圣所（第五阶）"
   },
   {
     "id": 28249,
@@ -61264,7 +61264,7 @@
     "plPL": "Przetransmutuj 10 odłamek, aby uwolnić potężną moc\nPromieniuje starożytną mocą...",
     "ptBR": "Transmute 10 estilhaços para liberar um vasto poder\nIrradia um poder ancestral...",
     "ruRU": "Преобразуйте 10 осколков, чтобы высвободить огромную мощь\nИзлучает древнюю силу...",
-    "zhCN": "转化10个碎片以解锁强大的力量\n散发着远古的力量...",
+    "zhCN": "转化10个碎片以解锁强大的力量\n散发着远古的力量……",
     "zhTW": "轉化10個碎片以解鎖強大的力量\n散發著遠古的力量..."
   },
   {
@@ -61298,7 +61298,7 @@
     "plPL": "Użyj, aby odblokować specjalizacje\nMoc ledwo daje się powstrzymać...",
     "ptBR": "Use para desbloquear especializações\nO poder mal pode ser contido...",
     "ruRU": "Используйте, чтобы открыть специализации\nЭту мощь едва удается сдержать...",
-    "zhCN": "使用以解锁专精\n其力量难以被遏制...",
+    "zhCN": "使用以解锁专精\n其力量难以被遏制……",
     "zhTW": "使用以解鎖專精\n其力量難以被遏制..."
   },
   {
@@ -61639,7 +61639,7 @@
     "jaJP": "ÿc@ 炉心鍛造 (装備) ",
     "ptBR": "ÿc@ Forjado no Crisol (Equipamento) ",
     "ruRU": "ÿc@*** Выковано в горниле (снаряжение) ",
-    "zhCN": "ÿc@ 熔炉锻造 (装备) ***"
+    "zhCN": "ÿc@ 熔炉锻造（装备）***"
   },
   {
     "id": 28410,

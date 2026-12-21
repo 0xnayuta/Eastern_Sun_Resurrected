@@ -14,7 +14,7 @@
     "jaJP": "ヘルム: 力を追加\nシールド: シールドの防御力を追加\n武器: 攻撃評価を追加\n",
     "ptBR": "Elmo: adiciona à força  \nEscudo: adiciona à defesa do escudo  \nArma: adiciona à classificação de ataque\n",
     "ruRU": "Шлем: повышает силу\nЩит: повышает защиту щита\nОружие: повышает рейтинг атаки\n",
-    "zhCN": "头盔: 增加力量\n盾牌: 增加盾牌的防御值\n武器: 增加命中值"
+    "zhCN": "头盔：增加力量\n盾牌：增加盾牌的防御值\n武器：增加命中值"
   },
   {
     "id": 3633,
@@ -31,7 +31,7 @@
     "jaJP": "ヘルム: 最大マナを増加させる  \nシールド: 冷気耐性を追加する  \n武器: 攻撃に冷気ダメージを追加する\n",
     "ptBR": "Elmo: adiciona à mana máxima  \nEscudo: adiciona resistência ao frio  \nArma: adiciona dano de frio ao ataque\n",
     "ruRU": "Шлем: повышает максимум маны\nЩит: повышает сопротивление холоду\nОружие: добавляет к атаке урон от холода\n",
-    "zhCN": "头盔: 增加最大法力\n盾牌: 增加冰霜抗性\n武器: 增加攻击时的冰霜伤害"
+    "zhCN": "头盔：增加最大法力\n盾牌：增加冰霜抗性\n武器：增加攻击时的冰霜伤害"
   },
   {
     "id": 3634,
@@ -48,7 +48,7 @@
     "jaJP": "ヘルム: dexterityを追加\nシールド: 毒に対する抵抗を追加\n武器: 攻撃に毒ダメージを追加\n",
     "ptBR": "Elmo: adiciona à destreza  \nEscudo: adiciona resistência a veneno  \nArma: adiciona dano de veneno ao ataque\n",
     "ruRU": "Шлем: повышает ловкость\nЩит: повышает сопротивление яду\nОружие: добавляет к атаке урон от яда\n",
-    "zhCN": "头盔: 增加敏捷\n盾牌: 增加毒素抗性\n武器: 增加攻击时的毒素伤害"
+    "zhCN": "头盔：增加敏捷\n盾牌：增加毒素抗性\n武器：增加攻击时的毒素伤害"
   },
   {
     "id": 3635,
@@ -65,7 +65,7 @@
     "jaJP": "ヘルム: 最大ライフを増加させる  \nシールド: 火に対する抵抗を増加させる  \n武器: 攻撃に火のダメージを追加する\n",
     "ptBR": "Elmo: adiciona à vida máxima  \nEscudo: adiciona resistência ao fogo  \nArma: adiciona dano de fogo ao ataque\n",
     "ruRU": "Шлем: повышает максимум здоровья\nЩит: повышает сопротивление огню\nОружие: добавляет к атаке урон от огня\n",
-    "zhCN": "头盔: 增加最大生命\n盾牌: 增加火焰抗性\n武器: 增加攻击时的火焰伤害"
+    "zhCN": "头盔：增加最大生命\n盾牌：增加火焰抗性\n武器：增加攻击时的火焰伤害"
   },
   {
     "id": 3636,
@@ -82,7 +82,7 @@
     "jaJP": "ヘルム: 攻撃評価を追加\nシールド: すべての耐性を追加\n武器: アンデッドに対するダメージを追加\n",
     "ptBR": "Elmo: adiciona à classificação de ataque  \nEscudo: adiciona a todas as resistências  \nArma: adiciona dano contra mortos-vivos\n",
     "ruRU": "Шлем: повышает рейтинг атаки\nЩит: повышает сопротивление всем видам урона\nОружие: повышает урон по нежити\n",
-    "zhCN": "头盔: 增加命中值\n盾牌: 增加所有抗性\n武器: 增加对亡灵的伤害"
+    "zhCN": "头盔：增加命中值\n盾牌：增加所有抗性\n武器：增加对亡灵的伤害"
   },
   {
     "id": 3637,
@@ -99,7 +99,7 @@
     "jaJP": "ヘルム: 魔法アイテムを見つける確率を上昇させる  \nシールド: 雷に対する抵抗を追加  \n武器: 攻撃に雷ダメージを追加\n",
     "ptBR": "Capacete: aumenta a chance de encontrar itens mágicos  \nEscudo: adiciona resistência a relâmpagos  \nArma: adiciona dano de relâmpago ao ataque\n",
     "ruRU": "Шлем: повышает вероятность найти магический предмет\nЩит: повышает сопротивление молнии\nОружие: добавляет к атаке урон от молнии\n",
-    "zhCN": "头盔: 增加找到魔法物品几率\n盾牌: 增加闪电抗性\n武器: 增加攻击时的闪电伤害"
+    "zhCN": "头盔：增加找到魔法物品几率\n盾牌：增加闪电抗性\n武器：增加攻击时的闪电伤害"
   },
   {
     "id": 3638,
@@ -116,7 +116,7 @@
     "jaJP": "ヘルム: マナとライフの再生を追加  \nシールド: 攻撃者がダメージを受けるを追加  \n武器: 攻撃にマナとライフの吸収を追加\n",
     "ptBR": "Elmo: adiciona regeneração de mana e vida  \nEscudo: adiciona dano ao atacante  \nArma: adiciona roubo de mana e vida ao ataque\n",
     "ruRU": "Шлем: ускоряет восполнение здоровья и маны\nЩит: наносит урон атакующему\nОружие: добавляет к атаке похищение здоровья и маны\n",
-    "zhCN": "头盔: 增加法力和生命回复\n盾牌: 增加攻击者受到的伤害\n武器: 增加攻击时偷取的法力和生命"
+    "zhCN": "头盔：增加法力和生命回复\n盾牌：增加攻击者受到的伤害\n武器：增加攻击时偷取的法力和生命"
   },
   {
     "id": 4019,
@@ -149,7 +149,7 @@
     "plPL": "ÿc8Hełmy, Buty:ÿc0",
     "ptBR": "ÿc8Capacetes, Botas:ÿc0",
     "ruRU": "ÿc8Шлемы, ботинки:ÿc0",
-    "zhCN": "ÿc8头盔，靴子:ÿc0",
+    "zhCN": "ÿc8头盔，靴子：ÿc0",
     "zhTW": "ÿc8頭盔，靴子：ÿc0"
   },
   {
@@ -166,7 +166,7 @@
     "plPL": "ÿc8Tarcze, Zbroje, Pasy:ÿc0",
     "ptBR": "ÿc8Escudos, Armaduras, Cintos:ÿc0",
     "ruRU": "ÿc8Щиты, доспехи, пояса:ÿc0",
-    "zhCN": "ÿc8盾牌、盔甲、腰带:ÿc0",
+    "zhCN": "ÿc8盾牌、盔甲、腰带：ÿc0",
     "zhTW": "ÿc8盾牌、盔甲、腰帶：ÿc0"
   },
   {
@@ -183,7 +183,7 @@
     "plPL": "ÿc8Broń, Rękawice, Kołczany:ÿc0",
     "ptBR": "ÿc8Armas, Luvas, Aljavas:ÿc0",
     "ruRU": "ÿc8Оружие, перчатки, колчаны:ÿc0",
-    "zhCN": "ÿc8武器、手套、箭袋:ÿc0",
+    "zhCN": "ÿc8武器、手套、箭袋：ÿc0",
     "zhTW": "ÿc8武器、手套、箭袋：ÿc0"
   },
   {
@@ -200,7 +200,7 @@
     "plPL": "ÿc8Pierścienie, Amulety, Urok:ÿc0",
     "ptBR": "ÿc8Anéis, Amuletos, Talismãs:ÿc0",
     "ruRU": "ÿc8Кольца, амулеты, обереги:ÿc0",
-    "zhCN": "ÿc8戒指、护身符、咒符:ÿc0",
+    "zhCN": "ÿc8戒指、护身符、咒符：ÿc0",
     "zhTW": "ÿc8戒指、項鍊、護符：ÿc0"
   },
   {

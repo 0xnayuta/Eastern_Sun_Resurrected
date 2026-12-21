@@ -444,3 +444,680 @@ skills.json,skillxld3,占位条目，官方 zhCN 为空串，ESR 保留单个空
 skills.json,skillxld6,占位条目，官方 zhCN 为空串，ESR 保留单个空格,accepted,,2026-12-21
 skills.json,skillxld12,占位条目，官方 zhCN 为空串，ESR 保留单个空格,accepted,,2026-12-21
 skills.json,skillxsname61,占位条目，官方 zhCN 为空串，ESR 保留单个空格,accepted,,2026-12-21
+bnet.json,D2bnetHelpa,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp12a,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp14,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp19,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp22,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp25,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp29,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp55,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp56,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp58,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp60,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp62,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,strbnetchatSentto,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp13,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp13b,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp26,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+bnet.json,D2bnetHelp52,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+chinese-overlay.json,StrSkill43,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+chinese-overlay.json,StrSkill95,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+chinese-overlay.json,StrSkill96,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+chinese-overlay.json,skillld84,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+chinese-overlay.json,StrSkillSleketonMasterySkeletonDamage,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,D2CommandsChannelResponseMembersInChannel,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,D2CommandsWhoAmIResponse,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,D2CommandsResponseAmbiguousUser,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,D2CommandChannelResponseRejectSuccess,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,D2CommandChannelResponseRejectFailed,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,D2CommandChannelResponseAcceptSuccess,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,D2CommandChannelResponseAcceptFailed,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,D2CommandsDateHelper,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,DebugDisplayFPS,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,DebugDisplayPing,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,DebugDisplayPhysicalMemory,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,DebugDisplayMemoryPage,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,DebugDisplayVideo,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+commands.json,DebugDisplayTileCache,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-gems.json,gemeffect1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-gems.json,gemeffect7,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,Socketable,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1c,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1d,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1e,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1f,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1g,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1h,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1m,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1n,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1o,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1p,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,AmaOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,SorOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,NecOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,PalOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,BarOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,DruOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,AssOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,increaseswithplaylevelX,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ModStre10d,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ModStre10k,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,strethereal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,strItemModEtherealSocketed,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,strItemStatThrowDamageRange,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ChronicleModifierRange,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ItemStats1hRange,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ChroniclePropertyGroupListHeader,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,killtracker,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ledgertier3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ledgertier4,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ledgertier5,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ledgertier6,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ledgertier7,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,primordialsoulstoneone,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,primordialsoulstonetwo,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,primordialsoulstonethree,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,primordialsoulstonefour,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,primordialsoulstonefive,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,primordialsoulstonesix,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,primordialsoulstoneseven,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,primordialsoulstoneeight,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,primordialsoulstonenine,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,primordialsoulstoneten,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,cellarofpaindesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,chaosriftdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,chasmofhorrorsdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,cryptofdamnationdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,cursedossuarydesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,decayingdepthsdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,endlessabyssdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,eyeofthestormdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,frozenwastesdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,icecrowncitadeldesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,infernalnexusdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,infestedlairdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,labyrinthofsufferingdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,necropolisdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,reliquaryoffalselightdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,reliquaryofsoulsdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,sanctumofthedeaddesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,shrineofdestructiondesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,twistedmazedesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ancienttombdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ko0,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ko1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ko2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ko3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ko4,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,ko5,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,kr0,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,orbofelementdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,t14,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,t17,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,t20,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,10adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,12adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,13adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,18adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,19adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,20adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,21adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,22adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,23adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,24adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,26adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,27adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,28adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,29adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,30adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,31adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,32adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,33adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,34adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,35adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,36adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,42adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,43adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,44adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,45adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,46adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,47adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,48adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,49adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,50adesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,allclasses,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,Sanctified Jewelry,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,hornofbalordesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,faminedaggerdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,morguedesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,battlehymndesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,darkknightdreaddesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,thescalperdesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,AscendancyNextTier4,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,AscendancyArcanistTier4,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,AscendancyAwakenedTier4,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,AscendancyIronboltTier5,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,AscendancyStarbornTier4,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,AscendancySharpshooterTier3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,AscendancySharpshooterTier4,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-modifiers.json,AscendancyManaWardenTier4,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Forged Equ,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Rogue's Bow Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Rogue's Suit Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Rogue's Cap Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Mercenary's Pike Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Mercenary's Wraps Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Mercenary's Shiek Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Broad Sword Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Robes Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Coif Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Guard Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Barbarian's Point Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Barbarian's Shelter Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Barbarian's Visage Normal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Rogue's Bow Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Rogue's Suit Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Rogue's Cap Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Mercenary's Pike Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Mercenary's Wraps Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Mercenary's Shiek Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Robes Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Coif Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Guard Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Barbarian's Point Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Barbarian's Shelter Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Barbarian's Visage Nightmare,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Rogue's Bow Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Rogue's Suit Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Rogue's Cap Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Mercenary's Pike Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Mercenary's Wraps Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Mercenary's Shiek Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Broad Sword Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Robes Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Coif Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Guard Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Barbarian's Point Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Barbarian's Shelter Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Barbarian's Visage Hell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,bcpn1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,08f,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,33f,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,44f,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,47f,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,69f,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,27g,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,30g,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,48g,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,51g,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,63g,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,67g,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,02k,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,04h,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,10h,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,36h,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,44h,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,01i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,02i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,03i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,04i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,05i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,06i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,07i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,08i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,09i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,10i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,11i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,12i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,13i,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,01j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,02j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,03j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,04j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,05j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,06j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,07j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,08j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,09j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,10j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,11j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,12j,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,01l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,02l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,03l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,04l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,05l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,06l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,07l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,08l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,09l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,10l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,11l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,12l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,13l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,14l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,15l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,16l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,17l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,18l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,19l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,20l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,21l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,22l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,23l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,24l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,25l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,26l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,27l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,28l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,29l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,30l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,31l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,32l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,33l,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,bcpn2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,an1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,an2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,an0,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,ESkillADefender,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Lost Farm,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Iron Wolf's Broad Sword Night,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Forged Jew,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,012secplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,ESkillMiss,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,ESkillValk,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Bearplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,ESkillShadow,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,poisonMasteryPois,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,poisonMasteryMag,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,divinityskillstotal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z01,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z02,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z04,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z05,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z06,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z07,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z08,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z09,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z10,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z11,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z12,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z14,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z15,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z16,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z17,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z18,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,can3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,bcpn3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z03,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z13,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z20,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,z19,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,u42desc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,u43desc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+item-names.json,Crucible Forged Equ,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringBookstoreSarinaLevel1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringBookstoreSarinaLevel2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringTheBloodRavensWorkshopLevel1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringTheBloodRavensWorkshopLevel2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringTheLostFarm,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringTheDarkMagicianChamberLevel1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringTheDarkMagicianChamberLevel2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringTheAndarielsDressingRoom,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringTheMarshofPain,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringMoonshineDistillery,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringFakeNoteFactory,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringPoppyFarm,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringTheNarakuLevel1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringTheHarpiesNestLevel1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,EnteringTheHarpiesNestLevel2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Bookstore Sarina Level 1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Bookstore Sarina Level 2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Blood Ravens Workshop Level 1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Blood Ravens Workshop Level 2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Lost Farm,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Andariel's Dressing Room,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Andariel's Dressing Room,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Marsh of Pain,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Marsh of Pain,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Moonshine Distillery,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Moonshine Distillery,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Fake Note Factory,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Fake Note Factory,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Poppy Farm,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Poppy Farm,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Naraku Level 1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Harpie's Nest Level 1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To The Harpie's Nest Level 2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Bookstore Sarina Level 1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Bookstore Sarina Level 2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Blood Ravens Workshop Level 1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Blood Ravens Workshop Level 2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Dark Magician's Chamber Level 1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To Dark Magician's Chamber Level 1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Dark Magician's Chamber Level 2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,To Dark Magician's Chamber Level 2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Naraku Level 1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Harpie's Nest Level 1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+levels.json,Harpie's Nest Level 2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+quests.json,qstsa1q14,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skilldesc3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill5,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill6,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill7,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill8,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill13,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill18,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill20,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill21,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill22,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill29,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill30,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill31,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill34,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill39,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill42,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill46,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill48,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill54,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill76,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill79,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill82,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill88,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill100,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill101,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill102,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill106,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill109,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill110,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill117,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld87,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld98,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld99,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld100,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld104,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld105,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld109,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld110,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld113,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld125,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillld149,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,strEskilllighttoattack,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillxld122,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillxld124,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Sksyn,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Damplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,ElemDampLev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Firedplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Colddplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Ltngdplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Poisdplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Magdplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,AttRateplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Defplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Hpplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,FrezLenplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Secplev2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Healplev2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Cgslow,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,skillxld124P,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Skillld269,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,ESkillSpikes,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Eskillphoenix1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Eskillphoenix2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillAttackRating,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillDefense,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillDamagePercent,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillFireDamagePercent,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillColdDamagePercent,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillLightningDamagePercent,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillLifeStealRange,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillHealFlat,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillLifePercent,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillMonstersCount,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillSmiteDamage,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillFireDamageAveragePerSecond,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillLightningDamageAveragePerSecond,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillAttackRatingPerLevelFlat,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillAssassinTigerStrikeCharge1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillAssassinTigerStrikeCharge2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillAssassinTigerStrikeCharge3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillRadiusSingular,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillDurationSingular,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillColdLengthSingular,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillFireDurationSingular,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillStunLengthSingular,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillDurationPlus,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,TooltipSkillLevelBonus,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillHydraMax,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillBlazeDuration,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,LethargySigilName,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,LethargySigilAN,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,RancorSigilName,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,RancorSigilAN,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,DeathSigilName,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,DeathSigilAN,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,BaneHexName,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,BaneHexAN,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SiphonHexName,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SiphonHexAN,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,PurgeHexName,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,PurgeHexAN,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillMagicDamageAveragePerSecond,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillBonusSkillStun,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillLifeAfterKill,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillBindSouls,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillDemonDamage,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillLifeCostDemon,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillChanceToSucceed,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillMagicResist,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillManaAfterKill,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillCritChance,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillHealPercentDemon,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillEffectWidth,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillEffectWidthSingular,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillConfuseChance,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillExplodeChance,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,HexPurgeMagicExplosionDamage,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SigilDeathExplosionDamage,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,ShadowMasteryMiasmaRangeIncrease,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,ShadowMasteryAbyssRangeIncrease,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,AMDImm,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SynHealthRegenPerLvl,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SynEnemyHexDuration,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,HexEnemyDuration,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SynHexSiphonLifeManaSteal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SynHexPurgeChanceToErupt,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SynGoatmanCrushingBlowPerLevel,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillDemonicMasteryDemonAC,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SynDefenseFlatPerLevel,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SynChanceToBindPerLevel,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillHealthLinkDamageSharePercent,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillConsumePetBonus,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillMiasmaCloudRadius,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillMirroredBladesDuplicates,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SynCleaveArcRadius,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillCleaveArcRadius,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SynBladeWarpDuplicates,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillChainMaxCount,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,starfallwaves,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill163,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,clawsofthundercharge3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,sanctuary23,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Skillld385,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill121,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,Slowfrwplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,phystocold,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,corpseexplosionmagicsynergy,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,smitedamagesynergy,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,concentrationuninterruptablesynergy,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkill285b,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,SkeletonsDam,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,enemymagicresist,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,enemyfireandlightningres,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,bonearmorlifekill,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,lifeaftereachkill,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,smitethornssynergydesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,magicresistcoefficientsynergy,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,piercesynergy,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,mosaicrepeatchance,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,allskillsbonus,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,etherspelldamagefifty,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,etherspelldamagehundred,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,EnemyEleResistplevhalf,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,enemyelementalresisttwothirds,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,totalattackandmovementspeed,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,bonuseffectivenesssynergy,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,phystoelem,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillFireDamageToYourAttack,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillColdDamageToYourAttack,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,chargedamageshockwavessyn,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillExpRadius,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,StrSkillScatterRadius,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,allmaxeleres,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,elementalandmagicspelldamage,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,spelldamage,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,BaseAttSpeedplev,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+skills.json,BaseFRWplevSynergy,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui-controller.json,RepairAllConfirmation,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui-controller.json,ControllerPromptHoldFormatString,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui-controller.json,ControllerHelpRun,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui-controller.json,ControllerHelpEmote,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,cost,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,Repair,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,Sell,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,Identify,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,NPCHeal,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,TransactionMenu1a,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,TransactionMenu1f,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,VerifyTransaction3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,ItemDesc1s,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strhirespecial8,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strhirespecial9,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strhirespecial10,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,sysmsg3a,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,sysmsg4a,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,chatmsg1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,chatmsg2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,chatmsg3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strwhisperworked,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,NPCIdentify2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,SysmsgPlayer1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,GoldMax,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strNecromanerOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strPaladinOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strSorceressOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strGoldInStash,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,charmonster,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,charmontohit2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,panelexp,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,panelstamina,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,panelhealth,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,panelmana,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,minipanelmenubtn,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,minipanelspecial,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,automapgame,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,automappw,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,automapdif,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,scrollbooktext,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StrHelp12,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StrHelp18,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StrHelp20,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strcopyrightinfo,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,stryourIPAddress,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strLaunchMMbn2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strGameDesc,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strMaxPlayers,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strLevelRestriction,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strConnectionSpeed,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strCurrentCapacity,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strHardcoreWarning,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strDisplay,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strThisShouldBeIn104,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,charmonsterX,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,charmontohit1X,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,charmontohit2X,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strBNShardGameQue2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strBattleNetGateway,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strRealmDown,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strAccountBindEmail,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strAccountBindVerifyEmail,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strOldEmailAddress,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strNewEmailAddress,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strVerifyNewEmailAddress,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strLastDifficultyCompleted,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,TooltipBaseValue,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,BeltStorageModifierInfo,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StrGemX1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StrGemX2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StrGemX3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StrGemX4,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strDruidOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strAssassinOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strAmazonOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strBarbarianOnly,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,hireiconinfo2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,hireresurrect2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strexpansionconvert3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,Spanish,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,ChineseSimplified,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,ChineseTraditional,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,PresenceInTown,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,PresenceInGame,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,SpanishMexican,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,JoinChannelAlert,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LeftChannelAlert,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,DialogSpeakerFormatString,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StreamOpenFailureAlert,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StreamCloseFailureAlert,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StreamMemberJoinedAlert,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,StreamMemberLeftAlert,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,TooltipResistanceDifficultyPenalty,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,TooltipResistanceBonus,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,TooltipResistanceMaximum,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,TooltipHUDExperienceBar,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,HUDWarningsShowClockFormat,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,OptionsMenuLegacyLightingQualityTooltip,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,OptionsMenuLegacyBlendedShadowsTooltip,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,OptionsMenuLegacyGammaTooltip,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,OptionsMenuLegacyContrastTooltip,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,OptionsMenuGreetingsSubtitlesTooltip,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,OptionsMenuNPCSpeechTooltip,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,JoiningGame,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,CreatingGame,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,IGRBonus,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,OnRealIdFriendInviteReceived,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,ChinesePublisherLine1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LogonQueueEstimatedQueueTimeHMS,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LogonQueueEstimatedQueueTimeMS,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LogonQueueEstimatedQueueTimeS,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LogonQueueEstimatedQueueTimeCapped,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LogonQueueEstimatedQueueTimeSoon,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LadderSeasonCountdown,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LimitedEventMagicFindPercent,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LimitedEventGoldFindPercent,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,OnlinePrefix,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,OfflinePrefix,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strDataVersionMismatch,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,OptionsDataSharingOptOutTooltip,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LootFilterProfile,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,ChronicleEntryFoundBy,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,ChronicleEntryFoundTimestampFormat,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,ChronicleEntryDroppedBy,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,HiddenChronicleEntry,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,ChronicleEntryFoundTimestampText,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LootFilterRuleName,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LootFilterRuleType,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,LootFilterItemCount,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+ui.json,strGardenConvert3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+vo.json,nec_act5_entry_nihlathaksland,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+vo.json,ass_act5_entry_nihlathaksland,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+vo.json,highpriest1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+vo.json,serve1,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+vo.json,serve2,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21
+vo.json,serve3,N1 标点规范：全角化，偏离官方半角风格,accepted,,2026-12-21

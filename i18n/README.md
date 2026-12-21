@@ -45,7 +45,8 @@ tools/
 ├─ i18n_check.py         校验脚本
 ├─ i18n_todo.py          分批次待改清单生成
 ├─ i18n_apply.py         按清单批量替换指定字段（保留编码/换行/缩进）
-└─ i18n_percent_audit.py 固定值 %% 审计
+├─ i18n_percent_audit.py 固定值 %% 审计
+└─ i18n_normalize.py     按规范规范化 zhCN（标点/空格/术语）
 ```
 
 ## 3. 台账
@@ -91,9 +92,13 @@ official_only    2877
 2. **enUS 被改动**：`enus_changed` 条目以官方同术语为基础重译，登记 overrides，注明原 enUS 与 ESR enUS 的差异。
 3. **官方无 zhCN 或仅 ESR 有**：使用 `glossary.csv` 术语；官方缺失时可参考 d2r-reimagined 同 Key 文本（仅作风格参考，不作基线），并在 overrides 记录来源。
 4. **占位符**：`zhCN` 与 `enUS` 的 `%d/%i/%s/%%` 集合必须一致；数字格式、顺序按 enUS。
-5. **标点与空格**：按官方习惯，例如半角冒号加空格（`需要力量: %d`）、`%d/%d` 不带空格。
-6. **官方疑点**：官方译法可疑时先对齐（保持 `same`），在 `glossary.csv` 的 `note` 标 `official-issue`，另行评审。
-7. **重复 Key**：修改前确认游戏取首条还是末条；台账以最后出现的条目为准，与 Python 字典语义一致。
+5. **标点**：中文语境全部使用全角（`：`、`，`、`？`、`。`、`、`、`（）`、`……`），不使用“半角 + 空格”。
+6. **空格**：数字或不译英文与中文之间加空格（`分裂成 6 道`、`每 2 秒`、`Doomhammer 想要`）；数字与 `%` 之间不加空格（`25%`）；`%` 后接中文加空格（`25% 生命`）；占位符与中文之间同样加空格（`回复 %d 生命`）。
+7. **术语**：官方简中原版优先；官方没有的 ESR 新创词按统一表：Sigil 符徽、Maul 猛槌、Feral Rage 野性狂暴、Eldritch 邪术、Abyss 深渊、Miasma 瘴气、Goatman 羊头人、Primal Savagery 原始狂暴、Charm Inventory 护身符背包、Endgame 终局、Warlock 术士、Soft Vitality/Energy 软性体能/软性能量。
+8. **官方疑点**：官方译法可疑时先对齐（保持 `same`），在 `glossary.csv` 的 `note` 标 `official-issue`，另行评审。
+9. **重复 Key**：修改前确认游戏取首条还是末条；台账以最后出现的条目为准，与 Python 字典语义一致。
+
+规范与官方不一致之处（标点为全角、数字与单位加空格）属有意偏离，已在 `overrides.csv` 中按批次登记，校验时不视为错误。
 
 ## 5. 术语表 `glossary.csv`
 

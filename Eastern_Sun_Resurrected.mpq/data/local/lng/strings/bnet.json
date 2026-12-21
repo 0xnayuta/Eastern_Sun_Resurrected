@@ -65,7 +65,7 @@
     "jaJP": "画面左側のチャットウィンドウの下に表示されているボタンには、以下の機能があります:",
     "ptBR": "Os botões abaixo da Janela de Bate-papo, no lado esquerdo da tela, têm as seguintes funções:",
     "ruRU": "Кнопки под окном чата с левой стороны экрана выполняют следующие функции:",
-    "zhCN": "屏幕左侧聊天窗口下面的按钮具有以下功能:"
+    "zhCN": "屏幕左侧聊天窗口下面的按钮具有以下功能："
   },
   {
     "id": 690,
@@ -660,7 +660,7 @@
     "jaJP": "メッセージ入力用のテキストボックスに以下のコマンドを打ち込むと、高度な機能を利用することができます:",
     "ptBR": "É possível acessar esses recursos avançados digitando os seguintes comandos na caixa de texto onde você costuma digitar mensagens:",
     "ruRU": "Чтобы получить доступ к этим дополнительным функциям, введите следующие команды в окне, где вы обычно набираете сообщения:",
-    "zhCN": "您可以在通常输入信息的文本框中输入以下命令来使用这些高级功能:"
+    "zhCN": "您可以在通常输入信息的文本框中输入以下命令来使用这些高级功能："
   },
   {
     "id": 730,
@@ -694,7 +694,7 @@
     "jaJP": "/me、/emote",
     "ptBR": "/me, /emote",
     "ruRU": "/me, /emote",
-    "zhCN": "/我, /表情"
+    "zhCN": "/我，/表情"
   },
   {
     "id": 732,
@@ -830,7 +830,7 @@
     "jaJP": "/channel <チャンネル名>、/join <チャンネル名>",
     "ptBR": "/channel <nomedocanal>, /join <nomedocanal>",
     "ruRU": "/channel <названиеканала>, /join <названиеканала>",
-    "zhCN": "/频道<频道名称>, /加入<频道名称>"
+    "zhCN": "/频道<频道名称>，/加入<频道名称>"
   },
   {
     "id": 744,
@@ -915,7 +915,7 @@
     "jaJP": "Ctrl+C、Ctrl+X、Ctrl+V",
     "ptBR": "Ctrl+C, Ctrl+X, Ctrl+V",
     "ruRU": "Ctrl+C, Ctrl+X, Ctrl+V",
-    "zhCN": "ctrl+c, ctrl+x ctrl+v"
+    "zhCN": "ctrl+c，ctrl+x ctrl+v"
   },
   {
     "id": 750,
@@ -983,7 +983,7 @@
     "jaJP": "/rejoin、/resign",
     "ptBR": "/rejoin, /resign",
     "ruRU": "/rejoin, resign",
-    "zhCN": "/重新加入, 辞任"
+    "zhCN": "/重新加入，辞任"
   },
   {
     "id": 756,
@@ -1102,7 +1102,7 @@
     "jaJP": "/help、/?",
     "ptBR": "/help, /?",
     "ruRU": "/help, /?",
-    "zhCN": "/帮助, /?"
+    "zhCN": "/帮助，/?"
   },
   {
     "id": 765,
@@ -1323,7 +1323,7 @@
     "jaJP": "/squelch、/unsquelch",
     "ptBR": "/squelch, /unsquelch",
     "ruRU": "/squelch, /unsquelch",
-    "zhCN": "/屏蔽, /取消屏蔽"
+    "zhCN": "/屏蔽，/取消屏蔽"
   },
   {
     "id": 780,
@@ -1340,7 +1340,7 @@
     "jaJP": "/ban、/unban、/kick",
     "ptBR": "/ban, /unban, /kick",
     "ruRU": "/ban, /unban, /kick",
-    "zhCN": "/拉黑, /取消拉黑, /踢人"
+    "zhCN": "/拉黑，/取消拉黑，/踢人"
   },
   {
     "id": 781,
@@ -1374,7 +1374,7 @@
     "jaJP": "/whois、/where、/whoami",
     "ptBR": "/whois, /where, /whoami",
     "ruRU": "/whois, /where, /whoami",
-    "zhCN": "/是何人, /地点, /我是谁"
+    "zhCN": "/是何人，/地点，/我是谁"
   },
   {
     "id": 783,
@@ -1408,7 +1408,7 @@
     "jaJP": "/designate、/rejoin",
     "ptBR": "/designate, /rejoin",
     "ruRU": "/designate, /rejoin",
-    "zhCN": "/委任, /重新加入"
+    "zhCN": "/委任，/重新加入"
   },
   {
     "id": 785,
@@ -1442,7 +1442,7 @@
     "jaJP": "/who、/users",
     "ptBR": "/who, /users",
     "ruRU": "/who, /users",
-    "zhCN": "/查询, /用户"
+    "zhCN": "/查询，/用户"
   },
   {
     "id": 787,
@@ -2343,7 +2343,7 @@
     "jaJP": "%sへのメッセージ: %s",
     "ptBR": "Enviado para %s: %s",
     "ruRU": "Для %s: %s",
-    "zhCN": "发送到%s: %s"
+    "zhCN": "发送到%s：%s"
   },
   {
     "id": 5337,
@@ -2666,7 +2666,7 @@
     "jaJP": "/whisper <*アカウント名>、/w <*アカウント名>",
     "ptBR": "/whisper <*nomedaconta>, /w <*nomedaconta>",
     "ruRU": "/whisper <названиезаписи>, /w <названиезаписи>",
-    "zhCN": "/密语<*accountname>, /w<*accountname>"
+    "zhCN": "/密语<*accountname>，/w<*accountname>"
   },
   {
     "id": 10005,
@@ -2683,7 +2683,7 @@
     "jaJP": "/msg <*アカウント名>、/m <*アカウント名>",
     "ptBR": "/msg <*nomedaconta>, /m <*nomedaconta>",
     "ruRU": "/msg <названиезаписи>, /m <названиезаписи>",
-    "zhCN": "/消息<*accountname>, /m<*accountname>"
+    "zhCN": "/消息<*accountname>，/m<*accountname>"
   },
   {
     "id": 10006,
@@ -2819,7 +2819,7 @@
     "jaJP": "/whois <*アカウント名>、/where <*アカウント名>",
     "ptBR": "/whois <*nomedaconta>, /where <*nomedaconta>",
     "ruRU": "/whois <названиезаписи>, /where <названиезаписи>",
-    "zhCN": "/是何人<*accountname>, /地点<*accountname>"
+    "zhCN": "/是何人<*accountname>，/地点<*accountname>"
   },
   {
     "id": 10014,
@@ -2955,7 +2955,7 @@
     "jaJP": "/whisper、/msg、/reply",
     "ptBR": "/whisper, /msg, /reply",
     "ruRU": "/whisper, /msg, /reply",
-    "zhCN": "/密语, /消息, /回复"
+    "zhCN": "/密语，/消息，/回复"
   },
   {
     "id": 11044,
