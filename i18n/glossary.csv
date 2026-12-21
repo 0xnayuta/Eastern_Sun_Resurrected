@@ -49,7 +49,7 @@ Skillname233,Feral Rage,野性狂暴,野性狂暴,SAME,official,locked,技能名
 Skillname240,Fire Claws,焰爪,焰爪,SAME,official,locked,技能名
 Skillname226,Firestorm,火焰风暴,火焰风暴,SAME,official,locked,技能名
 Skillname260,Fists of Fire,烈焰拳,烈焰拳,SAME,official,locked,技能名
-Skillname249,Fury,狼怒,狼怒,SAME,official,locked,技能名
+Skillname249,Fury,狼怒,狼怒,SAME,esr,locked,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
 Skillname243,Hunger,饥饿,原始狂暴,DIFF,retranslate,provisional,mod 改名，官方译名不适用
 Skillname251,Hurricane,飓风,飓风,SAME,official,locked,技能名
 Skillname272,Lightning Sentry,雷光守卫,雷光守卫,SAME,official,locked,技能名
@@ -59,7 +59,7 @@ Skillname274,Mind Blast,心灵爆震,心灵爆震,SAME,official,locked,技能名
 Skillname281,Phoenix Strike,凤凰攻击,凤凰攻击,SAME,official,locked,技能名
 Skillname254,Psychic Hammer,心灵重锤,心灵重锤,SAME,official,locked,技能名
 Skillname239,Rabies,狂犬,狂犬,SAME,official,locked,技能名
-Skillname222,Raven,渡鸦,渡鸦,SAME,official,locked,技能名
+Skillname222,Raven,渡鸦,渡鸦,SAME,esr,locked,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
 Skillname280,Shadow Master,影身大师,影身大师,SAME,official,locked,技能名
 Skillname269,Shadow Warrior,影身战士,影身战士,SAME,official,locked,技能名
 Skillname244,Shock Wave,震波,震波,SAME,official,locked,技能名
@@ -72,8 +72,8 @@ Skillname241,Twister,小旋风,小旋风,SAME,official,locked,技能名
 Skillname279,Venom,涂毒,涂毒,SAME,official,locked,技能名
 Skillname245,Volcano,火山爆,火山爆,SAME,official,locked,技能名
 Skillname264,Weapon Block,武器格挡,武器格挡,SAME,official,locked,技能名
-Skillname229,Werebear,熊人变化,熊人变化,SAME,official,locked,技能名
-Skillname224,Werewolf,狼人变化,狼人变化,SAME,official,locked,技能名
+Skillname229,Werebear,熊人变化,熊人变化,SAME,esr,locked,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
+Skillname224,Werewolf,狼人变化,狼人变化,SAME,esr,locked,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
 Skillname362,Eagle Eye,,鹰眼,DIFF,retranslate,provisional,mod 新增技能
 Skillname363,Legendary Arrow,,传奇之箭,DIFF,retranslate,provisional,mod 新增技能
 Skillname364,Dance of Death,,死亡之舞  ,DIFF,retranslate,provisional,mod 新增技能
@@ -142,7 +142,7 @@ ColorBlindStrength,Color Blind Strength,色盲程度,色盲程度,SAME,official,
 LobbyCreateGamePanelCharacterLevelDifference,Level Difference,等级差异,等级差异,SAME,official,locked,UI 标签
 UnlockPVPDescription,Reach level 9,达到9级,达到 9 级,SAME,official,locked,UI 标签
 Blocked,Blocked,已阻止,已阻止,SAME,official,locked,UI 标签
-Block,Block,阻止,阻止,SAME,official,locked,UI 标签
+Block,Block,阻止,阻止,SAME,official,locked,UI 标签（屏蔽玩家）；格挡另见 ItemStats1r
 Unblock,Unblock,解除阻止,解除阻止,SAME,official,locked,UI 标签
 ShowBatteryLevel,Show Battery Level,显示电量,显示电量,SAME,official,locked,UI 标签
 LootFilterShowGoldDesc,Gold piles greater than,大于此数量的金币堆,大于此数量的金币堆,SAME,official,locked,UI 标签
@@ -156,3 +156,5 @@ StrSkill8,Poison Damage: %d-%d,毒素伤害: %d-%d,毒素伤害：%d-%d,SAME,off
 StrSkill77,Enemies slowed %d%%,敌人速度降低 %d%%,敌人速度降低 %d%%,SAME,official,locked,状态名
 StrSkill54,Resist All: %+d%%,所有抗性: %+d%%,所有抗性：%+d%%,SAME,official,locked,状态名
 StrSkill85,Reduces curse duration by %d%%,诅咒持续时间缩短%d%%,诅咒持续时间缩短 %d%%,SAME,official,locked,状态名
+item-names/mau,Maul,大锤,大锤,SAME,official,locked,底材名；与技能猛槌同形异义
+ItemStats1r,Chance to Block,格挡几率,格挡几率,SAME,official,locked,格挡概念
