@@ -4467,7 +4467,7 @@
         "plPL": "ÿc@Obrażenia od zaklęć błyskawic z energii już nie działają\nTen efekt może kumulować się do 25 razy\nMasz 25% szans na zyskanie 1% obrażeń od zaklęć błyskawic na każde 100 siły przy otrzymywaniu obrażeń przez 5 sekund",
         "ptBR": "ÿc@Dano de feitiço de raio de energia não funciona mais\nEste efeito pode acumular até 25 vezes\nVocê tem 25% de chance de ganhar 1% de dano de feitiço de raio para cada 100 de força ao receber dano por 5 segundos",
         "ruRU": "ÿc@Урон заклинаний молнии от энергии больше не действует\nЭтот эффект суммируется до 25 раз\nПри получении урона есть 25% шанс получить +1% к урону заклинаний молнии за каждые 100 силы на 5 сек.",
-        "zhCN": "ÿc@能量提供的闪电法术伤害不再生效\n该效果最多可叠加 25 次\n受到伤害时有 25% 机率每 100 点力量获得 1% 闪电法术伤害，持续 5 秒",
+        "zhCN": "ÿc@能量提供的闪电法术伤害不再生效\n该效果最多可叠加 25 次\n受到伤害时有 25% 几率每 100 点力量获得 1% 闪电法术伤害，持续 5 秒",
         "zhTW": "ÿc@能量提供的閃電法術傷害不再生效\n該效果最多可疊加25次\n受到傷害時有25%機率每100點力量獲得1%閃電法術傷害，持續5秒"
     },
     {
@@ -4501,7 +4501,7 @@
         "plPL": "ÿc@ta broń może przywołać do pięciu razy więcej Hydrÿc6.ÿc@    \nZ co najmniej 1000% odporności na Ogień, Lód i Pioruny łącznie",
         "ptBR": "ÿc@esta arma pode invocar até cinco vezes mais Hidrasÿc6.ÿc@    \nCom pelo menos 1000% de Resistências Combinadas a Fogo, Frio e Raio",
         "ruRU": "ÿc@это оружие может призывать до пяти раз больше Гидрÿc6.ÿc@\nПри суммарном сопротивлении огню, холоду и молнии не менее 1000%",
-        "zhCN": "ÿc@此武器最多可召唤五倍数量的九头蛇ÿc6.ÿc@\n当火焰、冰冷与闪电抗性总和达到至少 1000% 时生效",
+        "zhCN": "ÿc@此武器最多可召唤五倍数量的九头蛇ÿc6.ÿc@\n当火焰、冰霜与闪电抗性总和达到至少 1000% 时生效",
         "zhTW": "ÿc@這件武器可以召喚最多五倍的水蛇ÿc6。ÿc@    \n擁有至少 1000% 的火焰、冰冷和閃電抗性總和"
     },
     {
@@ -4518,7 +4518,7 @@
         "plPL": "ÿc@1% więcej całkowitych obrażeń na każde 50 energii\nTwoje Święte Aury mają 25% szans na trafienie krytyczne za",
         "ptBR": "ÿc@1% mais de dano total a cada 50 de energia\nSuas Auras Sagradas têm 25% de chance de dano crítico de",
         "ruRU": "ÿc@+1% к общему урону за каждые 50 энергии\nВаши священные ауры имеют 25% шанс нанести критический удар, получая",
-        "zhCN": "ÿc@每 50 点能量增加 1% 总伤害\n你的神圣光环有 25% 机率造成暴击，获得",
+        "zhCN": "ÿc@每 50 点能量增加 1% 总伤害\n你的神圣光环有 25% 几率造成暴击，获得",
         "zhTW": "ÿc@每50點能量額外造成1%總傷害\n你的神聖光環有25%機率造成暴擊。"
     },
     {
@@ -4586,7 +4586,7 @@
         "plPL": "ÿc@1% obrażeń od zaklęć zimnych i 3-6 obrażeń zimnych do ataków za każde 1% odporności na zimno przez 3 sekundy    \nJeśli masz 15 lub więcej namaszczonych przedmiotów, masz 25% szans na zabicie, aby zyskać",
         "ptBR": "ÿc@1% de Dano de Feitiço Frio e 3-6 de Dano Frio em Ataques para cada 1% de Resistência ao Frio por 3 segundos    \nSe você tiver 15 ou mais Itens Ungidos, você tem 25% de chance ao matar de ganhar",
         "ruRU": "ÿc@+1% к урону заклинаний холода и 3–6 ед. урона холодом к атакам за каждый 1% сопротивления холоду на 3 сек.\nЕсли на вас не менее 15 помазанных предметов, при убийстве есть 25% шанс получить",
-        "zhCN": "ÿc@每 1% 冰冷抗性获得 1% 冰冷法术伤害与 3-6 冰冷攻击伤害，持续 3 秒\n如果你拥有 15 件或更多祝福物品，击杀时有 25% 机率获得",
+        "zhCN": "ÿc@每 1% 冰霜抗性获得 1% 冰霜法术伤害与 3-6 冰霜攻击伤害，持续 3 秒\n如果你拥有 15 件或更多祝福物品，击杀时有 25% 几率获得",
         "zhTW": "ÿc@1% 冷卻法術傷害，並且每 1% 冷卻抗性對攻擊造成 3-6 冷卻傷害，持續 3 秒    \n如果你擁有 15 件或更多的聖物裝備，則在擊殺時有 25% 機率獲得"
     },
     {
@@ -4603,7 +4603,7 @@
         "plPL": "ÿc@1% obrażeń od zaklęć błyskawicznych i 1-7 obrażeń błyskawicznych do ataków za każde 1% odporności na błyskawice przez 3 sekundy    \nJeśli masz 15 lub więcej namaszczonych przedmiotów, masz 25% szans na zabicie, aby zyskać",
         "ptBR": "ÿc@1% Dano de Feitiço de Relâmpago e 1-7 Dano de Relâmpago em Ataques para cada 1% de Resistência a Relâmpago por 3 segundos    \nSe você tiver 15 ou mais Itens Ungidos, você tem 25% de chance ao matar de ganhar",
         "ruRU": "ÿc@+1% к урону заклинаний молнии и 1–7 ед. урона молнией к атакам за каждый 1% сопротивления молнии на 3 сек.\nЕсли на вас не менее 15 помазанных предметов, при убийстве есть 25% шанс получить",
-        "zhCN": "ÿc@每 1% 闪电抗性获得 1% 闪电法术伤害与 1-7 闪电攻击伤害，持续 3 秒\n如果你拥有 15 件或更多祝福物品，击杀时有 25% 机率获得",
+        "zhCN": "ÿc@每 1% 闪电抗性获得 1% 闪电法术伤害与 1-7 闪电攻击伤害，持续 3 秒\n如果你拥有 15 件或更多祝福物品，击杀时有 25% 几率获得",
         "zhTW": "ÿc@1% 閃電法術傷害以及每 1% 閃電抗性對攻擊造成 1-7 的閃電傷害，持續 3 秒    \n如果你擁有 15 件或更多的聖物，則在擊殺時有 25% 機率獲得"
     },
     {
@@ -4620,7 +4620,7 @@
         "plPL": "ÿc@1% obrażeń od zaklęć trucizny i 3-6 obrażeń trucizną do ataków za każde 1% odporności na truciznę przez 3 sekundy    \nJeśli masz 15 lub więcej namaszczonych przedmiotów, masz 25% szans na zabicie, aby zyskać",
         "ptBR": "ÿc@1% Dano de Feitiço de Veneno e 3-6 Dano de Veneno em Ataques para cada 1% de Resistência ao Veneno por 3 segundos    \nSe você tiver 15 ou mais Itens Ungidos, você tem 25% de chance ao matar de ganhar",
         "ruRU": "ÿc@+1% к урону заклинаний яда и 3–6 ед. урона ядом к атакам за каждый 1% сопротивления яду на 3 сек.\nЕсли на вас не менее 15 помазанных предметов, при убийстве есть 25% шанс получить",
-        "zhCN": "ÿc@每 1% 毒素抗性获得 1% 毒素法术伤害与 3-6 毒素攻击伤害，持续 3 秒\n如果你拥有 15 件或更多祝福物品，击杀时有 25% 机率获得",
+        "zhCN": "ÿc@每 1% 毒素抗性获得 1% 毒素法术伤害与 3-6 毒素攻击伤害，持续 3 秒\n如果你拥有 15 件或更多祝福物品，击杀时有 25% 几率获得",
         "zhTW": "ÿc@1% 毒法術傷害及每 1% 毒抗在 3 秒內對攻擊造成 3-6 毒傷害    \n如果你擁有 15 件或更多的受膏封印物品，則在擊殺時有 25% 機率獲得"
     },
     {
@@ -4637,7 +4637,7 @@
         "plPL": "ÿc@1% obrażeń od zaklęć magicznych i 30-50 obrażeń magicznych do ataków za każde 1% odporności na magię przez 3 sekundy    \nJeśli masz 15 lub więcej namaszczonych przedmiotów, masz 25% szans na zdobycie przy zabiciu",
         "ptBR": "ÿc@1% Dano de Feitiço Mágico e 30-50 Dano Mágico em Ataques para cada 1% de Resistência Mágica por 3 segundos    \nSe você tiver 15 ou mais Itens Ungidos, você tem 25% de chance ao matar de ganhar",
         "ruRU": "ÿc@+1% к урону магических заклинаний и 30–50 ед. магического урона к атакам за каждый 1% сопротивления магии на 3 сек.\nЕсли на вас не менее 15 помазанных предметов, при убийстве есть 25% шанс получить",
-        "zhCN": "ÿc@每 1% 魔法抗性获得 1% 魔法法术伤害与 30-50 魔法攻击伤害，持续 3 秒\n如果你拥有 15 件或更多祝福物品，击杀时有 25% 机率获得",
+        "zhCN": "ÿc@每 1% 魔法抗性获得 1% 魔法法术伤害与 30-50 魔法攻击伤害，持续 3 秒\n如果你拥有 15 件或更多祝福物品，击杀时有 25% 几率获得",
         "zhTW": "ÿc@1% 魔法法術傷害，並且每 1% 魔法抗性對攻擊增加 30-50 魔法傷害，持續 3 秒    \n如果你擁有 15 件或更多的受膏立物品，擊殺時有 25% 機率獲得"
     },
     {
@@ -4654,7 +4654,7 @@
         "plPL": "ÿc@1% obrażeń od zaklęć fizycznych i 5-10 obrażeń do ataków za każde 1% odporności na obrażenia fizyczne przez 3 sekundy    \nJeśli masz 15 lub więcej namaszczonych przedmiotów, masz 25% szans na zabicie, aby zyskać",
         "ptBR": "ÿc@1% Dano de Feitiço Físico e 5-10 Dano em Ataques para cada 1% de Resistência Física por 3 segundos    \nSe você tiver 15 ou mais Itens Ungidos, você tem 25% de chance ao matar para ganhar",
         "ruRU": "ÿc@+1% к урону физических заклинаний и 5–10 ед. урона к атакам за каждый 1% сопротивления физ. урону на 3 сек.\nЕсли на вас не менее 15 помазанных предметов, при убийстве есть 25% шанс получить",
-        "zhCN": "ÿc@每 1% 物理抗性获得 1% 物理法术伤害与 5-10 攻击伤害，持续 3 秒\n如果你拥有 15 件或更多祝福物品，击杀时有 25% 机率获得",
+        "zhCN": "ÿc@每 1% 物理抗性获得 1% 物理法术伤害与 5-10 攻击伤害，持续 3 秒\n如果你拥有 15 件或更多祝福物品，击杀时有 25% 几率获得",
         "zhTW": "ÿc@1% 物理法術傷害和每1%物理抗性對攻擊造成5-10傷害，持續3秒    \n如果你擁有15件或更多的聖物，擊殺時有25%機率獲得"
     },
     {
@@ -4671,7 +4671,7 @@
         "plPL": "ÿc@Masz małą szansę na uzyskanie maksymalnego skrócenia czasu odnowienia na 3 sekundy po zabiciu.",
         "ptBR": "ÿc@Você tem uma pequena chance de obter redução máxima de recarga por 3 segundos ao matar.",
         "ruRU": "ÿc@При убийстве есть небольшой шанс получить максимальное сокращение перезарядки на 3 сек.",
-        "zhCN": "ÿc@击杀时，你有小机率获得最大冷却时间缩短，持续 3 秒",
+        "zhCN": "ÿc@击杀时，你有小几率获得最大冷却时间缩短，持续 3 秒",
         "zhTW": "ÿc@你有小機率在擊殺時獲得最大冷卻時間減少3秒"
     },
     {
@@ -4858,7 +4858,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Otrzymywaniu Obrażeń",
         "ptBR": "%d%% Chance de Lançar Nível %d %s ao Receber Dano",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при получении урона",
-        "zhCN": "有 %d%% 机率在受到伤害时施放等级 %d 的 %s",
+        "zhCN": "有 %d%% 几率在受到伤害时施放等级 %d 的 %s",
         "zhTW": "%d%% 機率在受到傷害時施放等級 %d %s"
     },
     {
@@ -5114,7 +5114,7 @@
         "jaJP": "ÿc@属性ダメージでクリティカルが発生するようになる\n物理ダメージの25%を各属性の追加ダメージとして獲得する",
         "ptBR": "ÿc@Seu dano elemental agora pode causar acertos críticos\nGanhe 25% do dano físico como dano extra de cada elemento",
         "ruRU": "ÿc@Ваш урон от стихий теперь может наносить критические удары\nДает 25% физического урона в виде дополнительного урона каждой стихии",
-        "zhCN": "ÿc@你的元素伤害可以造成暴击\n获得相当于物理伤害 25% 的火焰、冰冷和闪电额外伤害"
+        "zhCN": "ÿc@你的元素伤害可以造成暴击\n获得相当于物理伤害 25% 的火焰、冰霜和闪电额外伤害"
     },
     {
         "id": 62641,
@@ -5402,7 +5402,7 @@
         "plPL": "z Golema Kamiennego",
         "ptBR": "do Golem de Pedra",
         "ruRU": "каменного голема",
-        "zhCN": "石魔像之",
+        "zhCN": "石傀儡之",
         "zhTW": "石魔像的"
     },
     {
@@ -6201,7 +6201,7 @@
         "plPL": "\nna każde 25 poziomów w dowolnej umiejętności Golema    \n+1 do maksymalnego limitu przywołanych Golemów",
         "ptBR": "\npor 25 Níveis em qualquer Habilidade de Golem    \n+1 ao Limite Máximo de Golems Invocados",
         "ruRU": "\nза каждые 25 уровней любого умения голема\n+1 к максимальному лимиту призванных големов",
-        "zhCN": "\n每 25 级任何魔像技能    \n+1 至最大召唤魔像上限",
+        "zhCN": "\n每 25 级任何傀儡技能    \n+1 至最大召唤傀儡上限",
         "zhTW": "\n每25級任何傀儡技能    \n+1至最大召喚傀儡上限"
     },
     {
@@ -6677,7 +6677,7 @@
         "plPL": "Zyskaj 2 Maksymalnego Ognistego, Lodowego i Błyskawicznego Obrażeń do Ataków za każde 1% Oporu Elementalnego",
         "ptBR": "Ganhe 2 de Dano Máximo de Fogo, Frio e Raio em Ataques para cada 1% de Resistência Elemental",
         "ruRU": "Дает +2 к максимальному урону огнем, холодом и молнией от атак за каждый 1% сопротивления стихиям",
-        "zhCN": "每 1% 元素抗性，攻击附加 2 点火焰、冰冷和闪电最大伤害",
+        "zhCN": "每 1% 元素抗性，攻击附加 2 点火焰、冰霜和闪电最大伤害",
         "zhTW": "每增加1%元素抗性，攻擊獲得2點最大火焰、冰冷和閃電傷害"
     },
     {
@@ -6745,7 +6745,7 @@
         "plPL": "Zyskaj 1% całkowitego bonusu do obrony za każde 3% Śmiertelnego Ciosu i Miażdżącego Ciosu",
         "ptBR": "Ganhe 1% de Bônus Total de Defesa para cada 3% de Golpe Mortal e Golpe Destruidor",
         "ruRU": "Дает +1% к общей защите за каждые 3% смертельного удара и сокрушительного удара",
-        "zhCN": "每有 3% 的致命打击和粉碎打击机率，获得 1% 的总防御加成",
+        "zhCN": "每有 3% 的致命打击和粉碎打击几率，获得 1% 的总防御加成",
         "zhTW": "每3%致命一擊和粉碎打擊獲得1%總防禦加成"
     },
     {
@@ -6796,7 +6796,7 @@
         "plPL": "Zyskaj 5% szansy na unik za każde 200% szybszego biegu/chodu lub 40% bazowej prędkości biegu/chodu",
         "ptBR": "Ganhe 5% de chance de esquiva a cada 200% de corrida/caminhada mais rápida ou 40% de velocidade base de corrida/caminhada",
         "ruRU": "Дает +5% к уклонению за каждые 200% скорости бега/ходьбы или 40% базовой скорости бега/ходьбы",
-        "zhCN": "每 200% 高速跑步/行走或 40% 基础跑走速度获得 5% 闪避机率",
+        "zhCN": "每 200% 高速跑步/行走或 40% 基础跑走速度获得 5% 闪避几率",
         "zhTW": "每200%奔跑/行走速度加成或40%基礎奔跑/行走速度，獲得5%閃避機率"
     },
     {
@@ -6898,7 +6898,7 @@
         "plPL": "Leczenie za 2% Maksymalnego Życia przy Zabiciu",
         "ptBR": "Cura de 2% da Vida Máxima ao Matar",
         "ruRU": "Восстанавливает 2% от максимального здоровья при убийстве",
-        "zhCN": "击杀敌人时恢复 2% 最大生命值",
+        "zhCN": "击杀敌人时恢复 2% 生命最大值",
         "zhTW": "擊殺時恢復2%最大生命值"
     },
     {
@@ -6915,7 +6915,7 @@
         "plPL": "Zyskaj 1 Magię i Redukcję Obrażeń Fizycznych za każde 100 Brakujących Punktów Życia",
         "ptBR": "Ganha 1 Redução de Dano Mágico e Físico para cada 100 de Vida Faltando",
         "ruRU": "Дает 1 ед. снижения магического и физического урона за каждые 100 ед. недостающего здоровья",
-        "zhCN": "每损失 100 点生命值，获得 1 点魔法和物理伤害减免",
+        "zhCN": "每损失 100 点生命，获得 1 点魔法和物理伤害减免",
         "zhTW": "每失去100點生命獲得1點魔法和物理傷害減免"
     },
     {
@@ -7425,7 +7425,7 @@
         "plPL": "ÿc@Zyskaj 1% obrażeń od zaklęć zimnych na każde 50 Zręczności",
         "ptBR": "ÿc@Ganha 1% de Dano de Feitiço de Frio a cada 50 Destreza",
         "ruRU": "ÿc@Дает +1% к урону заклинаний холода за каждые 50 ед. ловкости",
-        "zhCN": "ÿc@每 50 点敏捷获得 1% 冰冷法术伤害",
+        "zhCN": "ÿc@每 50 点敏捷获得 1% 冰霜法术伤害",
         "zhTW": "ÿc@每50點敏捷獲得1%冰冷法術傷害"
     },
     {
@@ -7459,7 +7459,7 @@
         "plPL": "ÿc@%+d%% Całkowity Opór na Zimno",
         "ptBR": "ÿc@%+d%% Resistência Total ao Frio",
         "ruRU": "ÿc@%+d%% к общему сопротивлению холоду",
-        "zhCN": "ÿc@%+d%% 总冰冷抗性",
+        "zhCN": "ÿc@%+d%% 总冰霜抗性",
         "zhTW": "ÿc@%+d%% 總冰冷抗性"
     },
     {
@@ -7476,7 +7476,7 @@
         "plPL": "ÿc@%+d%% Całkowity Opór na Pioruny",
         "ptBR": "ÿc@%+d%% Resistência Total a Raio",
         "ruRU": "ÿc@%+d%% к общему сопротивлению молнии",
-        "zhCN": "ÿc@%+d%% 总雷电抗性",
+        "zhCN": "ÿc@%+d%% 总闪电抗性",
         "zhTW": "ÿc@%+d%% 總雷電抗性"
     },
     {
@@ -7527,7 +7527,7 @@
         "plPL": "ÿc@Zyskaj 1% do wszystkich maksymalnych odporności za każde 100% odporności na zimno",
         "ptBR": "ÿc@Ganha 1% em Todas as Resistências Máximas por 100% de Resistência ao Frio",
         "ruRU": "ÿc@Дает +1% ко всем максимальным сопротивлениям за каждые 100% сопротивления холоду",
-        "zhCN": "ÿc@每 100% 冰冷抗性提供 1% 所有最大抗性",
+        "zhCN": "ÿc@每 100% 冰霜抗性提供 1% 所有最大抗性",
         "zhTW": "ÿc@每100%冰冷抗性獲得1%所有最大抗性"
     },
     {
@@ -7646,7 +7646,7 @@
         "plPL": "tracą wszystkie obrażenia i skuteczność ataku z poziomów i synergii\nTe umiejętności wystrzeliwują dodatkową strzałę w pobliskiego wroga co 3 ataki, ale\nÿc@Magiczna, Lodowa, Wybuchowa strzałaÿc0\n\nÿc;Kamieniem kowalskimÿc0, aby wzmocnić go w następujący sposób\nTransmutuj to z wariantem Łuku precyzyjnego, ÿc5Pajęczą sieciąÿc0 i",
         "ptBR": "perdem todo o dano e a taxa de ataque de níveis e sinergias\nEssas habilidades disparam uma flecha extra em um inimigo próximo a cada 3 ataques, mas\nÿc@Flecha Mágica, de Gelo, Explosivaÿc0\n\numa ÿc;Pedra de Bigornaÿc0 para fortalecê-lo da seguinte forma\nTransmute isso com uma variante de Arco de Precisão, uma ÿc5Seda de Aranhaÿc0 e",
         "ruRU": "теряют весь урон и рейтинг атаки от уровней и синергий\nЭти умения выпускают доп. стрелу в ближайшего врага каждые 3 атаки, но\nÿc@Магическая, Ледяная, Взрывная стрелаÿc0\n\nи ÿc;Камнем наковальниÿc0, чтобы усилить следующим образом:\nСмешайте в кубе с вариантом Точного лука, ÿc5Паучьим шелкомÿc0",
-        "zhCN": "但失去所有来自等级与协同作用的伤害和攻击准确率。\n那些技能每 3 次攻击就会向附近敌人额外发射一支箭，\nÿc@魔法箭、寒冷箭、爆炸箭ÿc0\n将此与精准弓变体、ÿc5蜘蛛丝ÿc0和ÿc;铁砧ÿc0合成以增强如下",
+        "zhCN": "但失去所有来自等级与协同作用的伤害和攻击命中值。\n那些技能每 3 次攻击就会向附近敌人额外发射一支箭，\nÿc@魔法箭、寒冷箭、爆炸箭ÿc0\n将此与精准弓变体、ÿc5蜘蛛丝ÿc0和ÿc;铁砧ÿc0合成以增强如下",
         "zhTW": "失去等級和協同作用帶來的所有傷害和攻擊準確率\n這些技能每3次攻擊向附近的敵人額外發射一支箭，但\nÿc@魔法、寒冷、爆炸箭ÿc0\n\nÿc;鐵砧石ÿc0合成以增強如下\n將此與精準弓變體、ÿc5蜘蛛絲ÿc0和"
     },
     {
@@ -7799,7 +7799,7 @@
         "plPL": "życie. Twoja odporność na magię wynosi zawsze 0\nmają 1% szansy na powtórzenie za każdy 1% brakującego życia\nCzary magii bezpośrednich obrażeń twojego Nekromanty\nÿc@Czary magiiÿc0\n\nÿc;Kamieniem kowalskimÿc0, aby wzmocnić go w następujący sposób\nTransmutuj to z wariantem Nędznej kosy, ÿc1Blackmoormÿc0 i",
         "ptBR": "vida. Sua resistência mágica é sempre 0\ntêm 1% de chance de se repetir para cada 1% de vida perdida\nOs feitiços mágicos de dano direto do seu Necromante\nÿc@Feitiços Mágicosÿc0\n\numa ÿc;Pedra de Bigornaÿc0 para fortalecê-lo da seguinte forma\nTransmute isso com uma variante de Foice Miserável, um ÿc1Blackmoorÿc0 e",
         "ruRU": "здоровья. Ваше сопротивление магии всегда равно 0\nимеют 1% шанс сработать повторно за каждый 1% недостающего\nМагические заклинания прямого урона вашего некроманта\nÿc@Магические заклинанияÿc0\n\nи ÿc;Камнем наковальниÿc0, чтобы усилить следующим образом:\nСмешайте в кубе с вариантом Проклятой косы, ÿc1Блэкмуромÿc0",
-        "zhCN": "生命值。你的魔法抗性始终为 0\n每缺少 1% 的生命值，就有 1% 的几率重复\n你的死灵法师的直接伤害魔法咒语\nÿc@魔法咒语ÿc0\n\nÿc;铁砧石ÿc0合成以增强如下\n将此物品与悲惨镰刀变体、ÿc1黑沼泽ÿc0和",
+        "zhCN": "生命。你的魔法抗性始终为 0\n每缺少 1% 的生命，就有 1% 的几率重复\n你的死灵法师的直接伤害魔法咒语\nÿc@魔法咒语ÿc0\n\nÿc;铁砧石ÿc0合成以增强如下\n将此物品与悲惨镰刀变体、ÿc1黑沼泽ÿc0和",
         "zhTW": "生命值。你的魔法抗性始終為 0\n每缺少 1% 的生命值，就有 1% 的幾率重複\n你的死靈法師的直接傷害魔法咒語\nÿc@魔法咒語ÿc0\n\nÿc;鐵砧石ÿc0合成以增強如下\n將此與悲慘鐮刀變體、ÿc1黑沼澤ÿc0和"
     },
     {
@@ -7918,7 +7918,7 @@
         "plPL": "ÿc@Masz niewielką szansę na to, że los cię faworyzuje",
         "ptBR": "ÿc@Você tem uma pequena chance de ser favorecido pela sorte",
         "ruRU": "ÿc@У вас есть небольшой шанс обрести благосклонность фортуны",
-        "zhCN": "ÿc@你有小机率受到命运的眷顾",
+        "zhCN": "ÿc@你有小几率受到命运的眷顾",
         "zhTW": "ÿc@你有小機率受到命運的眷顧"
     },
     {
@@ -8003,7 +8003,7 @@
         "plPL": "ÿc@Twoje ataki mają 3% szansy na zadanie 5 razy większych obrażeń",
         "ptBR": "ÿc@Seus ataques têm 3% de chance de causar 5 vezes mais dano",
         "ruRU": "ÿc@Ваши атаки имеют 3% шанс нанести в 5 раз больше урона",
-        "zhCN": "ÿc@你的攻击有 3% 的机率造成 5 倍伤害",
+        "zhCN": "ÿc@你的攻击有 3% 的几率造成 5 倍伤害",
         "zhTW": "ÿc@你的攻擊有 3% 的機率造成 5 倍傷害"
     },
     {
@@ -8037,7 +8037,7 @@
         "plPL": "ÿc@Upuszczone złoto nie jest modyfikowane przez szansę na znalezienie złota\nZabici wrogowie mają 1% szansy na upuszczenie dużej stosy złota.",
         "ptBR": "ÿc@O ouro deixado não é afetado pelo encontro de ouro\nInimigos que você mata têm 1% de chance de soltar uma grande pilha de ouro.",
         "ruRU": "ÿc@На выпавшее золото не влияет бонус к поиску золота\nУбитые вами враги с вероятностью 1% роняют большую кучу золота",
-        "zhCN": "ÿc@掉落的金币不受额外金币获取影响\n击杀敌人有 1% 的机率掉落一大堆金币。",
+        "zhCN": "ÿc@掉落的金币不受额外金币获取影响\n击杀敌人有 1% 的几率掉落一大堆金币。",
         "zhTW": "ÿc@掉落的金幣不受額外金幣獲取影響\n擊殺敵人有 1% 的機率掉落一大堆金幣。"
     },
     {
@@ -8054,7 +8054,7 @@
         "plPL": "ÿc@Zyskujesz +1 do maksymalnych obrażeń za każde 50 punktów maksymalnego życia",
         "ptBR": "ÿc@Você ganha +1 de dano máximo para cada 50 de vida máxima",
         "ruRU": "ÿc@Дает +1 к максимальному урону за каждые 50 ед. максимального здоровья",
-        "zhCN": "ÿc@每有 50 点最大生命值，获得 +1 最大伤害",
+        "zhCN": "ÿc@每有 50 点生命最大值，获得 +1 最大伤害",
         "zhTW": "ÿc@每有 50 點最大生命值，獲得 +1 最大傷害"
     },
     {
@@ -8190,7 +8190,7 @@
         "plPL": "ÿc@przy ataku dystansowym, każdy bełt zadaje 25% obrażeń od broni\nMasz 5% szansy na wystrzelenie kaskady bełtów co 4 ataki",
         "ptBR": "ÿc@em ataques à distância, onde cada virote causa 25% do dano da arma\nVocê tem 5% de chance de disparar uma cascata de virotes a cada 4 ataques",
         "ruRU": "ÿc@при дальней атаке каждый болт наносит 25% урона оружия\nУ вас есть 5% шанс выпустить каскад болтов каждые 4 атаки",
-        "zhCN": "ÿc@远程攻击时，每枚弩箭造成 25% 武器伤害\n每攻击 4 次有 5% 机率发射一连串弩箭",
+        "zhCN": "ÿc@远程攻击时，每枚弩箭造成 25% 武器伤害\n每攻击 4 次有 5% 几率发射一连串弩箭",
         "zhTW": "ÿc@遠程攻擊時，每枚弩箭造成 25% 武器傷害\n每攻擊 4 次有 5% 機率發射一連串弩箭"
     },
     {
@@ -8309,7 +8309,7 @@
         "plPL": "ÿc@obniżającej wszystkie odporności wszystkich wrogów o 30%\nprzy ataku na wyzwolenie Oczyszczającej Novy, zadającej 100% obrażeń od broni i\nZyskujesz stos oczyszczenia na 3 sekundy za zabójstwo. Przy 20 stosach masz 20% szansy",
         "ptBR": "ÿc@reduzindo todas as resistências de todos os inimigos em 30%\npor ataque de liberar uma Nova de Purificação, causando 100% de dano da arma e\nGanha um acúmulo de purificação por 3 segundos ao matar. Com 20 acúmulos, você tem 20% de chance",
         "ruRU": "ÿc@и снижающее все сопротивления врагов на 30%\nвыпустить 'Кольцо очищения', наносящее 100% урона оружия\nПри убийстве дает эффект очищения на 3 сек. При 20 эффектах есть 20% шанс при атаке",
-        "zhCN": "ÿc@降低所有敌人 30% 的所有抗性\n释放净化火环，造成 100% 武器伤害，并\n击杀后获得持续 3 秒的净化层数。达到 20 层时，每次攻击有 20% 的机率",
+        "zhCN": "ÿc@降低所有敌人 30% 的所有抗性\n释放净化火环，造成 100% 武器伤害，并\n击杀后获得持续 3 秒的净化层数。达到 20 层时，每次攻击有 20% 的几率",
         "zhTW": "ÿc@降低所有敵人 30% 的所有抗性\n釋放淨化火環，造成 100% 武器傷害，並\n擊殺後獲得持續 3 秒的淨化層數。達到 20 層時，每次攻擊有 20% 的機率"
     },
     {
@@ -8496,7 +8496,7 @@
         "plPL": "ÿc@poniżej 25% życia. Ataki mają 3% szansy na zadanie 5 razy większych obrażeń\nTrafienia nakładają osłabienie 100% odporności na obrażenia fizyczne na 1 sekundę na wrogów",
         "ptBR": "ÿc@com menos de 25% de vida. Ataques têm 3% de chance de causar 5 vezes mais dano\nOs golpes aplicam uma penalidade de 100% de resistência física por 1 segundo em inimigos",
         "ruRU": "ÿc@с уровнем здоровья ниже 25%. Атаки имеют 3% шанс нанести в 5 раз больше урона\nПопадания накладывают -100% к физ. сопротивлению на 1 сек. на врагов",
-        "zhCN": "ÿc@攻击有 3% 的机率造成 5 倍伤害\n对生命值低于 25% 的敌人，击中时施加持续 1 秒的 100% 物理抗性降低效果。",
+        "zhCN": "ÿc@攻击有 3% 的几率造成 5 倍伤害\n对生命低于 25% 的敌人，击中时施加持续 1 秒的 100% 物理抗性降低效果。",
         "zhTW": "ÿc@攻擊有 3% 的機率造成 5 倍傷害\n對生命值低於 25% 的敵人，擊中時施加持續 1 秒的 100% 物理抗性降低效果。"
     },
     {
@@ -8564,7 +8564,7 @@
         "plPL": "ÿc@Obniżając całkowite obrażenia od ataku fizycznego o 100% na 0,4 sekundy.\nTa broń ma niewielką szansę na pęknięcie przy uderzeniu",
         "ptBR": "ÿc@Reduzindo o dano de ataque físico total em 100% por 0,4 segundo.\nEsta arma tem uma pequena chance de se quebrar ao golpear",
         "ruRU": "ÿc@снижая общий физический урон атак на 100% на 0,4 сек.\nЭто оружие имеет небольшой шанс сломаться при ударе,",
-        "zhCN": "ÿc@使总物理攻击伤害降低 100%，持续 0.4 秒。\n此武器在击中时有小机率破损",
+        "zhCN": "ÿc@使总物理攻击伤害降低 100%，持续 0.4 秒。\n此武器在击中时有小几率破损",
         "zhTW": "ÿc@使總物理攻擊傷害降低 100%，持續 0.4 秒。\n此武器在擊中時有小機率破損"
     },
     {
@@ -8598,7 +8598,7 @@
         "plPL": "ÿc@oraz 5% bazowej prędkości ataku na 2 sekundy. Maksymalne stosy: 20\nKażde zabójstwo leczy cię o 5% maksymalnego życia i zapewnia 50% wzmocnionych obrażeń",
         "ptBR": "ÿc@e 5% de velocidade de ataque base por 2 segundos. Acúmulos máximos: 20\nCada morte cura 5% da vida máxima e concede 50% de dano aprimorado",
         "ruRU": "ÿc@и +5% к базовой скорости атаки на 2 сек. Макс. эффектов: 20\nКаждое убийство восполняет 5% от макс. здоровья и дает +50% к урону",
-        "zhCN": "ÿc@与 5% 基础攻击速度，持续 2 秒。最大叠加：20\n每次击杀为你恢复 5% 最大生命值，并获得 50% 强化伤害",
+        "zhCN": "ÿc@与 5% 基础攻击速度，持续 2 秒。最大叠加：20\n每次击杀为你恢复 5% 生命最大值，并获得 50% 强化伤害",
         "zhTW": "ÿc@與 5% 基礎攻擊速度，持續 2 秒。最大疊加：20\n每次擊殺為你恢復 5% 最大生命值，並獲得 50% 強化傷害"
     },
     {
@@ -8615,7 +8615,7 @@
         "plPL": "ÿc@Zyskujesz 12.5-25 obrażeń od magii do ataków za każdy 1% brakującego maksymalnego życia",
         "ptBR": "ÿc@Ganha 12,5-25 de dano mágico aos ataques para cada 1% de vida máxima perdida",
         "ruRU": "ÿc@Дает 12,5–25 ед. магического урона к атакам за каждый 1% недостающего макс. здоровья",
-        "zhCN": "ÿc@每损失 1% 最大生命值，攻击获得 12.5-25 魔法伤害",
+        "zhCN": "ÿc@每损失 1% 生命最大值，攻击获得 12.5-25 魔法伤害",
         "zhTW": "ÿc@每損失 1% 最大生命值，攻擊獲得 12.5-25 魔法傷害"
     },
     {
@@ -8666,7 +8666,7 @@
         "plPL": "ÿc@Zyskujesz 1000% wzmocnionych obrażeń, gdy masz pełne zdrowie",
         "ptBR": "ÿc@Ganha 1000% de dano aprimorado quando estiver con a vida cheia",
         "ruRU": "ÿc@Дает +1000% к урону при полном запасе здоровья",
-        "zhCN": "ÿc@当生命值全满时，获得 1000% 强化伤害",
+        "zhCN": "ÿc@当生命全满时，获得 1000% 强化伤害",
         "zhTW": "ÿc@當生命值全滿時，獲得 1000% 強化傷害"
     },
     {
@@ -8700,7 +8700,7 @@
         "plPL": "ÿc@na 1 sekundę na wrogów mających powyżej 75% życia\nTwoje ataki nakładają osłabienie obniżające odporność na obrażenia fizyczne o 100%",
         "ptBR": "ÿc@por um segundo contra inimigos com mais de 75% de vida\nSeus ataques aplicam uma penalidade de 100% de redução de resistência física",
         "ruRU": "ÿc@на 1 сек. против врагов с уровнем здоровья выше 75%\nВаши атаки накладывают ослабление, снижающее физ. сопротивление на 100%",
-        "zhCN": "ÿc@施加降低 100% 物理抗性的削弱效果\n对生命值高于 75% 的敌人，你的攻击在 1 秒内",
+        "zhCN": "ÿc@施加降低 100% 物理抗性的削弱效果\n对生命高于 75% 的敌人，你的攻击在 1 秒内",
         "zhTW": "ÿc@施加降低 100% 物理抗性的削弱效果\n對生命值高於 75% 的敵人，你的攻擊在 1 秒內"
     },
     {
@@ -8870,7 +8870,7 @@
         "plPL": "ÿc@Masz 1% szansy na zadanie dziesięciokrotnie większych obrażeń od ataku fizycznego",
         "ptBR": "ÿc@Você tem 1% de chance de causar dez vezes mais dano de ataque físico",
         "ruRU": "ÿc@1% шанс нанести в десять раз больше физического урона атаками",
-        "zhCN": "ÿc@你有 1% 的机率造成 10 倍物理攻击伤害",
+        "zhCN": "ÿc@你有 1% 的几率造成 10 倍物理攻击伤害",
         "zhTW": "ÿc@你有 1% 的機率造成 10 倍物理攻擊傷害"
     },
     {
@@ -8904,7 +8904,7 @@
         "plPL": "ÿc@odporności wroga na obrażenia fizyczne o 3% i prędkości ruchu o 5%. Maksymalne stosy: 20\nAtaki tą bronią mają 15% szansy na zadanie podwójnych obrażeń oraz zmniejszenie",
         "ptBR": "ÿc@resistência física do inimigo em 3% e a velocidade de movimento em 5%. Acúmulos máximos: 20\nAtaques com esta arma têm 15% de chance de causar dano dobrado e reduzir a",
         "ruRU": "ÿc@физ. сопротивление врага на 3% и скорость передвижения на 5%. Макс. эффектов: 20\nАтаки этим оружием имеют 15% шанс нанести двойной урон и снизить",
-        "zhCN": "ÿc@敌人的物理抗性降低 3%、移动速度降低 5%。最大叠加：20\n使用此武器进行攻击有 15% 的机率造成双倍伤害，并使",
+        "zhCN": "ÿc@敌人的物理抗性降低 3%、移动速度降低 5%。最大叠加：20\n使用此武器进行攻击有 15% 的几率造成双倍伤害，并使",
         "zhTW": "ÿc@敵人的物理抗性降低 3%、移動速度降低 5%。最大疊加：20\n使用此武器進行攻擊有 15% 的機率造成雙倍傷害，並使"
     },
     {
@@ -9023,7 +9023,7 @@
         "plPL": "ÿc@w zależności od stosów i brakującego życia, do 200%. Maks. stosy: 20\ni przywraca 10% maks. życia na sekundę poniżej 20% życia. Zyskujesz obrażenia od czarów żywiołów\nPo zabójstwie zyskujesz stos głodu na 3 sekundy. Wysysa 10% maks. życia na sekundę powyżej 20% życia",
         "ptBR": "ÿc@com base nos acúmulos e na vida perdida, até 200%. Acúmulos máx.: 20\ne restaura 10% da vida máx. por segundo abaixo de 20% de vida. Ganha dano de feitiço elemental\nAo matar, ganha um acúmulo de fome por 3 segundos. Drena 10% da vida máx. por segundo acima de 20% de vida",
         "ruRU": "ÿc@в зависимости от числа эффектов и недостающего здоровья, до 200%. Макс. эффектов: 20\nи восполняет 10% макс. здоровья в сек. при здоровье ниже 20%. Дает урон заклинаний стихий\nПри убийстве дает эффект голода на 3 сек. Расходует 10% макс. здоровья в сек. при здоровье выше 20%",
-        "zhCN": "ÿc@获得最多 200% 的元素法术伤害。最大叠加：20\n低于 20% 时每秒恢复 10% 最大生命值。根据叠加与缺失生命值，\n击杀时，获得一层饥饿状态，持续 3 秒。生命值高于 20% 时每秒扣除 10% 最大生命值，",
+        "zhCN": "ÿc@获得最多 200% 的元素法术伤害。最大叠加：20\n低于 20% 时每秒恢复 10% 生命最大值。根据叠加与缺失生命，\n击杀时，获得一层饥饿状态，持续 3 秒。生命高于 20% 时每秒扣除 10% 生命最大值，",
         "zhTW": "ÿc@獲得最多 200% 的元素法術傷害。最大疊加：20\n低於 20% 時每秒恢復 10% 最大生命值。根據疊加與缺失生命值，\n擊殺時，獲得一層飢餓狀態，持續 3 秒。生命值高於 20% 時每秒扣除 10% 最大生命值，"
     },
     {
@@ -9057,7 +9057,7 @@
         "plPL": "ÿc@Leczy o 50% maksymalnego życia po zabiciu 30 potworów",
         "ptBR": "ÿc@Cura 50% da vida máxima após matar 30 monstros",
         "ruRU": "ÿc@Восполняет 50% от максимального здоровья после убийства 30 монстров",
-        "zhCN": "ÿc@击杀 30 只怪物后，恢复 50% 最大生命值",
+        "zhCN": "ÿc@击杀 30 只怪物后，恢复 50% 生命最大值",
         "zhTW": "ÿc@擊殺 30 隻怪物後，恢復 50% 最大生命值"
     },
     {
@@ -9091,7 +9091,7 @@
         "plPL": "ÿc@30% odporności na obrażenia fizyczne oraz regenerujesz 2% maksymalnego życia na sekundęÿc611ÿc@\nMając poniżej 20% życia, zyskujesz 300% wzmocnionych obrażeń, 60% obrażeń od czarów zimna,",
         "ptBR": "ÿc@30% de resistência física e você regenera 2% da vida máxima por segundoÿc611ÿc@\nCom menos de 20% de vida, ganha 300% de dano aprimorado, 60% de dano de feitiço de frio,",
         "ruRU": "ÿc@+30% к физ. сопротивлению и восполняете 2% от макс. здоровья в секундуÿc611ÿc@\nПри здоровье ниже 20% дает +300% к урону, +60% к урону заклинаний холода,",
-        "zhCN": "ÿc@30% 物理抗性，且每秒恢复 2% 最大生命值ÿc611ÿc@\n当生命值低于 20% 时，获得 300% 强化伤害、60% 冰霜法术伤害、",
+        "zhCN": "ÿc@30% 物理抗性，且每秒恢复 2% 生命最大值ÿc611ÿc@\n当生命低于 20% 时，获得 300% 强化伤害、60% 冰霜法术伤害、",
         "zhTW": "ÿc@30% 物理抗性，且每秒恢復 2% 最大生命值ÿc611ÿc@\n當生命值低於 20% 時，獲得 300% 強化傷害、60% 冰霜法術傷害、"
     },
     {
@@ -9329,7 +9329,7 @@
         "plPL": "ÿc@zimno o 100%. To zamrożenie jest tak potężne, że może zamrozić bossów\nCo 5 ataków twoje trafienia zamrażają cel na 1 sekundę i zmniejszają jego odporność na",
         "ptBR": "ÿc@dele em 100%. Este congelamento é tão poderoso que pode congelar chefes\nA cada 5 ataques, seus golpes congelam o alvo por 1 segundo e reduzem a resistência ao frio",
         "ruRU": "ÿc@холоду на 100%. Эта заморозка настолько сильна, что замораживает даже боссов\nКаждые 5 атак ваши удары замораживают цель на 1 сек. и снижают ее сопротивление",
-        "zhCN": "ÿc@每攻击 5 次，击中时冰冻目标 1 秒并降低其 100% 冰冷抗性。此冰冻非常强大，甚至能冰冻首领",
+        "zhCN": "ÿc@每攻击 5 次，击中时冰冻目标 1 秒并降低其 100% 冰霜抗性。此冰冻非常强大，甚至能冰冻首领",
         "zhTW": "ÿc@100% 冰冷抗性。此冰凍非常強大，甚至能冰凍首領\n每攻擊 5 次，擊中時冰凍目標 1 秒並降低其"
     },
     {
@@ -9347,7 +9347,7 @@
         "jaJP": "ÿc@全物理攻撃ダメージ+20%および回避率20%を獲得する\nライフが25%未満かつ静止中またはチャネリング中、",
         "ptBR": "ÿc@ganha 20% de dano de ataque físico total e 20% de chance de esquiva\nEnquanto estiver com menos de 25% de vida e parado ou canalizando,",
         "ruRU": "ÿc@к общему физическому урону атак и +20% к уклонению\nПри здоровье ниже 25%, стоя на месте или при поддержании, дает +20%",
-        "zhCN": "ÿc@获得 20% 总物理攻击伤害和 20% 闪避几率\n生命值低于 25% 且处于静止或引导状态时，"
+        "zhCN": "ÿc@获得 20% 总物理攻击伤害和 20% 闪避几率\n生命低于 25% 且处于静止或引导状态时，"
     },
     {
         "id": 30184,
@@ -9414,7 +9414,7 @@
         "plPL": "ÿc@każdy 1% brakującego życia oraz 1% całkowitych obrażeń ataku fizycznego na każde 5% brakującego życia\nPodczas ruchu lub kanalizowania pochłaniasz 5% maksymalnego życia na sekundę i zyskujesz 1% kradzieży życia na",
         "ptBR": "ÿc@cada 1% de vida perdida e 1% de dano de ataque físico total a cada 5% de vida perdida\nEnquanto se move ou canaliza, drena 5% da vida máxima por segundo e ganha 1% de roubo de vida a",
         "ruRU": "ÿc@за каждый 1% недостающего здоровья и +1% к общему физ. урону атак за каждые 5% недостающего здоровья\nВо время движения или поддержания расходует 5% макс. здоровья в сек. и дает +1% похищения здоровья",
-        "zhCN": "ÿc@移动或引导技能时，每秒消耗 5% 最大生命值，且每损失 1% 生命值获得 1% 生命偷取，每损失 5% 生命值获得 1% 总物理攻击伤害",
+        "zhCN": "ÿc@移动或引导技能时，每秒消耗 5% 生命最大值，且每损失 1% 生命获得 1% 生命偷取，每损失 5% 生命获得 1% 总物理攻击伤害",
         "zhTW": "ÿc@每損失 5% 生命值獲得 1% 總物理攻擊傷害\n移動或引導技能時，每秒消耗 5% 最大生命值，且每損失 1% 生命值獲得 1% 生命偷取，"
     },
     {
@@ -9448,7 +9448,7 @@
         "plPL": "ÿc@gdy masz powyżej 50% życia, lub rzadkiej mitycznej bazy, gdy masz poniżej 50% życia\nPrzy zabójstwie masz 1% szansy na znalezienie dodatkowego materiału rzemieślniczego z pokonanych wrogów,",
         "ptBR": "ÿc@ou uma base mítica rara enquanto estiver com menos de 50% de vida\nAo matar, você tem 1% de chance de encontrar um material de fabricação adicional de inimigos mortos enquanto estiver com mais de 50% de vida,",
         "ruRU": "ÿc@врагов при здоровье выше 50% или редкую мифическую основу при здоровье ниже 50%\nПри убийстве есть 1% шанс найти дополнительный ремесленный материал с убитых",
-        "zhCN": "ÿc@若生命值低于 50%，则有 1% 几率获得稀有神话底材\n击杀时，若生命值高于 50%，有 1% 几率从击杀的敌人身上额外获得一件合成材料；",
+        "zhCN": "ÿc@若生命低于 50%，则有 1% 几率获得稀有神话底材\n击杀时，若生命高于 50%，有 1% 几率从击杀的敌人身上额外获得一件合成材料；",
         "zhTW": "ÿc@若生命值低於 50%，則有 1% 機率獲得稀有神話底材\n擊殺時，若生命值高於 50%，有 1% 機率從擊殺的敵人身上額外獲得一件合成材料；"
     },
     {
@@ -9499,7 +9499,7 @@
         "plPL": "ÿc@Przy maksymalnym efekcie ich podstawowa prędkość chodu/biegu zostaje zmniejszona o 100%\nPobliscy wrogowie tracą 5% odporności na zimno co sekundę, do 50%.",
         "ptBR": "ÿc@No efeito máximo, a velocidade base de corrida/caminhada dos inimigos é reduzida em 100%\nInimigos próximos perdem 5% de resistência ao frio a cada segundo, até 50%.",
         "ruRU": "ÿc@При максимуме эффекта базовая скорость бега/ходьбы врагов снижается на 100%\nБлижайшие враги теряют 5% сопротивления холоду каждую секунду, вплоть до 50%",
-        "zhCN": "ÿc@附近敌人每秒失去 5% 冰冷抗性，最多 50%。达到最大效果时，敌人的基础跑步/走路速度降低 100%",
+        "zhCN": "ÿc@附近敌人每秒失去 5% 冰霜抗性，最多 50%。达到最大效果时，敌人的基础跑步/走路速度降低 100%",
         "zhTW": "ÿc@達到最大效果時，敵人的基礎跑步/走路速度降低 100%\n附近敵人每秒失去 5% 冰冷抗性，最多 50%。"
     },
     {
@@ -9669,7 +9669,7 @@
         "plPL": "ÿc@Ten przedmiot ma trzy razy więcej punktów majsterkowania\nMoc przyznaje dodatkowo 1% obrażeń fizycznych na każde 100 punktów życia",
         "ptBR": "ÿc@Este item tem três vezes mais pontos de aprimoramento\nPoder concede 1% de dano físico adicional para cada 100 de vida que você possui",
         "ruRU": "ÿc@У этого предмета в три раза больше очков модификации\n'Мощь' дает дополнительно +1% к физическому урону за каждые 100 ед. вашего здоровья",
-        "zhCN": "ÿc@此物品拥有的修补点数增加至三倍\n力量 Aura 每 100 点生命值额外提供 1% 物理伤害",
+        "zhCN": "ÿc@此物品拥有的修补点数增加至三倍\n力量 Aura 每 100 点生命额外提供 1% 物理伤害",
         "zhTW": "ÿc@此物品擁有的修補點數增加至三倍\n力量 Aura 每 100 點生命值額外提供 1% 物理傷害"
     },
     {
@@ -9686,7 +9686,7 @@
         "plPL": "ÿc@zadając 500-1000% ich maksymalnego życia jako obrażenia fizyczne\nPo śmierci twoje wskrzeszone szkielety i król szkieletów wybuchają",
         "ptBR": "ÿc@causando 500-1000% da vida máxima deles como dano físico\nAo morrer, seus esqueletos reanimados e o Rei Esqueleto explodem",
         "ruRU": "ÿc@нанося 500–1000% от их максимального здоровья в виде физического урона\nПосле смерти ваши воскрешенные скелеты и Король-скелет взрываются,",
-        "zhCN": "ÿc@造成相当于其最大生命值 500-1000% 的物理伤害\n死亡时，你复活的骷髅和骷髅王会发生爆炸",
+        "zhCN": "ÿc@造成相当于其生命最大值 500-1000% 的物理伤害\n死亡时，你复活的骷髅和骷髅王会发生爆炸",
         "zhTW": "ÿc@造成相當於其最大生命值 500-1000% 的物理傷害\n死亡時，你復活的骷髏和骷髏王會發生爆炸"
     },
     {
@@ -9703,7 +9703,7 @@
         "plPL": "ÿc@ale ich życie i obrażenia są zwiększone o 500%\nMożesz przyzwać tylko 1 straszliwego wilka i 1 duchowego wilka,",
         "ptBR": "ÿc@mas a vida e o dano deles aumentam em 500%\nVocê só pode invocar 1 lobo atroz e 1 lobo espiritual,",
         "ruRU": "ÿc@но их здоровье и урон увеличены на 500%\nВы можете призвать только 1 лютого волка и 1 волка-духа,",
-        "zhCN": "ÿc@但它们的生命值和伤害增加 500%\n你只能召唤 1 只恐狼和 1 只狂狼，",
+        "zhCN": "ÿc@但它们的生命和伤害增加 500%\n你只能召唤 1 只恐狼和 1 只狂狼，",
         "zhTW": "ÿc@但它們的生命值和傷害增加 500%\n你只能召喚 1 隻恐狼和 1 隻狂狼，"
     },
     {
@@ -9771,7 +9771,7 @@
         "plPL": "zyskujesz odporność na klątwy i możesz używać nowej świętej pocisku, która zadaje obrażenia broni jako magię\nMożesz teraz przyzwać tylko jednego Świętego Obrońcę, ale jego życie i obrażenia są zwiększone o 500%,",
         "ptBR": "ganha imunidade a maldições e agora pode usar uma nova de raio sagrado que causa dano de arma como magia\nVocê só pode invocar um Defensor Sagrado agora, mas a vida e o dano dele aumentam em 500%,",
         "ruRU": "иммунитет к проклятиям и кольцо священных зарядов на урон оружия в виде магии\nТеперь можно призвать только одного Святого защитника, но его здоровье и урон +500%,",
-        "zhCN": "获得诅咒免疫，并且现在可以使用神圣之箭新星，将武器伤害转化为魔法伤害\n你现在只能召唤一名神圣守护者，但其生命值和伤害增加 500%，",
+        "zhCN": "获得诅咒免疫，并且现在可以使用神圣之箭新星，将武器伤害转化为魔法伤害\n你现在只能召唤一名神圣守护者，但其生命和伤害增加 500%，",
         "zhTW": "獲得詛咒免疫，並且現在可以使用神聖之箭新星，將武器傷害轉化為魔法傷害\n你現在只能召喚一名神聖守護者，但其生命值和傷害增加 500%，"
     },
     {
@@ -9788,7 +9788,7 @@
         "plPL": "życia na sekundę i zyskujesz 250% premii do odnowy many\noraz obrażenia fizyczne są zmniejszone o 100%, a ty regenerujesz 2% maksymalnego\nPodczas rzucania lub podtrzymywania czarów podstawowa prędkość biegu/chodu pobliskich wrogów",
         "ptBR": "de vida por segundo e ganha 250% de bônus de recuperação de mana\ne dano físico são reduzidos em 100% e você regenera 2% do máximo\nAo conjurar ou canalizar, a velocidade base de corrida/caminhada dos inimigos próximos",
         "ruRU": "здоровья в секунду и получаете +250% к восстановлению маны\nи физический урон снижаются на 100%, а вы восполняете 2% от максимального\nПри применении или поддержании умений базовая скорость бега/ходьбы ближайших врагов",
-        "zhCN": "生命值/秒，并获得 250% 法力回复加成\n和物理伤害降低 100%，且你每秒回复 2% 的最大\n在施法或吟唱时，附近敌人的基础跑步/步行速度",
+        "zhCN": "生命/秒，并获得 250% 法力回复加成\n和物理伤害降低 100%，且你每秒回复 2% 的最大\n在施法或吟唱时，附近敌人的基础跑步/步行速度",
         "zhTW": "生命值/秒，並獲得 250% 法力回復加成\n和物理傷害降低 100%，且你每秒回復 2% 的最大\n在施法或吟唱時，附近敵人的基礎跑步/步行速度"
     },
     {
@@ -9823,7 +9823,7 @@
         "jaJP": "他のミニオンを召喚したり蘇らせたりできなくなる\nスケルトンキングの damage とライフが3倍になるが、",
         "ptBR": "você não pode invocar nem reanimar nenhum outro lacaio\nO Rei Esqueleto ganha 3 vezes mais dano e vida, mas",
         "ruRU": "вы не можете призывать или поднимать других прислужников\nКороль-скелет получает в 3 раза больше урона и здоровья, но",
-        "zhCN": "无法再召唤或复苏其他仆从\n骷髅王的伤害和生命值提高三倍，但"
+        "zhCN": "无法再召唤或复苏其他仆从\n骷髅王的伤害和生命提高三倍，但"
     },
     {
         "id": 30212,
@@ -9873,7 +9873,7 @@
         "plPL": "ÿc@Zyskaj 200% prędkości ataku, jeśli nie masz złota w ekwipunku\nWrogowie mają 10% szansy na upuszczenie złota przy uderzeniu, na co nie wpływa znajdowanie złota",
         "ptBR": "ÿc@Ganha 200% de velocidade de ataque se você não tiver ouro no seu inventário\nInimigos têm 10% de chance de soltar ouro ao serem atingidos, o que não é afetado pelo encontro de ouro",
         "ruRU": "ÿc@Дает +200% к скорости атаки, если в вашем инвентаре нет золота\nВраги с вероятностью 10% роняют золото при ударе (поиск золота не влияет)",
-        "zhCN": "ÿc@如果你的物品栏中没有金币，则获得 200% 攻击速度\n击中敌人时有 10% 的机率掉落金币，不受金币获取率影响",
+        "zhCN": "ÿc@如果你的物品栏中没有金币，则获得 200% 攻击速度\n击中敌人时有 10% 的几率掉落金币，不受金币获取率影响",
         "zhTW": "ÿc@如果你的物品欄中沒有金幣，則獲得 200% 攻擊速度\n擊中敵人時有 10% 的機率掉落金幣，不受金幣獲取率影響"
     },
     {
@@ -9890,7 +9890,7 @@
         "plPL": "ÿc@atrybutów na każde 100k złota w skrytce, do 2 milionów złota\nZyskaj 1 maksymalnego życia i many na każde 10k złota oraz 1% do wszystkich",
         "ptBR": "ÿc@atributos para cada 100k de ouro no baú, até 2 milhões de ouro\nGanha 1 de vida e mana máxima para cada 10k de ouro e 1% para todos os",
         "ruRU": "ÿc@характеристикам за каждые 100 тыс. золота в сундуке, до 2 млн золота\nДает +1 к макс. здоровью и мане за каждые 10 тыс. золота и +1% ко всем",
-        "zhCN": "ÿc@储藏箱中每 10 万金币增加属性，上限为 200 万金币\n每 10k 金币获得 1 点最大生命值和法力值，以及 1% 所有",
+        "zhCN": "ÿc@储藏箱中每 10 万金币增加属性，上限为 200 万金币\n每 10k 金币获得 1 点生命最大值和法力值，以及 1% 所有",
         "zhTW": "ÿc@儲藏箱中每 10 萬金幣增加屬性，上限為 200 萬金幣\n每 10k 金幣獲得 1 點最大生命值和法力值，以及 1% 所有"
     },
     {
@@ -10026,7 +10026,7 @@
         "plPL": "ÿc@mają 2% szans na upuszczenie złota, a zabici wrogowie mają 1% szans na wybuch złotem\nza każde posiadane 25000 złota, maksymalnie do 2,5 miliona złota. Rażeni wrogowie\nZyskaj 1-2 obrażeń fizycznych do ataków i -1% podstawowej prędkości biegu/chodu za",
         "ptBR": "ÿc@têm 2% de chance de soltar ouro e inimigos mortos têm 1% de chance de explodir em ouro\na cada 25000 de ouro que você possui, até 2,5 milhões de ouro. Inimigos que você atinge\nGanhe 1-2 de dano físico nos ataques e -1% de velocidade base de correr/caminhar para",
         "ruRU": "ÿc@с шансом 2% роняют золото, а убитые враги с шансом 1% осыпаются золотом\nза каждые 25 000 золота у вас (до 2,5 млн). Пораженные вами враги\nДает 1–2 ед. физ. урона к атакам и -1% базовой скорости бега/ходьбы",
-        "zhCN": "ÿc@有 2% 的机率掉落金币，被击杀的敌人有 1% 的机率喷发金币\n每拥有 25000 金币（最多 250 万金币）。你击中的敌人\n攻击获得 1-2 物理伤害，并且基础跑步/步行速度 -1%，适用于",
+        "zhCN": "ÿc@有 2% 的几率掉落金币，被击杀的敌人有 1% 的几率喷发金币\n每拥有 25000 金币（最多 250 万金币）。你击中的敌人\n攻击获得 1-2 物理伤害，并且基础跑步/步行速度 -1%，适用于",
         "zhTW": "ÿc@有 2% 的機率掉落金幣，被擊殺的敵人有 1% 的機率噴發金幣\n每擁有 25000 金幣（最多 250 萬金幣）。你擊中的敵人\n攻擊獲得 1-2 物理傷害，並且基礎跑步/步行速度 -1%，適用於"
     },
     {
@@ -10043,7 +10043,7 @@
         "plPL": "ÿc@Efekt ogranicza się po 10 sekundach, a stosy powoli zanikają, gdy nie ruszasz się ani nie podtrzymujesz\nprzez 1 sekundę, 5% kradzieży życia i 1% degeneracji maksymalnego życia\nPodczas ruchu lub podtrzymywania co sekundę zyskujesz 30%-50% obrażeń od krwawienia",
         "ptBR": "ÿc@O efeito atinge o limite após 10 segundos e os acúmulos caem lentamente sem se mover ou canalizar\nao longo de 1 segundo, 5% de roubo de vida e 1% de degeneração de vida máxima\nEnquanto se move ou canaliza, a cada segundo, ganhe 30%-50% de dano de sangramento",
         "ruRU": "ÿc@Предел через 10 сек.; эффекты медленно спадают, когда вы не двигаетесь и не поддерживаете\nза 1 сек., +5% похищения здоровья и 1% потери макс. здоровья\nВо время движения или поддержания каждую секунду дает 30%–50% урона кровотечением",
-        "zhCN": "ÿc@效果在 10 秒后达到上限，静止或未施法时层数缓慢衰减\n持续 1 秒，5% 生命偷取和 1% 最大生命值流失\n移动或施法时，每秒获得 30%-50% 出血伤害",
+        "zhCN": "ÿc@效果在 10 秒后达到上限，静止或未施法时层数缓慢衰减\n持续 1 秒，5% 生命偷取和 1% 生命最大值流失\n移动或施法时，每秒获得 30%-50% 出血伤害",
         "zhTW": "ÿc@效果在 10 秒後達到上限，靜止或未施法時層數緩慢衰減\n持續 1 秒，5% 生命偷取和 1% 最大生命值流失\n移動或施法時，每秒獲得 30%-50% 出血傷害"
     },
     {
@@ -10060,7 +10060,7 @@
         "plPL": "ÿc@Zyskaj regenerację r równą 1% maksymalnego życia za każde 20% brakującego życia",
         "ptBR": "ÿc@Ganhe regeneração igual a 1% da vida máxima para cada 20% de vida perdida",
         "ruRU": "ÿc@Восполняет 1% от макс. здоровья в секунду за каждые 20% недостающего здоровья",
-        "zhCN": "ÿc@每损失 20% 生命值，获得相当于最大生命值 1% 的回复",
+        "zhCN": "ÿc@每损失 20% 生命，获得相当于生命最大值 1% 的回复",
         "zhTW": "ÿc@每損失 20% 生命值，獲得相當於最大生命值 1% 的回復"
     },
     {
@@ -10094,7 +10094,7 @@
         "plPL": "ÿc@Zyskaj 5% szansy na znalezienie magicznych przedmiotów po zabójstwie na jedną sekundę. Sumuje się w nieskończoność",
         "ptBR": "ÿc@Ganhe 5% de chance de encontrar itens mágicos ao matar por um segundo. Acumula indefinidamente",
         "ruRU": "ÿc@Дает +5% к поиску магических предметов при убийстве на 1 сек. Суммируется бесконечно",
-        "zhCN": "ÿc@击杀后获得 5% 寻找魔法物品机率，持续一秒。可无限叠加",
+        "zhCN": "ÿc@击杀后获得 5% 寻找魔法物品几率，持续一秒。可无限叠加",
         "zhTW": "ÿc@擊殺後獲得 5% 尋找魔法物品機率，持續一秒。可無限疊加"
     },
     {
@@ -10213,7 +10213,7 @@
         "plPL": "ÿc@czarów, plus 1% obrażeń na 50 maksymalnej many. Natychmiast wysysa całą twoją manę\nktóry wyzwala nowię. Zyskuje synergiczne obrażenia od wszystkich bezpośrednich czarów błyskawic\n33% szans przy ataku wręcz na sprowadzenie niszczycielskiego pioruna",
         "ptBR": "ÿc@feitiços, mais 1% de dano a cada 50 de mana máxima. Drena instantaneamente toda a sua mana\nque libera uma nova. Ganha dano de sinergia de todos os raios diretos\n33% de chance ao atacar em corpo a corpo de conjurar um raio devastador",
         "ruRU": "ÿc@заклинаний молнии и +1% урона за каждые 50 макс. маны. Мгновенно расходует всю вашу ману\nвыпускающую кольцо молний. Получает бонус синергии от всех прямых\n33% шанс при атаке в ближнем бою обрушить разрушительную молнию,",
-        "zhCN": "ÿc@法术，每 50 点最大法力额外增加 1% 伤害。瞬间抽干你的所有法力\n释放出新星。从所有直接闪电中获得协同伤害\n近战攻击时有 33% 的机率召唤毁灭性的闪电箭",
+        "zhCN": "ÿc@法术，每 50 点最大法力额外增加 1% 伤害。瞬间抽干你的所有法力\n释放出新星。从所有直接闪电中获得协同伤害\n近战攻击时有 33% 的几率召唤毁灭性的闪电箭",
         "zhTW": "ÿc@法術，每 50 點最大法力額外增加 1% 傷害。瞬間抽乾你的所有法力\n釋放出新星。從所有直接閃電中獲得協同傷害\n近戰攻擊時有 33% 的機率召喚毀滅性的閃電箭"
     },
     {
@@ -10281,7 +10281,7 @@
         "plPL": "ÿc@Zyskaj 1 maksymalnych obrażeń na 10 siły\nCałkowite fizyczne minimalne obrażenia od ataku są zmniejszone o 100%\nMasz 2% szans na zadanie 10 razy więcej całkowitych fizycznych obrażeń od ataku",
         "ptBR": "ÿc@Ganhe 1 de dano máximo a cada 10 de força\nO dano físico mínimo de ataque total é reduzido em 100%\nVocê tem 2% de chance de causar 10 vezes mais dano de ataque físico total",
         "ruRU": "ÿc@Дает +1 к максимальному урону за каждые 10 ед. силы\nОбщий минимальный физический урон атак снижен на 100%\n2% шанс нанести в 10 раз больше общего физического урона атак",
-        "zhCN": "ÿc@每 10 点力量获得 1 点最大伤害\n总物理最小攻击伤害降低 100%\n你有 2% 的机率造成 10 倍的总物理攻击伤害",
+        "zhCN": "ÿc@每 10 点力量获得 1 点最大伤害\n总物理最小攻击伤害降低 100%\n你有 2% 的几率造成 10 倍的总物理攻击伤害",
         "zhTW": "ÿc@每 10 點力量獲得 1 點最大傷害\n總物理最小攻擊傷害降低 100%\n你有 2% 的機率造成 10 倍的總物理攻擊傷害"
     },
     {
@@ -10298,7 +10298,7 @@
         "plPL": "ÿc@całkowitych obrażeń na 500 maksymalnej many\nTwoje czary mają 15% szans na trafienie krytyczne zadające o 1% więcej",
         "ptBR": "ÿc@dano total para cada 500 de mana máxima\nSeus feitiços têm 15% de chance de acerto crítico para 1% a mais de",
         "ruRU": "ÿc@общего урона за каждые 500 ед. максимальной маны\nВаши заклинания имеют 15% шанс нанести критический удар с бонусом +1%",
-        "zhCN": "ÿc@总伤害，每 500 点最大法力\n你的法术有 15% 的机率造成暴击，伤害提高 1%",
+        "zhCN": "ÿc@总伤害，每 500 点最大法力\n你的法术有 15% 的几率造成暴击，伤害提高 1%",
         "zhTW": "ÿc@總傷害，每 500 點最大法力\n你的法術有 15% 的機率造成暴擊，傷害提高 1%"
     },
     {
@@ -10315,7 +10315,7 @@
         "plPL": "ÿc@seria, aby wyzwolić więcej pocisków. Każdy pocisk zadaje 25% obrażeń od broni jako błyskawice\nktóre zataczają łuk i wracają do ciebie. Każdy pocisk, który pomyślnie powróci, wzmacnia następny\nMasz 50% szans przy ataku wręcz na wyzwolenie serii pocisków błyskawic",
         "ptBR": "ÿc@rajada para liberar mais raios. Cada raio causa 25% de dano de arma como raio\nque fazem curva e retornam para você. Cada raio que retorna com sucesso fortalece o próximo\nVocê tem 50% de chance ao atacar em corpo a corpo de liberar uma rajada de raios",
         "ruRU": "ÿc@шквал, выпуская больше зарядов. Каждый наносит 25% урона оружия молнией\nописывающих дугу и возвращающихся к вам. Каждый вернувшийся заряд усиливает следующий\n50% шанс при атаке в ближнем бою выпустить шквал молний,",
-        "zhCN": "ÿc@狂风以释放更多电箭。每支电箭造成 25% 武器伤害的闪电\n弧形飞回你身边。每支成功飞回的电箭都会强化下一支\n近战攻击时有 50% 的机率释放闪电箭狂风",
+        "zhCN": "ÿc@狂风以释放更多电箭。每支电箭造成 25% 武器伤害的闪电\n弧形飞回你身边。每支成功飞回的电箭都会强化下一支\n近战攻击时有 50% 的几率释放闪电箭狂风",
         "zhTW": "ÿc@狂風以釋放更多電箭。每支電箭造成 25% 武器傷害的閃電\n弧形飛回你身邊。每支成功飛回的電箭都會強化下一支\n近戰攻擊時有 50% 的機率釋放閃電箭狂風"
     },
     {
@@ -10332,7 +10332,7 @@
         "plPL": "ÿc@Stosy zanikają z czasem podczas ruchu\nPrzy maksymalnych stosach masz 10% szans na wystrzelenie strzały zadającej 200% obrażeń od broni przy trafieniu\nZyskaj 75%-150% obrażeń od krwawienia na sekundę, gdy się nie ruszasz, do 5 stosów",
         "ptBR": "ÿc@Os acúmulos caem ao longo do tempo ao se mover\nCom o máximo de acúmulos, você tem 10% de chance de disparar uma flecha com 200% de dano de arma ao atingir\nGanhe 75%-150% de dano de sangramento por segundo enquanto não se mover, até 5 acúmulos",
         "ruRU": "ÿc@Эффекты постепенно спадают во время движения\nПри максимуме эффектов есть 10% шанс при ударе выпустить стрелу на 200% урона оружия\nДает 75%–150% урона кровотечением в секунду, пока вы не двигаетесь (до 5 эффектов)",
-        "zhCN": "ÿc@移动时层数随时间衰减\n达到最大层数时，击中时有 10% 的机率射出一支造成 200% 武器伤害的箭\n静止时每秒获得 75%-150% 出血伤害，最多 5 层",
+        "zhCN": "ÿc@移动时层数随时间衰减\n达到最大层数时，击中时有 10% 的几率射出一支造成 200% 武器伤害的箭\n静止时每秒获得 75%-150% 出血伤害，最多 5 层",
         "zhTW": "ÿc@移動時層數隨時間衰減\n達到最大層數時，擊中時有 10% 的機率射出一支造成 200% 武器傷害的箭\n靜止時每秒獲得 75%-150% 出血傷害，最多 5 層"
     },
     {
@@ -10349,7 +10349,7 @@
         "plPL": "ÿc@Wrogowie przygwożdżeni do ścian mają 35% szans na otrzymanie 100% dodatkowych obrażeń od broni przy trafieniu\nw pobliżu pojawiają się tornada, które szukają wrogów, zadając 25% obrażeń od broni\nPodczas ruchu zyskujesz 5% całkowitych obrażeń od ataku na sekundę, do 25% oraz",
         "ptBR": "ÿc@Inimigos presos às paredes têm 35% de chance de receber 100% de dano de arma extra ao atingir\ntornados surgem por perto e buscam inimigos, causando 25% de dano de arma\nEnquanto se move, ganhe 5% de dano de ataque total por segundo, até 25% e",
         "ruRU": "ÿc@Враги, прижатые к стене, с вероятностью 35% получают +100% урона оружия при ударе\nпоблизости появляются торнадо, ищущие врагов и наносящие 25% урона оружия\nВо время движения дает +5% к общему урону атак в сек. (до 25%), а",
-        "zhCN": "ÿc@被钉在墙上的敌人击中时有 35% 的机率承受 100% 的额外武器伤害\n附近生成龙卷风寻找敌人，造成 25% 武器伤害\n移动时，每秒获得 5% 总攻击伤害，最多 25%，并且",
+        "zhCN": "ÿc@被钉在墙上的敌人击中时有 35% 的几率承受 100% 的额外武器伤害\n附近生成龙卷风寻找敌人，造成 25% 武器伤害\n移动时，每秒获得 5% 总攻击伤害，最多 25%，并且",
         "zhTW": "ÿc@被釘在牆上的敵人擊中時有 35% 的機率承受 100% 的額外武器傷害\n附近生成龍捲風尋找敵人，造成 25% 武器傷害\n移動時，每秒獲得 5% 總攻擊傷害，最多 25%，並且"
     },
     {
@@ -10366,7 +10366,7 @@
         "plPL": "ÿc@za każdy 1% zabójczego uderzenia powyżej 100%\nMasz 10% szans na trafienie krytyczne zadające o 1% więcej całkowitych obrażeń od ataku",
         "ptBR": "ÿc@para cada 1% de golpe mortal acima de 100%\nVocê tem 10% de chance de acerto crítico para 1% a mais de dano de ataque total",
         "ruRU": "ÿc@за каждый 1% смертельного удара сверх 100%\n10% шанс нанести критический удар с бонусом +1% к общему урону атак",
-        "zhCN": "ÿc@超过 100% 的每 1% 致命打击\n你有 10% 的机率造成暴击，总攻击伤害提高 1%",
+        "zhCN": "ÿc@超过 100% 的每 1% 致命打击\n你有 10% 的几率造成暴击，总攻击伤害提高 1%",
         "zhTW": "ÿc@超過 100% 的每 1% 致命打擊\n你有 10% 的機率造成暴擊，總攻擊傷害提高 1%"
     },
     {
@@ -10383,7 +10383,7 @@
         "plPL": "ÿc@obrażeń od czarów na 1 sekundę po uderzeniu\nMasz 5% szans na uzyskanie limitu uników i podwójne",
         "ptBR": "ÿc@dano de feitiço por 1 segundo ao ser atingido\nVocê tem 5% de chance de atingir o limite de esquiva e o dobro de",
         "ruRU": "ÿc@урон заклинаний на 1 сек. при получении удара\n5% шанс получить предельное уклонение и двойной",
-        "zhCN": "ÿc@被击中时技能伤害，持续 1 秒\n你有 5% 的机率获得闪避上限并获得双倍",
+        "zhCN": "ÿc@被击中时技能伤害，持续 1 秒\n你有 5% 的几率获得闪避上限并获得双倍",
         "zhTW": "ÿc@被擊中時技能傷害，持續 1 秒\n你有 5% 的機率獲得閃避上限並獲得雙倍"
     },
     {
@@ -10400,7 +10400,7 @@
         "plPL": "ÿc@rój wokół ciebie. Rój zyskuje o 5% więcej całkowitych obrażeń za każdy 1% posiadanej odporności na magię\nMasz 50% szans na rzucenie serii magicznych pocisków przy ataku wręcz, które",
         "ptBR": "ÿc@enxame ao seu redor. O enxame ganha 5% a mais de dano total para cada 1% de resistência mágica que você possui\nVocê tem 50% de chance de conjurar uma rajada de raios mágicos ao atacar em corpo a corpo que",
         "ruRU": "ÿc@роятся вокруг вас. Рой наносит на 5% больше общего урона за каждый 1% вашего сопротивления магии\n50% шанс выпустить шквал магических зарядов при атаке в ближнем бою, которые",
-        "zhCN": "ÿc@蜂群围绕著你。你每拥有 1% 魔法抗性，蜂群造成的总伤害提高 5%\n近战攻击时有 50% 的机率释放魔法箭狂风，并且",
+        "zhCN": "ÿc@蜂群围绕着你。你每拥有 1% 魔法抗性，蜂群造成的总伤害提高 5%\n近战攻击时有 50% 的几率释放魔法箭狂风，并且",
         "zhTW": "ÿc@蜂群圍繞著你。你每擁有 1% 魔法抗性，蜂群造成的總傷害提高 5%\n近戰攻擊時有 50% 的機率釋放魔法箭狂風，並且"
     },
     {
@@ -10451,7 +10451,7 @@
         "plPL": "ÿc@Nieskalowalne obrażenia fizyczne przy trafieniu. Maksymalne stosy: 100\nzadając 25% obrażeń od broni. Rażeni wrogowie otrzymują 10 dodatkowych\nMasz 17% szans na wyzwolenie szlaku kolców przy ataku wręcz,",
         "ptBR": "ÿc@dano físico não escalável ao atingir. Máximo de acúmulos: 100\ncausando 25% de dano de arma. Inimigos atingidos recebem 10 adicionais\nVocê tem 17% de chance de liberar um rastro de espinhos ao atacar em corpo a corpo,",
         "ruRU": "ÿc@немасштабируемого физ. урона при попадании. Макс. эффектов: 100\nнанося 25% урона оружия. Пораженные враги получают 10 ед. доп.\n17% шанс выпустить волну шипов при атаке в ближнем бою,",
-        "zhCN": "ÿc@击中时无法缩放的物理伤害。最大层数：100\n造成 25% 武器伤害。被击中的敌人受到 10 点额外\n近战攻击时有 17% 的机率释放尖刺痕迹，",
+        "zhCN": "ÿc@击中时无法缩放的物理伤害。最大层数：100\n造成 25% 武器伤害。被击中的敌人受到 10 点额外\n近战攻击时有 17% 的几率释放尖刺痕迹，",
         "zhTW": "ÿc@擊中時無法縮放的物理傷害。最大層數：100\n造成 25% 武器傷害。被擊中的敵人受到 10 點額外\n近戰攻擊時有 17% 的機率釋放尖刺痕跡，"
     },
     {
@@ -10502,7 +10502,7 @@
         "plPL": "ÿc@i 1% całkowitych fizycznych obrażeń od ataku za każde 4% brakującego życia\nZyskaj 3%-5% obrażeń od krwawienia przez 1 sekundę za każdy 1% posiadanej kradzieży życia",
         "ptBR": "ÿc@e 1% de dano de ataque físico total para cada 4% de vida perdida\nGanhe 3%-5% de dano de sangramento ao longo de 1 segundo para cada 1% de roubo de vida que você possui",
         "ruRU": "ÿc@и +1% к общему физическому урону атак за каждые 4% недостающего здоровья\nДает 3%–5% урона кровотечением за 1 сек. за каждый 1% вашего похищения здоровья",
-        "zhCN": "ÿc@每损失 4% 生命值，获得 1% 总物理攻击伤害\n每拥有 1% 生命偷取，获得持续 1 秒的 3%-5% 出血伤害",
+        "zhCN": "ÿc@每损失 4% 生命，获得 1% 总物理攻击伤害\n每拥有 1% 生命偷取，获得持续 1 秒的 3%-5% 出血伤害",
         "zhTW": "ÿc@每損失 4% 生命值，獲得 1% 總物理攻擊傷害\n每擁有 1% 生命偷取，獲得持續 1 秒的 3%-5% 出血傷害"
     },
     {
@@ -10740,7 +10740,7 @@
         "plPL": "ÿc@Niektóre receptury mogą odblokować tę moc\nZbroja Tyraela roztacza moc, której nie da się powstrzymać",
         "ptBR": "ÿc@Certas receitas podem desbloquear esse poder\nA armadura de Tyrael emana um poder que não pode ser contido",
         "ruRU": "ÿc@Определенные рецепты способны раскрыть эту мощь\nДоспех Тираэля источает силу, которую невозможно сдержать",
-        "zhCN": "ÿc@特定配方可以解锁该力量\n泰瑞尔的铠甲散发著无法被抑制的力量",
+        "zhCN": "ÿc@特定配方可以解锁该力量\n泰瑞尔的铠甲散发着无法被抑制的力量",
         "zhTW": "ÿc@特定配方可以解鎖該力量\n泰瑞爾的鎧甲散發著無法被抑制的力量"
     },
     {
@@ -10757,7 +10757,7 @@
         "plPL": "ÿc@Trafieni wrogowie z poziomem życia poniżej 10% giną natychmiast\nZwiększa twoje maksymalne życie o 10 na 2 sekundy przy trafieniu, do 500",
         "ptBR": "ÿc@Inimigos atingidos com menos de 10% de vida morrem instantaneamente\nAumenta sua vida máxima em 10 por 2 segundos ao atingir, até 500",
         "ruRU": "ÿc@Пораженные вами враги с уровнем здоровья ниже 10% погибают мгновенно\nУвеличивает максимальное здоровье на 10 на 2 сек. при ударе, вплоть до 500",
-        "zhCN": "ÿc@击中的生命值低于 10% 的敌人会立即死亡\n击中时增加 10 点最大生命值，持续 2 秒，最多 500 点",
+        "zhCN": "ÿc@击中的生命低于 10% 的敌人会立即死亡\n击中时增加 10 点生命最大值，持续 2 秒，最多 500 点",
         "zhTW": "ÿc@擊中的生命值低於 10% 的敵人會立即死亡\n擊中時增加 10 點最大生命值，持續 2 秒，最多 500 點"
     },
     {
@@ -10774,7 +10774,7 @@
         "plPL": "ÿc@Przy 40 runach: 5% regeneracji życia\nPrzy 30 runach: +20% szansy na unik\nPrzy 20 runach: +20% całkowitych obrażeń\ni 5% obrażeń przywołań za każdą umieszczoną runę (pusta runa jest warta 3 runy)\nZyskaj 25% zwiększonych obrażeń, 5% obrażeń od czarów, 5% maksymalnego życia i many",
         "ptBR": "ÿc@Com 40 runas: 5% de regeneração de vida\nCom 30 runas: +20% de chance de esquiva\nCom 20 runas: +20% de dano total\ne 5% de dano de invocação por runa engastada (a runa nula vale por 3 runas)\nGanhe 25% de dano aprimorado, 5% de dano de feitiço, 5% de vida máxima e mana",
         "ruRU": "ÿc@При 40 рунах: 5% восполнения здоровья\nПри 30 рунах: +20% к уклонению\nПри 20 рунах: +20% к общему урону\nи +5% к урону призываемых существ за каждую вставленную руну (руна Null считается за 3)\nДает +25% к урону, +5% к урону заклинаний, +5% к макс. здоровью и мане",
-        "zhCN": "ÿc@达到 40 颗符文时：5% 生命回复\n达到 30 颗符文时：+20% 闪避机率\n达到 20 颗符文时：+20% 总伤害\n且每镶嵌一颗符文获得 5% 召唤物伤害（无属性符文相当于 3 颗符文）\n获得 25% 强化伤害、5% 技能伤害、5% 最大生命值和法力值",
+        "zhCN": "ÿc@达到 40 颗符文时：5% 生命回复\n达到 30 颗符文时：+20% 闪避几率\n达到 20 颗符文时：+20% 总伤害\n且每镶嵌一颗符文获得 5% 召唤物伤害（无属性符文相当于 3 颗符文）\n获得 25% 强化伤害、5% 技能伤害、5% 生命最大值和法力值",
         "zhTW": "ÿc@達到 40 顆符文時：5% 生命回復\n達到 30 顆符文時：+20% 閃避機率\n達到 20 顆符文時：+20% 總傷害\n且每鑲嵌一顆符文獲得 5% 召喚物傷害（無屬性符文相當於 3 顆符文）\n獲得 25% 強化傷害、5% 技能傷害、5% 最大生命值和法力值"
     },
     {
@@ -10808,7 +10808,7 @@
         "plPL": "ÿc@Trafieni wrogowie z poziomem życia poniżej 15% giną natychmiast\nzadając 150% obrażeń od broni i nakładając osłabienie 100% odporności na obrażenia fizyczne\nMasz 33% szans przy zabójstwie na ogłuszenie wszystkich pobliskich wrogów,",
         "ptBR": "ÿc@Inimigos atingidos com menos de 15% de vida morrem instantaneamente\ncausando 150% de dano de arma e aplicando uma penalidade de 100% de resistência física\nVocê tem 33% de chance ao matar de atordoar todos os inimigos próximos,",
         "ruRU": "ÿc@Пораженные вами враги с уровнем здоровья ниже 15% погибают мгновенно\nнанося 150% урона оружия и снижая их физ. сопротивление на 100%\n33% шанс при убийстве оглушить всех ближайших врагов,",
-        "zhCN": "ÿc@击中的生命值低于 15% 的敌人会立即死亡\n造成 150% 武器伤害并施加 100% 物理抗性削弱效果\n击杀时有 33% 的机率眩晕附近的所有敌人，",
+        "zhCN": "ÿc@击中的生命低于 15% 的敌人会立即死亡\n造成 150% 武器伤害并施加 100% 物理抗性削弱效果\n击杀时有 33% 的几率眩晕附近的所有敌人，",
         "zhTW": "ÿc@擊中的生命值低於 15% 的敵人會立即死亡\n造成 150% 武器傷害並施加 100% 物理抗性削弱效果\n擊殺時有 33% 的機率眩暈附近的所有敵人，"
     },
     {
@@ -10876,7 +10876,7 @@
         "plPL": "Każda złapana siekiera zwiększa premię do krwawienia o 4%, do 100%\nMasz 10% szans przy trafieniu na rzucenie siekierą, która zadaje 100% obrażeń od broni i wraca\nZyskaj 1%-2% obrażeń od krwawienia na 0,4 sekundy za każdy 1% zabójczego uderzenia powyżej limitu",
         "ptBR": "Cada machado apanhado aumenta o bônus de sangramento em 4%, até 100%\nVocê tem 10% de chance ao atingir de arremessar um machado que causa 100% de dano de arma e retorna\nGanhe 1%-2% de dano de sangramento por 0,4 segundos para cada 1% de golpe mortal acima do limite",
         "ruRU": "Каждый пойманный топор усиливает бонус кровотечения на 4%, до 100%\n10% шанс при ударе метнуть топор, наносящий 100% урона оружия и возвращающийся к вам\nДает 1%–2% урона кровотечением за 0,4 сек. за каждый 1% смертельного удара сверх предела",
-        "zhCN": "接住的每把斧头使出血加成提高 4%，最多 100%\n击中时有 10% 的机率接连投掷一把造成 100% 武器伤害并返回的斧头\n超过上限的每 1% 致命打击，获得持续 0.4 秒的 1%-2% 出血伤害",
+        "zhCN": "接住的每把斧头使出血加成提高 4%，最多 100%\n击中时有 10% 的几率接连投掷一把造成 100% 武器伤害并返回的斧头\n超过上限的每 1% 致命打击，获得持续 0.4 秒的 1%-2% 出血伤害",
         "zhTW": "接住的每把斧頭使出血加成提高 4%，最多 100%\n擊中時有 10% 的機率接連投擲一把造成 100% 武器傷害並返回的斧頭\n超過上限的每 1% 致命打擊，獲得持續 0.4 秒的 1%-2% 出血傷害"
     },
     {
@@ -10893,7 +10893,7 @@
         "plPL": "Zyskaj 1 życia i many za każdy punkt twoich najniższych obrażeń od czarów żywiołów\nZyskaj 1% całkowitych obrażeń od czarów za każdy niewykorzystany punkt umiejętności",
         "ptBR": "Ganhe 1 de vida e mana para cada ponto do seu menor dano de feitiço elemental\nGanhe 1% de dano de feitiço total para cada ponto de habilidade não gasto",
         "ruRU": "Получите 1 к здоровью и мане за каждую единицу вашего наименьшего урона заклинаний стихий\nПолучите 1% к общему урону заклинаний за каждое неиспользованное очко навыков",
-        "zhCN": "你的最低元素技能伤害每有 1 点，获得 1 点生命值和法力值\n每有 1 点未使用的技能点数，获得 1% 总技能伤害",
+        "zhCN": "你的最低元素技能伤害每有 1 点，获得 1 点生命和法力值\n每有 1 点未使用的技能点数，获得 1% 总技能伤害",
         "zhTW": "你的最低元素技能傷害每有 1 點，獲得 1 點生命值和法力值\n每有 1 點未使用的技能點數，獲得 1% 總技能傷害"
     },
     {
@@ -10910,7 +10910,7 @@
         "plPL": "Co 9 sekund zyskujesz 100% całkowitych obrażeń od ataku na 3 sekundy\nZyskaj 1% uników za każde 2% brakującego życia, ale twoja całkowita obrona zostaje zmniejszona o 100%",
         "ptBR": "A cada 9 segundos, ganhe 100% de dano de ataque total por 3 segundos\nGanhe 1% de esquiva para cada 2% de vida perdida, mas sua defesa total é reduzida em 100%",
         "ruRU": "Каждые 9 сек. дает +100% к общему урону атак на 3 сек.\nДает +1% к уклонению за каждые 2% недостающего здоровья, но общая защита снижена на 100%",
-        "zhCN": "每 9 秒获得 100% 总攻击伤害，持续 3 秒\n每损失 2% 生命值获得 1% 闪避，但你的总防御力降低 100%",
+        "zhCN": "每 9 秒获得 100% 总攻击伤害，持续 3 秒\n每损失 2% 生命获得 1% 闪避，但你的总防御力降低 100%",
         "zhTW": "每 9 秒獲得 100% 總攻擊傷害，持續 3 秒\n每損失 2% 生命值獲得 1% 閃避，但你的總防禦力降低 100%"
     },
     {
@@ -10944,7 +10944,7 @@
         "plPL": "ÿc@na trafienie krytyczne zadające 2% dodatkowych całkowitych obrażeń za każdy 1% zabójczego uderzenia\nZyskaj stos duszy przy zabójstwie. Przy 100 stosach masz 25% szans",
         "ptBR": "ÿc@para acerto crítico de 2% de dano total bônus para cada 1% de golpe mortal\nGanhe um acúmulo de alma ao matar. Com 100 acúmulos, você tem 25% de chance",
         "ruRU": "ÿc@нанести критический удар с бонусом +2% к общему урону за каждый 1% смертельного удара\nДает эффект души при убийстве. При 100 эффектах есть 25% шанс",
-        "zhCN": "ÿc@每拥有 1% 致命打击，造成的暴击额外获得 2% 总伤害加成\n击杀时获得一层灵魂计数。达到 100 层时，你有 25% 的机率",
+        "zhCN": "ÿc@每拥有 1% 致命打击，造成的暴击额外获得 2% 总伤害加成\n击杀时获得一层灵魂计数。达到 100 层时，你有 25% 的几率",
         "zhTW": "ÿc@每擁有 1% 致命打擊，造成的暴擊額外獲得 2% 總傷害加成\n擊殺時獲得一層靈魂計數。達到 100 層時，你有 25% 的機率"
     },
     {
@@ -10978,7 +10978,7 @@
         "plPL": "ÿc@maksymalnego życia po śmierci dla pobliskich sojuszników\nWszystkie twoje przywołania przyznają 1% całkowitych obrażeń na każde 250 ich",
         "ptBR": "ÿc@vida máxima ao morrer para aliados próximos\nTodas as suas invocações concedem 1% de dano total para cada 250 de sua",
         "ruRU": "ÿc@максимального здоровья после смерти ближайшим союзникам\nВсе ваши призываемые существа дают +1% к общему урону за каждые 250 ед. их",
-        "zhCN": "ÿc@死亡时附近盟友的最大生命值\n你所有的召唤物每拥有 250 点自身的，便提供 1% 总伤害：",
+        "zhCN": "ÿc@死亡时附近盟友的生命最大值\n你所有的召唤物每拥有 250 点自身的，便提供 1% 总伤害：",
         "zhTW": "ÿc@死亡時附近盟友的最大生命值\n你所有的召喚物每擁有 250 點自身的，便提供 1% 總傷害："
     },
     {
@@ -10995,7 +10995,7 @@
         "plPL": "ÿc@5% + 1% szansy na każde 1000 obrażeń od błyskawic na zadanie dodatkowych 100% obrażeń od broni\n5% szansy na zamrożenie (w tym bossów) na 0,04 sekundy na każde 1000 obrażeń od zimna\nWrogowie tracą 1% odporności na żywioły na każde 500 obrażeń od ognia",
         "ptBR": "ÿc@5% + 1% de chance para cada 1000 de dano elétrico de causar 100% de dano de arma adicional\n5% de chance de congelar (incluindo chefes) por 0,04 segundos para cada 1000 de dano gélido\nOs inimigos perdem 1% de resistências elementares para cada 500 de dano de fogo",
         "ruRU": "ÿc@5% + 1% шанс за каждые 1000 урона молнией нанести доп. 100% урона оружия\n5% шанс заморозить (включая боссов) на 0,04 сек. за каждые 1000 урона холодом\nВраги теряют 1% сопротивления стихиям за каждые 500 урона огнем",
-        "zhCN": "ÿc@每拥有 1000 点闪电伤害，有 5% + 1% 的机率额外造成 100% 武器伤害\n每拥有 1000 点冰霜伤害，有 5% 的机率冰冻敌人（包括头目），持续 0.04 秒\n每拥有 500 点火焰伤害，使敌人降低 1% 元素抗性",
+        "zhCN": "ÿc@每拥有 1000 点闪电伤害，有 5% + 1% 的几率额外造成 100% 武器伤害\n每拥有 1000 点冰霜伤害，有 5% 的几率冰冻敌人（包括头目），持续 0.04 秒\n每拥有 500 点火焰伤害，使敌人降低 1% 元素抗性",
         "zhTW": "ÿc@每擁有 1000 點閃電傷害，有 5% + 1% 的機率額外造成 100% 武器傷害\n每擁有 1000 點冰霜傷害，有 5% 的機率冰凍敵人（包括頭目），持續 0.04 秒\n每擁有 500 點火焰傷害，使敵人降低 1% 元素抗性"
     },
     {
@@ -11029,7 +11029,7 @@
         "plPL": "ale tracisz 20% maksymalnej many przy tym rzuceniu\nkażde 100 maksymalnej many, gdy twoja obecna mana wynosi 20% lub więcej,\nTwoje zaklęcia mają 25% szansy na trafienie krytyczne dające 1% premii do całkowitych obrażeń za",
         "ptBR": "mas você perde 20% do mana máximo ao conjurar\na cada 100 de mana máximo enquanto seu mana atual for de 20% ou mais,\nSeus feitiços têm 25% de chance de causar acerto crítico para 1% de bônus de dano total para",
         "ruRU": "но вы теряете 20% максимальной маны при таком применении\nкаждые 100 ед. макс. маны, пока текущая мана не ниже 20%,\nВаши заклинания имеют 25% шанс нанести критический удар с бонусом +1% к общему урону за",
-        "zhCN": "但施放时会失去 20% 的最大法力值\n当当前法力值为 20% 或更高时，每 100 点最大法力值，\n你的法术有 25% 的机率造成暴击，获得 1% 的总伤害加成，持续",
+        "zhCN": "但施放时会失去 20% 的最大法力值\n当当前法力值为 20% 或更高时，每 100 点最大法力值，\n你的法术有 25% 的几率造成暴击，获得 1% 的总伤害加成，持续",
         "zhTW": "但施放時會失去 20% 的最大法力值\n當當前法力值為 20% 或更高時，每 100 點最大法力值，\n你的法術有 25% 的機率造成暴擊，獲得 1% 的總傷害加成，持續"
     },
     {
@@ -11080,7 +11080,7 @@
         "plPL": "Obrażenia kruków skalują się z obrażeniami przywołań\nktóry może zaatakować wrogów do 5 razy przed zniknięciem\nMasz 5% szansy na przyzwanie zjadliwego kruka przy trafieniu",
         "ptBR": "O dano dos corvos escalona com o dano de invocação\nque pode atacar inimigos até 5 vezes antes de desaparecer\nVocê tem 5% de chance de invocar um corvo feroz ao acertar",
         "ruRU": "Урон воронов зависит от урона призываемых существ\nкоторый может атаковать врагов до 5 раз перед исчезновением\nУ вас есть 5% шанс призвать свирепого ворона при ударе",
-        "zhCN": "乌鸦的伤害受召唤物伤害加成\n在消失前最多可攻击敌人 5 次的凶猛乌鸦\n你在击中时有 5% 的机率召唤一只",
+        "zhCN": "乌鸦的伤害受召唤物伤害加成\n在消失前最多可攻击敌人 5 次的凶猛乌鸦\n你在击中时有 5% 的几率召唤一只",
         "zhTW": "烏鴉的傷害受召喚物傷害加成\n在消失前最多可攻擊敵人 5 次的兇猛烏鴉\n你在擊中時有 5% 的機率召喚一隻"
     },
     {
@@ -11097,7 +11097,7 @@
         "plPL": "przy uderzeniu, zadając 25% obrażeń od broni\nMasz 1% szansy na uwolnienie zbieżnej nowej duchów\nZyskujesz obrażenia od magii do ataków równe twoim obrażeniom od ognia do ataków",
         "ptBR": "ao acertar, causando 25% do dano da arma\nVocê tem 1% de chance de liberar uma nova espiritual convergente\nGanhe dano mágico em ataques igual ao seu dano de fogo em ataques",
         "ruRU": "при ударе, наносящее 25% урона оружия\n1% шанс выпустить сходящееся кольцо духов\nДает магический урон к атакам, равный вашему урону огнем к атакам",
-        "zhCN": "击中时，造成 25% 的武器伤害\n你有 1% 的机率释放汇聚的灵魂新星\n获得等同于你攻击附加火焰伤害的攻击附加魔法伤害",
+        "zhCN": "击中时，造成 25% 的武器伤害\n你有 1% 的几率释放汇聚的灵魂新星\n获得等同于你攻击附加火焰伤害的攻击附加魔法伤害",
         "zhTW": "擊中時，造成 25% 的武器傷害\n你有 1% 的機率釋放匯聚的靈魂新星\n獲得等同於你攻擊附加火焰傷害的攻擊附加魔法傷害"
     },
     {
@@ -11199,7 +11199,7 @@
         "plPL": "Liczba pocisków wzrasta, im niższe jest twoje życie\nktóry wystrzeliwuje ogniste pociski w pobliskich wrogów, zadając 25% obrażeń od broni jako ogień\nCo sekundę pojawiają się pogorzeliska. Dotknięcie jednego otwiera demoniczny portal",
         "ptBR": "O número de projéteis aumenta quanto menor for sua vida\nque lança projéteis de fogo em inimigos próximos causando 25% do dano da arma como fogo\nBrasas aparecem a cada segundo. Tocar em uma abre um portal demoníaco",
         "ruRU": "Чем ниже ваше здоровье, тем больше снарядов\nвыпускающий огненные заряды в ближайших врагов на 25% урона оружия огнем\nКаждую секунду появляются угли. Прикосновение к ним открывает демонический портал,",
-        "zhCN": "生命值越低，飞弹数量越多\n向附近的敌人发射火弹，造成 25% 武器伤害的火焰伤害\n每秒出现灰烬。触碰灰烬会打开一个恶魔传送门",
+        "zhCN": "生命越低，飞弹数量越多\n向附近的敌人发射火弹，造成 25% 武器伤害的火焰伤害\n每秒出现灰烬。触碰灰烬会打开一个恶魔传送门",
         "zhTW": "生命值越低，飛彈數量越多\n向附近的敵人發射火彈，造成 25% 武器傷害的火焰傷害\n每秒出現灰燼。觸碰灰燼會打開一個惡魔傳送門"
     },
     {
@@ -11233,7 +11233,7 @@
         "plPL": "odporności, gdy się nie poruszasz lub podczas podtrzymywania\nZyskujesz 2%-5% obrażeń od krwawienia w ciągu 3 sekund za każdy 1% fizycznej\nwłócznia obrażeń przy ataku wręcz, która ogłusza na 1 sekundę\nMasz 100% szansy na wystrzelenie przenikającej włóczni o 200% obrażeń broni",
         "ptBR": "resistência enquanto parado ou canalizando\nVocê ganha 2%-5% de dano de sangramento ao longo de 3 segundos para cada 1% físico\nlança de dano no ataque corpo a corpo que atordoa por 1 segundo\nVocê tem 100% de chance de lançar uma lança penetrante de 200% do dano da arma",
         "ruRU": "сопротивления, пока вы не двигаетесь или поддерживаете умение\nВы получаете 2%–5% урона кровотечением за 3 сек. за каждый 1% физического\nкопье на 200% урона оружия, оглушающее на 1 сек.\n100% шанс при атаке в ближнем бою выпустить пронзающее",
-        "zhCN": "静止或引导时的抗性\n每 1% 物理抗性，获得 3 秒内 2%-5% 的流血伤害\n近战攻击时发射造成伤害的长矛，使目标昏迷 1 秒\n你有 100% 的机率发射一把穿透性的、造成 200% 武器伤害的",
+        "zhCN": "静止或引导时的抗性\n每 1% 物理抗性，获得 3 秒内 2%-5% 的流血伤害\n近战攻击时发射造成伤害的长矛，使目标昏迷 1 秒\n你有 100% 的几率发射一把穿透性的、造成 200% 武器伤害的",
         "zhTW": "靜止或引導時的抗性\n每 1% 物理抗性，獲得 3 秒內 2%-5% 的流血傷害\n近戰攻擊時發射造成傷害的長矛，使目標昏迷 1 秒\n你有 100% 的機率發射一把穿透性的、造成 200% 武器傷害的"
     },
     {
@@ -11284,7 +11284,7 @@
         "plPL": "kumuluje się w nieskończoność i resetuje po zabiciu wroga\n2% odporności na ogień na 2 sekundy przy trafieniu. Ten efekt\nMasz 20% szansy na uzyskanie 1% przebicia odporności na trucizny i utratę",
         "ptBR": "acumula indefinidamente e é redefinido ao matar um inimigo\n2% de resistência ao fogo por 2 segundos ao acertar. Este efeito\nVocê tem 20% de chance de ganhar 1% de penetração de veneno e perder",
         "ruRU": "суммируется бесконечно и сбрасывается при убийстве врага\n2% сопротивления огню на 2 сек. при ударе. Этот эффект\n20% шанс получить +1% к пробиванию яда и потерять",
-        "zhCN": "可无限叠加，击杀敌人时重置\n击中时在 2 秒内失去 2% 火焰抗性。此效果\n你有 20% 的机率获得 1% 毒素穿透，并",
+        "zhCN": "可无限叠加，击杀敌人时重置\n击中时在 2 秒内失去 2% 火焰抗性。此效果\n你有 20% 的几率获得 1% 毒素穿透，并",
         "zhTW": "可無限疊加，擊殺敵人時重置\n擊中時在 2 秒內失去 2% 火焰抗性。此效果\n你有 20% 的機率獲得 1% 毒素穿透，並"
     },
     {
@@ -11301,7 +11301,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Rzucaniu Umiejętności",
         "ptBR": "%d%% Chance to Cast Level %d %s ao Conjurar uma Habilidade",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при использовании умения",
-        "zhCN": "%d%% 机率在你施放技能时施放等级 %d %s",
+        "zhCN": "%d%% 几率在你施放技能时施放等级 %d %s",
         "zhTW": "%d%% 機率在你施放技能時施放等級 %d %s"
     },
     {
@@ -11369,7 +11369,7 @@
         "plPL": "Maksymalna liczba ładunków: 500\nMaksymalna liczba wilków to 1\nTwoje kruki zyskują 5% obrażeń od błyskawic, ale tracą 1% maksymalnego życia na sekundę",
         "ptBR": "Acumulações máximas: 500\nO número máximo de lobos é 1\nSeus corvos ganham 5% de dano de raio, mas perdem 1% de vida máxima por segundo",
         "ruRU": "Макс. эффектов: 500\nМаксимальное число волков: 1\nВаши вороны получают +5% к урону молнией, но теряют 1% макс. здоровья в секунду",
-        "zhCN": "最大层数：500\n狼的最大数量为 1\n你的乌鸦获得 5% 闪电伤害，但每秒失去 1% 最大生命值",
+        "zhCN": "最大层数：500\n狼的最大数量为 1\n你的乌鸦获得 5% 闪电伤害，但每秒失去 1% 生命最大值",
         "zhTW": "最大層數：500\n狼的最大數量為 1\n你的烏鴉獲得 5% 閃電傷害，但每秒失去 1% 最大生命值"
     },
     {
@@ -11403,7 +11403,7 @@
         "plPL": "przy trafieniu, zadając 125% obrażeń broni na sekundę jako obrażenia od ognia\nPrzy maksymalnych ładunkach masz 5% szansę na przywołanie ognia pod wrogami\nZyskaj 10% przebicia odporności na ogień na sekundę, gdy nie jesteś w bezruchu, do 50%",
         "ptBR": "ao golpear, causando 125% de dano de arma por segundo como dano de fogo\nNo máximo de acumulações, você tem 5% de chance de invocar fogo abaixo dos inimigos\nGanhe 10% de perfuração de fogo por segundo enquanto não estiver estacionário, até 50%",
         "ruRU": "при ударе, наносящий 125% урона оружия в секунду огнем\nПри максимуме эффектов есть 5% шанс призвать пламя под врагами\nДает +10% к пробиванию огня в секунду во время движения, вплоть до 50%",
-        "zhCN": "击中时，每秒造成 125% 武器伤害的火焰伤害\n达到最大层数时，你有 5% 机率在敌人脚下召唤火焰\n移动时每秒获得 10% 火焰穿透，最高 50%",
+        "zhCN": "击中时，每秒造成 125% 武器伤害的火焰伤害\n达到最大层数时，你有 5% 几率在敌人脚下召唤火焰\n移动时每秒获得 10% 火焰穿透，最高 50%",
         "zhTW": "擊中時，每秒造成 125% 武器傷害的火焰傷害\n達到最大層數時，你有 5% 機率在敵人腳下召喚火焰\n移動時每秒獲得 10% 火焰穿透，最高 50%"
     },
     {
@@ -11437,7 +11437,7 @@
         "plPL": "Ciągłe rzucanie zwiększa szansę, moc i drenaż\ndo 225% całkowitych obrażeń od zaklęć, szybko drenując życie i manę\nPodczas rzucania masz 50% szansę na ukierunkowanie swojej duszy, zyskując",
         "ptBR": "O conjurar contínuo aumenta a chance, o poder e o dreno\naté 225% de dano total de magia enquanto drena rapidamente vida e mana\nAo conjurar, você tem 50% de chance de canalizar sua alma, ganhando",
         "ruRU": "Непрерывное применение увеличивает шанс, силу и истощение\nдо +225% к общему урону заклинаний, стремительно расходуя здоровье и ману\nПри применении умений есть 50% шанс направить свою душу, получая",
-        "zhCN": "持续施法会增加机率、威力与消耗\n最高可达 225% 总法术伤害，同时迅速消耗生命与法力\n施法时，你有 50% 的机率引导你的灵魂，获得",
+        "zhCN": "持续施法会增加几率、威力与消耗\n最高可达 225% 总法术伤害，同时迅速消耗生命与法力\n施法时，你有 50% 的几率引导你的灵魂，获得",
         "zhTW": "持續施法會增加機率、威力與消耗\n最高可達 225% 總法術傷害，同時迅速消耗生命與法力\n施法時，你有 50% 的機率引導你的靈魂，獲得"
     },
     {
@@ -11488,7 +11488,7 @@
         "plPL": "nova kolców, gdy otrzymasz dowolne obrażenia\nMasz niewielką szansę na uwolnienie 200% obrażeń broni\nZyskujesz 1%-2% obrażeń od krwawienia w ciągu 1 sekundy za każde 50 punktów statystyki otrzymywanych obrażeń przez atakującego",
         "ptBR": "nova de espinhos ao sofrer qualquer dano\nVocê tem una pequena chance de liberar 200% de dano de arma\nVocê ganha 1%-2% de dano de sangramento ao longo de 1 segundo por 50 do atributo de dano recebido pelo atacante",
         "ruRU": "кольцо шипов при получении любого урона\nНебольшой шанс выпустить на 200% урона оружия\nДает 1%–2% урона кровотечением за 1 сек. за каждые 50 ед. урона атакующему",
-        "zhCN": "受到任何伤害时施放尖刺新星\n你有很小机率释放 200% 武器伤害\n每有 50 点攻击者受到伤害属性，即可在 1 秒内获得 1%-2% 流血伤害",
+        "zhCN": "受到任何伤害时施放尖刺新星\n你有很小几率释放 200% 武器伤害\n每有 50 点攻击者受到伤害属性，即可在 1 秒内获得 1%-2% 流血伤害",
         "zhTW": "受到任何傷害時施放尖刺新星\n你有很小機率釋放 200% 武器傷害\n每有 50 點攻擊者受到傷害屬性，即可在 1 秒內獲得 1%-2% 流血傷害"
     },
     {
@@ -11505,7 +11505,7 @@
         "plPL": "oraz 5 regeneracji życia za każdy 1% kradzieży życia\nStanie w kałuży krwi daje 20% kradzieży życia na sekundę, do 100%\nMasz 25% szansy na otworzenie kałuż krwi wokół wrogów przy ataku wręcz",
         "ptBR": "e 5 de regeneração de vida por 1% de roubo de vida\nFicar em uma poça de sangue concede 20% de roubo de vida por segundo, até 100%\nVocê tem 25% de chance de abrir poças de sangue ao redor dos inimigos em ataques corpo a corpo",
         "ruRU": "и 5 восполнения здоровья за каждый 1% похищения здоровья\nНахождение в кровавой луже дает +20% похищения здоровья в секунду, до 100%\n25% шанс создать кровавые лужи вокруг врагов при атаке в ближнем бою",
-        "zhCN": "且每 1% 生命偷取提供 5 点生命恢复\n站在血池中每秒获得 20% 生命偷取，最高 100%\n近战攻击时有 25% 机率在敌人周围开启血池",
+        "zhCN": "且每 1% 生命偷取提供 5 点生命恢复\n站在血池中每秒获得 20% 生命偷取，最高 100%\n近战攻击时有 25% 几率在敌人周围开启血池",
         "zhTW": "且每 1% 生命偷取提供 5 點生命恢復\n站在血池中每秒獲得 20% 生命偷取，最高 100%\n近戰攻擊時有 25% 機率在敵人周圍開啟血池"
     },
     {
@@ -11522,7 +11522,7 @@
         "plPL": "albo 25% obrażeń broni jako zimno, albo obrażenia od zaklęć zimna w zależności od wyzwalacza\nWiatry zamrażają wrogów na 1 sekundę (czas zwiększa się dzięki przebiciu zimna) i zadają\nMasz 5% szansę na uwolnienie lodowych wiatrów przy ataku wręcz lub rzuceniu umiejętności",
         "ptBR": "ou 25% de dano de arma como gelo ou dano de magia de gelo com base no gativo\nOs ventos congelam os inimigos por 1 segundo, aumentados pela perfuração de gelo, e causam\nVocê tem 5% de chance de liberar ventos congelantes ao desferir um ataque corpo a corpo ou conjurar uma habilidade",
         "ruRU": "либо 25% урона оружия холодом, либо урон заклинания холода в зависимости от срабатывания\nВетры замораживают любых врагов на 1 сек. (усиливается пробиванием холода) и наносят\n5% шанс высвободить ледяные ветры при атаке в ближнем бою или применении умения",
-        "zhCN": "根据触发条件造成 25% 武器伤害的冰冷伤害或冰冷法术伤害\n寒风会将敌人冻结 1 秒（受冰冷穿透加成），并造成\n近战攻击或施放技能时，你有 5% 机率释放冰冷之风",
+        "zhCN": "根据触发条件造成 25% 武器伤害的冰霜伤害或冰霜法术伤害\n寒风会将敌人冻结 1 秒（受冰霜穿透加成），并造成\n近战攻击或施放技能时，你有 5% 几率释放冰霜之风",
         "zhTW": "根據觸發條件造成 25% 武器傷害的冰冷傷害或冰冷法術傷害\n寒風會將敵人凍結 1 秒（受冰冷穿透加成），並造成\n近戰攻擊或施放技能時，你有 5% 機率釋放冰冷之風"
     },
     {
@@ -11658,7 +11658,7 @@
         "plPL": "otaczających wrogów i leczy cię o 5% maksymalnego życia za każdego trafionego wroga\nPo 3 sekundach krucyfiks eksploduje na odłamki, które zadają 200% obrażeń broni\nMasz 7% szansę na wyczarowanie demonicznego krucyfiksu w pobliżu celu przy trafieniu",
         "ptBR": "aos inimigos ao redor e cura você em 5% da vida máxima por cada inimigo atingido\nApós 3 segundos, o crucifixo explode em estilhaços que causam 200% de dano de arma a\nVocê tem 7% de chance de conjurar um crucifixo demoníaco perto do alvo ao golpear",
         "ruRU": "окружающим врагам и исцеляя вас на 5% от макс. здоровья за каждого пораженного врага\nЧерез 3 сек. распятие взрывается осколками, нанося 200% урона оружия\n7% шанс сотворить демоническое распятие рядом с целью при ударе",
-        "zhCN": "周围的敌人并为你恢复每击中一个敌人 5% 最大生命值\n3 秒后，十字架会爆炸成碎片，对其造成 200% 武器伤害\n击中时有 7% 机率在目标附近召唤一个恶魔十字架",
+        "zhCN": "周围的敌人并为你恢复每击中一个敌人 5% 生命最大值\n3 秒后，十字架会爆炸成碎片，对其造成 200% 武器伤害\n击中时有 7% 几率在目标附近召唤一个恶魔十字架",
         "zhTW": "周圍的敵人並為你恢復每擊中一個敵人 5% 最大生命值\n3 秒後，十字架會爆炸成碎片，對其造成 200% 武器傷害\n擊中時有 7% 機率在目標附近召喚一個惡魔十字架"
     },
     {
@@ -11675,7 +11675,7 @@
         "plPL": "obrażeń od ataku na każde 50 pkt. siły\nMasz 10% szansy na trafienie krytyczne zadające 1% dodatkowych całkowitych obrażeń fizycznych",
         "ptBR": "dano de ataque para cada 50 de força\nVocê tem 10% de chance de dar um acerto crítico para 1% de dano físico total bônus",
         "ruRU": "физического урона атак за каждые 50 ед. силы\n10% шанс нанести критический удар с бонусом +1% к общему",
-        "zhCN": "每 50 点力量额外增加物理攻击伤害\n你有 10% 机率造成 1% 额外总物理",
+        "zhCN": "每 50 点力量额外增加物理攻击伤害\n你有 10% 几率造成 1% 额外总物理",
         "zhTW": "每 50 點力量額外增加物理攻擊傷害\n你有 10% 機率造成 1% 額外總物理"
     },
     {
@@ -11709,7 +11709,7 @@
         "plPL": "Masz 35% szansy na wyzwolenie Żelaznej dziewicy przy ataku wręcz\nredukcji obrażeń na sekundę, do 3 sekund. Ruch resetuje premię\nZyskaj 2000 obrażeń zadawanych atakującemu oraz 100 obrażeń fizycznych i magicznych",
         "ptBR": "Você tem 35% de chance de libertar Dama de Ferro ao atacar em corpo a corpo\nredução de dano por segundo, até 3 segundos. Mover-se redefine o bônus\nGanhe 2000 de dano ao atacante e 100 de dano físico e mágico",
         "ruRU": "35% шанс применить 'Железную деву' при атаке в ближнем бою\nснижения урона в секунду (до 3 сек.). Движение сбрасывает бонус\nДает 2000 урона атакующему и 100 ед. физического и магического",
-        "zhCN": "近战攻击时有 35% 机率释放铁娘子\n每秒伤害减免，最多持续 3 秒。移动会重置此加成\n获得 2000 点攻击者受到伤害（刺针），以及 100 点物理与魔法",
+        "zhCN": "近战攻击时有 35% 几率释放铁娘子\n每秒伤害减免，最多持续 3 秒。移动会重置此加成\n获得 2000 点攻击者受到伤害（刺针），以及 100 点物理与魔法",
         "zhTW": "近戰攻擊時有 35% 機率釋放鐵娘子\n每秒傷害減免，最多持續 3 秒。移動會重置此加成\n獲得 2000 攻擊者受到傷害以及 100 物理與魔法"
     },
     {
@@ -11726,7 +11726,7 @@
         "plPL": "100% obrażeń od broni i wracają do ciebie\nMasz 35% szansy na wypuszczenie 5 igieł zadających\nZręczność nie zapewnia już skuteczności ataku\nZyskujesz 1%-2% obrażeń od krwawienia w ciągu 1 sekundy na każde 5 pkt. zręczności",
         "ptBR": "100% de dano de arma e retornam para você\nVocê tem 35% de chance de disparar 5 agulhas causando\nDestreza não concede mais taxa de ataque\nVocê ganha 1%-2% de dano de sangramento ao longo de 1 segundo para cada 5 de destreza",
         "ruRU": "100% урона оружия и возвращающихся к вам\n35% шанс выпустить 5 игл, наносящих\nЛовкость больше не дает рейтинг атаки\nДает 1%–2% урона кровотечением за 1 сек. за каждые 5 ед. ловкости",
-        "zhCN": "100% 武器伤害并返回你身边\n你有 35% 机率释放 5 根针，造成\n敏捷不再提供攻击命中率\n每 5 点敏捷可使你获得 1%-2% 流血伤害，持续 1 秒",
+        "zhCN": "100% 武器伤害并返回你身边\n你有 35% 几率释放 5 根针，造成\n敏捷不再提供攻击命中率\n每 5 点敏捷可使你获得 1%-2% 流血伤害，持续 1 秒",
         "zhTW": "100% 武器傷害並返回你的手中\n你有 35% 機率發射 5 根針，造成\n敏捷不再提供攻擊準確率\n每 5 點敏捷在 1 秒內獲得 1%-2% 流血傷害"
     },
     {
@@ -11760,7 +11760,7 @@
         "plPL": "Zyskaj 1-2 obrażeń od zimna do ataków na każdy 1% odporności na zimno\nZmniejsza odporność wrogów na zimno o 0,5% przy trafieniu, do 50%\nwrogów, zadając 25% obrażeń od broni jako obrażenia od zimna i wracają do ciebie\nMasz 35% szansy na wyzwolenie lodowych pocisków przy ataku wręcz, które szukają",
         "ptBR": "Ganhe 1-2 de dano de frio para ataques para cada 1% de resistência ao frio\nReduce a resistência ao frio dos inimigos em 0,5% ao acertar, até 50%\ninimigos, causando 25% de dano de arma como frio e retornam para você\nVocê tem 35% de chance de disparar projéteis gélidos ao atacar em corpo a corpo que buscam",
         "ruRU": "Дает 1–2 ед. урона холодом к атакам за каждый 1% сопротивления холоду\nСнижает сопротивление холоду у врагов на 0,5% при ударе, до 50%\nврагов, нанося 25% урона оружия холодом, и возвращаются к вам\n35% шанс при атаке в ближнем бою выпустить ледяные заряды, которые ищут",
-        "zhCN": "每 1% 冰霜抗性，攻击获得 1-2 点冰霜伤害\n击中时降低敌人 0.5% 冰霜抗性，最多降低 50%\n敌人，造成 25% 武器伤害的冰霜伤害并返回你身边\n近战攻击时有 35% 机率释放可追踪的冰霜弹",
+        "zhCN": "每 1% 冰霜抗性，攻击获得 1-2 点冰霜伤害\n击中时降低敌人 0.5% 冰霜抗性，最多降低 50%\n敌人，造成 25% 武器伤害的冰霜伤害并返回你身边\n近战攻击时有 35% 几率释放可追踪的冰霜弹",
         "zhTW": "每 1% 冰霜抗性使攻擊獲得 1-2 冰霜傷害\n擊中時降低敵人 0.5% 冰霜抗性，最多 50%\n敵人，造成 25% 武器傷害的冰霜傷害並返回你的手中\n近戰攻擊時有 35% 機率釋放追蹤性冰箭，尋找"
     },
     {
@@ -11777,7 +11777,7 @@
         "plPL": "który zadaje o 1% więcej całkowitych obrażeń na każde 10 pkt. energii\nburzę przy trafieniu, zadając niszczycielskie obrażenia magiczne\nMasz 1% szansy na wyzwolenie złośliwego ducha",
         "ptBR": "que causa 1% a mais de dano total para cada 10 de energia\ntempestade ao acertar, causando dano mágico devastador\nVocê tem 1% de chance de libertar um espírito malévolo",
         "ruRU": "наносящую на 1% больше общего урона за каждые 10 ед. энергии\nбурю при ударе, наносящую сокрушительный магический урон и\n1% шанс выпустить злобную духовную",
-        "zhCN": "每 10 点能量可使该技能造成的总伤害提升 1%\n击中时引发风暴，造成毁灭性的魔法伤害\n你有 1% 机率释放一个邪灵",
+        "zhCN": "每 10 点能量可使该技能造成的总伤害提升 1%\n击中时引发风暴，造成毁灭性的魔法伤害\n你有 1% 几率释放一个邪灵",
         "zhTW": "每 10 點能量增加 1% 總傷害\n擊中時召喚風暴，造成毀滅性的魔法傷害\n你有 1% 機率釋放邪惡怨靈"
     },
     {
@@ -11845,7 +11845,7 @@
         "plPL": "całkowitych obrażeń za każdy 1% zdobywanego doświadczenia\nTwoje zaklęcia mają 15% szans na trafienie krytyczne i zadają o 1% więcej",
         "ptBR": "de dano total para cada 1% de experiência obtida\nSeus feitiços têm 15% de chance de causar acerto crítico com 1% a mais",
         "ruRU": "1% общего урона за каждый 1% получаемого опыта\nВаши заклинания имеют 15% шанс нанести критический удар и получают",
-        "zhCN": "你的法术有 15% 机率造成暴击，且每有 1% 经验获取，总伤害提高 1%",
+        "zhCN": "你的法术有 15% 几率造成暴击，且每有 1% 经验获取，总伤害提高 1%",
         "zhTW": "且每有 1% 經驗獲取，總傷害提高 1%\n你的法術有 15% 機率造成暴擊，"
     },
     {
@@ -11862,7 +11862,7 @@
         "plPL": "Zyskujesz 50-100 obrażeń od magii do ataków za każdą duszę na 3 sekundy, kumulując efekt do 50 razy\nuwolnienie ich dusz i zadanie 100% obrażeń broni jako obrażeń od magii.\nMasz 20% szans przy ataku wręcz na odkupienie wszystkich pobliskich wrogów,",
         "ptBR": "Você ganha 50-100 de dano mágico aos ataques por alma durante 3 segundos, acumulando até 50 vezes\nlibertando suas almas e causando 100% do dano da arma como dano mágico.\nVocê tem 20% de chance ao atacar corpo a corpo de redimir todos os inimigos próximos,",
         "ruRU": "магического урона к атакам за каждую душу на 3 сек., суммируется до 50 раз\nосвобождая их души и нанося 100% урона оружия магией. Вы получаете 50–100\n20% шанс искупить всех ближайших врагов при атаке в ближнем бою,",
-        "zhCN": "近战攻击时有 20% 机率救赎附近所有敌人，释放他们的灵魂并造成 100% 武器伤害的魔法伤害。每个灵魂使你的攻击获得 50-100 点魔法伤害，持续 3 秒，最多可堆叠 50 层",
+        "zhCN": "近战攻击时有 20% 几率救赎附近所有敌人，释放他们的灵魂并造成 100% 武器伤害的魔法伤害。每个灵魂使你的攻击获得 50-100 点魔法伤害，持续 3 秒，最多可堆叠 50 层",
         "zhTW": "每個靈魂使你的攻擊獲得 50-100 點魔法傷害，持續 3 秒，最多可堆疊 50 層\n釋放他們的靈魂並造成 100% 武器傷害的魔法傷害。\n近戰攻擊時有 20% 機率救贖附近所有敵人，"
     },
     {
@@ -11879,7 +11879,7 @@
         "plPL": "2 sekundy 100% całkowitych obrażeń fizycznych, 75% uniku lub 100% całkowitych obrażeń od zaklęć\nPo zabiciu wroga masz 5% szans na uzyskanie na",
         "ptBR": "2 segundos 100% de dano físico total, 75% de esquiva ou 100% de dano mágico total\nAo matar um inimigo, você tem 5% de chance de ganhar por",
         "ruRU": "75% уклонения или +100% к общему урону заклинаний на 2 сек.\n5% шанс при убийстве получить +100% к общему физическому урону атак,",
-        "zhCN": "击杀敌人时有 5% 的机率获得以下其中一项，持续 2 秒：100% 总物理攻击伤害、75% 闪避或 100% 总法术伤害",
+        "zhCN": "击杀敌人时有 5% 的几率获得以下其中一项，持续 2 秒：100% 总物理攻击伤害、75% 闪避或 100% 总法术伤害",
         "zhTW": "持續2秒：100%總物理攻擊傷害、75%閃避或100%總法術傷害\n擊殺敵人時有5%的機率獲得以下其中一項，"
     },
     {
@@ -11947,7 +11947,7 @@
         "plPL": "jakbyś posiadał 500% premii do złota i magicznych przedmiotów\nTwoje zabójstwa mają 10% szans, by liczyć się tak,",
         "ptBR": "500% de ouro e descoberta de itens mágicos\nSeus abates têm 10% de chance de contar como se você tivesse",
         "ruRU": "+500% к поиску золота и магических предметов\nВаши убийства с вероятностью 10% засчитываются так, словно у вас",
-        "zhCN": "你的击杀有 10% 的机率视为拥有 500% 的金币与寻获魔法物品加成",
+        "zhCN": "你的击杀有 10% 的几率视为拥有 500% 的金币与寻获魔法物品加成",
         "zhTW": "500%的金幣與尋獲魔法物品加成\n你的擊殺有10%的機率視為擁有"
     },
     {
@@ -12032,7 +12032,7 @@
         "plPL": "Wrogowie poniżej 15% życia giną natychmiast\nTwoje trafienia obniżają odporność fizyczną i magiczną o 1% za każdy 1% aktualnego życia przeciwnika.",
         "ptBR": "Inimigos abaixo de 15% de vida morrem instantaneamente\nSeus ataques reduzem as resistências física e mágica em 1% para cada 1% da vida atual do inimigo.",
         "ruRU": "Пораженные вами враги с уровнем здоровья ниже 15% погибают мгновенно\nВаши удары снижают физ. и маг. сопротивление врага на 1% за каждый 1% его текущего здоровья",
-        "zhCN": "你的攻击每根据敌人目前生命值每 1% 降低 1% 物理与魔法抗性。生命值低于 15% 的敌人立即死亡",
+        "zhCN": "你的攻击每根据敌人目前生命每 1% 降低 1% 物理与魔法抗性。生命低于 15% 的敌人立即死亡",
         "zhTW": "生命值低於15%的敵人立即死亡\n你的攻擊每根據敵人目前生命值每1%降低1%物理與魔法抗性。"
     },
     {
@@ -12049,7 +12049,7 @@
         "plPL": "jako obrażenia od ognia lub zimna\nCo 10 ataków uwalniasz Novę zadającą 100% obrażeń broni",
         "ptBR": "da arma como dano de fogo ou gelo\nA cada 10 ataques, libera uma nova que causa 100% do dano",
         "ruRU": "оружия в виде огня или холода\nКаждые 10 атак выпускает кольцо, наносящее 100% урона",
-        "zhCN": "每攻击 10 次，释放一次新星，造成 100% 武器伤害作为火焰或冰冷伤害",
+        "zhCN": "每攻击 10 次，释放一次新星，造成 100% 武器伤害作为火焰或冰霜伤害",
         "zhTW": "傷害作為火焰或冰冷傷害\n每攻擊10次，釋放一次新星，造成100%武器"
     },
     {
@@ -12083,7 +12083,7 @@
         "plPL": "oraz liczby fal uderzeniowych Charge\nMasz 50% szans na podwojenie liczby trafień Smite",
         "ptBR": "de Golpe e de ondas de choque de Investida\nVocê tem 50% de chance de dobrar o número de acertos",
         "ruRU": "'Возмездия' и число ударных волн 'Рывка'\n50% шанс удвоить количество ударов",
-        "zhCN": "你有 50% 的机率使重击的命中次数与冲锋的冲击波数量加倍",
+        "zhCN": "你有 50% 的几率使重击的命中次数与冲锋的冲击波数量加倍",
         "zhTW": "次數與衝鋒的衝擊波數量加倍\n你有50%的機率使重擊的命中"
     },
     {
@@ -12100,7 +12100,7 @@
         "plPL": "Maks. 500 kumulacji\nzimna i błyskawic oraz obniżasz odporności przeciwnika na te żywioły o 2% na 2 sekundy.\nCo 10 trafień zyskujesz 5% obrażeń od zaklęć ognia,",
         "ptBR": "Máximo de acúmulos: 500\ngelo e eletricidade e reduz as resistências correspondentes do inimigo em 2% por 2 segundos.\nA cada 10 acertos, você ganha 5% de dano mágico de fogo,",
         "ruRU": "Макс. эффектов: 500\nсопротивления врага огню, холоду и молнии на 2% на 2 сек.\nКаждые 10 попаданий дает +5% к урону заклинаний огня, холода и молнии и снижает",
-        "zhCN": "每 10 次命中，获得 5% 火焰、冰冷与闪电法术伤害，并使敌人的对应抗性降低 2%，持续 2 秒。最多可叠加 500 层",
+        "zhCN": "每 10 次命中，获得 5% 火焰、冰霜与闪电法术伤害，并使敌人的对应抗性降低 2%，持续 2 秒。最多可叠加 500 层",
         "zhTW": "最多可疊加500層\n並使敵人的對應抗性降低2%，持續2秒。\n每10次命中，獲得5%火焰、冰冷與閃電法術傷害，"
     },
     {
@@ -12117,7 +12117,7 @@
         "plPL": "Wyższe redukcje występują rzadziej, do 150%\nbroni i losowo obniżając wszystkie ich odporności.\nCo 5 ataków osądzasz wszystkich pobliskich wrogów, zadając 200% obrażeń",
         "ptBR": "Reduções maiores ocorrem com menos frequência, até 150%\ne reduzindo aleatoriamente todas as resistências deles.\nA cada 5 ataques, julga todos os inimigos próximos, causando 200% do dano da arma",
         "ruRU": "Более сильное снижение происходит реже, вплоть до 150%\nи случайным образом снижая все их сопротивления\nКаждые 5 атак вершит суд над ближайшими врагами, нанося 200% урона оружия",
-        "zhCN": "每攻击 5 次，审判附近所有敌人，造成 200% 武器伤害，并随机降低其全部抗性。较高的抗性降低出现机率较低，最高 150%",
+        "zhCN": "每攻击 5 次，审判附近所有敌人，造成 200% 武器伤害，并随机降低其全部抗性。较高的抗性降低出现几率较低，最高 150%",
         "zhTW": "較高的抗性降低出現機率較低，最高150%\n並隨機降低其全部抗性。\n每攻擊5次，審判附近所有敵人，造成200%武器傷害，"
     },
     {
@@ -12134,7 +12134,7 @@
         "plPL": "regeneracji życia równą 0,5% jego maksymalnego życia\nTwój Duch Natury jest teraz niezniszczalny i zapewnia aurę",
         "ptBR": "regeneração de vida equivalente a 0,5% da vida máxima dele\nSeu Espírito da Natureza agora é invencível e concede uma aura de",
         "ruRU": "восстановления здоровья, равную 0,5% от его максимального здоровья\nВаш 'Дух природы' теперь неуязвим и дает ауру",
-        "zhCN": "你的自然之灵现在无敌，并提供相当于其最大生命值 0.5% 的生命恢复光环",
+        "zhCN": "你的自然之灵现在无敌，并提供相当于其生命最大值 0.5% 的生命恢复光环",
         "zhTW": "最大生命值0.5%的生命恢復光環\n你的自然之靈現在無敵，並提供相當於其"
     },
     {
@@ -12151,7 +12151,7 @@
         "plPL": "Zemsta traktuje twoje życie tak, jakby było o 25% niższe",
         "ptBR": "Vingança trata sua vida como se fosse 25% menor",
         "ruRU": "'Отмщение' считает ваш запас здоровья на 25% ниже фактического",
-        "zhCN": "复仇会将你的生命值视为降低了 25%",
+        "zhCN": "复仇会将你的生命视为降低了 25%",
         "zhTW": "復仇會將你的生命值視為降低了25%"
     },
     {
@@ -12168,7 +12168,7 @@
         "plPL": "Przy pełnym życiu zyskujesz 30% dodatkowej szansy na unik",
         "ptBR": "Você tem 30% de chance adicional de esquiva com a vida máxima",
         "ruRU": "При полном здоровье вы получаете +30% к уклонению",
-        "zhCN": "生命值全满时获得 30% 额外闪避机率",
+        "zhCN": "生命全满时获得 30% 额外闪避几率",
         "zhTW": "生命值全滿時獲得30%額外閃避機率"
     },
     {
@@ -12185,7 +12185,7 @@
         "plPL": "Aura Sanktuarium obniża teraz odporności żywiołów zamiast odporności na magię",
         "ptBR": "A Aura de Santuário agora reduz as resistências elementais em vez da resistência mágica",
         "ruRU": "Аура 'Убежище' теперь снижает сопротивление стихиям вместо сопротивления магии",
-        "zhCN": "庇护所灵气现在降低元素抗性，而非魔法抗性",
+        "zhCN": "庇护所光环现在降低元素抗性，而非魔法抗性",
         "zhTW": "庇護所靈氣現在降低元素抗性，而非魔法抗性"
     },
     {
@@ -12253,7 +12253,7 @@
         "plPL": "Zyskujesz 1-2 obrażeń od zimna do ataków za każde 10 maksymalnej many",
         "ptBR": "Concede 1-2 de dano de gelo aos ataques a cada 10 de mana máxima",
         "ruRU": "Дает 1–2 ед. урона холодом к атакам за каждые 10 ед. максимальной маны",
-        "zhCN": "每 10 点最大法力使攻击获得 1-2 点冰冷伤害",
+        "zhCN": "每 10 点最大法力使攻击获得 1-2 点冰霜伤害",
         "zhTW": "每10點最大法力使攻擊獲得1-2點冰冷傷害"
     },
     {
@@ -12270,7 +12270,7 @@
         "plPL": "broni jako obrażenia od błyskawic. Łańcuch Błyskawic odbija się bez końca\nMasz 25% szans na wyzwolenie Łańcucha Błyskawic zadającego 100% obrażeń",
         "ptBR": "dano da arma como dano elétrico. A Corrente Elétrica ricocheteia infinitamente\nVocê tem 25% de chance de lançar uma Corrente Elétrica que causa 100% do",
         "ruRU": "урона оружия в виде молнии. Цепная молния перескакивает бесконечно\n25% шанс выпустить цепную молнию, наносящую 100%",
-        "zhCN": "你有 25% 的机率释放一道连锁闪电，造成 100% 武器伤害作为闪电伤害。连锁闪电可无限弹射",
+        "zhCN": "你有 25% 的几率释放一道连锁闪电，造成 100% 武器伤害作为闪电伤害。连锁闪电可无限弹射",
         "zhTW": "傷害作為閃電傷害。連鎖閃電可無限彈射\n你有25%的機率釋放一道連鎖閃電，造成100%武器"
     },
     {
@@ -12287,7 +12287,7 @@
         "plPL": "Trafieni przeciwnicy poniżej 20% życia giną natychmiast\nTwoje trafienia obniżają odporność fizyczną o 3% za każde 2% aktualnego życia przeciwnika.",
         "ptBR": "Inimigos abaixo de 20% de vida morrem instantaneamente\nSeus golpes aplicam uma redução de 3% na resistência física para cada 2% da vida atual do inimigo.",
         "ruRU": "текущего здоровья. Пораженные вами враги с уровнем здоровья ниже 20% погибают мгновенно\nВаши удары снижают физ. сопротивление на 3% за каждые 2% вражеского",
-        "zhCN": "你的攻击每根据敌人目前生命值每 2% 施加 3% 物理抗性降低。生命值低于 20% 的敌人会立即死亡",
+        "zhCN": "你的攻击每根据敌人目前生命每 2% 施加 3% 物理抗性降低。生命低于 20% 的敌人会立即死亡",
         "zhTW": "生命值低於20%的敵人會立即死亡\n你的攻擊每根據敵人目前生命值每2%施加3%物理抗性降低。"
     },
     {
@@ -12338,7 +12338,7 @@
         "plPL": "Premie zależą od aktualnego poziomu Pancerza z Kości\nNieustannie emanujesz aurą Pancerza z Kości dla pobliskich sojuszników.",
         "ptBR": "Os bônus são baseados no nível atual da Armadura de Ossos\nVocê emana permanentemente uma aura de Armadura de Ossos para todos os aliados próximos.",
         "ruRU": "Бонусы зависят от вашего текущего уровня 'Костяной брони'\nВы постоянно излучаете ауру 'Костяной брони' для ближайших союзников",
-        "zhCN": "你持续为附近所有盟友提供白骨护甲灵气。加成取决于你目前的白骨护甲等级",
+        "zhCN": "你持续为附近所有盟友提供白骨护甲光环。加成取决于你目前的白骨护甲等级",
         "zhTW": "加成取決於你目前的白骨護甲等級\n你持續為附近所有盟友提供白骨護甲靈氣。"
     },
     {
@@ -12474,7 +12474,7 @@
         "plPL": "dodatkowych 100% obrażeń od broni po trafieniu\nWrogowie oddaleni o ponad 15 jardów mają 40% szans na otrzymanie",
         "ptBR": "100% de dano de arma adicional ao serem atingidos\nInimigos a mais de 15 jardas têm 40% de chance de sofrer",
         "ruRU": "100% доп. урона оружия при попадании\nВраги дальше 15 ярдов с вероятностью 40% получают",
-        "zhCN": "15 码外的敌人在被击中时有 40% 的机率承受 100% 额外武器伤害",
+        "zhCN": "15 码外的敌人在被击中时有 40% 的几率承受 100% 额外武器伤害",
         "zhTW": "機率承受100%額外武器傷害\n15碼外的敵人在被擊中時有40%的"
     },
     {
@@ -12814,7 +12814,7 @@
         "plPL": "Atakujący otrzymuje obrażenia od zimna w wysokości %d",
         "ptBR": "Atacante Recebe Dano de Frio de %d",
         "ruRU": "Атакующий получает %d ед. урона холодом",
-        "zhCN": "攻击者受到 %d 点冰冷伤害",
+        "zhCN": "攻击者受到 %d 点冰霜伤害",
         "zhTW": "攻擊者承受 %d 點冰寒傷害"
     },
     {
@@ -12831,7 +12831,7 @@
         "plPL": "ÿc@Twoje maksymalne życie wynosi 1",
         "ptBR": "ÿc@Sua vida máxima é 1",
         "ruRU": "ÿc@Ваше максимальное здоровье равно 1",
-        "zhCN": "ÿc@你的最大生命值为 1",
+        "zhCN": "ÿc@你的生命最大值为 1",
         "zhTW": "ÿc@你的最大生命值為 1"
     },
     {
@@ -13988,7 +13988,7 @@
         "jaJP": "右クリックでライフの基本値が20増加",
         "ptBR": "Clique com o botão direito para adicionar 20 pontos de vida permanentemente",
         "ruRU": "Щелкните ПКМ, чтобы навсегда получить +20 к здоровью",
-        "zhCN": "右键点击永久添加 20 点到生命值"
+        "zhCN": "右键点击永久添加 20 点到生命"
     },
     {
         "id": 30458,
@@ -14464,7 +14464,7 @@
         "jaJP": "ÿc0エネルギーポイント50ごとに魔法/物理ダメージ+1%%\nエネルギーポイント50ごとに炎/冷気/電撃/毒ダメージ+1%%\nÿc0エネルギーポイント50ごとに召喚ダメージ+1%%\n最大ライフとマナへの増加は、ソフトなバイタリティとエネルギーポイントに50%%の効率で適用されるようになりました\n特定のスキルでランダム効果に使用される\n特定のキルマイルストーンでユニークボーナスを解除\n倒した敵の数を追跡します",
         "ptBR": "ÿc0+1%% de dano mágico/físico a cada 50 pontos de energia\n+1%% de dano de fogo/frio/raio/veneno a cada 50 pontos de energia\nÿc0+1%% de dano de invocação a cada 50 pontos de energia\nAumentos de vida e mana máximos agora funcionam em vitalidade e pontos de energia soft com 50%% de eficiência\nUsado por certas habilidades para seus efeitos aleatórios\nDesbloqueia bônus únicos em marcos de abates específicos\nRastreia a quantidade de inimigos que você matou",
         "ruRU": "ÿc0+1%% к магическому/физическому урону за каждые 50 ед. энергии\n+1%% к урону огнем/холодом/молнией/ядом за каждые 50 ед. энергии\nÿc0+1%% к урону призываемых существ за каждые 50 ед. энергии\nУвеличение макс. здоровья и маны действует на бонусную живучесть и энергию с 50%% эффективностью\nИспользуется некоторыми умениями для случайных эффектов\nОткрывает уникальные бонусы на определенных рубежах убийств\nОтслеживает число убитых вами врагов",
-        "zhCN": "ÿc0每 50 点能量提供 +1% 魔法与物理伤害\n每 50 点能量提供 +1% 火焰、冰冷、闪电与毒素伤害\nÿc0每 50 点能量提供 +1% 召唤物伤害\n装备等加成提供的体能与能量，也能以 50% 效率提高最大生命与法力\n部分技能使用其记录来决定随机效果\n达到特定击杀数量时，解锁专属加成\n记录你击杀的敌人数量"
+        "zhCN": "ÿc0每 50 点能量提供 +1% 魔法与物理伤害\n每 50 点能量提供 +1% 火焰、冰霜、闪电与毒素伤害\nÿc0每 50 点能量提供 +1% 召唤物伤害\n装备等加成提供的体能与能量，也能以 50% 效率提高最大生命与法力\n部分技能使用其记录来决定随机效果\n达到特定击杀数量时，解锁专属加成\n记录你击杀的敌人数量"
     },
     {
         "id": 30486,
@@ -14634,7 +14634,7 @@
         "jaJP": "ライフとマナを完全に回復する",
         "ptBR": "Restaura completamente sua Vida e Mana",
         "ruRU": "Полностью восстанавливает здоровье и ману",
-        "zhCN": "完全恢复你的生命和魔法值"
+        "zhCN": "完全恢复你的生命和法力"
     },
     {
         "id": 30496,
@@ -19139,7 +19139,7 @@
         "jaJP": "攻撃による冷気ダメージがクリティカル可能になる\nダメージを攻撃への冷気ダメージとして付加し、100%の確率で凍結させ、\n敵を倒した時に25%の確率でアイス・フューリーを獲得し、物理ダメージの50%の",
         "ptBR": "Seu dano de frio em ataques possa desferir acertos críticos\ndano como dano de frio a ataques, 100% de chance de congelar e faz com que\nVocê tem 25% de chance ao matar de ganhar Fúria do Gelo, concedendo 50% do dano físico",
         "ruRU": "способным наносить критические удары\nурона в виде урона холодом к атакам, 100% шанс заморозить и делает урон холодом атак\n25% шанс при убийстве получить 'Ледяную ярость': 50% от физического",
-        "zhCN": "并使攻击的冰冷伤害能够暴击\n伤害作为额外冰冷攻击伤害，获得 100% 冰冻几率\n击杀时有 25% 几率获得冰霜之怒：物理伤害的 50%"
+        "zhCN": "并使攻击的冰霜伤害能够暴击\n伤害作为额外冰霜攻击伤害，获得 100% 冰冻几率\n击杀时有 25% 几率获得冰霜之怒：物理伤害的 50%"
     },
     {
         "id": 30761,
@@ -19172,7 +19172,7 @@
         "plPL": "Twoje obrażenia od ataków żywiołów mogą teraz zadawać uderzenia krytyczne\nżywiołu spośród ognia, zimna i błyskawic\nZyskujesz 100% obrażeń fizycznych jako dodatkowe obrażenia losowego",
         "ptBR": "Seu dano de ataque elemental agora pode causar acertos críticos\nelemento entre fogo, frio e raio\nGanha 100% do dano físico como dano extra de um",
         "ruRU": "Ваш стихийный урон атак теперь может наносить критические удары\nстихии (огонь, холод или молния)\nДает 100% физического урона в виде дополнительного урона случайной",
-        "zhCN": "攻击的元素伤害可以造成暴击\n元素从火焰、冰冷和闪电中随机选择\n获得相当于物理伤害 100% 的额外元素伤害",
+        "zhCN": "攻击的元素伤害可以造成暴击\n元素从火焰、冰霜和闪电中随机选择\n获得相当于物理伤害 100% 的额外元素伤害",
         "zhTW": "你的元素攻擊傷害現在可以造成致命一擊\n火、冰、電三種元素中隨機一種\n獲得相當於 100% 物理傷害的額外傷害"
     },
     {
@@ -22403,7 +22403,7 @@
         "jaJP": "ライフが25%未満の時に減少する\n30%の物理耐性と60のマジックダメージを得る",
         "ptBR": "de redução enquanto estiver com menos de 25% de vida\nGanhe 30% de resistência física e 60 de dano mágico",
         "ruRU": "магического урона, пока у вас менее 25% здоровья\nДает +30% к физ. сопротивлению и 60 снижения",
-        "zhCN": "当你的生命值低于 25% 时获得减免\n获得 30% 物理抗性与 60 魔法伤害"
+        "zhCN": "当你的生命低于 25% 时获得减免\n获得 30% 物理抗性与 60 魔法伤害"
     },
     {
         "id": 30952,
@@ -22420,7 +22420,7 @@
         "jaJP": "敵の現在のライフの50%に等しい\n聖なるオーラが5%の確率でダメージを与える",
         "ptBR": "igual a 50% da vida atual dos inimigos\nSuas auras sagradas têm 5% de chance de causar dano",
         "ruRU": "равный 50% от текущего здоровья врагов\nВаши священные ауры имеют 5% шанс нанести урон,",
-        "zhCN": "相当于敌人当前生命值的 50%\n你的神圣光环有 5% 概率造成伤害"
+        "zhCN": "相当于敌人当前生命的 50%\n你的神圣光环有 5% 概率造成伤害"
     },
     {
         "id": 30953,
@@ -24222,7 +24222,7 @@
         "jaJP": "+3 クラススキルレベル\n5% 命中時にレベル20のファイア・エンハンスド・アローを発動\n5% 命中時にレベル20のコールド・エンハンスド・アローを発動\n5% 命中時にレベル20のライトニング・エンハンスド・アローを発動",
         "ptBR": "+3 aos Níveis de Habilidades de Classe\n5% de Chance de Causar Flecha Aprimorada com Fogo (Nível 20) ao Acertar\n5% de Chance de Causar Flecha Aprimorada com Gelo (Nível 20) ao Acertar\n5% de Chance de Causar Flecha Aprimorada com Raio (Nível 20) ao Acertar",
         "ruRU": "+3 к уровню классовых умений\n5% шанс применить 'Огненную усиленную стрелу' 20-го ур. при ударе\n5% шанс применить 'Ледяную усиленную стрелу' 20-го ур. при ударе\n5% шанс применить 'Грозовую усиленную стрелу' 20-го ур. при ударе",
-        "zhCN": "+3 职业技能等级\n5% 击中时施放 20 级烈火强化箭\n5% 击中时施放 20 级冰冷强化箭\n5% 击中时施放 20 级闪电强化箭"
+        "zhCN": "+3 职业技能等级\n5% 击中时施放 20 级烈火强化箭\n5% 击中时施放 20 级冰霜强化箭\n5% 击中时施放 20 级闪电强化箭"
     },
     {
         "id": 31041,
@@ -24307,7 +24307,7 @@
         "jaJP": "+3 クラススキルレベル\n+25% ミニオンライフ\n50% 最大ライフ増加",
         "ptBR": "+3 aos Níveis de Habilidades de Classe\n+25% de Vida de Invocação\n50% de Aumento de Vida Máxima",
         "ruRU": "+3 к уровню классовых умений\n+25% к здоровью призываемых существ\n+50% к максимальному здоровью",
-        "zhCN": "+3 职业技能等级\n+25% 召唤生命\n最大生命值提升 50%"
+        "zhCN": "+3 职业技能等级\n+25% 召唤生命\n生命最大值提升 50%"
     },
     {
         "id": 31047,
@@ -24460,7 +24460,7 @@
         "jaJP": "+20% クロスボウの装填速度短縮\nクロスボウの装填速度上限が20%低下\n+500 攻撃レーティング",
         "ptBR": "+20% de Tempo de Recarga de Besta Mais Rápido\nLimite de Velocidade de Recarga de Besta Reduzido em 20%\n+500 de Taxa de Acerto",
         "ruRU": "+20% к скорости перезарядки арбалета\nПредел скорости перезарядки арбалета снижен на 20%\n+500 к рейтингу атаки",
-        "zhCN": "+20% 更快十字弓装填时间\n十字弓装填速度上限降低 20%\n+500 准确率"
+        "zhCN": "+20% 更快十字弓装填时间\n十字弓装填速度上限降低 20%\n+500 命中值"
     },
     {
         "id": 31057,
@@ -24613,7 +24613,7 @@
         "jaJP": "最大ライフ増加 +30%",
         "ptBR": "Aumento de Vida Máxima +30%",
         "ruRU": "Увеличение максимального здоровья +30%",
-        "zhCN": "最大生命值提升 +30%"
+        "zhCN": "生命最大值提升 +30%"
     },
     {
         "id": 31067,
@@ -25394,7 +25394,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "有 %d%% 几率在近战攻击时施放 %d 级的 %s",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {

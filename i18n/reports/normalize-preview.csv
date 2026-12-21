@@ -1,1130 +1,812 @@
 ﻿file,key,before,after
-bnet.json,D2bnetHelp3,“屏蔽”将会屏蔽您选中的角色所发出的信息。被屏蔽的角色会用红色的X图形标记。此按钮会在你选择一个角色时被激活。,“屏蔽”将会屏蔽您选中的角色所发出的信息。被屏蔽的角色会用红色的 X 图形标记。此按钮会在你选择一个角色时被激活。
-bnet.json,D2bnetHelp5a,例如，如果Doomhammer想要在聊天频道中问候所有的玩家，他可以输入<打招呼>，然后点击“表情”按钮。频道里的每个人都会收到消息，<Doomhammer打招呼>。当在文本框中开始输入信息时，此按钮将被激活。,例如，如果 Doomhammer 想要在聊天频道中问候所有的玩家，他可以输入<打招呼>，然后点击“表情”按钮。频道里的每个人都会收到消息，<Doomhammer打招呼>。当在文本框中开始输入信息时，此按钮将被激活。
-bnet.json,D2bnetHelp41,“最大玩家人数”会设置游戏中最多存在的角色数量。默认设置为4。您可以通过点击数字框旁边的上下箭头自行设置玩家的数量，最大不能超过8名。,“最大玩家人数”会设置游戏中最多存在的角色数量。默认设置为 4。您可以通过点击数字框旁边的上下箭头自行设置玩家的数量，最大不能超过 8 名。
-bnet.json,D2bnetHelp42,”角色等级差“会设置允许进入游戏的其他角色与您的等级差别。默认设置为4。,”角色等级差“会设置允许进入游戏的其他角色与您的等级差别。默认设置为 4。
-bnet.json,D2bnetHelp42a,要想取消等级限制，点击此选项旁边的勾选框。此处显示的数字“4”代表着任何与您的角色相差不超过4级的角色都可以加入您的游戏。您可以点击此文本框旁边的上下箭头来改变等级差限制。,要想取消等级限制，点击此选项旁边的勾选框。此处显示的数字“4”代表着任何与您的角色相差不超过 4 级的角色都可以加入您的游戏。您可以点击此文本框旁边的上下箭头来改变等级差限制。
-bnet.json,D2bnetHelp46a,可以查看您的角色在您所在服务器的《暗黑破坏神2》天梯中的排名。,可以查看您的角色在您所在服务器的《暗黑破坏神 2》天梯中的排名。
-bnet.json,D2bnetHelp22a,使用这些命令可以复制、剪切或粘贴高亮显示的文本。使用ctrl+a可以选择文本字段中的所有文本。使用ctrl+m可以打开/关闭音乐。使用ctrl+n可以粘贴您所选中的角色的账户名称。,使用这些命令可以复制、剪切或粘贴高亮显示的文本。使用 ctrl+a 可以选择文本字段中的所有文本。使用 ctrl+m 可以打开/关闭音乐。使用 ctrl+n 可以粘贴您所选中的角色的账户名称。
-bnet.json,D2bnetHelp28,/d2通知,/d2 通知
-bnet.json,D2bnetHelp32a,提供战网支持的其他暴雪游戏的天梯数据。每个游戏的简称如下：星际争霸<STAR>，母巢之战<STARX>，魔兽争霸II战网版本<W2BN>。,提供战网支持的其他暴雪游戏的天梯数据。每个游戏的简称如下：星际争霸<STAR>，母巢之战<STARX>，魔兽争霸 II 战网版本<W2BN>。
-bnet.json,D2bnetHelp34,在战网聊天室中可以使用“Tab”键循环浏览你之前发出的最后10个命令。,在战网聊天室中可以使用“Tab”键循环浏览你之前发出的最后 10 个命令。
-bnet.json,D2bnetHelp59,/d2通知,/d2 通知
-bnet.json,strBnetRevertToUpgrade,有新版本的软件可供使用。请完全卸载您的游戏程序，使用原始CD重新安装，再重新连接到战网。,有新版本的软件可供使用。请完全卸载您的游戏程序，使用原始 CD 重新安装，再重新连接到战网。
-bnet.json,strBnetBadServiceProvider,您的互联网连接情况不佳，或是未能通过6112端口处理UDP数据包。您可以聊天，但不能进行游戏。请与因特网服务提供商或系统管理员联系，以获得协助打开此端口。,您的互联网连接情况不佳，或是未能通过 6112 端口处理 UDP 数据包。您可以聊天，但不能进行游戏。请与因特网服务提供商或系统管理员联系，以获得协助打开此端口。
-bnet.json,strBnetNoWinsock32,您正在使用16位数据连接接入因特网服务提供商。,您正在使用 16 位数据连接接入因特网服务提供商。
-bnet.json,strBnetNoWinsock32_ext,您需要通过32位数据连接才能使用战网。请确保你从互联网服务提供商处获得最新的连接软件。,您需要通过 32 位数据连接才能使用战网。请确保你从互联网服务提供商处获得最新的连接软件。
-bnet.json,strBnetMacNoWinsock32,无法打开TCP/IP连接。确保正确安装了OpenTransport。您可能需要先连接到您的互联网服务提供商，才能够连接到战网。,无法打开 TCP/IP 连接。确保正确安装了 OpenTransport。您可能需要先连接到您的互联网服务提供商，才能够连接到战网。
-bnet.json,strBnetRealmsdown,服务器正在维护。请在15分钟后再次尝试。,服务器正在维护。请在 15 分钟后再次尝试。
-bnet.json,strBnetInvalidBNETID,您输入的ID无效。,您输入的 ID 无效。
-bnet.json,strBnetInvalidPassword,您输入了错误的密码。如果您的角色已经3个月没有登陆战网，或者您忘记了密码，可以选择,您输入了错误的密码。如果您的角色已经 3 个月没有登陆战网，或者您忘记了密码，可以选择
-bnet.json,strbnetchatFrom,来自%s：%s,来自 %s：%s
-bnet.json,strbnetchatSentto,发送到%s：%s,发送到 %s：%s
-bnet.json,strBnetQueryBrowseWeb,您点击了一个因特网链接，将会启动网络浏览器。您可以使用Windows的任务栏返回战网。,您点击了一个因特网链接，将会启动网络浏览器。您可以使用 Windows 的任务栏返回战网。
-bnet.json,strBnetQueryDisconnect,您与战网的连接已断开。按下“确认”可以挂起到%s的连接，按“取消”则保持连接。,您与战网的连接已断开。按下“确认”可以挂起到 %s 的连接，按“取消”则保持连接。
-bnet.json,strBnetBadURL,无法打开此URL。此URL似乎无效。,无法打开此 URL。此 URL 似乎无效。
-bnet.json,strBnetNoInternetConfig,从战网启动网络浏览器需要您的计算机上安装了1.1或者更新版本的因特网配置。,从战网启动网络浏览器需要您的计算机上安装了 1.1 或者更新版本的因特网配置。
-bnet.json,strBnetMacQueryBrowseWeb,你已经点击了一个到因特网的链接。您的web浏览器现在将被启动。使用,你已经点击了一个到因特网的链接。您的 web 浏览器现在将被启动。使用
-bnet.json,LogonQueueCancel,按下%s开始离线游戏,按下 %s 开始离线游戏
-bnet.json,UnderAuthAgeError,你至少要满18周岁才能玩《暗黑破坏神2》：重制版,你至少要满 18 周岁才能玩《暗黑破坏神 2》：重制版
-chinese-overlay.json,StrSkill44,总计%d个亡灵,总计 %d 个亡灵
-chinese-overlay.json,StrSkill94,总计%d个亡灵,总计 %d 个亡灵
-chinese-overlay.json,StrSkill43a,%d个亡灵法师,%d 个亡灵法师
-chinese-overlay.json,StrSkill44a,%d个亡灵法师,%d 个亡灵法师
-commands.json,D2CommandsFriendsResponseInviteSent,已向%s发送好友请求。,已向 %s 发送好友请求。
-commands.json,D2CommandsFriendsResponseInviteSendFail,向%s发送请求失败。,向 %s 发送请求失败。
-commands.json,D2CommandsFriendsResponseTargetMaxInvites,%s有太多尚未处理的邀请。,%s 有太多尚未处理的邀请。
-commands.json,D2CommandsFriendsResponseAlreadyFriend,你和%s已经是好友了。,你和 %s 已经是好友了。
-commands.json,D2CommandsFriendsInviteExists,你已经邀请了%s。,你已经邀请了 %s。
-commands.json,D2CommandsFriendsTargetMaxFriends,%s无法添加更多的好友。,%s 无法添加更多的好友。
-commands.json,D2CommandsAccountIsBlocked,你屏蔽了%s。,你屏蔽了 %s。
-commands.json,D2CommandsFriendsResponseNoPendingInviteFrom,没有来自%s的尚未处理的邀请,没有来自 %s 的尚未处理的邀请
-commands.json,D2CommandsFriendsResponseNoPendingInviteTo,没有发送给%s的尚未处理的邀请,没有发送给 %s 的尚未处理的邀请
-commands.json,D2CommandsD2Notify,D2通知,D2 通知
-commands.json,D2CommandsFriendsResponseAcceptedInvite,已接受来自%s的好友请求。,已接受来自 %s 的好友请求。
-commands.json,D2CommandsFriendsResponseFailedToAcceptInvite,接受来自%s的好友请求失败。,接受来自 %s 的好友请求失败。
-commands.json,D2CommandsFriendsResponseRejectedInvite,已拒绝来自%s的好友请求。,已拒绝来自 %s 的好友请求。
-commands.json,D2CommandsFriendsFailedToRejectInvite,拒绝来自%s的好友请求失败。,拒绝来自 %s 的好友请求失败。
-commands.json,D2CommandsFriendsResponseRemove,已移除好友%s。,已移除好友 %s。
-commands.json,D2CommandsFriendsResponseRemoveFailed,未能成功移除好友%s。,未能成功移除好友 %s。
-commands.json,D2CommandsBugDescription,提交bug或反馈。,提交 bug 或反馈。
-commands.json,D2CommandsWhoAmIResponse,你是%s（%s）。,你是 %s（%s）。
-commands.json,D2CommandChannelResponseCantFindInvite,无法找到与邀请ID对应的频道邀请。请使用/频道 列表 接收 命令查看你收到的所有频道邀请列表，并输入相对应的邀请ID。,无法找到与邀请 ID 对应的频道邀请。请使用/频道 列表 接收 命令查看你收到的所有频道邀请列表，并输入相对应的邀请 ID。
-commands.json,D2CommandChannelResponseInviteReceived,%s邀请你加入一个%s频道：%s,%s 邀请你加入一个 %s 频道：%s
-commands.json,D2CommandChannelResponsePlayerKicked,%s已被踢出了%s频道。,%s 已被踢出了 %s 频道。
-commands.json,D2CommandChannelResponsePlayerKickFailed,无法将%s踢出%s频道。,无法将 %s 踢出 %s 频道。
-commands.json,D2CommandChannelResponseDesignateSuccess,你已将%s指定为%s频道的管理员。,你已将 %s 指定为 %s 频道的管理员。
-commands.json,D2CommandChannelResponseDesignateFailed,无法将%s指定为%s频道的管理员。,无法将 %s 指定为 %s 频道的管理员。
-commands.json,D2CommandChannelResponseRejectSuccess,你拒绝了%s频道的邀请（来自%s）。,你拒绝了 %s 频道的邀请（来自 %s）。
-commands.json,D2CommandChannelResponseRejectFailed,无法拒绝%s频道的邀请（来自%s）。,无法拒绝 %s 频道的邀请（来自 %s）。
-commands.json,D2CommandChannelResponseAcceptSuccess,你接受了%s频道的邀请（来自%s）。,你接受了 %s 频道的邀请（来自 %s）。
-commands.json,D2CommandChannelResponseAcceptFailed,无法接受%s频道的邀请（来自%s）。,无法接受 %s 频道的邀请（来自 %s）。
-commands.json,D2CommandChannelResponseInviteSuccess,你邀请%s加入%s频道。,你邀请 %s 加入 %s 频道。
-commands.json,D2CommandChannelResponseInviteFailed,无法邀请%s加入%s频道。,无法邀请 %s 加入 %s 频道。
-commands.json,D2CommandChannelResponseNewModerator,%s成为了%s频道的管理员。,%s 成为了 %s 频道的管理员。
-commands.json,D2CommandsGameInviteSuccess,你邀请了%s加入游戏。,你邀请了 %s 加入游戏。
-commands.json,D2CommandsGameInviteFailure,邀请%s加入游戏失败。,邀请 %s 加入游戏失败。
-commands.json,D2CommandsResponseSetPresenceSuccess,已将你的在线状态设置为%s。,已将你的在线状态设置为 %s。
-commands.json,D2CommandsResponseSetPresenceFailed,无法将你的在线状态设置为%s。,无法将你的在线状态设置为 %s。
-commands.json,D2CommandsResponseSetPresenceAlreadySet,你的在线状态已经设置为%s。,你的在线状态已经设置为 %s。
-commands.json,D2CommandsLadderSeasonOnly,当前天梯赛季为第%d赛季。,当前天梯赛季为第 %d 赛季。
-commands.json,D2CommandsLadderSeasonAndDate,第%d赛季将于%s结束。,第 %d 赛季将于 %s 结束。
-commands.json,D2CommandsLadderUpcomingSeason,下一赛季将于%s开始。,下一赛季将于 %s 开始。
-commands.json,D2CommandsHelpText,输入 /%s话题 获取指定话题的信息。,输入 /%s 话题 获取指定话题的信息。
-commands.json,D2CommandsFriendsNoInviteTo,没有发送给%s的尚未处理的请求,没有发送给 %s 的尚未处理的请求
-item-modifiers.json,strModPoisonDamage,%+d 毒素伤害，持续%d秒,%+d 毒素伤害，持续 %d 秒
-item-modifiers.json,ModitemAura,装备时获得%d级%s光环,装备时获得 %d 级 %s 光环
-item-modifiers.json,Moditemskondeath,%d%% 几率在死亡时施放%d级%s,%d%% 几率在死亡时施放 %d 级 %s
-item-modifiers.json,ModitemskonLevel,%d%% 几率在升级时施放%d级%s,%d%% 几率在升级时施放 %d 级 %s
-item-modifiers.json,ModitemskonKill,%d%% 几率在消灭一名敌人时施放%d级%s,%d%% 几率在消灭一名敌人时施放 %d 级 %s
-item-modifiers.json,ModStre10d,%d级%s（%d/%d 次充能）,%d 级 %s（%d/%d 次充能）
-item-modifiers.json,ItemExpansiveChancX,%d%% 几率在攻击时施放%d级%s,%d%% 几率在攻击时施放 %d 级 %s
-item-modifiers.json,ItemExpansiveChanc1,%d%% 几率在击中时施放%d级%s,%d%% 几率在击中时施放 %d 级 %s
-item-modifiers.json,ItemExpansiveChanc2,%d%% 几率在被击中时施放%d级%s,%d%% 几率在被击中时施放 %d 级 %s
-item-modifiers.json,ItemModifierClassSkill,%+d 至%s %s,%+d 至 %s %s
-item-modifiers.json,ItemModifierNonClassSkill,%+d 至%s,%+d 至 %s
-item-modifiers.json,ChronicleItemModifierClassSkillRandom,%+d 随机%s技能%s,%+d 随机 %s 技能 %s
-item-modifiers.json,ChroniclePropertyGroupListHeader,以下属性中的%s：,以下属性中的 %s：
 item-modifiers.json,Imperius Desc,"ÿc@能量提供的闪电法术伤害不再生效
-该效果最多可叠加25次
-受到伤害时有25%机率每100点力量获得1%闪电法术伤害，持续5秒","ÿc@能量提供的闪电法术伤害不再生效
 该效果最多可叠加 25 次
-受到伤害时有 25% 机率每 100 点力量获得 1% 闪电法术伤害，持续 5 秒"
-item-modifiers.json,minelementaldamage,攻击造成%+d最小火焰伤害,攻击造成 %+d 最小火焰伤害
-item-modifiers.json,maxelementaldamage,攻击造成%+d最小火焰伤害,攻击造成 %+d 最小火焰伤害
-item-modifiers.json,feralmasterymaxhitsdesc,"目标和命中：每20级 +1    
-双牙、凶猛撕咬、雷霆之爪最大数量","目标和命中：每 20 级 +1    
-双牙、凶猛撕咬、雷霆之爪最大数量"
+受到伤害时有 25% 机率每 100 点力量获得 1% 闪电法术伤害，持续 5 秒","ÿc@能量提供的闪电法术伤害不再生效
+该效果最多可叠加 25 次
+受到伤害时有 25% 几率每 100 点力量获得 1% 闪电法术伤害，持续 5 秒"
+item-modifiers.json,hydracapincrease,"ÿc@此武器最多可召唤五倍数量的九头蛇ÿc6.ÿc@
+当火焰、冰冷与闪电抗性总和达到至少 1000% 时生效","ÿc@此武器最多可召唤五倍数量的九头蛇ÿc6.ÿc@
+当火焰、冰霜与闪电抗性总和达到至少 1000% 时生效"
+item-modifiers.json,holyauratickrate,"ÿc@每 50 点能量增加 1% 总伤害
+你的神圣光环有 25% 机率造成暴击，获得","ÿc@每 50 点能量增加 1% 总伤害
+你的神圣光环有 25% 几率造成暴击，获得"
+item-modifiers.json,lichkingessencecolddesc,"ÿc@每 1% 冰冷抗性获得 1% 冰冷法术伤害与 3-6 冰冷攻击伤害，持续 3 秒
+如果你拥有 15 件或更多祝福物品，击杀时有 25% 机率获得","ÿc@每 1% 冰霜抗性获得 1% 冰霜法术伤害与 3-6 冰霜攻击伤害，持续 3 秒
+如果你拥有 15 件或更多祝福物品，击杀时有 25% 几率获得"
+item-modifiers.json,lichkingessencelightningdesc,"ÿc@每 1% 闪电抗性获得 1% 闪电法术伤害与 1-7 闪电攻击伤害，持续 3 秒
+如果你拥有 15 件或更多祝福物品，击杀时有 25% 机率获得","ÿc@每 1% 闪电抗性获得 1% 闪电法术伤害与 1-7 闪电攻击伤害，持续 3 秒
+如果你拥有 15 件或更多祝福物品，击杀时有 25% 几率获得"
+item-modifiers.json,lichkingessencepoisondesc,"ÿc@每 1% 毒素抗性获得 1% 毒素法术伤害与 3-6 毒素攻击伤害，持续 3 秒
+如果你拥有 15 件或更多祝福物品，击杀时有 25% 机率获得","ÿc@每 1% 毒素抗性获得 1% 毒素法术伤害与 3-6 毒素攻击伤害，持续 3 秒
+如果你拥有 15 件或更多祝福物品，击杀时有 25% 几率获得"
+item-modifiers.json,lichkingessencemagicdesc,"ÿc@每 1% 魔法抗性获得 1% 魔法法术伤害与 30-50 魔法攻击伤害，持续 3 秒
+如果你拥有 15 件或更多祝福物品，击杀时有 25% 机率获得","ÿc@每 1% 魔法抗性获得 1% 魔法法术伤害与 30-50 魔法攻击伤害，持续 3 秒
+如果你拥有 15 件或更多祝福物品，击杀时有 25% 几率获得"
+item-modifiers.json,lichkingessencephysicaldesc,"ÿc@每 1% 物理抗性获得 1% 物理法术伤害与 5-10 攻击伤害，持续 3 秒
+如果你拥有 15 件或更多祝福物品，击杀时有 25% 机率获得","ÿc@每 1% 物理抗性获得 1% 物理法术伤害与 5-10 攻击伤害，持续 3 秒
+如果你拥有 15 件或更多祝福物品，击杀时有 25% 几率获得"
+item-modifiers.json,eternalhourglassdesc,ÿc@击杀时，你有小机率获得最大冷却时间缩短，持续 3 秒,ÿc@击杀时，你有小几率获得最大冷却时间缩短，持续 3 秒
+item-modifiers.json,ItemExpansiveChanc3,有 %d%% 机率在受到伤害时施放等级 %d 的 %s,有 %d%% 几率在受到伤害时施放等级 %d 的 %s
+item-modifiers.json,Doomfletch's Prism Desc,"ÿc@你的元素伤害可以造成暴击
+获得相当于物理伤害 25% 的火焰、冰冷和闪电额外伤害","ÿc@你的元素伤害可以造成暴击
+获得相当于物理伤害 25% 的火焰、冰霜和闪电额外伤害"
+item-modifiers.json,of the Stone Golem,石魔像之,石傀儡之
 item-modifiers.json,maxgolemsdesc,"
-每25级任何魔像技能    
-+1至最大召唤魔像上限","
 每 25 级任何魔像技能    
-+1 至最大召唤魔像上限"
-item-modifiers.json,battlemagetierone,每2%致命攻击和每2%粉碎打击获得1%法术伤害,每 2% 致命攻击和每 2% 粉碎打击获得 1% 法术伤害
-item-modifiers.json,blademastertierone,每增加1%物理抗性，获得10%增强伤害,每增加 1% 物理抗性，获得 10% 增强伤害
-item-modifiers.json,manawardentiertwo,每2%法力再生，获得1点法力,每 2% 法力再生，获得 1 点法力
-item-modifiers.json,headhunterglorydesc,击杀敌人时有5%的机率获得以下其中一项，持续2秒：100%总物理攻击伤害、75%闪避或100%总法术伤害,击杀敌人时有 5% 的机率获得以下其中一项，持续 2 秒：100% 总物理攻击伤害、75% 闪避或 100% 总法术伤害
-item-modifiers.json,steelrenddesc,"每拥有10000点护甲，获得1%额外总物理攻击伤害
-你有10%的几率造成暴击，","每拥有 10000 点护甲，获得 1% 额外总物理攻击伤害
-你有 10% 的几率造成暴击，"
-item-modifiers.json,deathgamedesc,投掷时，手里剑会在你周围生成。执行其他任何动作都会将它们射出，对路径上的敌人造成25%武器伤害,投掷时，手里剑会在你周围生成。执行其他任何动作都会将它们射出，对路径上的敌人造成 25% 武器伤害
-item-modifiers.json,wealthdesc,你的击杀有10%的机率视为拥有500%的金币与寻获魔法物品加成,你的击杀有 10% 的机率视为拥有 500% 的金币与寻获魔法物品加成
-item-modifiers.json,enlightenmentdesc,每50点能量获得+1照明范围与+1%经验值获得,每 50 点能量获得+1 照明范围与+1% 经验值获得
-item-modifiers.json,thirstdesc,命中时获得3%-5%的1秒流血伤害。最多可叠加100层,命中时获得 3%-5% 的 1 秒流血伤害。最多可叠加 100 层
-item-modifiers.json,terminatedesc,你的攻击每根据敌人目前生命值每1%降低1%物理与魔法抗性。生命值低于15%的敌人立即死亡,你的攻击每根据敌人目前生命值每 1% 降低 1% 物理与魔法抗性。生命值低于 15% 的敌人立即死亡
-item-modifiers.json,doomdesc,每攻击10次，释放一次新星，造成100%武器伤害作为火焰或冰冷伤害,每攻击 10 次，释放一次新星，造成 100% 武器伤害作为火焰或冰冷伤害
-item-modifiers.json,eternitydesc,每施放10个法术，冻结附近所有敌人1秒并降低其全部抗性100%。冰冻时间受冷却缩减影响，最长2秒。此效果对三大魔王同样生效,每施放 10 个法术，冻结附近所有敌人 1 秒并降低其全部抗性 100%。冰冻时间受冷却缩减影响，最长 2 秒。此效果对三大魔王同样生效
-item-modifiers.json,exiledesc,你有50%的机率使重击的命中次数与冲锋的冲击波数量加倍,你有 50% 的机率使重击的命中次数与冲锋的冲击波数量加倍
-item-modifiers.json,faminedesc,每10次命中，获得5%火焰、冰冷与闪电法术伤害，并使敌人的对应抗性降低2%，持续2秒。最多可叠加500层,每 10 次命中，获得 5% 火焰、冰冷与闪电法术伤害，并使敌人的对应抗性降低 2%，持续 2 秒。最多可叠加 500 层
-item-modifiers.json,handofjusticedesc,每攻击5次，审判附近所有敌人，造成200%武器伤害，并随机降低其全部抗性。较高的抗性降低出现机率较低，最高150%,每攻击 5 次，审判附近所有敌人，造成 200% 武器伤害，并随机降低其全部抗性。较高的抗性降低出现机率较低，最高 150%
-item-modifiers.json,heartoftheoakdesc,你的自然之灵现在无敌，并提供相当于其最大生命值0.5%的生命恢复光环,你的自然之灵现在无敌，并提供相当于其最大生命值 0.5% 的生命恢复光环
-item-modifiers.json,kingslayerdesc,复仇会将你的生命值视为降低了25%,复仇会将你的生命值视为降低了 25%
-item-modifiers.json,prudencedesc,生命值全满时获得30%额外闪避机率,生命值全满时获得 30% 额外闪避机率
-item-modifiers.json,winddesc,旋风斩期间，你会释放造成物理伤害的龙卷风。龙卷风获得所有物理伤害法术的协同加成，并使受影响敌人的总防御降低100%,旋风斩期间，你会释放造成物理伤害的龙卷风。龙卷风获得所有物理伤害法术的协同加成，并使受影响敌人的总防御降低 100%
-item-modifiers.json,destructiondesc,每3秒随机获得1%至50%的总法术伤害,每 3 秒随机获得 1% 至 50% 的总法术伤害
-item-modifiers.json,dreamdesc,神圣冲击现在每2级提高1%总伤害，但不再为攻击附加闪电伤害,神圣冲击现在每 2 级提高 1% 总伤害，但不再为攻击附加闪电伤害
-item-modifiers.json,icedesc,每10点最大法力使攻击获得1-2点冰冷伤害,每 10 点最大法力使攻击获得 1-2 点冰冷伤害
-item-modifiers.json,infinitydesc,你有25%的机率释放一道连锁闪电，造成100%武器伤害作为闪电伤害。连锁闪电可无限弹射,你有 25% 的机率释放一道连锁闪电，造成 100% 武器伤害作为闪电伤害。连锁闪电可无限弹射
-item-modifiers.json,lastwishdesc,你的攻击每根据敌人目前生命值每2%施加3%物理抗性降低。生命值低于20%的敌人会立即死亡,你的攻击每根据敌人目前生命值每 2% 施加 3% 物理抗性降低。生命值低于 20% 的敌人会立即死亡
-item-modifiers.json,pridedesc,每次击中敌人可获得1%总物理伤害，持续5秒，最高100%。效果期间你的总防御降低50%，受到攻击会重置该加成,每次击中敌人可获得 1% 总物理伤害，持续 5 秒，最高 100%。效果期间你的总防御降低 50%，受到攻击会重置该加成
-item-modifiers.json,phoenixdesc,此物品触发的灼烧造成25%武器伤害作为火焰伤害,此物品触发的灼烧造成 25% 武器伤害作为火焰伤害
-item-modifiers.json,enlightenmentloddesc,你的元素护甲不再提供防御，但其余加成提高50%,你的元素护甲不再提供防御，但其余加成提高 50%
-item-modifiers.json,peacedesc,鹰眼现在永久生效，并将其20%的物理伤害转化为法术伤害，但不再提供物理伤害或粉碎性打击,鹰眼现在永久生效，并将其 20% 的物理伤害转化为法术伤害，但不再提供物理伤害或粉碎性打击
-item-modifiers.json,raindesc,旋风护甲效果加倍，但增加10秒冷却时间，并将持续时间设为5秒,旋风护甲效果加倍，但增加 10 秒冷却时间，并将持续时间设为 5 秒
-item-modifiers.json,treacherydesc,剧毒现在造成流血而非中毒，在1秒内造成其毒素伤害的10%,剧毒现在造成流血而非中毒，在 1 秒内造成其毒素伤害的 10%
-item-modifiers.json,bleedoveronesecond,在1秒内造成%d%%-%d%%流血伤害,在 1 秒内造成 %d%%-%d%% 流血伤害
-item-modifiers.json,airshipdesc,15码外的敌人在被击中时有40%的机率承受100%额外武器伤害,15 码外的敌人在被击中时有 40% 的机率承受 100% 额外武器伤害
-item-modifiers.json,workofgoddesc,"文字每点光照范围获得4%总魔法伤害
-80%的文字会反复追踪附近敌人
-10%的文字会释放毁灭性的晕眩魔法新星
-10%的文字会降低敌人100%的魔法抗性","文字每点光照范围获得 4% 总魔法伤害
-80% 的文字会反复追踪附近敌人
-10% 的文字会释放毁灭性的晕眩魔法新星
-10% 的文字会降低敌人 100% 的魔法抗性"
-item-modifiers.json,obsessiondesc,"失去4%总抗性，持续1秒。最多25层
-每次施法使目标及周围敌人的元素、魔法与物理抗性降低12%，但你","失去 4% 总抗性，持续 1 秒。最多 25 层
-每次施法使目标及周围敌人的元素、魔法与物理抗性降低 12%，但你"
-item-modifiers.json,UsePotionOfLife,右键点击永久添加20点到生命值,右键点击永久添加 20 点到生命值
-item-modifiers.json,UseTokenOfAbsolution,右键使用，增加1次完整洗点机会,右键使用，增加 1 次完整洗点机会
-item-modifiers.json,ko1,"（需要5点用于水晶）
-（需要3点）
-当前输出：瑕疵宝石/水晶  
-立方体选择输出大小","（需要 5 点用于水晶）
-（需要 3 点）
-当前输出：瑕疵宝石/水晶  
-立方体选择输出大小"
-item-modifiers.json,ko3,"（需要27点）
-当前输出：完美宝石
-立方体选择输出大小","（需要 27 点）
-当前输出：完美宝石
-立方体选择输出大小"
-item-modifiers.json,oredesc,出售换取金币，或使用秘方25粉碎以获得水晶,出售换取金币，或使用秘方 25 粉碎以获得水晶
-item-modifiers.json,primordialsoulstonedesc,使用你的升华石进行转化，以向第4级进展。,使用你的升华石进行转化，以向第 4 级进展。
-item-modifiers.json,22adesc,"-10 巧手点数
-等级需求 +2
-附加额外强化的巧手奖励
-->
-（此卷轴）
-3个 ÿc1心脏ÿc0，3个 ÿcQ灵魂ÿc0 或任何其他 1个 器官
-任何武器/防具","-10 巧手点数
-等级需求 +2
-附加额外强化的巧手奖励
-->
-（此卷轴）
-3 个 ÿc1心脏ÿc0，3 个 ÿcQ灵魂ÿc0 或任何其他 1 个 器官
-任何武器/防具"
-item-modifiers.json,25adesc,"2颗随机无瑕宝石
-->
-（此卷轴）
-任意ÿc@手工装备ÿc0
++1 至最大召唤魔像上限","
+每 25 级任何傀儡技能    
++1 至最大召唤傀儡上限"
+item-modifiers.json,worldshapertierone,每 1% 元素抗性，攻击附加 2 点火焰、冰冷和闪电最大伤害,每 1% 元素抗性，攻击附加 2 点火焰、冰霜和闪电最大伤害
+item-modifiers.json,battlemagetiertwo,每有 3% 的致命打击和粉碎打击机率，获得 1% 的总防御加成,每有 3% 的致命打击和粉碎打击几率，获得 1% 的总防御加成
+item-modifiers.json,nomadtiertwo,每 200% 高速跑步/行走或 40% 基础跑走速度获得 5% 闪避机率,每 200% 高速跑步/行走或 40% 基础跑走速度获得 5% 闪避几率
+item-modifiers.json,bloodmagetiertwo,击杀敌人时恢复 2% 最大生命值,击杀敌人时恢复 2% 生命最大值
+item-modifiers.json,lifebreakertiertwo,每损失 100 点生命值，获得 1 点魔法和物理伤害减免,每损失 100 点生命，获得 1 点魔法和物理伤害减免
+item-modifiers.json,baalvilewhispershurikendesc,ÿc@每 50 点敏捷获得 1% 冰冷法术伤害,ÿc@每 50 点敏捷获得 1% 冰霜法术伤害
+item-modifiers.json,modtotalcoldresist,ÿc@%+d%% 总冰冷抗性,ÿc@%+d%% 总冰霜抗性
+item-modifiers.json,modtotallightningresist,ÿc@%+d%% 总雷电抗性,ÿc@%+d%% 总闪电抗性
+item-modifiers.json,deathsfathomdesc,ÿc@每 100% 冰冷抗性提供 1% 所有最大抗性,ÿc@每 100% 冰霜抗性提供 1% 所有最大抗性
+item-modifiers.json,u26desc,"但失去所有来自等级与协同作用的伤害和攻击准确率。
+那些技能每 3 次攻击就会向附近敌人额外发射一支箭，
+ÿc@魔法箭、寒冷箭、爆炸箭ÿc0
+将此与精准弓变体、ÿc5蜘蛛丝ÿc0和ÿc;铁砧ÿc0合成以增强如下","但失去所有来自等级与协同作用的伤害和攻击命中值。
+那些技能每 3 次攻击就会向附近敌人额外发射一支箭，
+ÿc@魔法箭、寒冷箭、爆炸箭ÿc0
+将此与精准弓变体、ÿc5蜘蛛丝ÿc0和ÿc;铁砧ÿc0合成以增强如下"
+item-modifiers.json,u35desc,"生命值。你的魔法抗性始终为 0
+每缺少 1% 的生命值，就有 1% 的几率重复
+你的死灵法师的直接伤害魔法咒语
+ÿc@魔法咒语ÿc0
 
-50%概率获得矿石碎片
-20%概率获得缺陷水晶
-30%概率获得碎裂水晶
-->
-（此卷轴）
-任意ÿc7矿石ÿc0","2 颗随机无瑕宝石
-->
-（此卷轴）
-任意ÿc@手工装备ÿc0
+ÿc;铁砧石ÿc0合成以增强如下
+将此物品与悲惨镰刀变体、ÿc1黑沼泽ÿc0和","生命。你的魔法抗性始终为 0
+每缺少 1% 的生命，就有 1% 的几率重复
+你的死灵法师的直接伤害魔法咒语
+ÿc@魔法咒语ÿc0
 
-50% 概率获得矿石碎片
-20% 概率获得缺陷水晶
-30% 概率获得碎裂水晶
-->
-（此卷轴）
-任意ÿc7矿石ÿc0"
-item-modifiers.json,26adesc,"ÿc4枫叶ÿc0
-->
-（此卷轴）
-16个 完美宝石
-16个 ÿc;龙之石ÿc0","ÿc4枫叶ÿc0
-->
-（此卷轴）
-16 个 完美宝石
-16 个 ÿc;龙之石ÿc0"
-item-modifiers.json,27adesc,"同尺寸的 ÿc9稀有ÿc0 护身符
-->
-（此卷轴）
-7个 同尺寸的 ÿc3魔法ÿc0 护身符","同尺寸的 ÿc9稀有ÿc0 护身符
-->
-（此卷轴）
-7 个 同尺寸的 ÿc3魔法ÿc0 护身符"
-item-modifiers.json,28adesc,"同尺寸的 ÿc9稀有ÿc0 护身符
-->
-（此卷轴）
-4个 完美宝石
-ÿc9稀有ÿc0 护身符","同尺寸的 ÿc9稀有ÿc0 护身符
-->
-（此卷轴）
-4 个 完美宝石
-ÿc9稀有ÿc0 护身符"
-item-modifiers.json,29adesc,"ÿc9稀有ÿc0 珠宝
-->
-（此卷轴）
-2个 ÿc4暗金ÿc0 戒指/护身符","ÿc9稀有ÿc0 珠宝
-->
-（此卷轴）
-2 个 ÿc4暗金ÿc0 戒指/护身符"
-item-modifiers.json,30adesc,"ÿc4暗金ÿc0 珠宝/箭袋
-->
-（此卷轴）
-7个 ÿc4暗金ÿc0 珠宝/箭袋","ÿc4暗金ÿc0 珠宝/箭袋
-->
-（此卷轴）
-7 个 ÿc4暗金ÿc0 珠宝/箭袋"
-item-modifiers.json,31adesc,"相同属性的手套
-->
-（此卷轴）
-ÿc1碎裂的红宝石ÿc0
-2个 ÿc4枫叶ÿc0
-2个 灵药
-ÿc4暗金ÿc0 腰带
-
-相同属性的手套
-->
-（此卷轴）
-ÿc1碎裂的红宝石ÿc0
-2个 灵药
-ÿc9稀有ÿc0/套装/手工 腰带","相同属性的手套
-->
-（此卷轴）
-ÿc1碎裂的红宝石ÿc0
-2 个 ÿc4枫叶ÿc0
-2 个 灵药
-ÿc4暗金ÿc0 腰带
-
-相同属性的手套
-->
-（此卷轴）
-ÿc1碎裂的红宝石ÿc0
-2 个 灵药
-ÿc9稀有ÿc0/套装/手工 腰带"
-item-modifiers.json,37adesc,"增加20秒内自动修复1点耐久度
->
--
-（此卷轴）
-灵药
-ÿc5泰兰尼斯矿石ÿc0
-任何非无形武器/防具","增加 20 秒内自动修复 1 点耐久度
->
--
-（此卷轴）
-灵药
-ÿc5泰兰尼斯矿石ÿc0
-任何非无形武器/防具"
-item-modifiers.json,42adesc,"增加1个插槽
-->
-（此卷轴）
-ÿc1大脑ÿc0
-灵药
-ÿc9稀有ÿc0珠宝
-ÿc2套装ÿc0项链","增加 1 个插槽
-->
-（此卷轴）
-ÿc1大脑ÿc0
-灵药
-ÿc9稀有ÿc0珠宝
-ÿc2套装ÿc0项链"
-item-modifiers.json,43adesc,"增加1个插槽
-->
-（此卷轴）
-ÿc9眼睛ÿc0
-灵药
-ÿc4暗金ÿc0珠宝
-ÿc4暗金ÿc0戒指","增加 1 个插槽
-->
-（此卷轴）
-ÿc9眼睛ÿc0
-灵药
-ÿc4暗金ÿc0珠宝
-ÿc4暗金ÿc0戒指"
-item-modifiers.json,44adesc,"增加1个插槽
-->
-（此卷轴）
-ÿc1大脑ÿc0
-灵药
-ÿc4暗金ÿc0珠宝
-ÿc4暗金ÿc0项链","增加 1 个插槽
-->
-（此卷轴）
-ÿc1大脑ÿc0
-灵药
-ÿc4暗金ÿc0珠宝
-ÿc4暗金ÿc0项链"
-item-modifiers.json,45adesc,"带有1个插槽
-相同属性的方形护身符
-->
-（此卷轴）
-2个 ÿc1牛排ÿc0
-2个 灵药
-2个 ÿc3魔法ÿc0珠宝
-ÿc3魔法ÿc0小型护身符","带有 1 个插槽
-相同属性的方形护身符
-->
-（此卷轴）
-2 个 ÿc1牛排ÿc0
-2 个 灵药
-2 个 ÿc3魔法ÿc0珠宝
-ÿc3魔法ÿc0小型护身符"
-item-modifiers.json,46adesc,"带有1个插槽
-相同属性的奇特护身符
-->
-（此卷轴）
-2个 ÿc1牛排ÿc0
-2个 灵药
-2个 ÿc3魔法ÿc0珠宝
-ÿc3魔法ÿc0超大护身符","带有 1 个插槽
-相同属性的奇特护身符
-->
-（此卷轴）
-2 个 ÿc1牛排ÿc0
-2 个 灵药
-2 个 ÿc3魔法ÿc0珠宝
-ÿc3魔法ÿc0超大护身符"
-item-modifiers.json,47adesc,"带有1个插槽
-相同属性的方形护身符
-->
-（此卷轴）
-2个 ÿc1牛排ÿc0
-2个 灵药
-2个 ÿc4暗金ÿc0珠宝
-ÿc4暗金ÿc0小型护身符","带有 1 个插槽
-相同属性的方形护身符
-->
-（此卷轴）
-2 个 ÿc1牛排ÿc0
-2 个 灵药
-2 个 ÿc4暗金ÿc0珠宝
-ÿc4暗金ÿc0小型护身符"
-item-modifiers.json,48adesc,"带有1个插槽
-相同属性的奇特护身符
-->
-（此卷轴）
-2个 ÿc1牛排ÿc0
-2个 灵药
-2个 ÿc4暗金ÿc0珠宝
-ÿc4暗金ÿc0超大/奇特护身符","带有 1 个插槽
-相同属性的奇特护身符
-->
-（此卷轴）
-2 个 ÿc1牛排ÿc0
-2 个 灵药
-2 个 ÿc4暗金ÿc0珠宝
-ÿc4暗金ÿc0超大/奇特护身符"
-item-modifiers.json,49adesc,"老兵的奇特护身符
-->
-（此卷轴）
-ÿc4枫叶ÿc0
-灵药
-7个 ÿc9稀有ÿc0护身符
-菜鸟的奇特护身符","老兵的奇特护身符
-->
-（此卷轴）
-ÿc4枫叶ÿc0
-灵药
-7 个 ÿc9稀有ÿc0护身符
-菜鸟的奇特护身符"
-item-modifiers.json,50adesc,"其他物品降低2点
-武器降低1点
-移除等级需求
-->
-（此卷轴）
-完美宝石
-ÿc4枫叶ÿc0
-具有等级需求惩罚的物品","其他物品降低 2 点
-武器降低 1 点
-移除等级需求
-->
-（此卷轴）
-完美宝石
-ÿc4枫叶ÿc0
-具有等级需求惩罚的物品"
-item-modifiers.json,relicofknowledgedesc,"ÿc5每个角色的最大遗物数量：250ÿc0
-右键点击以永久获得1点属性点","ÿc5每个角色的最大遗物数量：250ÿc0
-右键点击以永久获得 1 点属性点"
-item-modifiers.json,deliriumdesc,"最多叠加50层
-魔法法术伤害，元素及毒素抗性降低3%，物理及魔法抗性降低1%
-看到受诅咒的骷髅。每拾取一个，暴击伤害提高2%，并提高10%
-近战攻击有25%几率使你陷入谵妄，并使你","最多叠加 50 层
-魔法法术伤害，元素及毒素抗性降低 3%，物理及魔法抗性降低 1%
-看到受诅咒的骷髅。每拾取一个，暴击伤害提高 2%，并提高 10%
-近战攻击有 25% 几率使你陷入谵妄，并使你"
-item-modifiers.json,allclasses,%+d 至%s（All Classes）,%+d 至 %s（All Classes）
-item-modifiers.json,SpecializationsAlchemist1_1Desc,治疗和法力药水的效果提高20%。,治疗和法力药水的效果提高 20%。
-item-modifiers.json,SpecializationsAlchemist1_2Desc,辅助药水的效果提高5%。,辅助药水的效果提高 5%。
-item-modifiers.json,SpecializationsAlchemist1_3Desc,治疗和法力药水有25%的几率改为以回复药水的形式掉落。,治疗和法力药水有 25% 的几率改为以回复药水的形式掉落。
-item-modifiers.json,SpecializationsAlchemist2_2Desc,回复药水有10%的几率改为以随机辅助药水的形式掉落。,回复药水有 10% 的几率改为以随机辅助药水的形式掉落。
-item-modifiers.json,SpecializationsAlchemist2_3Desc,掉落的药水数量提高50%。,掉落的药水数量提高 50%。
-item-modifiers.json,SpecializationsAlchemist3_1Desc,治疗药水为你提供5%的总伤害减免，法力药水使你免疫法力燃烧效果。,治疗药水为你提供 5% 的总伤害减免，法力药水使你免疫法力燃烧效果。
-item-modifiers.json,SpecializationsAlchemist3_3Desc,你身上每有一种不同的药水效果生效，所有药水的效果提高5%。,你身上每有一种不同的药水效果生效，所有药水的效果提高 5%。
-item-modifiers.json,SpecializationsAlchemist4_1Desc,你有25%的几率获得辅助药水的效果而不消耗它。,你有 25% 的几率获得辅助药水的效果而不消耗它。
-item-modifiers.json,SpecializationsAlchemist4_3Desc,掉落或你制作的辅助药水有25%的几率改为成为更高级的变体。,掉落或你制作的辅助药水有 25% 的几率改为成为更高级的变体。
-item-modifiers.json,SpecializationsAlchemist5_1Desc,将5块龙石合成，即可制作转生灵药。受到致命伤害时，它会使你的生命和法力完全恢复，并使你获得1秒无敌。冷却时间：300秒。使用此天赋制作的物品只有在习得该天赋时才能使用。,将 5 块龙石合成，即可制作转生灵药。受到致命伤害时，它会使你的生命和法力完全恢复，并使你获得 1 秒无敌。冷却时间：300 秒。使用此天赋制作的物品只有在习得该天赋时才能使用。
-item-modifiers.json,SpecializationsAlchemist5_2Desc,治疗和法力药水的效果提高50%。治疗和法力药水在使用时不再被消耗。所有回复药水都会完全治愈你。,治疗和法力药水的效果提高 50%。治疗和法力药水在使用时不再被消耗。所有回复药水都会完全治愈你。
-item-modifiers.json,SpecializationsAlchemist5_3Desc,你的辅助药水有15%的几率为你提供一个随机神殿的效果。,你的辅助药水有 15% 的几率为你提供一个随机神殿的效果。
-item-modifiers.json,SpecializationsBlacksmith1_1Desc,使你的武器的物理、元素与法术伤害属性提高10%。,使你的武器的物理、元素与法术伤害属性提高 10%。
-item-modifiers.json,SpecializationsBlacksmith1_2Desc,你的装备的基础防御提高10%。,你的装备的基础防御提高 10%。
-item-modifiers.json,SpecializationsBlacksmith1_3Desc,武器和护甲的总属性需求降低25%。,武器和护甲的总属性需求降低 25%。
-item-modifiers.json,SpecializationsBlacksmith2_2Desc,武器和护甲有10%的几率以高一阶的形式掉落。,武器和护甲有 10% 的几率以高一阶的形式掉落。
-item-modifiers.json,SpecializationsBlacksmith2_3Desc,找到暗金武器和护甲的总几率提高5%。,找到暗金武器和护甲的总几率提高 5%。
-item-modifiers.json,SpecializationsBlacksmith3_1Desc,魔法、稀有与锻造武器和护甲有25%的几率获得一条额外属性。,魔法、稀有与锻造武器和护甲有 25% 的几率获得一条额外属性。
-item-modifiers.json,SpecializationsBlacksmith3_2Desc,每件已装备的护甲每有一点耐久度，获得1%的额外基础防御。,每件已装备的护甲每有一点耐久度，获得 1% 的额外基础防御。
-item-modifiers.json,SpecializationsBlacksmith3_3Desc,你已装备武器上所有属性的数值提高10%。,你已装备武器上所有属性的数值提高 10%。
-item-modifiers.json,SpecializationsBlacksmith4_1Desc,已装备的无形武器获得25%的额外基础物理伤害，并且在你装备无形武器时，你获得10%的额外总法术伤害。,已装备的无形武器获得 25% 的额外基础物理伤害，并且在你装备无形武器时，你获得 10% 的额外总法术伤害。
-item-modifiers.json,SpecializationsBlacksmith4_2Desc,已装备的装备不再损失耐久度，并且你的所有装备每有25点耐久度，你获得1%的总伤害。,已装备的装备不再损失耐久度，并且你的所有装备每有 25 点耐久度，你获得 1% 的总伤害。
-item-modifiers.json,SpecializationsBlacksmith4_3Desc,近战武器的攻击距离增加3，投射物速度提高25%。,近战武器的攻击距离增加 3，投射物速度提高 25%。
-item-modifiers.json,SpecializationsJeweler1_1Desc,你的护身符属性的效果提高10%。,你的护身符属性的效果提高 10%。
-item-modifiers.json,SpecializationsJeweler1_2Desc,你的戒指属性的效果提高5%。,你的戒指属性的效果提高 5%。
-item-modifiers.json,SpecializationsJeweler1_3Desc,镶嵌的珠宝和宝石的效果提高5%。,镶嵌的珠宝和宝石的效果提高 5%。
-item-modifiers.json,SpecializationsJeweler2_1Desc,掉落的戒指、护身符和珠宝数量提高15%。,掉落的戒指、护身符和珠宝数量提高 15%。
-item-modifiers.json,SpecializationsJeweler2_2Desc,掉落的宝石数量提高25%。,掉落的宝石数量提高 25%。
-item-modifiers.json,SpecializationsJeweler2_3Desc,找到暗金戒指、护身符和珠宝的总几率提高5%。,找到暗金戒指、护身符和珠宝的总几率提高 5%。
-item-modifiers.json,SpecializationsJeweler3_1Desc,魔法、稀有与手工戒指和护身符有25%的几率获得一条额外属性。,魔法、稀有与手工戒指和护身符有 25% 的几率获得一条额外属性。
-item-modifiers.json,SpecializationsJeweler3_2Desc,掉落或打造的珠宝有15%的几率使其中一条属性的数值翻倍。,掉落或打造的珠宝有 15% 的几率使其中一条属性的数值翻倍。
-item-modifiers.json,SpecializationsJeweler3_3Desc,你每镶嵌一颗不同颜色的宝石，宝石的效果提高6%。,你每镶嵌一颗不同颜色的宝石，宝石的效果提高 6%。
-item-modifiers.json,SpecializationsJeweler4_1Desc,你的魔法戒指和护身符的属性效果提高25%，稀有戒指和护身符的属性效果提高15%。,你的魔法戒指和护身符的属性效果提高 25%，稀有戒指和护身符的属性效果提高 15%。
-item-modifiers.json,SpecializationsJeweler4_2Desc,暗金戒指和护身符的属性效果提高10%。,暗金戒指和护身符的属性效果提高 10%。
-item-modifiers.json,SpecializationsJeweler4_3Desc,同一装备上每镶嵌一颗相同的宝石，宝石效果提高6%。,同一装备上每镶嵌一颗相同的宝石，宝石效果提高 6%。
-item-modifiers.json,SpecializationsJeweler5_3Desc,你可以拆下宝石之语而不会摧毁其中的宝石。宝石之语的效果提高20%。,你可以拆下宝石之语而不会摧毁其中的宝石。宝石之语的效果提高 20%。
-item-modifiers.json,SpecializationsArchaeologist1_1Desc,你在过去15秒内每打开一个容器，获得5%的总伤害加成。,你在过去 15 秒内每打开一个容器，获得 5% 的总伤害加成。
-item-modifiers.json,SpecializationsArchaeologist1_2Desc,低质量和普通质量的物品有25%的几率改为以优越品质掉落。,低质量和普通质量的物品有 25% 的几率改为以优越品质掉落。
-item-modifiers.json,SpecializationsArchaeologist1_3Desc,镶嵌的符文的效果提高5%。,镶嵌的符文的效果提高 5%。
-item-modifiers.json,SpecializationsArchaeologist2_1Desc,掉落的物品数量提高10%。,掉落的物品数量提高 10%。
-item-modifiers.json,SpecializationsArchaeologist2_2Desc,你找到的金币总量提高20%。,你找到的金币总量提高 20%。
-item-modifiers.json,SpecializationsArchaeologist3_1Desc,所有可装备物品有50%的几率掉落时至少带有1个凹槽。,所有可装备物品有 50% 的几率掉落时至少带有 1 个凹槽。
-item-modifiers.json,SpecializationsArchaeologist3_3Desc,通过优惠券创造的物品有5%的几率变为无形。,通过优惠券创造的物品有 5% 的几率变为无形。
-item-modifiers.json,SpecializationsArchaeologist4_1Desc,神话暗金物品的掉落几率提高25%。,神话暗金物品的掉落几率提高 25%。
-item-modifiers.json,SpecializationsArchaeologist4_2Desc,普通优惠券有25%的几率升级为扩展，扩展优惠券有15%的几率升级为精华。,普通优惠券有 25% 的几率升级为扩展，扩展优惠券有 15% 的几率升级为精华。
-item-modifiers.json,SpecializationsArchaeologist4_3Desc,碎裂与瑕疵的水晶有2%的几率升级为普通等级。,碎裂与瑕疵的水晶有 2% 的几率升级为普通等级。
-item-modifiers.json,SpecializationsArchaeologist5_3Desc,你杀死的每个稀有怪物与首领有2%的几率掉落一件非常强大的远古神器。只有在习得此天赋时才能使用神器。,你杀死的每个稀有怪物与首领有 2% 的几率掉落一件非常强大的远古神器。只有在习得此天赋时才能使用神器。
-item-modifiers.json,SpecializationsUnlearnHint,Shift + 点击以遗忘。消耗%d点重置点数。,Shift + 点击以遗忘。消耗 %d 点重置点数。
-item-names.json,hp1,ÿc1红1ÿc0,ÿc1红 1ÿc0
-item-names.json,hp2,ÿc1红2ÿc0,ÿc1红 2ÿc0
-item-names.json,hp4,ÿc1红4ÿc0,ÿc1红 4ÿc0
-item-names.json,hp5,ÿc1红5ÿc0,ÿc1红 5ÿc0
-item-names.json,mp1,ÿc3蓝1ÿc0,ÿc3蓝 1ÿc0
-item-names.json,mp2,ÿc3蓝2ÿc0,ÿc3蓝 2ÿc0
-item-names.json,mp4,ÿc3蓝4ÿc0,ÿc3蓝 4ÿc0
-item-names.json,mp5,ÿc3蓝5ÿc0,ÿc3蓝 5ÿc0
-item-names.json,xlv,暗精灵亚当antium链,暗精灵亚当 antium 链
-item-names.json,Bearplev,：每20等级增加1个防卫者,：每 20 等级增加 1 个防卫者
-item-names.json,valkyrieaura,在装备等级70及以上可生成光环,在装备等级 70 及以上可生成光环
-item-names.json,whirlwindaxeincrease,每15等级增加一把主斧,每 15 等级增加一把主斧
-item-names.json,additionalmissilesperlevel,每20等级增加一个主投射物,每 20 等级增加一个主投射物
-item-names.json,shadowpetaura,在装备等级85及以上可生成光环,在装备等级 85 及以上可生成光环
-item-names.json,maxgolemsdescfire,"每25等级任意魔像技能
-+1最大召唤魔像限制","每 25 等级任意魔像技能
-+1 最大召唤魔像限制"
-item-names.json,sinextrablock,格挡加成增加25%的机率,格挡加成增加 25% 的机率
-item-names.json,hp3,ÿc1红3ÿc0,ÿc1红 3ÿc0
-item-names.json,mp3,ÿc3蓝3ÿc0,ÿc3蓝 3ÿc0
-item-names.json,athulualasthuntdesc,"ÿc@当生命低于33%时，发射两倍数量的标枪
-火焰、冰霜、瘟疫标枪和闪电之怒","ÿc@当生命低于 33% 时，发射两倍数量的标枪
-火焰、冰霜、瘟疫标枪和闪电之怒"
-item-names.json,rathmaendlesslybleedingspinedesc,"ÿc@最大堆叠数：500
-每堆叠每秒消耗10生命以获得2%生命偷取，持续3秒
-每层血之强化提供10最大伤害、2%攻击速度","ÿc@最大堆叠数：500
-每堆叠每秒消耗 10 生命以获得 2% 生命偷取，持续 3 秒
-每层血之强化提供 10 最大伤害、2% 攻击速度"
-item-names.json,celestialempowermentdesc,"ÿc@此效果最多堆叠20次，持续2秒  
-拾取时获得15%总物理伤害与15%最大生命
+ÿc;铁砧石ÿc0合成以增强如下
+将此物品与悲惨镰刀变体、ÿc1黑沼泽ÿc0和"
+item-modifiers.json,saracendesc,ÿc@你有小机率受到命运的眷顾,ÿc@你有小几率受到命运的眷顾
+item-modifiers.json,pentadamageaura,ÿc@你的攻击有 3% 的机率造成 5 倍伤害,ÿc@你的攻击有 3% 的几率造成 5 倍伤害
+item-modifiers.json,tombreaverdesc,"ÿc@掉落的金币不受额外金币获取影响
+击杀敌人有 1% 的机率掉落一大堆金币。","ÿc@掉落的金币不受额外金币获取影响
+击杀敌人有 1% 的几率掉落一大堆金币。"
+item-modifiers.json,lifebanedesc,ÿc@每有 50 点最大生命值，获得 +1 最大伤害,ÿc@每有 50 点生命最大值，获得 +1 最大伤害
+item-modifiers.json,deadlyprecisiondesc,"ÿc@远程攻击时，每枚弩箭造成 25% 武器伤害
+每攻击 4 次有 5% 机率发射一连串弩箭","ÿc@远程攻击时，每枚弩箭造成 25% 武器伤害
+每攻击 4 次有 5% 几率发射一连串弩箭"
+item-modifiers.json,instrumentofpurificationdesc,"ÿc@降低所有敌人 30% 的所有抗性
+释放净化火环，造成 100% 武器伤害，并
+击杀后获得持续 3 秒的净化层数。达到 20 层时，每次攻击有 20% 的机率","ÿc@降低所有敌人 30% 的所有抗性
+释放净化火环，造成 100% 武器伤害，并
+击杀后获得持续 3 秒的净化层数。达到 20 层时，每次攻击有 20% 的几率"
+item-modifiers.json,executionerjusticedesc,"ÿc@攻击有 3% 的机率造成 5 倍伤害
+对生命值低于 25% 的敌人，击中时施加持续 1 秒的 100% 物理抗性降低效果。","ÿc@攻击有 3% 的几率造成 5 倍伤害
+对生命低于 25% 的敌人，击中时施加持续 1 秒的 100% 物理抗性降低效果。"
+item-modifiers.json,diamondedgedesc,"ÿc@使总物理攻击伤害降低 100%，持续 0.4 秒。
+此武器在击中时有小机率破损","ÿc@使总物理攻击伤害降低 100%，持续 0.4 秒。
+此武器在击中时有小几率破损"
+item-modifiers.json,romevictorydesc,"ÿc@与 5% 基础攻击速度，持续 2 秒。最大叠加：20
+每次击杀为你恢复 5% 最大生命值，并获得 50% 强化伤害","ÿc@与 5% 基础攻击速度，持续 2 秒。最大叠加：20
+每次击杀为你恢复 5% 生命最大值，并获得 50% 强化伤害"
+item-modifiers.json,bladeofrighteousnessdesc,ÿc@每损失 1% 最大生命值，攻击获得 12.5-25 魔法伤害,ÿc@每损失 1% 生命最大值，攻击获得 12.5-25 魔法伤害
+item-modifiers.json,reignsofpowerdesc,ÿc@当生命值全满时，获得 1000% 强化伤害,ÿc@当生命全满时，获得 1000% 强化伤害
+item-modifiers.json,theassassinstilettodesc,"ÿc@施加降低 100% 物理抗性的削弱效果
+对生命值高于 75% 的敌人，你的攻击在 1 秒内","ÿc@施加降低 100% 物理抗性的削弱效果
+对生命高于 75% 的敌人，你的攻击在 1 秒内"
+item-modifiers.json,clavoplatinodesc,ÿc@你有 1% 的机率造成 10 倍物理攻击伤害,ÿc@你有 1% 的几率造成 10 倍物理攻击伤害
+item-modifiers.json,freedomdesc,"ÿc@敌人的物理抗性降低 3%、移动速度降低 5%。最大叠加：20
+使用此武器进行攻击有 15% 的机率造成双倍伤害，并使","ÿc@敌人的物理抗性降低 3%、移动速度降低 5%。最大叠加：20
+使用此武器进行攻击有 15% 的几率造成双倍伤害，并使"
+item-modifiers.json,heartofthesuccubidesc,"ÿc@获得最多 200% 的元素法术伤害。最大叠加：20
+低于 20% 时每秒恢复 10% 最大生命值。根据叠加与缺失生命值，
+击杀时，获得一层饥饿状态，持续 3 秒。生命值高于 20% 时每秒扣除 10% 最大生命值，","ÿc@获得最多 200% 的元素法术伤害。最大叠加：20
+低于 20% 时每秒恢复 10% 生命最大值。根据叠加与缺失生命，
+击杀时，获得一层饥饿状态，持续 3 秒。生命高于 20% 时每秒扣除 10% 生命最大值，"
+item-modifiers.json,deathcowldesc,ÿc@击杀 30 只怪物后，恢复 50% 最大生命值,ÿc@击杀 30 只怪物后，恢复 50% 生命最大值
+item-modifiers.json,arreatfaceplatedesc,"ÿc@30% 物理抗性，且每秒恢复 2% 最大生命值ÿc611ÿc@
+当生命值低于 20% 时，获得 300% 强化伤害、60% 冰霜法术伤害、","ÿc@30% 物理抗性，且每秒恢复 2% 生命最大值ÿc611ÿc@
+当生命低于 20% 时，获得 300% 强化伤害、60% 冰霜法术伤害、"
+item-modifiers.json,deathgripdesc,ÿc@每攻击 5 次，击中时冰冻目标 1 秒并降低其 100% 冰冷抗性。此冰冻非常强大，甚至能冰冻首领,ÿc@每攻击 5 次，击中时冰冻目标 1 秒并降低其 100% 冰霜抗性。此冰冻非常强大，甚至能冰冻首领
+item-modifiers.json,ironfistdesc,"ÿc@获得 20% 总物理攻击伤害和 20% 闪避几率
+生命值低于 25% 且处于静止或引导状态时，","ÿc@获得 20% 总物理攻击伤害和 20% 闪避几率
+生命低于 25% 且处于静止或引导状态时，"
+item-modifiers.json,heelsofblooddesc,ÿc@移动或引导技能时，每秒消耗 5% 最大生命值，且每损失 1% 生命值获得 1% 生命偷取，每损失 5% 生命值获得 1% 总物理攻击伤害,ÿc@移动或引导技能时，每秒消耗 5% 生命最大值，且每损失 1% 生命获得 1% 生命偷取，每损失 5% 生命获得 1% 总物理攻击伤害
+item-modifiers.json,laertestreasuredesc,"ÿc@若生命值低于 50%，则有 1% 几率获得稀有神话底材
+击杀时，若生命值高于 50%，有 1% 几率从击杀的敌人身上额外获得一件合成材料；","ÿc@若生命低于 50%，则有 1% 几率获得稀有神话底材
+击杀时，若生命高于 50%，有 1% 几率从击杀的敌人身上额外获得一件合成材料；"
+item-modifiers.json,coldfisticystaredesc,ÿc@附近敌人每秒失去 5% 冰冷抗性，最多 50%。达到最大效果时，敌人的基础跑步/走路速度降低 100%,ÿc@附近敌人每秒失去 5% 冰霜抗性，最多 50%。达到最大效果时，敌人的基础跑步/走路速度降低 100%
+item-modifiers.json,theancientsblessingdesc,"ÿc@此物品拥有的修补点数增加至三倍
+力量 Aura 每 100 点生命值额外提供 1% 物理伤害","ÿc@此物品拥有的修补点数增加至三倍
+力量 Aura 每 100 点生命额外提供 1% 物理伤害"
+item-modifiers.json,splitskullshielddesc,"ÿc@造成相当于其最大生命值 500-1000% 的物理伤害
+死亡时，你复活的骷髅和骷髅王会发生爆炸","ÿc@造成相当于其生命最大值 500-1000% 的物理伤害
+死亡时，你复活的骷髅和骷髅王会发生爆炸"
+item-modifiers.json,headofthecerberusdesc,"ÿc@但它们的生命值和伤害增加 500%
+你只能召唤 1 只恐狼和 1 只狂狼，","ÿc@但它们的生命和伤害增加 500%
+你只能召唤 1 只恐狼和 1 只狂狼，"
+item-modifiers.json,leaderofthelightdesc,"获得诅咒免疫，并且现在可以使用神圣之箭新星，将武器伤害转化为魔法伤害
+你现在只能召唤一名神圣守护者，但其生命值和伤害增加 500%，","获得诅咒免疫，并且现在可以使用神圣之箭新星，将武器伤害转化为魔法伤害
+你现在只能召唤一名神圣守护者，但其生命和伤害增加 500%，"
+item-modifiers.json,spellcasteraidedesc,"生命值/秒，并获得 250% 法力回复加成
+和物理伤害降低 100%，且你每秒回复 2% 的最大
+在施法或吟唱时，附近敌人的基础跑步/步行速度","生命/秒，并获得 250% 法力回复加成
+和物理伤害降低 100%，且你每秒回复 2% 的最大
+在施法或吟唱时，附近敌人的基础跑步/步行速度"
+item-modifiers.json,armofkingleoricdesc,"无法再召唤或复苏其他仆从
+骷髅王的伤害和生命值提高三倍，但","无法再召唤或复苏其他仆从
+骷髅王的伤害和生命提高三倍，但"
+item-modifiers.json,goldstrikearchdesc,"ÿc@如果你的物品栏中没有金币，则获得 200% 攻击速度
+击中敌人时有 10% 的机率掉落金币，不受金币获取率影响","ÿc@如果你的物品栏中没有金币，则获得 200% 攻击速度
+击中敌人时有 10% 的几率掉落金币，不受金币获取率影响"
+item-modifiers.json,peasantcrowndesc,"ÿc@储藏箱中每 10 万金币增加属性，上限为 200 万金币
+每 10k 金币获得 1 点最大生命值和法力值，以及 1% 所有","ÿc@储藏箱中每 10 万金币增加属性，上限为 200 万金币
+每 10k 金币获得 1 点生命最大值和法力值，以及 1% 所有"
+item-modifiers.json,wartravelerdesc,"ÿc@有 2% 的机率掉落金币，被击杀的敌人有 1% 的机率喷发金币
+每拥有 25000 金币（最多 250 万金币）。你击中的敌人
+攻击获得 1-2 物理伤害，并且基础跑步/步行速度 -1%，适用于","ÿc@有 2% 的几率掉落金币，被击杀的敌人有 1% 的几率喷发金币
+每拥有 25000 金币（最多 250 万金币）。你击中的敌人
+攻击获得 1-2 物理伤害，并且基础跑步/步行速度 -1%，适用于"
+item-modifiers.json,goreriderdesc,"ÿc@效果在 10 秒后达到上限，静止或未施法时层数缓慢衰减
+持续 1 秒，5% 生命偷取和 1% 最大生命值流失
+移动或施法时，每秒获得 30%-50% 出血伤害","ÿc@效果在 10 秒后达到上限，静止或未施法时层数缓慢衰减
+持续 1 秒，5% 生命偷取和 1% 生命最大值流失
+移动或施法时，每秒获得 30%-50% 出血伤害"
+item-modifiers.json,stringofearsdesc,ÿc@每损失 20% 生命值，获得相当于最大生命值 1% 的回复,ÿc@每损失 20% 生命，获得相当于生命最大值 1% 的回复
+item-modifiers.json,harlequincrestdesc,ÿc@击杀后获得 5% 寻找魔法物品机率，持续一秒。可无限叠加,ÿc@击杀后获得 5% 寻找魔法物品几率，持续一秒。可无限叠加
+item-modifiers.json,schaeferhammerdesc,"ÿc@法术，每 50 点最大法力额外增加 1% 伤害。瞬间抽干你的所有法力
+释放出新星。从所有直接闪电中获得协同伤害
+近战攻击时有 33% 的机率召唤毁灭性的闪电箭","ÿc@法术，每 50 点最大法力额外增加 1% 伤害。瞬间抽干你的所有法力
+释放出新星。从所有直接闪电中获得协同伤害
+近战攻击时有 33% 的几率召唤毁灭性的闪电箭"
+item-modifiers.json,thegrandfatherloddesc,"ÿc@每 10 点力量获得 1 点最大伤害
+总物理最小攻击伤害降低 100%
+你有 2% 的机率造成 10 倍的总物理攻击伤害","ÿc@每 10 点力量获得 1 点最大伤害
+总物理最小攻击伤害降低 100%
+你有 2% 的几率造成 10 倍的总物理攻击伤害"
+item-modifiers.json,wizardspikeloddesc,"ÿc@总伤害，每 500 点最大法力
+你的法术有 15% 的机率造成暴击，伤害提高 1%","ÿc@总伤害，每 500 点最大法力
+你的法术有 15% 的几率造成暴击，伤害提高 1%"
+item-modifiers.json,stormspiredesc,"ÿc@狂风以释放更多电箭。每支电箭造成 25% 武器伤害的闪电
+弧形飞回你身边。每支成功飞回的电箭都会强化下一支
+近战攻击时有 50% 的机率释放闪电箭狂风","ÿc@狂风以释放更多电箭。每支电箭造成 25% 武器伤害的闪电
+弧形飞回你身边。每支成功飞回的电箭都会强化下一支
+近战攻击时有 50% 的几率释放闪电箭狂风"
+item-modifiers.json,eaglehornloddesc,"ÿc@移动时层数随时间衰减
+达到最大层数时，击中时有 10% 的机率射出一支造成 200% 武器伤害的箭
+静止时每秒获得 75%-150% 出血伤害，最多 5 层","ÿc@移动时层数随时间衰减
+达到最大层数时，击中时有 10% 的几率射出一支造成 200% 武器伤害的箭
+静止时每秒获得 75%-150% 出血伤害，最多 5 层"
+item-modifiers.json,windforcedesc,"ÿc@被钉在墙上的敌人击中时有 35% 的机率承受 100% 的额外武器伤害
+附近生成龙卷风寻找敌人，造成 25% 武器伤害
+移动时，每秒获得 5% 总攻击伤害，最多 25%，并且","ÿc@被钉在墙上的敌人击中时有 35% 的几率承受 100% 的额外武器伤害
+附近生成龙卷风寻找敌人，造成 25% 武器伤害
+移动时，每秒获得 5% 总攻击伤害，最多 25%，并且"
+item-modifiers.json,demonlimbdesc,"ÿc@超过 100% 的每 1% 致命打击
+你有 10% 的机率造成暴击，总攻击伤害提高 1%","ÿc@超过 100% 的每 1% 致命打击
+你有 10% 的几率造成暴击，总攻击伤害提高 1%"
+item-modifiers.json,steelshadedesc,"ÿc@被击中时技能伤害，持续 1 秒
+你有 5% 的机率获得闪避上限并获得双倍","ÿc@被击中时技能伤害，持续 1 秒
+你有 5% 的几率获得闪避上限并获得双倍"
+item-modifiers.json,azurewrathdesc,"ÿc@蜂群围绕著你。你每拥有 1% 魔法抗性，蜂群造成的总伤害提高 5%
+近战攻击时有 50% 的机率释放魔法箭狂风，并且","ÿc@蜂群围绕着你。你每拥有 1% 魔法抗性，蜂群造成的总伤害提高 5%
+近战攻击时有 50% 的几率释放魔法箭狂风，并且"
+item-modifiers.json,stonecrusherdesc,"ÿc@击中时无法缩放的物理伤害。最大层数：100
+造成 25% 武器伤害。被击中的敌人受到 10 点额外
+近战攻击时有 17% 的机率释放尖刺痕迹，","ÿc@击中时无法缩放的物理伤害。最大层数：100
+造成 25% 武器伤害。被击中的敌人受到 10 点额外
+近战攻击时有 17% 的几率释放尖刺痕迹，"
+item-modifiers.json,cerebusbitedesc,"ÿc@每损失 4% 生命值，获得 1% 总物理攻击伤害
+每拥有 1% 生命偷取，获得持续 1 秒的 3%-5% 出血伤害","ÿc@每损失 4% 生命，获得 1% 总物理攻击伤害
+每拥有 1% 生命偷取，获得持续 1 秒的 3%-5% 出血伤害"
+item-modifiers.json,tyraelmightdescremove,"ÿc@特定配方可以解锁该力量
+泰瑞尔的铠甲散发著无法被抑制的力量","ÿc@特定配方可以解锁该力量
+泰瑞尔的铠甲散发着无法被抑制的力量"
+item-modifiers.json,souldrainerdesc,"ÿc@击中的生命值低于 10% 的敌人会立即死亡
+击中时增加 10 点最大生命值，持续 2 秒，最多 500 点","ÿc@击中的生命低于 10% 的敌人会立即死亡
+击中时增加 10 点生命最大值，持续 2 秒，最多 500 点"
+item-modifiers.json,runemasterdesc,"ÿc@达到 40 颗符文时：5% 生命回复
+达到 30 颗符文时：+20% 闪避机率
+达到 20 颗符文时：+20% 总伤害
+且每镶嵌一颗符文获得 5% 召唤物伤害（无属性符文相当于 3 颗符文）
+获得 25% 强化伤害、5% 技能伤害、5% 最大生命值和法力值","ÿc@达到 40 颗符文时：5% 生命回复
+达到 30 颗符文时：+20% 闪避几率
+达到 20 颗符文时：+20% 总伤害
+且每镶嵌一颗符文获得 5% 召唤物伤害（无属性符文相当于 3 颗符文）
+获得 25% 强化伤害、5% 技能伤害、5% 生命最大值和法力值"
+item-modifiers.json,executionerjusticeloddesc,"ÿc@击中的生命值低于 15% 的敌人会立即死亡
+造成 150% 武器伤害并施加 100% 物理抗性削弱效果
+击杀时有 33% 的机率眩晕附近的所有敌人，","ÿc@击中的生命低于 15% 的敌人会立即死亡
+造成 150% 武器伤害并施加 100% 物理抗性削弱效果
+击杀时有 33% 的几率眩晕附近的所有敌人，"
+item-modifiers.json,laceratordesc,"接住的每把斧头使出血加成提高 4%，最多 100%
+击中时有 10% 的机率接连投掷一把造成 100% 武器伤害并返回的斧头
+超过上限的每 1% 致命打击，获得持续 0.4 秒的 1%-2% 出血伤害","接住的每把斧头使出血加成提高 4%，最多 100%
+击中时有 10% 的几率接连投掷一把造成 100% 武器伤害并返回的斧头
+超过上限的每 1% 致命打击，获得持续 0.4 秒的 1%-2% 出血伤害"
+item-modifiers.json,mangsonglessondesc,"你的最低元素技能伤害每有 1 点，获得 1 点生命值和法力值
+每有 1 点未使用的技能点数，获得 1% 总技能伤害","你的最低元素技能伤害每有 1 点，获得 1 点生命和法力值
+每有 1 点未使用的技能点数，获得 1% 总技能伤害"
+item-modifiers.json,etherealedgedesc,"每 9 秒获得 100% 总攻击伤害，持续 3 秒
+每损失 2% 生命值获得 1% 闪避，但你的总防御力降低 100%","每 9 秒获得 100% 总攻击伤害，持续 3 秒
+每损失 2% 生命获得 1% 闪避，但你的总防御力降低 100%"
+item-modifiers.json,thereapertolldesc,"ÿc@每拥有 1% 致命打击，造成的暴击额外获得 2% 总伤害加成
+击杀时获得一层灵魂计数。达到 100 层时，你有 25% 的机率","ÿc@每拥有 1% 致命打击，造成的暴击额外获得 2% 总伤害加成
+击杀时获得一层灵魂计数。达到 100 层时，你有 25% 的几率"
+item-modifiers.json,spiritkeeperdesc,"ÿc@死亡时附近盟友的最大生命值
+你所有的召唤物每拥有 250 点自身的，便提供 1% 总伤害：","ÿc@死亡时附近盟友的生命最大值
+你所有的召唤物每拥有 250 点自身的，便提供 1% 总伤害："
+item-modifiers.json,hellrackdesc,"ÿc@每拥有 1000 点闪电伤害，有 5% + 1% 的机率额外造成 100% 武器伤害
+每拥有 1000 点冰霜伤害，有 5% 的机率冰冻敌人（包括头目），持续 0.04 秒
+每拥有 500 点火焰伤害，使敌人降低 1% 元素抗性","ÿc@每拥有 1000 点闪电伤害，有 5% + 1% 的几率额外造成 100% 武器伤害
+每拥有 1000 点冰霜伤害，有 5% 的几率冰冻敌人（包括头目），持续 0.04 秒
+每拥有 500 点火焰伤害，使敌人降低 1% 元素抗性"
+item-modifiers.json,darkforcespawndesc,"但施放时会失去 20% 的最大法力值
+当当前法力值为 20% 或更高时，每 100 点最大法力值，
+你的法术有 25% 的机率造成暴击，获得 1% 的总伤害加成，持续","但施放时会失去 20% 的最大法力值
+当当前法力值为 20% 或更高时，每 100 点最大法力值，
+你的法术有 25% 的几率造成暴击，获得 1% 的总伤害加成，持续"
+item-modifiers.json,bloodravenchargedesc,"乌鸦的伤害受召唤物伤害加成
+在消失前最多可攻击敌人 5 次的凶猛乌鸦
+你在击中时有 5% 的机率召唤一只","乌鸦的伤害受召唤物伤害加成
+在消失前最多可攻击敌人 5 次的凶猛乌鸦
+你在击中时有 5% 的几率召唤一只"
+item-modifiers.json,ghostflamedesc,"击中时，造成 25% 的武器伤害
+你有 1% 的机率释放汇聚的灵魂新星
+获得等同于你攻击附加火焰伤害的攻击附加魔法伤害","击中时，造成 25% 的武器伤害
+你有 1% 的几率释放汇聚的灵魂新星
+获得等同于你攻击附加火焰伤害的攻击附加魔法伤害"
+item-modifiers.json,demonarchdesc,"生命值越低，飞弹数量越多
+向附近的敌人发射火弹，造成 25% 武器伤害的火焰伤害
+每秒出现灰烬。触碰灰烬会打开一个恶魔传送门","生命越低，飞弹数量越多
+向附近的敌人发射火弹，造成 25% 武器伤害的火焰伤害
+每秒出现灰烬。触碰灰烬会打开一个恶魔传送门"
+item-modifiers.json,steelpillardesc,"静止或引导时的抗性
+每 1% 物理抗性，获得 3 秒内 2%-5% 的流血伤害
+近战攻击时发射造成伤害的长矛，使目标昏迷 1 秒
+你有 100% 的机率发射一把穿透性的、造成 200% 武器伤害的","静止或引导时的抗性
+每 1% 物理抗性，获得 3 秒内 2%-5% 的流血伤害
+近战攻击时发射造成伤害的长矛，使目标昏迷 1 秒
+你有 100% 的几率发射一把穿透性的、造成 200% 武器伤害的"
+item-modifiers.json,andarielvisagedesc,"可无限叠加，击杀敌人时重置
+击中时在 2 秒内失去 2% 火焰抗性。此效果
+你有 20% 的机率获得 1% 毒素穿透，并","可无限叠加，击杀敌人时重置
+击中时在 2 秒内失去 2% 火焰抗性。此效果
+你有 20% 的几率获得 1% 毒素穿透，并"
+item-modifiers.json,Moditemskoncast,%d%% 机率在你施放技能时施放等级 %d %s,%d%% 几率在你施放技能时施放等级 %d %s
+item-modifiers.json,ravenloredesc,"最大层数：500
+狼的最大数量为 1
+你的乌鸦获得 5% 闪电伤害，但每秒失去 1% 最大生命值","最大层数：500
+狼的最大数量为 1
+你的乌鸦获得 5% 闪电伤害，但每秒失去 1% 生命最大值"
+item-modifiers.json,flamebellowdesc,"击中时，每秒造成 125% 武器伤害的火焰伤害
+达到最大层数时，你有 5% 机率在敌人脚下召唤火焰
+移动时每秒获得 10% 火焰穿透，最高 50%","击中时，每秒造成 125% 武器伤害的火焰伤害
+达到最大层数时，你有 5% 几率在敌人脚下召唤火焰
+移动时每秒获得 10% 火焰穿透，最高 50%"
+item-modifiers.json,ormusrobesdesc,"持续施法会增加机率、威力与消耗
+最高可达 225% 总法术伤害，同时迅速消耗生命与法力
+施法时，你有 50% 的机率引导你的灵魂，获得","持续施法会增加几率、威力与消耗
+最高可达 225% 总法术伤害，同时迅速消耗生命与法力
+施法时，你有 50% 的几率引导你的灵魂，获得"
+item-modifiers.json,spikethorndesc,"受到任何伤害时施放尖刺新星
+你有很小机率释放 200% 武器伤害
+每有 50 点攻击者受到伤害属性，即可在 1 秒内获得 1%-2% 流血伤害","受到任何伤害时施放尖刺新星
+你有很小几率释放 200% 武器伤害
+每有 50 点攻击者受到伤害属性，即可在 1 秒内获得 1%-2% 流血伤害"
+item-modifiers.json,draculgraspdesc,"且每 1% 生命偷取提供 5 点生命恢复
+站在血池中每秒获得 20% 生命偷取，最高 100%
+近战攻击时有 25% 机率在敌人周围开启血池","且每 1% 生命偷取提供 5 点生命恢复
+站在血池中每秒获得 20% 生命偷取，最高 100%
+近战攻击时有 25% 几率在敌人周围开启血池"
+item-modifiers.json,frostwinddesc,"根据触发条件造成 25% 武器伤害的冰冷伤害或冰冷法术伤害
+寒风会将敌人冻结 1 秒（受冰冷穿透加成），并造成
+近战攻击或施放技能时，你有 5% 机率释放冰冷之风","根据触发条件造成 25% 武器伤害的冰霜伤害或冰霜法术伤害
+寒风会将敌人冻结 1 秒（受冰霜穿透加成），并造成
+近战攻击或施放技能时，你有 5% 几率释放冰霜之风"
+item-modifiers.json,nosferatucoildesc,"周围的敌人并为你恢复每击中一个敌人 5% 最大生命值
+3 秒后，十字架会爆炸成碎片，对其造成 200% 武器伤害
+击中时有 7% 机率在目标附近召唤一个恶魔十字架","周围的敌人并为你恢复每击中一个敌人 5% 生命最大值
+3 秒后，十字架会爆炸成碎片，对其造成 200% 武器伤害
+击中时有 7% 几率在目标附近召唤一个恶魔十字架"
+item-modifiers.json,giantskulldesc,"每 50 点力量额外增加物理攻击伤害
+你有 10% 机率造成 1% 额外总物理","每 50 点力量额外增加物理攻击伤害
+你有 10% 几率造成 1% 额外总物理"
+item-modifiers.json,astreonironwarddesc,"近战攻击时有 35% 机率释放铁娘子
+每秒伤害减免，最多持续 3 秒。移动会重置此加成
+获得 2000 点攻击者受到伤害（刺针），以及 100 点物理与魔法","近战攻击时有 35% 几率释放铁娘子
+每秒伤害减免，最多持续 3 秒。移动会重置此加成
+获得 2000 点攻击者受到伤害（刺针），以及 100 点物理与魔法"
+item-modifiers.json,ariocneedledesc,"100% 武器伤害并返回你身边
+你有 35% 机率释放 5 根针，造成
+敏捷不再提供攻击命中率
+每 5 点敏捷可使你获得 1%-2% 流血伤害，持续 1 秒","100% 武器伤害并返回你身边
+你有 35% 几率释放 5 根针，造成
+敏捷不再提供攻击命中率
+每 5 点敏捷可使你获得 1%-2% 流血伤害，持续 1 秒"
+item-modifiers.json,nordtenderizerdesc,"每 1% 冰霜抗性，攻击获得 1-2 点冰霜伤害
+击中时降低敌人 0.5% 冰霜抗性，最多降低 50%
+敌人，造成 25% 武器伤害的冰霜伤害并返回你身边
+近战攻击时有 35% 机率释放可追踪的冰霜弹","每 1% 冰霜抗性，攻击获得 1-2 点冰霜伤害
+击中时降低敌人 0.5% 冰霜抗性，最多降低 50%
+敌人，造成 25% 武器伤害的冰霜伤害并返回你身边
+近战攻击时有 35% 几率释放可追踪的冰霜弹"
+item-modifiers.json,wraithflightdesc,"每 10 点能量可使该技能造成的总伤害提升 1%
+击中时引发风暴，造成毁灭性的魔法伤害
+你有 1% 机率释放一个邪灵","每 10 点能量可使该技能造成的总伤害提升 1%
+击中时引发风暴，造成毁灭性的魔法伤害
+你有 1% 几率释放一个邪灵"
+item-modifiers.json,ondalwisdomdesc,你的法术有 15% 机率造成暴击，且每有 1% 经验获取，总伤害提高 1%,你的法术有 15% 几率造成暴击，且每有 1% 经验获取，总伤害提高 1%
+item-modifiers.json,theredeemerdesc,近战攻击时有 20% 机率救赎附近所有敌人，释放他们的灵魂并造成 100% 武器伤害的魔法伤害。每个灵魂使你的攻击获得 50-100 点魔法伤害，持续 3 秒，最多可堆叠 50 层,近战攻击时有 20% 几率救赎附近所有敌人，释放他们的灵魂并造成 100% 武器伤害的魔法伤害。每个灵魂使你的攻击获得 50-100 点魔法伤害，持续 3 秒，最多可堆叠 50 层
+item-modifiers.json,headhunterglorydesc,击杀敌人时有 5% 的机率获得以下其中一项，持续 2 秒：100% 总物理攻击伤害、75% 闪避或 100% 总法术伤害,击杀敌人时有 5% 的几率获得以下其中一项，持续 2 秒：100% 总物理攻击伤害、75% 闪避或 100% 总法术伤害
+item-modifiers.json,wealthdesc,你的击杀有 10% 的机率视为拥有 500% 的金币与寻获魔法物品加成,你的击杀有 10% 的几率视为拥有 500% 的金币与寻获魔法物品加成
+item-modifiers.json,terminatedesc,你的攻击每根据敌人目前生命值每 1% 降低 1% 物理与魔法抗性。生命值低于 15% 的敌人立即死亡,你的攻击每根据敌人目前生命每 1% 降低 1% 物理与魔法抗性。生命低于 15% 的敌人立即死亡
+item-modifiers.json,doomdesc,每攻击 10 次，释放一次新星，造成 100% 武器伤害作为火焰或冰冷伤害,每攻击 10 次，释放一次新星，造成 100% 武器伤害作为火焰或冰霜伤害
+item-modifiers.json,exiledesc,你有 50% 的机率使重击的命中次数与冲锋的冲击波数量加倍,你有 50% 的几率使重击的命中次数与冲锋的冲击波数量加倍
+item-modifiers.json,faminedesc,每 10 次命中，获得 5% 火焰、冰冷与闪电法术伤害，并使敌人的对应抗性降低 2%，持续 2 秒。最多可叠加 500 层,每 10 次命中，获得 5% 火焰、冰霜与闪电法术伤害，并使敌人的对应抗性降低 2%，持续 2 秒。最多可叠加 500 层
+item-modifiers.json,handofjusticedesc,每攻击 5 次，审判附近所有敌人，造成 200% 武器伤害，并随机降低其全部抗性。较高的抗性降低出现机率较低，最高 150%,每攻击 5 次，审判附近所有敌人，造成 200% 武器伤害，并随机降低其全部抗性。较高的抗性降低出现几率较低，最高 150%
+item-modifiers.json,heartoftheoakdesc,你的自然之灵现在无敌，并提供相当于其最大生命值 0.5% 的生命恢复光环,你的自然之灵现在无敌，并提供相当于其生命最大值 0.5% 的生命恢复光环
+item-modifiers.json,kingslayerdesc,复仇会将你的生命值视为降低了 25%,复仇会将你的生命视为降低了 25%
+item-modifiers.json,prudencedesc,生命值全满时获得 30% 额外闪避机率,生命全满时获得 30% 额外闪避几率
+item-modifiers.json,sanctuarydesc,庇护所灵气现在降低元素抗性，而非魔法抗性,庇护所光环现在降低元素抗性，而非魔法抗性
+item-modifiers.json,icedesc,每 10 点最大法力使攻击获得 1-2 点冰冷伤害,每 10 点最大法力使攻击获得 1-2 点冰霜伤害
+item-modifiers.json,infinitydesc,你有 25% 的机率释放一道连锁闪电，造成 100% 武器伤害作为闪电伤害。连锁闪电可无限弹射,你有 25% 的几率释放一道连锁闪电，造成 100% 武器伤害作为闪电伤害。连锁闪电可无限弹射
+item-modifiers.json,lastwishdesc,你的攻击每根据敌人目前生命值每 2% 施加 3% 物理抗性降低。生命值低于 20% 的敌人会立即死亡,你的攻击每根据敌人目前生命每 2% 施加 3% 物理抗性降低。生命低于 20% 的敌人会立即死亡
+item-modifiers.json,bonedesc,你持续为附近所有盟友提供白骨护甲灵气。加成取决于你目前的白骨护甲等级,你持续为附近所有盟友提供白骨护甲光环。加成取决于你目前的白骨护甲等级
+item-modifiers.json,airshipdesc,15 码外的敌人在被击中时有 40% 的机率承受 100% 额外武器伤害,15 码外的敌人在被击中时有 40% 的几率承受 100% 额外武器伤害
+item-modifiers.json,attackertakescold,攻击者受到 %d 点冰冷伤害,攻击者受到 %d 点冰霜伤害
+item-modifiers.json,maxlifeone,ÿc@你的最大生命值为 1,ÿc@你的生命最大值为 1
+item-modifiers.json,UsePotionOfLife,右键点击永久添加 20 点到生命值,右键点击永久添加 20 点到生命
+item-modifiers.json,leddesc,"ÿc0每 50 点能量提供 +1% 魔法与物理伤害
+每 50 点能量提供 +1% 火焰、冰冷、闪电与毒素伤害
+ÿc0每 50 点能量提供 +1% 召唤物伤害
+装备等加成提供的体能与能量，也能以 50% 效率提高最大生命与法力
+部分技能使用其记录来决定随机效果
+达到特定击杀数量时，解锁专属加成
+记录你击杀的敌人数量","ÿc0每 50 点能量提供 +1% 魔法与物理伤害
+每 50 点能量提供 +1% 火焰、冰霜、闪电与毒素伤害
+ÿc0每 50 点能量提供 +1% 召唤物伤害
+装备等加成提供的体能与能量，也能以 50% 效率提高最大生命与法力
+部分技能使用其记录来决定随机效果
+达到特定击杀数量时，解锁专属加成
+记录你击杀的敌人数量"
+item-modifiers.json,po3desc,完全恢复你的生命和魔法值,完全恢复你的生命和法力
+item-modifiers.json,icingdeathdesc,"并使攻击的冰冷伤害能够暴击
+伤害作为额外冰冷攻击伤害，获得 100% 冰冻几率
+击杀时有 25% 几率获得冰霜之怒：物理伤害的 50%","并使攻击的冰霜伤害能够暴击
+伤害作为额外冰霜攻击伤害，获得 100% 冰冻几率
+击杀时有 25% 几率获得冰霜之怒：物理伤害的 50%"
+item-modifiers.json,voidforgedesc,"攻击的元素伤害可以造成暴击
+元素从火焰、冰冷和闪电中随机选择
+获得相当于物理伤害 100% 的额外元素伤害","攻击的元素伤害可以造成暴击
+元素从火焰、冰霜和闪电中随机选择
+获得相当于物理伤害 100% 的额外元素伤害"
+item-modifiers.json,imperialwarguarddesc,"当你的生命值低于 25% 时获得减免
+获得 30% 物理抗性与 60 魔法伤害","当你的生命低于 25% 时获得减免
+获得 30% 物理抗性与 60 魔法伤害"
+item-modifiers.json,heraldofzakarumdesc,"相当于敌人当前生命值的 50%
+你的神圣光环有 5% 概率造成伤害","相当于敌人当前生命的 50%
+你的神圣光环有 5% 概率造成伤害"
+item-modifiers.json,AscendancyArcanistTier5,"+3 职业技能等级
+5% 击中时施放 20 级烈火强化箭
+5% 击中时施放 20 级冰冷强化箭
+5% 击中时施放 20 级闪电强化箭","+3 职业技能等级
+5% 击中时施放 20 级烈火强化箭
+5% 击中时施放 20 级冰霜强化箭
+5% 击中时施放 20 级闪电强化箭"
+item-modifiers.json,AscendancyBloodmageTier5,"+3 职业技能等级
++25% 召唤生命
+最大生命值提升 50%","+3 职业技能等级
++25% 召唤生命
+生命最大值提升 50%"
+item-modifiers.json,AscendancyIronboltTier4,"+20% 更快十字弓装填时间
+十字弓装填速度上限降低 20%
++500 准确率","+20% 更快十字弓装填时间
+十字弓装填速度上限降低 20%
++500 命中值"
+item-modifiers.json,AscendancyLifebreakerTier3,最大生命值提升 +30%,生命最大值提升 +30%
+item-modifiers.json,Moditemskonrangedattack,有 %d%% 机率在近战攻击时施放 %d 级的 %s,有 %d%% 几率在近战攻击时施放 %d 级的 %s
+item-names.json,7ha,土著战斧,土着战斧
+item-names.json,Motoko's Captivation,元子的著迷,元子的着迷
+item-names.json,sinextrablock,格挡加成增加 25% 的机率,格挡加成增加 25% 的几率
+item-names.json,cbblack,击中时致命一击机率,击中时致命一击几率
+item-names.json,lifeonstriking,击中时获得 生命值,击中时获得 生命
+item-names.json,celestialempowermentdesc,"ÿc@此效果最多堆叠 20 次，持续 2 秒  
+拾取时获得 15% 总物理伤害与 15% 最大生命
 击中敌人时有小机率在战场上召唤光之烈焰信标","ÿc@此效果最多堆叠 20 次，持续 2 秒  
 拾取时获得 15% 总物理伤害与 15% 最大生命
-击中敌人时有小机率在战场上召唤光之烈焰信标"
-item-names.json,u42desc,"转化10个碎片以解锁强大的力量
-散发着远古的力量……","转化 10 个碎片以解锁强大的力量
-散发着远古的力量……"
-levels.json,EnteringTheNarakuLevel3,进入奈落第3层,进入奈落第 3 层
-levels.json,EnteringTheTemplePassageLevel1,进入寺庙通道1层,进入寺庙通道 1 层
-levels.json,EnteringTheTemplePassageLevel2,进入神殿通道2层,进入神殿通道 2 层
-levels.json,EnteringTheNarakuLevel2,进入奈落2级,进入奈落 2 级
-levels.json,EnteringNihlathaksDomainLevel2,进入尼拉塞克领域2级,进入尼拉塞克领域 2 级
-monsters.json,MonsterCorpseNameFormat,%s残骸,%s 残骸
-quests.json,qstsa4q23,打破剩余的%d个封印。,打破剩余的 %d 个封印。
-quests.json,qstsa5q22,在冰冻高地营救%d名士兵。,在冰冻高地营救 %d 名士兵。
-skills.json,StrSkill11,%d次攻击,%d 次攻击
-skills.json,StrSkill13,冰冷时间：%d秒,冰冷时间：%d 秒
-skills.json,StrSkill18,半径：%d码,半径：%d 码
-skills.json,StrSkill20,持续时间：%d秒,持续时间：%d 秒
-skills.json,StrSkill24,%d%%几率,%d%% 几率
-skills.json,StrSkill27,%d枚电荷弹,%d 枚电荷弹
-skills.json,StrSkill28,%d个骨牙,%d 个骨牙
-skills.json,StrSkill29,冻结时间：%d秒,冻结时间：%d 秒
-skills.json,StrSkill34,法力消耗：每秒%d点,法力消耗：每秒 %d 点
-skills.json,StrSkill44,总计%d个骷髅,总计 %d 个骷髅
-skills.json,StrSkill46,伤害：残骸生命值的%d-%d%%,伤害：残骸生命值的 %d-%d%%
-skills.json,StrSkill48,击晕时间：%d秒,击晕时间：%d 秒
-skills.json,StrSkill55,%d%%伤害反弹,%d%% 伤害反弹
-skills.json,StrSkill62,冻结%d秒,冻结 %d 秒
-skills.json,StrSkill63,持续%d秒,持续 %d 秒
-skills.json,StrSkill79,治愈：%d%%攻击伤害,治愈：%d%% 攻击伤害
-skills.json,StrSkill82,火焰持续时间：%d秒,火焰持续时间：%d 秒
-skills.json,StrSkill85,诅咒持续时间缩短%d%%,诅咒持续时间缩短 %d%%
-skills.json,StrSkill86,攻击最多%d个目标,攻击最多 %d 个目标
-skills.json,StrSkill94,总计%d个骷髅,总计 %d 个骷髅
-skills.json,StrSkill103,吸收%d%%火焰伤害,吸收 %d%% 火焰伤害
-skills.json,StrSkill41,吸收%d%%,吸收 %d%%
-skills.json,Damplev,%s：每等级%+d%%伤害,%s：每等级 %+d%% 伤害
-skills.json,ElemDampLev,%s：每等级%+d%%元素伤害,%s：每等级 %+d%% 元素伤害
-skills.json,Firedplev,%s：每等级%+d%%火焰伤害,%s：每等级 %+d%% 火焰伤害
-skills.json,Colddplev,%s：每等级%+d%%冰霜伤害,%s：每等级 %+d%% 冰霜伤害
-skills.json,Ltngdplev,%s：每等级%+d%%闪电伤害,%s：每等级 %+d%% 闪电伤害
-skills.json,Poisdplev,%s：每等级%+d%%毒素伤害,%s：每等级 %+d%% 毒素伤害
-skills.json,Magdplev,%s：每等级%+d%%魔法伤害,%s：每等级 %+d%% 魔法伤害
-skills.json,AttRateplev,%s：每等级%+d%%命中值,%s：每等级 %+d%% 命中值
-skills.json,Defplev,%s：每等级%+d%%防御值,%s：每等级 %+d%% 防御值
-skills.json,Hpplev,%s：每等级%+d%%生命,%s：每等级 %+d%% 生命
-skills.json,FrezLenplev,%s：每等级%+d%%冻结时间,%s：每等级 %+d%% 冻结时间
-skills.json,Secplev2,%s：每等级%+d秒,%s：每等级 %+d 秒
-skills.json,WeapDamsk,%d%%武器伤害,%d%% 武器伤害
-skills.json,Healplev2,%s：每2秒治愈%+d点生命,%s：每 2 秒治愈 %+d 点生命
-skills.json,Corexpdam,邪爆伤害：残骸生命值的%d-%d%%,邪爆伤害：残骸生命值的 %d-%d%%
-skills.json,StrSkill43a,%d个骷髅法师,%d 个骷髅法师
-skills.json,StrSkill44a,%d个骷髅法师,%d 个骷髅法师
-skills.json,ESkillSpikes,尖刺：%d枚,尖刺：%d 枚
-skills.json,ESkillShoots,发射%d次,发射 %d 次
-skills.json,Eskillphoenix1,1次充能 - 陨石伤害：%d-%d,1 次充能 - 陨石伤害：%d-%d
-skills.json,Eskillphoenix2,2次充能 - 连锁闪电伤害：%d-%d,2 次充能 - 连锁闪电伤害：%d-%d
-skills.json,StrSkillReleasesBolts,释放出%d枚电荷,释放出 %d 枚电荷
-skills.json,StrSkillFireDamageAveragePerSecond,平均火焰伤害：每秒%d-%d,平均火焰伤害：每秒 %d-%d
-skills.json,StrSkillLightningDamageAveragePerSecond,平均闪电伤害：每秒%d-%d,平均闪电伤害：每秒 %d-%d
-skills.json,StrSkillAttackRatingPerLevelFlat,%s：每等级%+d命中值,%s：每等级 %+d 命中值
-skills.json,StrSkillAssassinTigerStrikeCharge1,1次充能 - 伤害：%+d%%,1 次充能 - 伤害：%+d%%
-skills.json,StrSkillAssassinTigerStrikeCharge2,2次充能 - 伤害：%+d%%,2 次充能 - 伤害：%+d%%
-skills.json,StrSkillAssassinTigerStrikeCharge3,3次充能 - 伤害：%+d%%,3 次充能 - 伤害：%+d%%
-skills.json,StrSkillRadiusSingular,半径：%d码,半径：%d 码
-skills.json,StrSkillDurationSingular,持续时间：%d秒,持续时间：%d 秒
-skills.json,StrSkillFreezeLengthSingular,冻结%d秒,冻结 %d 秒
-skills.json,StrSkillColdLengthSingular,冰冷时间：%d秒,冰冷时间：%d 秒
-skills.json,StrSkillPoisonLengthSingular,持续%d秒,持续 %d 秒
-skills.json,StrSkillFireDurationSingular,火焰持续时间：%d秒,火焰持续时间：%d 秒
-skills.json,StrSkillStunLengthSingular,击晕时间：%d秒,击晕时间：%d 秒
-skills.json,StrSkillDurationPlus,持续时间：%+d秒,持续时间：%+d 秒
-skills.json,StrSkillHydraMax,多头蛇最大数量：%d只,多头蛇最大数量：%d 只
-skills.json,StrSkillMagicDamageAveragePerSecond,平均魔法伤害：每秒%d-%d,平均魔法伤害：每秒 %d-%d
-skills.json,StrSkillPhysicalReduction,恶魔受到的物理伤害减少%d%%,恶魔受到的物理伤害减少 %d%%
-skills.json,StrSkillEffectWidth,宽度：%d码,宽度：%d 码
-skills.json,StrSkillEffectWidthSingular,宽度：%d码,宽度：%d 码
-skills.json,StrSkillDamageToDemon,受到伤害的%d%%转移给恶魔,受到伤害的 %d%% 转移给恶魔
-skills.json,SigilDeathExplosionDamage,火焰爆炸伤害：被消灭敌人生命的%d-%d%%,火焰爆炸伤害：被消灭敌人生命的 %d-%d%%
-skills.json,ShadowMasteryMiasmaDurationIncrease,瘴气持续时间 +%d秒,瘴气持续时间 +%d 秒
-skills.json,ShadowMasteryMiasmaRangeIncrease,瘴气半径：%d码,瘴气半径：%d 码
-skills.json,ShadowMasteryAbyssRangeIncrease,深渊半径加成：+%d码,深渊半径加成：+%d 码
-skills.json,AMDImm,%s：每等级+%d%%平均每秒魔法伤害 ,%s：每等级+%d%% 平均每秒魔法伤害 
-skills.json,SynHealthRegenPerLvl,%s：每等级+%d补充生命,%s：每等级+%d 补充生命
-skills.json,SynEnemyHexDuration,%s：每等级 +%d秒咒术持续时间,%s：每等级 +%d 秒咒术持续时间
-skills.json,HexEnemyDuration,咒术持续时间：%d秒,咒术持续时间：%d 秒
-skills.json,SynHexSiphonLifeManaSteal,%s：每等级 +%d消灭恢复的生命和法力 ,%s：每等级 +%d 消灭恢复的生命和法力 
-skills.json,SynHexPurgeChanceToErupt,%s：每等级 +%d%%爆炸几率,%s：每等级 +%d%% 爆炸几率
-skills.json,SynGoatmanCrushingBlowPerLevel,%s：每等级+%d%%几率粉碎打击,%s：每等级+%d%% 几率粉碎打击
-skills.json,SynDefenseFlatPerLevel,%s：每等级+%d防御值,%s：每等级+%d 防御值
-skills.json,SynChanceToBindPerLevel,%s：每等级 +%d%%束缚恶魔几率,%s：每等级 +%d%% 束缚恶魔几率
-skills.json,StrSkillDamageIncreaseFlat,伤害提升%d,伤害提升 %d
-skills.json,StrSkillMagicDamageIncreaseFlat,魔法伤害提升%d,魔法伤害提升 %d
-skills.json,StrSkillConsumePetBonus,来自%s的加成：,来自 %s 的加成：
-skills.json,SynCleaveArcRadius,%s：每五级劈斩弧度增加：%d度,%s：每五级劈斩弧度增加：%d 度
-skills.json,StrSkillEchoingStrikeTotalDuplicates,%d个回响,%d 个回响
-skills.json,StrSkillCleaveArcRadius,劈斩弧度：%d度,劈斩弧度：%d 度
-skills.json,StrSkillHexPurgeExplosionCount,%d次爆炸后移除咒术,%d 次爆炸后移除咒术
-skills.json,StrSkillBladeWarpTotalDuplicates,%d个星体武器,%d 个星体武器
-skills.json,StrSkillEchoingStrikeTotalDuplicateSingular,%d个回响,%d 个回响
-skills.json,StrSkillBladeWarpTotalDuplicatesSingular,%d个星体武器,%d 个星体武器
-skills.json,StrSkillHexPurgeExplosionCountSingular,%d次爆炸后移除咒术,%d 次爆炸后移除咒术
-skills.json,permafroststorm2,"攻击敌人并召唤一场毁灭性的冰暴，
-攻击附近的敌人  
-每个暴风雪分支反弹三次  
-每25级增加一个额外的分支  
-100% 物理伤害转化为寒冷伤害","攻击敌人并召唤一场毁灭性的冰暴，
-攻击附近的敌人  
-每个暴风雪分支反弹三次  
-每 25 级增加一个额外的分支  
-100% 物理伤害转化为寒冷伤害"
-skills.json,crossbowreloadtime,弩箭重装时间：%d秒,弩箭重装时间：%d 秒
-skills.json,crossbowreloadtimesingular,弩箭重装时间：%d秒,弩箭重装时间：%d 秒
+击中敌人时有小几率在战场上召唤光之烈焰信标"
+item-runes.json,Runeword596,沉著,沉着
+monsters.json,monblunderbore,高击溃机率与伤害,高击溃几率与伤害
+monsters.json,monpierceltnganddrainmana,穿透闪电抗性 • 竭尽魔法值,穿透闪电抗性 • 竭尽法力
+monsters.json,monpiercecold,穿透冰冷抗性,穿透冰霜抗性
+monsters.json,monhellbovinecold,冰冷攻击,冰霜攻击
+monsters.json,monfuyushogun,死亡时的寒冷爆炸 • 穿透冰冷抗性 • 堆叠冰冷抗性减益,死亡时的寒冷爆炸 • 穿透冰霜抗性 • 堆叠冰霜抗性减益
+monsters.json,moncoldstun,攻击时冰冷眩晕,攻击时冰霜眩晕
+monsters.json,monsteelmaiden,使用矛风暴 • 高暴击机率,使用矛风暴 • 高暴击几率
+monsters.json,monhellishcrusader,范围攻击 • 狂热光环 • 高暴击机率,范围攻击 • 狂热光环 • 高暴击几率
+monsters.json,monrabidgrizzlybear,震波攻击 • 受到伤害时有机会使附近盟友狂怒 • 高击碎机率,震波攻击 • 受到伤害时有机会使附近盟友狂怒 • 高击碎几率
+monsters.json,moncryogenator,穿透冰冷抗性,穿透冰霜抗性
+monsters.json,mondeathshot,追踪射击 • 命中时放大伤害诅咒机率,追踪射击 • 命中时放大伤害诅咒几率
+monsters.json,mondoomspine,墙壁反弹尖刺 • 非常高的重击与暴击机率,墙壁反弹尖刺 • 非常高的重击与暴击几率
+monsters.json,monmedusahellhound,击中时石化与降低冰冷抗性,击中时石化与降低冰霜抗性
+monsters.json,monancientfallenangel,雷电、魔法与物理法术,闪电、魔法与物理法术
+monsters.json,monuldyssianhound,受伤时有机会充能 • 低生命时再生 • 高暴击机率,受伤时有机会充能 • 低生命时再生 • 高暴击几率
+monsters.json,monmalthaelimp,穿透火焰和冰冷抗性 • 受伤时有机会传送,穿透火焰和冰霜抗性 • 受伤时有机会传送
+monsters.json,montreant,击溃打击和致命一击的机率 • 死亡时静态场,击溃打击和致命一击的几率 • 死亡时静态场
+monsters.json,monphantomassassin,延迟闪现打击 • 格挡、闪避和暴击机率,延迟闪现打击 • 格挡、闪避和暴击几率
+monsters.json,monbaalmanifestedhatred,冰冷抗性减益 • 无法被冰冻,冰霜抗性减益 • 无法被冰冻
+monsters.json,moncarrionrat,高击碎率和暴击机率,高击碎率和暴击几率
+monsters.json,monscorchedhuntress,热寻导弹 • 穿透火焰抗性 • 高暴击机率,热寻导弹 • 穿透火焰抗性 • 高暴击几率
+monsters.json,monmarrowstitchedabomination,随机光环生成机率 • 死亡时尖刺新星,随机光环生成几率 • 死亡时尖刺新星
+monsters.json,mondreameater,幻影灵魂 • 死亡时的灵魂风暴 • 机率使附近敌人狂怒,幻影灵魂 • 死亡时的灵魂风暴 • 几率使附近敌人狂怒
+monsters.json,monnosferatuforsakenspawn,汇聚闪电新星瞬移 • 蓝色火焰戒指 • 穿透闪电与冰冷抗性 • 闪电诅咒,汇聚闪电新星瞬移 • 蓝色火焰戒指 • 穿透闪电与冰霜抗性 • 闪电诅咒
+monsters.json,moninfernalincarnation,火焰爆发 • 具有火焰伤害和穿透光环的机率,火焰爆发 • 具有火焰伤害和穿透光环的几率
+monsters.json,monheroimpaler,堆叠物理抗性减益 • 非常高的暴击机率与伤害,堆叠物理抗性减益 • 非常高的暴击几率与伤害
+monsters.json,moncrimsonlurker,堆叠物理抗性与减速 debuff • 非常高的暴击机率与伤害,堆叠物理抗性与减速 debuff • 非常高的暴击几率与伤害
+monsters.json,monwarlordofslaughter,斧头冲锋 • 寻找斧头 • 非常高的暴击机率与伤害,斧头冲锋 • 寻找斧头 • 非常高的暴击几率与伤害
+monsters.json,mondeathbringer,斧头冲锋 • 寻找斧头 • 非常高的暴击机率和伤害,斧头冲锋 • 寻找斧头 • 非常高的暴击几率和伤害
+monsters.json,monearthcracker,击中时有机会减速并降低物理与冰冷抗性 • 抵抗弱攻击,击中时有机会减速并降低物理与冰霜抗性 • 抵抗弱攻击
+monsters.json,moncorruptedzakarumarcher,生命值低时发射更多弹幕 • 高躲避机率,生命低时发射更多弹幕 • 高躲避几率
+monsters.json,moncorruptedzakarumpriest,受击时有机率群体冰冻 • 衰竭诅咒 • 高生命恢复,受击时有几率群体冰冻 • 衰竭诅咒 • 高生命恢复
+monsters.json,moncorruptedzakarumtrickster,受伤时有机率传送 • 造成昏迷与减速 • 降低冰冷抗性,受伤时有几率传送 • 造成昏迷与减速 • 降低冰霜抗性
+monsters.json,moncorruptedzakarumfanatic,受伤时有机率冲锋 • 狂怒斧击,受伤时有几率冲锋 • 狂怒斧击
+monsters.json,moncoldpull,牵引冰冷爆炸,牵引冰霜爆炸
+monsters.json,monstackingcolddebuff,堆叠冰冷抗性减益,堆叠冰霜抗性减益
+monsters.json,moncleavecrush,范围攻击 • 高击溃机率与伤害,范围攻击 • 高击溃几率与伤害
+monsters.json,monaoebuffondeathgold,击中时有机率偷取金币 • 死亡时增益盟友,击中时有几率偷取金币 • 死亡时增益盟友
+monsters.json,monswarmattackgold,击中时有机率偷取金币 • 致命虫群攻击,击中时有几率偷取金币 • 致命虫群攻击
+monsters.json,monsnovagold,击中时有机率偷取金币 • 受击时施放闪电新星,击中时有几率偷取金币 • 受击时施放闪电新星
+monsters.json,monstealgold,击中时有机率偷取金币,击中时有几率偷取金币
+skills.json,StrSkill33,"造成 %d 点闪电伤害
+或
+造成目标当前生命值 %d%% 的闪电伤害","造成 %d 点闪电伤害
+或
+造成目标当前生命 %d%% 的闪电伤害"
+skills.json,StrSkill46,伤害：残骸生命值的 %d-%d%%,伤害：残骸生命的 %d-%d%%
+skills.json,skillld99,"激活时，这个光环会为你和
+小队成员缓慢恢复生命值","激活时，这个光环会为你和
+小队成员缓慢恢复生命"
+skills.json,Corexpdam,邪爆伤害：残骸生命值的 %d-%d%%,邪爆伤害：残骸生命的 %d-%d%%
+skills.json,skillld42,"创造一个电场，对附近敌人造成伤害，
+基于其当前生命值或指定的闪电伤害，以较高者为准。","创造一个电场，对附近敌人造成伤害，
+基于其当前生命或指定的闪电伤害，以较高者为准。"
+skills.json,Skillname257,雷电网,闪电网
+skills.json,Skillname270,雷电爪,闪电爪
+skills.json,lichkingessencefiredesc,"ÿc@每 1% 火焰抗性获得 1% 火焰法术伤害和 3-6 点火焰伤害，持续 3 秒
+如果您有 15 件或更多*祝福*物品，您有 25% 机率在击杀时获得","ÿc@每 1% 火焰抗性获得 1% 火焰法术伤害和 3-6 点火焰伤害，持续 3 秒
+如果您有 15 件或更多*祝福*物品，您有 25% 几率在击杀时获得"
+skills.json,frostjavelin3,"猛烈地投掷一根冰冻标枪，对被击中的
+敌人召唤冰冷的陨石降落
+需要标枪类武器
+总是命中","猛烈地投掷一根冰冻标枪，对被击中的
+敌人召唤冰霜的陨石降落
+需要标枪类武器
+总是命中"
+skills.json,shiverarmor3,增加你的冰冷穿透、防御评级和物理伤害,增加你的冰霜穿透、防御评级和物理伤害
+skills.json,luck3,"被动 - 提升寻找更好物品的机率
+以及找到的金币数量","被动 - 提升寻找更好物品的几率
+以及找到的金币数量"
 skills.json,vigor3,"被动 - 增加生命值、跑步/行走速度  
-每基础等级提供额外的生命回复，等于总生命的0.15%","被动 - 增加生命值、跑步/行走速度  
+每基础等级提供额外的生命回复，等于总生命的 0.15%","被动 - 增加生命、跑步/行走速度  
 每基础等级提供额外的生命回复，等于总生命的 0.15%"
-skills.json,fistsoffirecharge3,集气3 - 汇聚火焰新星：%d-%d火焰伤害,集气 3 - 汇聚火焰新星：%d-%d 火焰伤害
-skills.json,bladesoficecharge3,集气3 - 追踪冰箭：%d-%d冰霜伤害,集气 3 - 追踪冰箭：%d-%d 冰霜伤害
-skills.json,dragonfurycharge3,"最多%d个手里剑
-集气3 - 手里剑乱舞：%d%%武器伤害","最多 %d 个手里剑
-集气 3 - 手里剑乱舞：%d%% 武器伤害"
+skills.json,vengeance3,"击打你的敌人，释放纯净能量新星以摧毁一切
+每失去 25% 的生命值额外释放一圈新星","击打你的敌人，释放纯净能量新星以摧毁一切
+每失去 25% 的生命额外释放一圈新星"
+skills.json,dragontalon3,"终结技
+以毁灭性的踢击打击敌人，
+短暂提升整体伤害。
+踢击附加集气效果。
+必定命中。","终结技
+以毁灭性的踢击打击敌人，
+短暂提升整体伤害。
+踢击附加充能效果。
+必定命中。"
+skills.json,dragontail3,"终结技
+以爆裂踢击击退敌人，
+踢击附加集气效果。
+必定命中。","终结技
+以爆裂踢击击退敌人，
+踢击附加充能效果。
+必定命中。"
+skills.json,fistsoffire23,"集气技能
+连续命中为终结技增加特殊火焰效果
+仅限爪类武器
+需使用龙系终结技或
+普通攻击释放集气
+必定命中","充能技能
+连续命中为终结技增加特殊火焰效果
+仅限爪类武器
+需使用龙系终结技或
+普通攻击释放充能
+必定命中"
+skills.json,clawsofthunder23,"集气技能
+连续命中为终结技增加特殊闪电效果
+仅限爪类武器
+需使用龙系终结技或
+普通攻击释放集气
+必定命中","充能技能
+连续命中为终结技增加特殊闪电效果
+仅限爪类武器
+需使用龙系终结技或
+普通攻击释放充能
+必定命中"
+skills.json,bladesofice23,"集气技能
+连续命中为终结技增加特殊冰霜效果
+仅限爪类武器
+需使用龙系终结技或
+普通攻击释放集气
+最后集气冰箭冻结敌人而非减缓
+必定命中","充能技能
+连续命中为终结技增加特殊冰霜效果
+仅限爪类武器
+需使用龙系终结技或
+普通攻击释放充能
+最后充能冰箭冻结敌人而非减缓
+必定命中"
+skills.json,fistsoffirecharge3,集气 3 - 汇聚火焰新星：%d-%d 火焰伤害,充能 3 - 汇聚火焰新星：%d-%d 火焰伤害
+skills.json,clawsofthundercharge3,集气 3 - 聚合闪电箭：%d-%d 闪电伤害,充能 3 - 聚合闪电箭：%d-%d 闪电伤害
+skills.json,bladesoficecharge3,集气 3 - 追踪冰箭：%d-%d 冰霜伤害,充能 3 - 追踪冰箭：%d-%d 冰霜伤害
+skills.json,dragonfury23,"集气技能
+连续命中为终结技增加特殊手里剑效果
+仅限爪类武器
+需使用龙系终结技或
+普通攻击释放集气","充能技能
+连续命中为终结技增加特殊手里剑效果
+仅限爪类武器
+需使用龙系终结技或
+普通攻击释放充能"
+skills.json,dragonfurycharge3,"最多 %d 个手里剑
+集气 3 - 手里剑乱舞：%d%% 武器伤害","最多 %d 个手里剑
+充能 3 - 手里剑乱舞：%d%% 武器伤害"
 skills.json,executecharge3,"手里剑数量：%d
-集气3 - 手里剑生成：%d%%武器伤害","手里剑数量：%d
-集气 3 - 手里剑生成：%d%% 武器伤害"
-skills.json,chargedclaws23,"在狼人或熊人形态下，
-释放随机数量的充能闪电复盖战场
-每道充能闪电分裂成2道其他闪电，最多2次","在狼人或熊人形态下，
-释放随机数量的充能闪电复盖战场
-每道充能闪电分裂成 2 道其他闪电，最多 2 次"
+集气 3 - 手里剑生成：%d%% 武器伤害","手里剑数量：%d
+充能 3 - 手里剑生成：%d%% 武器伤害"
+skills.json,blessedaim23,启动时，光环提升您及队友的粉碎性打击机率及总攻击速度,启动时，光环提升您及队友的粉碎性打击几率及总攻击速度
+skills.json,claygolem23,"以大地创造魔像，为你作战并减缓敌人
+近战攻击有 25% 几率对敌人降下落石","以大地创造傀儡，为你作战并减缓敌人
+近战攻击有 25% 几率对敌人降下落石"
+skills.json,bloodgolem23,召唤血魔像，施放生命吸取诅咒，可与其他诅咒叠加  ,召唤血傀儡，施放生命吸取诅咒，可与其他诅咒叠加  
+skills.json,irongolem23,从大地中创造一个具有荆棘光环的魔像,从大地中创造一个具有荆棘光环的傀儡
+skills.json,firegolem23,"创造火焰魔像，有 25% 几率释放火焰新星
+新星将魔像 100% 的物理伤害转化为火焰伤害","创造火焰傀儡，有 25% 几率释放火焰新星
+新星将傀儡 100% 的物理伤害转化为火焰伤害"
+skills.json,coldenchant3,"为你和附近盟友的武器附加
+额外的冰冷伤害和命中几率","为你和附近盟友的武器附加
+额外的冰霜伤害和命中几率"
+skills.json,dodge3,被动：有机率闪避敌人攻击,被动：有几率闪避敌人攻击
+skills.json,Skillld364,"攻击时释放枪雨，回旋集中于目标
+有机率造成双倍伤害，可与致命一击效果叠加 
+需要标枪或长矛类武器","攻击时释放枪雨，回旋集中于目标
+有几率造成双倍伤害，可与致命一击效果叠加 
+需要标枪或长矛类武器"
 skills.json,Skillld367,"从你的核心引导力量，暂停周围所有敌人的时间，让他们任你摆布  
 造成的闪电伤害会根据你的总魔法值增加  
-每100点最大魔法值获得1%的协同增益伤害","从你的核心引导力量，暂停周围所有敌人的时间，让他们任你摆布  
-造成的闪电伤害会根据你的总魔法值增加  
-每 100 点最大魔法值获得 1% 的协同增益伤害"
-skills.json,fireclawsfiretrails,%d条火焰轨迹,%d 条火焰轨迹
-skills.json,chargedclawsnumberofbolts,释放%d至%d个充能闪电,释放 %d 至 %d 个充能闪电
-skills.json,moditemreqflat,%+d等级需求,%+d 等级需求
-skills.json,twisternumber,%d个龙卷风,%d 个龙卷风
-skills.json,axeswarmaxes,%d把飞斧,%d 把飞斧
-skills.json,whirlwindbaseaxes,%d把主飞斧,%d 把主飞斧
-skills.json,sacredpiercerholybolts,%d圣光弹,%d 圣光弹
-skills.json,arrowofconfessionorbs,%d神圣光球,%d 神圣光球
-skills.json,arrowofconfessiontargets,每光球%d个目标,每光球 %d 个目标
-skills.json,commandmasterywarriorbonus,每20级增加+%d最大暗影战士,每 20 级增加+%d 最大暗影战士
-skills.json,commandmasterymasterbonus,每30级增加+%d最大暗影大师,每 30 级增加+%d 最大暗影大师
-skills.json,coldblastsecondary,%d次次级爆炸,%d 次次级爆炸
-skills.json,vigormfdesc,每2400耐力增加+%d%% 金币与魔法物品掉落,每 2400 耐力增加+%d%% 金币与魔法物品掉落
-skills.json,vigorlifedesc,每9600耐力增加+%d%% 最大生命,每 9600 耐力增加+%d%% 最大生命
-skills.json,corpseexpsynergy1,骨矛、骨魂、骨浪、骨牢、骨精通：每级增加%+d%% 最大伤害,骨矛、骨魂、骨浪、骨牢、骨精通：每级增加 %+d%% 最大伤害
-skills.json,StrSkill221,%粉碎性打击机率,% 粉碎性打击机率
-skills.json,fistsoffirecharge1,集气1 - 火焰新星：%d-%d火焰伤害,集气 1 - 火焰新星：%d-%d 火焰伤害
-skills.json,clawsofthundercharge2,集气2 - 追踪闪电：%d-%d 闪电伤害,集气 2 - 追踪闪电：%d-%d 闪电伤害
-skills.json,bladesoficecharge1,集气1 - 冰霜新星：%d-%d冰霜伤害,集气 1 - 冰霜新星：%d-%d 冰霜伤害
-skills.json,dragonfurycharge1,"震晕持续时间：%d秒
-集气1 - 震晕新星：100%%武器伤害","震晕持续时间：%d 秒
-集气 1 - 震晕新星：100%% 武器伤害"
-skills.json,executecharge1,"自我恢复：%d%%最大生命
-集气1 - 延迟手里剑新星：%d%%武器伤害","自我恢复：%d%% 最大生命
-集气 1 - 延迟手里剑新星：%d%% 武器伤害"
-skills.json,StrSkillCooldown,冷却时间：%d秒,冷却时间：%d 秒
-skills.json,thunderstormfrequency,攻击频率：%d秒,攻击频率：%d 秒
-skills.json,vulnerabilityduration,易伤持续时间：%d秒,易伤持续时间：%d 秒
-skills.json,buffduration,增益持续时间：%d秒,增益持续时间：%d 秒
-skills.json,coldandfreezelength,冰冻与冻结持续时间：%d秒,冰冻与冻结持续时间：%d 秒
-skills.json,lifetapgolemduration,持续时间：%d秒,持续时间：%d 秒
-skills.json,trapduration,陷阱持续时间：%d秒,陷阱持续时间：%d 秒
-skills.json,grimwardduration,结界持续时间：%d秒,结界持续时间：%d 秒
-skills.json,grimwardcurseduration,诅咒持续时间：%d秒,诅咒持续时间：%d 秒
-skills.json,debuffduration,减益持续时间：%d秒,减益持续时间：%d 秒
-skills.json,holyFireSynergy,%s：每级-%-d%%火焰抗性,%s：每级-%-d%% 火焰抗性
-skills.json,holyFreezeSynergy,%s：每级-%-d%%冰霜抗性,%s：每级-%-d%% 冰霜抗性
-skills.json,holyShockSynergy,%s：每级-%-d%%闪电抗性,%s：每级-%-d%% 闪电抗性
-skills.json,holyArmorSanctuarySy,%s：每2个软点 %+d%% 魔法抗性,%s：每 2 个软点 %+d%% 魔法抗性
-skills.json,shockWebYards,%s：每4级 %+d 码,%s：每 4 级 %+d 码
-skills.json,enemymagicresistsynergy,%s：每级%d%%敌方魔法抗性,%s：每级 %d%% 敌方魔法抗性
-skills.json,thornsdamagereturnsynergy,%s：每级+%d%%伤害反射,%s：每级+%d%% 伤害反射
-skills.json,maulchargesynergy,%s：每10级最多 %+d 个充能,%s：每 10 级最多 %+d 个充能
-skills.json,fireclawstrailsynergy,%s：每%d级+1火焰轨迹,%s：每 %d 级+1 火焰轨迹
-skills.json,extrahitsynergy,%s：每%d级+1命中,%s：每 %d 级+1 命中
-skills.json,bladenovaphysicalresistsynergy,%s：每2级%d%%物理抗性,%s：每 2 级 %d%% 物理抗性
-skills.json,thornsdamagesynergy,%s：每2级来自ATD的物理伤害系数 %+d%%,%s：每 2 级来自 ATD 的物理伤害系数 %+d%%
-skills.json,allskillssynergy,%s：每20级增加 %+d 到所有技能,%s：每 20 级增加 %+d 到所有技能
-skills.json,crucifyNeedles,释放最多%d根针,释放最多 %d 根针
-skills.json,crucifyNeedleDamage,每根针造成%d%%武器伤害,每根针造成 %d%% 武器伤害
-skills.json,frozenSpearChain,每支长矛分裂最多%d次,每支长矛分裂最多 %d 次
-skills.json,thunderstormfrequencysingular,攻击频率：%d秒,攻击频率：%d 秒
-skills.json,spearstormshards,释放%d根追踪长矛碎片,释放 %d 根追踪长矛碎片
-skills.json,infernofuryfirebolts,每轮释放最多%d个火焰箭,每轮释放最多 %d 个火焰箭
-skills.json,StrSkillCooldownSingular,冷却时间：%d秒,冷却时间：%d 秒
-skills.json,fistsoffirecharge2,集气2 - 追踪火焰箭：%d-%d火焰伤害,集气 2 - 追踪火焰箭：%d-%d 火焰伤害
-skills.json,clawsofthundercharge1,集气1 - 闪电新星：%d-%d 闪电伤害,集气 1 - 闪电新星：%d-%d 闪电伤害
-skills.json,bladesoficecharge2,集气2 - 坠落冰霜碎片：%d-%d冰霜伤害,集气 2 - 坠落冰霜碎片：%d-%d 冰霜伤害
-skills.json,dragonfurycharge2,"最多%d个手里剑
+每 100 点最大魔法值获得 1% 的协同增益伤害","从你的核心引导力量，暂停周围所有敌人的时间，让他们任你摆布  
+造成的闪电伤害会根据你的总法力增加  
+每 100 点最大法力获得 1% 的协同增益伤害"
+skills.json,Skillld396,"创造一道移动的冰墙
+使敌人冰冷减速并击退敌人","创造一道移动的冰墙
+使敌人冰霜减速并击退敌人"
+skills.json,skillpiercingattack,%d%% 穿透敌人机率,%d%% 穿透敌人几率
+skills.json,StrSkill221,% 粉碎性打击机率,% 粉碎性打击几率
+skills.json,fistsoffirecharge1,集气 1 - 火焰新星：%d-%d 火焰伤害,充能 1 - 火焰新星：%d-%d 火焰伤害
+skills.json,clawsofthundercharge2,集气 2 - 追踪闪电：%d-%d 闪电伤害,充能 2 - 追踪闪电：%d-%d 闪电伤害
+skills.json,bladesoficecharge1,集气 1 - 冰霜新星：%d-%d 冰霜伤害,充能 1 - 冰霜新星：%d-%d 冰霜伤害
+skills.json,dragonfurycharge1,"震晕持续时间：%d 秒
+集气 1 - 震晕新星：100%% 武器伤害","震晕持续时间：%d 秒
+充能 1 - 震晕新星：100%% 武器伤害"
+skills.json,executecharge1,"自我恢复：%d%% 最大生命
+集气 1 - 延迟手里剑新星：%d%% 武器伤害","自我恢复：%d%% 最大生命
+充能 1 - 延迟手里剑新星：%d%% 武器伤害"
+skills.json,maxgolems,最大魔像数量：%d,最大傀儡数量：%d
+skills.json,phystocold,%s：每级 %+d%% 物理伤害转化为冰冷伤害,%s：每级 %+d%% 物理伤害转化为冰霜伤害
+skills.json,fistsoffirecharge2,集气 2 - 追踪火焰箭：%d-%d 火焰伤害,充能 2 - 追踪火焰箭：%d-%d 火焰伤害
+skills.json,clawsofthundercharge1,集气 1 - 闪电新星：%d-%d 闪电伤害,充能 1 - 闪电新星：%d-%d 闪电伤害
+skills.json,bladesoficecharge2,集气 2 - 坠落冰霜碎片：%d-%d 冰霜伤害,充能 2 - 坠落冰霜碎片：%d-%d 冰霜伤害
+skills.json,dragonfurycharge2,"最多 %d 个手里剑
 新星数量：%d
-集气2 - 定期追踪手里剑新星：75%%武器伤害","最多 %d 个手里剑
+集气 2 - 定期追踪手里剑新星：75%% 武器伤害","最多 %d 个手里剑
 新星数量：%d
-集气 2 - 定期追踪手里剑新星：75%% 武器伤害"
-skills.json,executecharge2,集气2 - 连锁汇聚手里剑新星：%d%%武器伤害,集气 2 - 连锁汇聚手里剑新星：%d%% 武器伤害
-skills.json,maulmaxstacks,最多叠加%d次,最多叠加 %d 次
-skills.json,furyenemieshit,最多命中%d个敌人,最多命中 %d 个敌人
-skills.json,shockwavereverberate,回响冲击波造成%d%%武器伤害,回响冲击波造成 %d%% 武器伤害
-skills.json,eachskillcoldlengthsynergy,每项技能额外提供：每级+%d%%冰冻时间,每项技能额外提供：每级+%d%% 冰冻时间
-skills.json,defenderpets,每%d级获得1名防卫者,每 %d 级获得 1 名防卫者
-skills.json,seekrange,追踪范围：%d码,追踪范围：%d 码
-skills.json,feralmasterycontagion,瘟疫传染：+%d%%毒素持续时间,瘟疫传染：+%d%% 毒素持续时间
-skills.json,uptophysicaldamage,最多+%d%%物理伤害,最多+%d%% 物理伤害
-skills.json,reapsoulslifeonstriking,击中时最多%d生命值,击中时最多 %d 生命值
-skills.json,trapdurationsingular,陷阱持续时间：%d秒,陷阱持续时间：%d 秒
-skills.json,reapsoulsmanaonstriking,击中时最多%d法力值,击中时最多 %d 法力值
-skills.json,thunderstormspecial,心灵感应、能量护盾、时间静止：每级%+d%%闪电伤害,心灵感应、能量护盾、时间静止：每级 %+d%% 闪电伤害
-skills.json,StrSkill207,每5基础技能点+1藤蔓,每 5 基础技能点+1 藤蔓
-skills.json,StrSkill245,每3基础技能点+0.6码,每 3 基础技能点+0.6 码
-skills.json,cosmicshards,%d个宇宙碎片,%d 个宇宙碎片
-skills.json,extrarocks,"岩石数量于50级达到上限
-每%d级增加额外岩石","岩石数量于 50 级达到上限
-每 %d 级增加额外岩石"
-skills.json,skillld30,"释放交替的长矛新星，一小一大
-小新星伤害增加50%
-大新星施加物理抗性减益并减缓敌人
-需要标枪或长矛类武器","释放交替的长矛新星，一小一大
-小新星伤害增加 50%
-大新星施加物理抗性减益并减缓敌人
-需要标枪或长矛类武器"
-skills.json,lifepactdrain,每秒消耗%d%%最大生命,每秒消耗 %d%% 最大生命
-skills.json,manashards23,"根据总法力释放数量增加的冰霜碎片
-碎片命中时分裂2次，追踪附近敌人
-每3000最大法力+1碎片，最多15个
-从所有造成冰霜伤害的魔法获得协同伤害加成","根据总法力释放数量增加的冰霜碎片
-碎片命中时分裂 2 次，追踪附近敌人
-每 3000 最大法力+1 碎片，最多 15 个
-从所有造成冰霜伤害的魔法获得协同伤害加成"
-skills.json,shardnumber,%d个碎片,%d 个碎片
-skills.json,numberoftargets,闪电追踪最多%d个目标,闪电追踪最多 %d 个目标
-skills.json,shardspersecond,每秒%d个碎片,每秒 %d 个碎片
-skills.json,shardsperlevel,每%d级增加更多碎片,每 %d 级增加更多碎片
-skills.json,stunlengthsynergy,%s：每级%+d%%震晕持续时间,%s：每级 %+d%% 震晕持续时间
-skills.json,overwhelmmaxrockssynergy,"岩石数量上限提升至60级而非50级
-若「压制」与「近战精通」皆拥有 20 级：","岩石数量上限提升至 60 级而非 50 级
-若「压制」与「近战精通」皆拥有 20 级："
-skills.json,berserkmaxressynergy,"使物理攻击总伤害加成提高50%
-若「狂暴」与「远古之活力」皆拥有 20 级：","使物理攻击总伤害加成提高 50%
-若「狂暴」与「远古之活力」皆拥有 20 级："
-skills.json,berserkdefensesynergy,%s：每2级%+d%%总防御,%s：每 2 级 %+d%% 总防御
-skills.json,axeswarmaxessynergy,"飞斧总数增加30%
-若「飞斧风暴」与「近战专精」皆拥有 20 级：","飞斧总数增加 30%
-若「飞斧风暴」与「近战专精」皆拥有 20 级："
-skills.json,crushingblowperlevel,%s：每级%+d%%粉碎性打击,%s：每级 %+d%% 粉碎性打击
-skills.json,whirlwinddodgesynergy,%s：旋风斩期间每2级增加 %+d%% 闪避机率,%s：旋风斩期间每 2 级增加 %+d%% 闪避机率
-skills.json,whirlwindmagicabssynergy,%s：旋风斩期间每4级增加 %+d%% 魔法吸收,%s：旋风斩期间每 4 级增加 %+d%% 魔法吸收
-skills.json,mainaxesynergy,%s：每10级 %+d 主斧,%s：每 10 级 %+d 主斧
-skills.json,phantomhatchetsnovasynergy,"每3次攻击释放飞斧新星
-若「幻影飞斧」与「跳跃」皆拥有 20 级：","每 3 次攻击释放飞斧新星
-若「幻影飞斧」与「跳跃」皆拥有 20 级："
-skills.json,totalboltssynergy,%s：每级%+d%%总箭矢数量,%s：每级 %+d%% 总箭矢数量
-skills.json,warcrybonusnovasynergy,%s：每20级增加 %+d 额外的战争呐喊新星,%s：每 20 级增加 %+d 额外的战争呐喊新星
-skills.json,ancientwrathextratargets,%s：每10级额外目标 %+d,%s：每 10 级额外目标 %+d
-skills.json,extraspirits,每10级增加额外灵魂，最多25个灵魂,每 10 级增加额外灵魂，最多 25 个灵魂
-skills.json,shoutsynergy,每级%+d%%防御（战斗技能任意技能）,每级 %+d%% 防御（战斗技能任意技能）
-skills.json,battleorderssynergy,每级%+d%%生命/法力/耐力（战斗精通任意技能）,每级 %+d%% 生命/法力/耐力（战斗精通任意技能）
-skills.json,battlecommandsynergy,每20累计战吼技能等级+%d全技能,每 20 累计战吼技能等级+%d 全技能
-skills.json,legendaryarrowsplitsdesc,每100%穿透（最多400%），主箭矢分裂额外飞弹,每 100% 穿透（最多 400%），主箭矢分裂额外飞弹
-skills.json,legendaryarrowsplits,分裂%d次,分裂 %d 次
-skills.json,totalpiercesynergy,%s：每级%+d%%总穿透,%s：每级 %+d%% 总穿透
-skills.json,strafemaintarget,每目标最多%d次命中,每目标最多 %d 次命中
-skills.json,coldarrowchainsynergy,"次级投射物额外连锁1次
-若「冷霜箭」与「阿苏鲁亚的力量」皆拥有 20 级：","次级投射物额外连锁 1 次
-若「冷霜箭」与「阿苏鲁亚的力量」皆拥有 20 级："
-skills.json,smallernovaradius,小新星范围：%d码,小新星范围：%d 码
-skills.json,biggernovaradius,大新星范围：%d码,大新星范围：%d 码
-skills.json,fenddurationsynergy,"物理抗性减益持续10秒
-若「疾刺」与「致命打击」皆拥有 20 级：","物理抗性减益持续 10 秒
-若「疾刺」与「致命打击」皆拥有 20 级："
-skills.json,spearstormdurationsynergy,"全局物理伤害持续10秒
-若「长矛风暴」与「锐利专注」皆拥有 20 级：","全局物理伤害持续 10 秒
-若「长矛风暴」与「锐利专注」皆拥有 20 级："
-skills.json,danceofdeathquaddamage,"死亡之舞有15%机率造成4倍伤害
-若「死亡之舞」与「长矛风暴」皆拥有 20 级：","死亡之舞有 15% 机率造成 4 倍伤害
+充能 2 - 定期追踪手里剑新星：75%% 武器伤害"
+skills.json,executecharge2,集气 2 - 连锁汇聚手里剑新星：%d%% 武器伤害,充能 2 - 连锁汇聚手里剑新星：%d%% 武器伤害
+skills.json,reapsoulslifeonstriking,击中时最多 %d 生命值,击中时最多 %d 生命
+skills.json,StrSkill208,准确率：,命中值：
+skills.json,lifepact23,"执行一个致命的契约，在启动时快速消耗你的生命
+以获得增加的最大生命值
+生命契约消耗的生命值不会低于最大生命值的 20%
+可随时停用","执行一个致命的契约，在启动时快速消耗你的生命
+以获得增加的生命最大值
+生命契约消耗的生命不会低于生命最大值的 20%
+可随时停用"
+skills.json,whirlwinddodgesynergy,%s：旋风斩期间每 2 级增加 %+d%% 闪避机率,%s：旋风斩期间每 2 级增加 %+d%% 闪避几率
+skills.json,hatchetflurryarsynergy,"将技能获得的攻击准确率总量翻倍
+若「飞斧乱舞」与「精准专精」皆拥有 20 级：","将技能获得的攻击命中值总量翻倍
+若「飞斧乱舞」与「精准专精」皆拥有 20 级："
+skills.json,danceofdeathquaddamage,"死亡之舞有 15% 机率造成 4 倍伤害
+若「死亡之舞」与「长矛风暴」皆拥有 20 级：","死亡之舞有 15% 几率造成 4 倍伤害
 若「死亡之舞」与「长矛风暴」皆拥有 20 级："
-skills.json,doubledamagechance,%d%%机率造成双倍伤害,%d%% 机率造成双倍伤害
-skills.json,danceofdeathdoublesynergy,长矛风暴：+0.5%机率造成双倍伤害,长矛风暴：+0.5% 机率造成双倍伤害
-skills.json,infernofuryfrequencysynergy,"主投射物产生最多50%额外火焰箭
-若「地狱之怒」与「阿苏鲁亚的力量」皆拥有 20 级：","主投射物产生最多 50% 额外火焰箭
-若「地狱之怒」与「阿苏鲁亚的力量」皆拥有 20 级："
-skills.json,splinteringjavelinbonusmissiles,"碎裂标枪有50%机率额外释放两倍碎片
-若「碎裂标枪」与「鹰眼」皆拥有 20 级：","碎裂标枪有 50% 机率额外释放两倍碎片
+skills.json,doubledamagechance,%d%% 机率造成双倍伤害,%d%% 几率造成双倍伤害
+skills.json,danceofdeathdoublesynergy,长矛风暴：+0.5% 机率造成双倍伤害,长矛风暴：+0.5% 几率造成双倍伤害
+skills.json,lightningstrikedoublesynergy,"你有 10% 的机率释放两倍数量的充能箭矢。  
+若「漩涡瀑流」与「锐利专注」皆拥有 20 级：","你有 10% 的几率释放两倍数量的充能箭矢。  
+若「漩涡瀑流」与「锐利专注」皆拥有 20 级："
+skills.json,splinteringjavelinbonusmissiles,"碎裂标枪有 50% 机率额外释放两倍碎片
+若「碎裂标枪」与「鹰眼」皆拥有 20 级：","碎裂标枪有 50% 几率额外释放两倍碎片
 若「碎裂标枪」与「鹰眼」皆拥有 20 级："
-skills.json,dragontailaoesynergy,"有50%机率效果范围加倍
-若「龙尾」与「武器精通」皆拥有 20 级：","有 50% 机率效果范围加倍
+skills.json,dragontailaoesynergy,"有 50% 机率效果范围加倍
+若「龙尾」与「武器精通」皆拥有 20 级：","有 50% 几率效果范围加倍
 若「龙尾」与「武器精通」皆拥有 20 级："
-skills.json,enemypoisonresistsynergy,%s：每级%+d%%敌方毒素抗性,%s：每级 %+d%% 敌方毒素抗性
-skills.json,MovSpeedplev,%s：每级%+d%%移动速度,%s：每级 %+d%% 移动速度
-skills.json,CurseResistplev,%s：每级%+d%%诅咒持续时间缩减,%s：每级 %+d%% 诅咒持续时间缩减
-skills.json,PoisonLengthplev,%s：每级%+d%%毒素持续时间缩减,%s：每级 %+d%% 毒素持续时间缩减
-skills.json,TotalArmorplevhalf,%s：每2级%+d%%总防御,%s：每 2 级 %+d%% 总防御
-skills.json,MaxResplevfifth,%s：每5级%+d%%所有最大抗性,%s：每 5 级 %+d%% 所有最大抗性
-skills.json,PhysicalResistplevhalf,%s：每2级%+d%%物理抗性,%s：每 2 级 %+d%% 物理抗性
-skills.json,bladenovadoublesynergy,"刀刃新星持续时间缩减至1秒，但加成加倍
-若「刀刃新星」与「任意终结技」皆拥有 20 级：","刀刃新星持续时间缩减至 1 秒，但加成加倍
-若「刀刃新星」与「任意终结技」皆拥有 20 级："
-skills.json,dragonbladeseekrangesynergy,"你有10%的机率使目标数量和寻敌范围翻倍
-若「龙刃」与「武器精通」皆拥有 20 级：","你有 10% 的机率使目标数量和寻敌范围翻倍
+skills.json,dragonbladeseekrangesynergy,"你有 10% 的机率使目标数量和寻敌范围翻倍
+若「龙刃」与「武器精通」皆拥有 20 级：","你有 10% 的几率使目标数量和寻敌范围翻倍
 若「龙刃」与「武器精通」皆拥有 20 级："
-skills.json,dragonfuryflurrysynergy,"你有 25% 的机率释放2次手里剑乱舞
-若「龙之狂怒」与「龙爪」皆拥有 20 级：","你有 25% 的机率释放 2 次手里剑乱舞
+skills.json,dragonfuryflurrysynergy,"你有 25% 的机率释放 2 次手里剑乱舞
+若「龙之狂怒」与「龙爪」皆拥有 20 级：","你有 25% 的几率释放 2 次手里剑乱舞
 若「龙之狂怒」与「龙爪」皆拥有 20 级："
-skills.json,psychichammerhitssynergy,"有10%机率立即重置冷却
-若「心灵之锤」与「精神冲击」皆拥有 20 级：","有 10% 机率立即重置冷却
+skills.json,executehealsynergy,"首次集气自我恢复加倍
+若「处决」与「居合斩」皆拥有 20 级：","首次充能自我恢复加倍
+若「处决」与「居合斩」皆拥有 20 级："
+skills.json,executenovasynergy,"你有 25% 的机率释放另一个汇聚手里剑新星
+若「处决」与「龙爪」皆拥有 20 级：","你有 25% 的几率释放另一个汇聚手里剑新星
+若「处决」与「龙爪」皆拥有 20 级："
+skills.json,psychichammerhitssynergy,"有 10% 机率立即重置冷却
+若「心灵之锤」与「精神冲击」皆拥有 20 级：","有 10% 几率立即重置冷却
 若「心灵之锤」与「精神冲击」皆拥有 20 级："
-skills.json,mindblastcooldownsynergy,"有10%机率立即重置冷却
-若「精神冲击」与「心灵之锤」皆拥有 20 级：","有 10% 机率立即重置冷却
+skills.json,mindblastcooldownsynergy,"有 10% 机率立即重置冷却
+若「精神冲击」与「心灵之锤」皆拥有 20 级：","有 10% 几率立即重置冷却
 若「精神冲击」与「心灵之锤」皆拥有 20 级："
-skills.json,extraprojectilesynergy,%s：每%d级+1额外飞弹,%s：每 %d 级+1 额外飞弹
-skills.json,freezingclawsdoublehitssynergy,"有10%机率命中数加倍
-若「冰冻之爪」与「火焰之爪」皆拥有 20 级：","有 10% 机率命中数加倍
+skills.json,ricochetdoublerangesynergy,"手里剑有 20% 机率再分裂一次（手里剑）
+你有 20% 机率使投掷匕首的目标数量与追踪范围加倍（投掷匕首）
+当「弹射」与「手里剑乱舞」皆拥有 20 级：","手里剑有 20% 几率再分裂一次（手里剑）
+你有 20% 几率使投掷匕首的目标数量与追踪范围加倍（投掷匕首）
+当「弹射」与「手里剑乱舞」皆拥有 20 级："
+skills.json,freezingclawsdoublehitssynergy,"有 10% 机率命中数加倍
+若「冰冻之爪」与「火焰之爪」皆拥有 20 级：","有 10% 几率命中数加倍
 若「冰冻之爪」与「火焰之爪」皆拥有 20 级："
-skills.json,fireclawsdebuffsynergy,"火焰之爪减益敌人3秒，降低其元素抗性
-若「火焰之爪」与「带电利爪」皆拥有 20 级：","火焰之爪减益敌人 3 秒，降低其元素抗性
-若「火焰之爪」与「带电利爪」皆拥有 20 级："
-skills.json,chargedclawsboltssynergy,"最小」与「最大充能闪电数量增加2
-若「带电利爪」与「冰冻之爪」皆拥有 20 级：","最小」与「最大充能闪电数量增加 2
-若「带电利爪」与「冰冻之爪」皆拥有 20 级："
-skills.json,seekrangesynergy,%s：每%d级+4码追踪范围,%s：每 %d 级+4 码追踪范围
-skills.json,rabiesdamagepersecond,每秒%d%%武器伤害作为毒素伤害,每秒 %d%% 武器伤害作为毒素伤害
-skills.json,shockwavequaddamagesynergy,"有20%机率对主要目标造成4倍伤害
-若「震波」与「熊人形态」皆拥有 20 级：","有 20% 机率对主要目标造成 4 倍伤害
+skills.json,shockwavequaddamagesynergy,"有 20% 机率对主要目标造成 4 倍伤害
+若「震波」与「熊人形态」皆拥有 20 级：","有 20% 几率对主要目标造成 4 倍伤害
 若「震波」与「熊人形态」皆拥有 20 级："
-skills.json,poisonweapondamagepersecond,每秒%d%%武器伤害作为毒素伤害,每秒 %d%% 武器伤害作为毒素伤害
-skills.json,uptopoisondamage,最多-%d%%敌方毒素抗性,最多-%d%% 敌方毒素抗性
-skills.json,buffattackspeedsynergy,%s：每级%+d%%增益攻击速度,%s：每级 %+d%% 增益攻击速度
-skills.json,buffelementalpiercesynergy,%s：每3级%+d%%减益敌方元素抗性,%s：每 3 级 %+d%% 减益敌方元素抗性
-skills.json,zealdoubledamagesynergy,"狂热有10%机率命中数加倍
-若「狂热」与「力量」皆拥有 20 级：","狂热有 10% 机率命中数加倍
+skills.json,soulreapermastery23,"提升毒性武器、收割灵魂与骨甲能力
+收割灵魂有机率释放毁灭性骸骨新星","提升毒性武器、收割灵魂与骨甲能力
+收割灵魂有几率释放毁灭性骸骨新星"
+skills.json,bonenovachance,骸骨新星机率：%d%%,骸骨新星几率：%d%%
+skills.json,zealempowerchance,强化机率：%d%%,强化几率：%d%%
+skills.json,zealdoubledamagesynergy,"狂热有 10% 机率命中数加倍
+若「狂热」与「力量」皆拥有 20 级：","狂热有 10% 几率命中数加倍
 若「狂热」与「力量」皆拥有 20 级："
-skills.json,crucifyregensynergy,"使用时1秒内恢复5%总生命
-若「十字惩戒」与「神圣」皆拥有 20 级：","使用时 1 秒内恢复 5% 总生命
-若「十字惩戒」与「神圣」皆拥有 20 级："
-skills.json,vengeanceabsorbsynergy,"使用时1秒内获得10%元素吸收
-若「复仇」与「救赎」皆拥有 20 级：","使用时 1 秒内获得 10% 元素吸收
-若「复仇」与「救赎」皆拥有 20 级："
-skills.json,judgementelementalpiercesynergy,"审判降低受影响敌人6秒的元素抗性
-若「审判」与「信念」皆拥有 20 级：","审判降低受影响敌人 6 秒的元素抗性
-若「审判」与「信念」皆拥有 20 级："
-skills.json,thornsdamagedesc,每100攻击者承受伤害属性%+d%%物理伤害加成,每 100 攻击者承受伤害属性 %+d%% 物理伤害加成
-skills.json,holyraindoublesynergy,"圣雨有15%机率使光球与目标数量加倍
-若「圣雨」与「神圣护甲」皆拥有 20 级：","圣雨有 15% 机率使光球与目标数量加倍
+skills.json,holyraindoublesynergy,"圣雨有 15% 机率使光球与目标数量加倍
+若「圣雨」与「神圣护甲」皆拥有 20 级：","圣雨有 15% 几率使光球与目标数量加倍
 若「圣雨」与「神圣护甲」皆拥有 20 级："
-skills.json,holyrainorbsynergy,%s：每%d级+1神圣光球,%s：每 %d 级+1 神圣光球
-skills.json,trinityadditionalarrow,%s：每%d级+1主飞弹,%s：每 %d 级+1 主飞弹
-skills.json,trinitypentamissiles,"三位一体有10%机率释放双倍神圣箭
-若「三位一体」与「神圣护甲」皆拥有 20 级：","三位一体有 10% 机率释放双倍神圣箭
+skills.json,trinitypentamissiles,"三位一体有 10% 机率释放双倍神圣箭
+若「三位一体」与「神圣护甲」皆拥有 20 级：","三位一体有 10% 几率释放双倍神圣箭
 若「三位一体」与「神圣护甲」皆拥有 20 级："
-skills.json,smiteblocksynergy,%s：惩击时每级%+d%%额外格挡机率,%s：惩击时每级 %+d%% 额外格挡机率
-skills.json,smiteregensynergy,%s：每级+0.%d%%每秒总生命恢复,%s：每级+0.%d%% 每秒总生命恢复
-skills.json,smiteabsorbsynergy,%s：惩击时每%d级+1%%元素吸收,%s：惩击时每 %d 级+1%% 元素吸收
-skills.json,smitethornssynergydesc,在施展重击时的ATD：%+d,在施展重击时的 ATD：%+d
-skills.json,smiteduration,震晕与协同加成持续时间：%d秒,震晕与协同加成持续时间：%d 秒
-skills.json,chargespeedsynergy,%s：每级%d%%充能速度,%s：每级 %d%% 充能速度
-skills.json,leapattackdoubledamagesynergy,%s：每%d级敌人额外被击中1次,%s：每 %d 级敌人额外被击中 1 次
-skills.json,physicaldamageperhitsynergy,%s：每级每次命中%d%%物理伤害,%s：每级每次命中 %d%% 物理伤害
-skills.json,SecDurplev,%s：每级+0.%d秒持续时间,%s：每级+0.%d 秒持续时间
-skills.json,extralightningboltssynergy,%s：每%d级+1额外闪电轨迹,%s：每 %d 级+1 额外闪电轨迹
-skills.json,thunderstrikechainsynergy,"闪电轨迹有50%机率额外连锁2次
-若「雷霆打击」与「远古神灵之风暴」皆拥有 20 级：","闪电轨迹有 50% 机率额外连锁 2 次
+skills.json,smiteblocksynergy,%s：惩击时每级 %+d%% 额外格挡机率,%s：惩击时每级 %+d%% 额外格挡几率
+skills.json,smiteblocksynergydesc,惩击时格挡机率：%+d%%,惩击时格挡几率：%+d%%
+skills.json,thunderstrikechainsynergy,"闪电轨迹有 50% 机率额外连锁 2 次
+若「雷霆打击」与「远古神灵之风暴」皆拥有 20 级：","闪电轨迹有 50% 几率额外连锁 2 次
 若「雷霆打击」与「远古神灵之风暴」皆拥有 20 级："
-skills.json,fanaticswingspecialsynergies,"生命、法力击中恢复与伤害减免增加3倍
-若「所有元素护甲」皆拥有 20 级：
-狂热挥击有30%机率命中数加倍
-若「狂热挥击」与「流星雨」皆拥有 20 级：","生命、法力击中恢复与伤害减免增加 3 倍
+skills.json,fanaticswingspecialsynergies,"生命、法力击中恢复与伤害减免增加 3 倍
 若「所有元素护甲」皆拥有 20 级：
 狂热挥击有 30% 机率命中数加倍
+若「狂热挥击」与「流星雨」皆拥有 20 级：","生命、法力击中恢复与伤害减免增加 3 倍
+若「所有元素护甲」皆拥有 20 级：
+狂热挥击有 30% 几率命中数加倍
 若「狂热挥击」与「流星雨」皆拥有 20 级："
-skills.json,fanaticswingdamage,造成%d%%武器伤害，平均分配为火焰、闪电与冰霜伤害,造成 %d%% 武器伤害，平均分配为火焰、闪电与冰霜伤害
-skills.json,fanaticswing3,"在你面前多次攻击敌人，
-击中时提供生命和法力，并在3秒内减少物理伤害。","在你面前多次攻击敌人，
-击中时提供生命和法力，并在 3 秒内减少物理伤害。"
-skills.json,meteorshowerdelaysynergy,"流星间最小延迟减少0.2秒
-若「流星雨」与「狂热挥击」皆拥有 20 级：","流星间最小延迟减少 0.2 秒
-若「流星雨」与「狂热挥击」皆拥有 20 级："
-skills.json,meteorshowerpentahitssynergy,"每颗流星有50%机率生成5倍次级箭矢
-若「流星雨」与「附魔」皆拥有 20 级：","每颗流星有 50% 机率生成 5 倍次级箭矢
+skills.json,meteorshowerpentahitssynergy,"每颗流星有 50% 机率生成 5 倍次级箭矢
+若「流星雨」与「附魔」皆拥有 20 级：","每颗流星有 50% 几率生成 5 倍次级箭矢
 若「流星雨」与「附魔」皆拥有 20 级："
-skills.json,stormoldgodsdoublehitsynergy,"远古神灵之风暴有20%机率连续打击2次
-若「远古神灵之风暴」与「雷霆打击」皆拥有 20 级：","远古神灵之风暴有 20% 机率连续打击 2 次
+skills.json,stormoldgodsdoublehitsynergy,"远古神灵之风暴有 20% 机率连续打击 2 次
+若「远古神灵之风暴」与「雷霆打击」皆拥有 20 级：","远古神灵之风暴有 20% 几率连续打击 2 次
 若「远古神灵之风暴」与「雷霆打击」皆拥有 20 级："
-skills.json,stormoldgodsdoubledamagesynergy,"远古神灵之风暴有10%机率造成双倍伤害
-若「远古神灵之风暴」与「远古之力」皆拥有 20 级：","远古神灵之风暴有 10% 机率造成双倍伤害
+skills.json,stormoldgodsdoubledamagesynergy,"远古神灵之风暴有 10% 机率造成双倍伤害
+若「远古神灵之风暴」与「远古之力」皆拥有 20 级：","远古神灵之风暴有 10% 几率造成双倍伤害
 若「远古神灵之风暴」与「远古之力」皆拥有 20 级："
-skills.json,smitedurationsynergy,%s：每级+0.%d震晕与协同持续时间,%s：每级+0.%d 震晕与协同持续时间
-skills.json,cosmicshardsperlevel,每%d级额外宇宙碎片，最多60级,每 %d 级额外宇宙碎片，最多 60 级
-skills.json,multiplemagicdamagesynergy,"圣雨、三位一体：每级%+d%%魔法伤害
-热忱打击、十字惩戒、复仇打击、审判、","圣雨、三位一体：每级 %+d%% 魔法伤害
-热忱打击、十字惩戒、复仇打击、审判、"
-skills.json,magicresistcoefficientsynergy,%s：每2级%+d%%魔法抗性，移动速度加成对不死族/恶魔伤害提升,%s：每 2 级 %+d%% 魔法抗性，移动速度加成对不死族/恶魔伤害提升
-skills.json,numberofaxessynergy,%s：每5级增加 %+d 把额外斧头,%s：每 5 级增加 %+d 把额外斧头
-skills.json,firecascadearrows,每0.12秒发射1支箭,每 0.12 秒发射 1 支箭
-skills.json,cataclysmenhancement,ÿc@将灾变的岩石掉落率和冷却时间提高50%,ÿc@将灾变的岩石掉落率和冷却时间提高 50%
-skills.json,enemymagicresistdoublesynergy,%s：每2等级 +%d%% 敌方魔法抗性,%s：每 2 等级 +%d%% 敌方魔法抗性
-skills.json,additionalsplinters,20级时额外获得碎片,20 级时额外获得碎片
-skills.json,scosglenresonancedesc,"ÿc@元素法术现在可跨元素产生协同效果
-使烈焰爆、旋风或冰爆分别发射三倍投射物
-每进行5次攻击，获得特定元素的共鸣，强化该元素并…","ÿc@元素法术现在可跨元素产生协同效果
-使烈焰爆、旋风或冰爆分别发射三倍投射物
-每进行 5 次攻击，获得特定元素的共鸣，强化该元素并…"
-skills.json,orpheusdesc,"ÿc@最大叠加层数：40  
-中毒、魔法和物理法术伤害持续2秒  
-每层冥界赋能提供5%","ÿc@最大叠加层数：40  
-中毒、魔法和物理法术伤害持续 2 秒  
-每层冥界赋能提供 5%"
-skills.json,MagicPoisonResistplevhalf,%s：每2级 %+d%% 魔法和毒素抗性,%s：每 2 级 %+d%% 魔法和毒素抗性
-skills.json,EnemyDamageplevhalf,%s：每2级 %+d%% 敌人伤害,%s：每 2 级 %+d%% 敌人伤害
-skills.json,EnemyEleResistplevhalf,%s：%+d%% 敌人元素抗性每2级,%s：%+d%% 敌人元素抗性每 2 级
-skills.json,secondsplevhalf,%s：每2级 %+d 秒,%s：每 2 级 %+d 秒
-skills.json,enemyelementalresisttwothirds,%s：每3级 %+d%% 敌人元素抗性,%s：每 3 级 %+d%% 敌人元素抗性
-skills.json,enemymagicpoisonresistplevtt,%s：每3级增加 %+d%% 敌人魔法和毒素抗性,%s：每 3 级增加 %+d%% 敌人魔法和毒素抗性
-skills.json,hungerlifestealsynergy,%s：每充能每2级 %+d%% 生命偷取,%s：每充能每 2 级 %+d%% 生命偷取
-ui-controller.json,RepairAllConfirmation,花费%d金币修复所有装备？,花费 %d 金币修复所有装备？
-ui-controller.json,UsePotionOfLifeController,按住永久增加20点生命值,按住永久增加 20 点生命值
-ui-controller.json,ControllerPromptHoldFormatString,（按住%s）,（按住 %s）
-ui-controller.json,ControllerPromptSpellUse,使用%s,使用 %s
-ui-controller.json,ControllerHelpBelt1,腰带栏1 ,腰带栏 1 
-ui-controller.json,ControllerHelpBelt2,腰带栏2 ,腰带栏 2 
-ui-controller.json,ControllerHelpBelt3,腰带栏3 ,腰带栏 3 
-ui-controller.json,ControllerHelpBelt4,腰带栏4 ,腰带栏 4 
-ui-controller.json,ControllerHelpSkill2,  技能2,  技能 2
-ui-controller.json,ControllerHelpSkill1,  技能1,  技能 1
-ui-controller.json,ControllerPromptHoldFormatStringStandalone,按住%s,按住 %s
-ui-controller.json,OptionsMenuSettingSwapThumbsticksTooltip_switch,启用后可以交替L摇杆和R摇杆的输入。,启用后可以交替 L 摇杆和 R 摇杆的输入。
-ui-controller.json,OptionsShowSonyOnlyLeaderboards,索尼PlayStation™Network天梯榜,索尼 PlayStation™Network 天梯榜
-ui-controller.json,OptionsShowSonyOnlyLeaderboardsTooltip,只在天梯榜上显示PlayStation™Network的用户。,只在天梯榜上显示 PlayStation™Network 的用户。
-ui-controller.json,ControllerPromptItemBulkMove,移动%u个,移动%u 个
-ui-controller.json,ControllerReconnectMessage_ps4,请重新连接DUALSHOCK®4 无线控制器,请重新连接 DUALSHOCK®4 无线控制器
-ui-controller.json,ControllerReconnectMessage_ps5,请重新连接DualSense™ 无线控制器,请重新连接 DualSense™ 无线控制器
-ui.json,sysmsg3,%s进入了我们的世界。迪亚波罗的爪牙变得更强了。,%s 进入了我们的世界。迪亚波罗的爪牙变得更强了。
-ui.json,sysmsg4,%s离开了我们的世界。迪亚波罗的爪牙变得更弱了。,%s 离开了我们的世界。迪亚波罗的爪牙变得更弱了。
-ui.json,sysmsg11,该服务器即将在%d分钟后关闭，以进行维护。,该服务器即将在 %d 分钟后关闭，以进行维护。
-ui.json,Qstsyouarenot8,你必须达到8级才能完成该任务。你可以在升至8级后创建一个新游戏，或者加入另一个游戏来完成它。,你必须达到 8 级才能完成该任务。你可以在升至 8 级后创建一个新游戏，或者加入另一个游戏来完成它。
-ui.json,StrParty26,两名玩家都必须至少达到9级,两名玩家都必须至少达到 9 级
-ui.json,charmonster,%d级怪物：%d%%,%d 级怪物：%d%%
-ui.json,charmontohit1,%d级怪物击中,%d 级怪物击中
-ui.json,Strhelp1,《暗黑破坏神2》帮助,《暗黑破坏神 2》帮助
-ui.json,StrHelp8,使用F1-F8来设置你的鼠标左右键技能,使用 F1-F8 来设置你的鼠标左右键技能
-ui.json,StrSklTreea,技能标签1,技能标签 1
-ui.json,StrSklTreeb,技能标签2,技能标签 2
-ui.json,StrSklTreec,技能标签3,技能标签 3
-ui.json,strTitleFeminine,%s女爵,%s 女爵
-ui.json,strTitleMasculine,%s勋爵,%s 勋爵
-ui.json,Deathmessage,死神夺去了%d金币,死神夺去了 %d 金币
-ui.json,LordofTerrordied,%d秒后游戏结束,%d 秒后游戏结束
-ui.json,strexitentiregame,退出暗黑破坏神2,退出暗黑破坏神 2
-ui.json,strTCPIPGame,TCP/IP游戏,TCP/IP 游戏
-ui.json,strTCPIPOptions,TCP/IP选项,TCP/IP 选项
-ui.json,strIPAddress,输入主机IP地址以加入游戏,输入主机 IP 地址以加入游戏
-ui.json,stryourIPAddress,你的IP地址为：,你的 IP 地址为：
-ui.json,strCreateServerLecture,点击“主机游戏”使你的计算机成为游戏的主机。其他玩家必须输入你的IP地址才能连接到你的电脑。只有本地存储的游戏角色才能在有主机的游戏中玩。,点击“主机游戏”使你的计算机成为游戏的主机。其他玩家必须输入你的 IP 地址才能连接到你的电脑。只有本地存储的游戏角色才能在有主机的游戏中玩。
-ui.json,strJoinServerLecture,点击“加入游戏”，输入主机的IP地址。只有本地存储的游戏角色才能在有主机的游戏中玩。,点击“加入游戏”，输入主机的 IP 地址。只有本地存储的游戏角色才能在有主机的游戏中玩。
-ui.json,strnotcpipaddress,检测不到有效的TCP/IP地址,检测不到有效的 TCP/IP 地址
-ui.json,strinsertpetecd,请插入《暗黑破坏神2》,请插入《暗黑破坏神 2》
-ui.json,straccountdoesnotexist,该账号不存在。如果你在90天内未使用该账号登录过战网，请使用“创建新账号”选择一个新的名称和密码。,该账号不存在。如果你在 90 天内未使用该账号登录过战网，请使用“创建新账号”选择一个新的名称和密码。
-ui.json,stratleasttwochars,账号名称不能少于2个字符。,账号名称不能少于 2 个字符。
-ui.json,strnomorethantwenty,账号名称不能超过15个字符。,账号名称不能超过 15 个字符。
-ui.json,strpassmorethantwochars,密码必须至少1个字符。,密码必须至少 1 个字符。
-ui.json,strpassnomorethantwentychars,密码不能超过15个字符。,密码不能超过 15 个字符。
-ui.json,strLaunchMMbn2,请注意，不活跃的账号会被定期删除。如果你创建了一个新账号，你必须在首个48小时内登录战网累计2小时（单次登录2小时或多次登录时段相加总共达到2小时）。,请注意，不活跃的账号会被定期删除。如果你创建了一个新账号，你必须在首个 48 小时内登录战网累计 2 小时（单次登录 2 小时或多次登录时段相加总共达到 2 小时）。
-ui.json,strLaunchMMbn3,在这之后，你的账号就会成为永久账号，只要你保持每90天内登录一次。,在这之后，你的账号就会成为永久账号，只要你保持每 90 天内登录一次。
-ui.json,strnewcharacterwarninga,请注意，不活跃的角色会被定期删除。你必须在首个48小时内玩一个新角色至少2小时。,请注意，不活跃的角色会被定期删除。你必须在首个 48 小时内玩一个新角色至少 2 小时。
-ui.json,strnewcharacterwarningb,在这之后，如果你每隔90天未能玩该角色至少一次，你的角色会被删除。,在这之后，如果你每隔 90 天未能玩该角色至少一次，你的角色会被删除。
-ui.json,strcharexpirewarnlongA,%d天前玩过,%d 天前玩过
-ui.json,strcharexpirewarnshortA,%d天内玩一次,%d 天内玩一次
-ui.json,strNotInBeta,不在BETA中,不在 BETA 中
-ui.json,LadderSeasonEndingSoonSharedStashWarning,当前天梯赛季将于%d分%d秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。,当前天梯赛季将于 %d 分 %d 秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。
-ui.json,LadderSeasonEndingSoonRealmShutdownWarning,当前天梯赛季将于%d分%d秒后结束，届时该服务器将被关闭。,当前天梯赛季将于 %d 分 %d 秒后结束，届时该服务器将被关闭。
-ui.json,PlayerNameOnItemstring,%s的,%s 的
-ui.json,PlayerNameOnItemstringX,%s的,%s 的
-ui.json,charmontohit1X,%s会击中你的平均几率：%d%%,%s 会击中你的平均几率：%d%%
-ui.json,charmontohit2X,"格挡几率：%d%%
-%s会击中你的平均几率：%d%%","格挡几率：%d%%
-%s 会击中你的平均几率：%d%%"
-ui.json,Party1X,%s允许你拾取他们的残骸。,%s 允许你拾取他们的残骸。
-ui.json,Party2X,%s允许你拾取他们的残骸。,%s 允许你拾取他们的残骸。
-ui.json,Party10,%s不再允许你拾取他们的残骸。,%s 不再允许你拾取他们的残骸。
-ui.json,Party11,%s不再允许你拾取他们的残骸。,%s 不再允许你拾取他们的残骸。
-ui.json,Party13,%s对你处于敌对状态，但你对他们还是友好状态。,%s 对你处于敌对状态，但你对他们还是友好状态。
-ui.json,Party14,%s对你处于敌对状态，但你对他们还是友好状态。,%s 对你处于敌对状态，但你对他们还是友好状态。
-ui.json,Party 15,%s对你处于友好状态，但你对他们还是敌对状态。,%s 对你处于友好状态，但你对他们还是敌对状态。
-ui.json,Party16,%s对你处于友好状态，但你对他们还是敌对状态。,%s 对你处于友好状态，但你对他们还是敌对状态。
-ui.json,Party19,%s可以拾取你的残骸，但你无法拾取他们的。,%s 可以拾取你的残骸，但你无法拾取他们的。
-ui.json,Party20,%s可以拾取你的残骸，但你无法拾取他们的。,%s 可以拾取你的残骸，但你无法拾取他们的。
-ui.json,Party21,%s无法拾取你的残骸，但你可以拾取他们的。,%s 无法拾取你的残骸，但你可以拾取他们的。
-ui.json,Party22,%s无法拾取你的残骸，但你可以拾取他们的。,%s 无法拾取你的残骸，但你可以拾取他们的。
-ui.json,SOJSold,%d枚乔丹之石已出售给商人,%d 枚乔丹之石已出售给商人
-ui.json,strIPAddressPatch,输入主机IP地址以加入游戏,输入主机 IP 地址以加入游戏
-ui.json,strRealmDown,《暗黑破坏神2》无法连接到该服务器。你选择的服务器不可用，或者你遇到了连接问题。请确认你的网络连接正常，以及（或者）你的防火墙已打开6112端口。,《暗黑破坏神 2》无法连接到该服务器。你选择的服务器不可用，或者你遇到了连接问题。请确认你的网络连接正常，以及（或者）你的防火墙已打开 6112 端口。
-ui.json,strTooManyChars1,你最多只能拥有24个游戏角色。,你最多只能拥有 24 个游戏角色。
-ui.json,strAccountBindInstructions2,输入你的电子邮箱地址将会开启额外功能，例如忘记密码时可以利用邮箱找回账号。访问www.battle.net/email-address了解更多信息。,输入你的电子邮箱地址将会开启额外功能，例如忘记密码时可以利用邮箱找回账号。访问 www.battle.net/email-address 了解更多信息。
-ui.json,strExpiresInXDays,%d天后过期,%d 天后过期
-ui.json,strnewcharacterwarninga_2,《暗黑破坏神2》角色必须在游戏中使用，否则它将最终失效。当你首次创建角色时，该角色会在上一次游戏结束10天后失效。如果该角色被玩了两个小时或更长时间后，它的有效期会延长至上一次游戏结束后的三个月。,《暗黑破坏神 2》角色必须在游戏中使用，否则它将最终失效。当你首次创建角色时，该角色会在上一次游戏结束 10 天后失效。如果该角色被玩了两个小时或更长时间后，它的有效期会延长至上一次游戏结束后的三个月。
-ui.json,strUserHasBeenIgnored,%s已被屏蔽。,%s 已被屏蔽。
-ui.json,strUnableToIgnoreUser,无法屏蔽%s。,无法屏蔽 %s。
-ui.json,strUserHasBeenUnignored,%s已被解除屏蔽。,%s 已被解除屏蔽。
-ui.json,strUserIsNotIgnored,%s当前不再被屏蔽。,%s 当前不再被屏蔽。
-ui.json,hireresurrect2,复活%s：%d,复活 %s：%d
-ui.json,strexdpansionconvert2,点击将你的《暗黑破坏神2》原版角色转换到扩展包游戏里使用。,点击将你的《暗黑破坏神 2》原版角色转换到扩展包游戏里使用。
-ui.json,strexpansionconvert3,警告：将角色转换到扩展包后，就无法在暗黑破坏神2原版游戏里游戏。,警告：将角色转换到扩展包后，就无法在暗黑破坏神 2 原版游戏里游戏。
-ui.json,StrYouDied,"你挂了
-按ESC继续","你挂了
-按 ESC 继续"
-ui.json,NPCSpeechSD,NPC语音,NPC 语音
-ui.json,NPCSpeechHD,NPC语音,NPC 语音
-ui.json,holdShift,按住SHIFT进行对比,按住 SHIFT 进行对比
-ui.json,UsePotionOfLife,右键点击永久添加20点到生命值,右键点击永久添加 20 点到生命值
-ui.json,HDRCalibration,HDR校准,HDR 校准
-ui.json,LadderDescription,在当前天梯中游戏，加入速升99级竞速赛。,在当前天梯中游戏，加入速升 99 级竞速赛。
-ui.json,ClassicDescription,体验《毁灭之王》之前的《暗黑破坏神2》原版游戏。不推荐给新玩家。,体验《毁灭之王》之前的《暗黑破坏神 2》原版游戏。不推荐给新玩家。
-ui.json,GreetingsSubtitles,NPC打招呼字幕,NPC 打招呼字幕
-ui.json,DialogSpeakerFormatString,%s说：%s,%s 说：%s
-ui.json,StreamMemberJoinedAlert,%s加入了频道：%s,%s 加入了频道：%s
-ui.json,StreamMemberLeftAlert,%s离开了频道：%s,%s 离开了频道：%s
-ui.json,TooltipPreExpansionCharacter,"无扩展包
+skills.json,orbofthemist23,发射一颗冰冻之球，释放冰冷之风追寻附近的敌人,发射一颗冰冻之球，释放冰霜之风追寻附近的敌人
+skills.json,mosaicrepeatchance,ÿc@烈火拳、雷电爪和寒冰刃，在释放时有 25% 机率触发两次,ÿc@烈火拳、闪电爪和寒冰刃，在释放时有 25% 几率触发两次
+skills.json,clawsofthunderdischarge1,雷电爪释放,闪电爪释放
+skills.json,guardianangel,"ÿc@效果冷却时间：300 秒
+受到致命打击时恢复满生命值与法力，并获得 1 秒无敌效果ÿc0","ÿc@效果冷却时间：300 秒
+受到致命打击时恢复满生命与法力，并获得 1 秒无敌效果ÿc0"
+skills.json,frozenblastlightningenhancement,"ÿc@等同于冰冷伤害的 25% 并晕眩 0.6 秒ÿc6.ÿc@
+冰霜冲击现在也会造成闪电伤害","ÿc@等同于冰霜伤害的 25% 并晕眩 0.6 秒ÿc6.ÿc@
+冰霜冲击现在也会造成闪电伤害"
+skills.json,monsoonenhancement,ÿc@季风现在释放 10 个冰冻新星，持续 3 秒，而非冰冷之风,ÿc@季风现在释放 10 个冰冻新星，持续 3 秒，而非冰霜之风
+skills.json,holyaurasenhancement,ÿc@你的神圣光环现在有 5% 的机率以 5 倍伤害脉冲,ÿc@你的神圣光环现在有 5% 的几率以 5 倍伤害脉冲
+skills.json,chaosaura,"ÿc@此效果可以叠加
+分别依火焰之拳、冰之刃或雷电之爪的每个等级
+你有 45% 的机率获得 5% 火焰、寒冷或闪电法术伤害","ÿc@此效果可以叠加
+分别依火焰之拳、冰之刃或闪电之爪的每个等级
+你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害"
+skills.json,oriondesc,ÿc@攻击有 10% 机率造成三倍总伤害,ÿc@攻击有 10% 几率造成三倍总伤害
+skills.json,highlordwrathdesc,ÿc@你有 10% 机率造成三倍总伤害,ÿc@你有 10% 几率造成三倍总伤害
+skills.json,traveltotheunderworld23,"将灵魂送入冥界 3 秒，在此期间累计消耗 150% 最大生命值
+持续 3 秒，但在效果期间获得强大的力量
+3 秒结束后，生命与法力完全恢复","将灵魂送入冥界 3 秒，在此期间累计消耗 150% 生命最大值
+持续 3 秒，但在效果期间获得强大的力量
+3 秒结束后，生命与法力完全恢复"
+skills.json,quintupledamageauradesc,ÿc@攻击有 3% 的机率造成五倍的总伤害,ÿc@攻击有 3% 的几率造成五倍的总伤害
+skills.json,flurryofshurikensdoublesynergy,"手里剑乱舞有 10% 机率释放两倍数量的手里剑。
+若「手里剑乱舞」与「武器专精」皆拥有 20 级：","手里剑乱舞有 10% 几率释放两倍数量的手里剑。
+若「手里剑乱舞」与「武器专精」皆拥有 20 级："
+skills.json,glacialfocus23,获得寒冰之力的灌注，提升技能冷却缩减与冰冷抗性,获得寒冰之力的灌注，提升技能冷却缩减与冰霜抗性
+skills.json,uptocoldresistreduction,敌人冰冷抗性最多降低：-%d%%,敌人冰霜抗性最多降低：-%d%%
+skills.json,chancetofreeze,冰冻机率：%d%%,冰冻几率：%d%%
+skills.json,orbofwinter23,在目标位置召唤一颗神秘冰球，释放猛烈的霜暴，吞噬附近敌人，并降低其冰冷抗性。,在目标位置召唤一颗神秘冰球，释放猛烈的霜暴，吞噬附近敌人，并降低其冰霜抗性。
+skills.json,hpregenpenalty,每秒损失生命：最大生命值的 %+d%%,每秒损失生命：生命最大值的 %+d%%
+skills.json,totalspelldamagechance,法术致命一击机率：%+d%%,法术致命一击几率：%+d%%
+skills.json,pulsesperiodicallycap,每有 5% 冰冷抗性，灵体获得 1% 总伤害乘数,每有 5% 冰霜抗性，灵体获得 1% 总伤害乘数
+skills.json,allcoldskills,任意冰冷伤害技能,任意冰霜伤害技能
+skills.json,averagecolddamagepersecond,平均冰冷伤害：%d-%d 每秒,平均冰霜伤害：%d-%d 每秒
+skills.json,righteousfire23,"激活时，灵气对附近的敌人造成火焰伤害
+并每秒消耗 90% 的最大生命值作为火焰伤害
+每 100 点最大生命值获得 1% 的伤害加成","激活时，光环对附近的敌人造成火焰伤害
+并每秒消耗 90% 的生命最大值作为火焰伤害
+每 100 点生命最大值获得 1% 的伤害加成"
+skills.json,amplifydamageaura1,伤害加深灵气,伤害加深光环
+skills.json,nightfall23,消失在阴影中，并在猎物中间重新出现，著陆点只留下毁灭,消失在阴影中，并在猎物中间重新出现，着陆点只留下毁灭
+skills.json,hypothermia23,"启用时，光环对附近的敌人造成冰冷伤害
+并且每秒消耗最大法力值的 150% 转化为冰冷伤害
+每 100 点最大法力值获得 1% 伤害加成","启用时，光环对附近的敌人造成冰霜伤害
+并且每秒消耗最大法力值的 150% 转化为冰霜伤害
+每 100 点最大法力值获得 1% 伤害加成"
+skills.json,zealarsynergy,钉十字、复仇、审判：%+d%% 每级攻击准确率,钉十字、复仇、审判：%+d%% 每级攻击命中值
+skills.json,legendaryarrowspecialsynergy,"增加 5% 武器伤害，但你的穿透机率被视为降低 100%
+若「传奇之箭」与「贯穿攻势」皆拥有 20 级：","增加 5% 武器伤害，但你的穿透几率被视为降低 100%
+若「传奇之箭」与「贯穿攻势」皆拥有 20 级："
+skills.json,cleavespecialsynergy,"有 50% 几率使作用范围和准确率加成翻倍
+当劈斩与邪术冲击均达到 20 级时：","有 50% 几率使作用范围和命中值加成翻倍
+当劈斩与邪术冲击均达到 20 级时："
+skills.json,gluttony23,"被动：强化饕餮吞食，使召唤物有 25% 几率
+造成暴击，额外伤害取决于你的最大生命值","被动：强化饕餮吞食，使召唤物有 25% 几率
+造成暴击，额外伤害取决于你的生命最大值"
+skills.json,gluttonycrit,"每 1000 点最大生命值
+召唤物暴击造成 +%d%% 额外伤害","每 1000 点生命最大值
+召唤物暴击造成 +%d%% 额外伤害"
+skills.json,totalmaxlifesynergy,%s：每 %d 级额外 +1%% 总最大生命值,%s：每 %d 级额外 +1%% 总生命最大值
+skills.json,golemmasterydesc4,等级 80 时：魔像数量上限 +%d,等级 80 时：傀儡数量上限 +%d
+skills.json,irongolemreturndesc,"火焰魔像：火焰伤害
+鲜血魔像：冰冷伤害
+黏土魔像：闪电伤害
+基础等级达到 20 级时，荆棘光环新增对应的反弹伤害：
+每种魔像技能都会为荆棘光环增加一种元素","火焰傀儡：火焰伤害
+鲜血傀儡：冰霜伤害
+黏土傀儡：闪电伤害
+基础等级达到 20 级时，荆棘光环新增对应的反弹伤害：
+每种傀儡技能都会为荆棘光环增加一种元素"
+skills.json,binddemonlifecondition,目标生命值必须低于 50% 才能束缚,目标生命必须低于 50% 才能束缚
+skills.json,resistfireshrine1,抗火圣坛,抗火魔坛
+skills.json,resistcoldshrine1,抗寒圣坛,抗寒魔坛
+skills.json,resistlightningshrine1,抗电圣坛,抗电魔坛
+skills.json,resistpoisonshrine1,抗毒圣坛,抗毒魔坛
+ui-controller.json,UsePotionOfLifeController,按住永久增加 20 点生命值,按住永久增加 20 点生命
+ui.json,UsePotionOfLife,右键点击永久添加 20 点到生命值,右键点击永久添加 20 点到生命
+ui.json,CharacterStatsTooltipVitality,"提高你的总生命值
+与耐力值。","提高你的总生命
+与耐力值。"
+ui.json,CharacterStatsTooltipLife,"如果你损失所有生命值
+你就会死。","如果你损失所有生命
+你就会死。"
+ui.json,ChinesePublisherLine1,ISBN：7-900614-79-6；审批文号：新出音管（1997）518 号；著作权人：Blizzard Entertainment Inc。,ISBN：7-900614-79-6；审批文号：新出音管（1997）518 号；着作权人：Blizzard Entertainment Inc。
+vo.json,LysanderGossip10,卓格楠？噢，他是我的一位好朋友。我偶尔会从世界各地帮他搜集法术原料和炼金书籍。我想他应该曾是位著名的法师，但他不喜欢谈论自己的过去。,卓格楠？噢，他是我的一位好朋友。我偶尔会从世界各地帮他搜集法术原料和炼金书籍。我想他应该曾是位着名的法师，但他不喜欢谈论自己的过去。
+vo.json,A2Q3EarlyReturnFara,利爪蝮蛇在使用邪恶的魔法。那些臭名昭著的生物还会绑架旅行者，献祭给它们的黑暗神灵。,利爪蝮蛇在使用邪恶的魔法。那些臭名昭着的生物还会绑架旅行者，献祭给它们的黑暗神灵。
+vo.json,A2Q4SuccessfulNarrator,"穿过这道传送门，追寻者就可以找到塔·拉夏之墓。但要记住，我的神秘避难所中闪光的那些标记代表的是六座错误的古墓。
 
-体验无《毁灭之王》扩展包
-的标准版《暗黑破坏神2》","无扩展包
+缺失的第七个标记所标识的才是塔·拉夏之墓……在很多人心目中，他的名字几乎代表着赫拉迪姆。
 
-体验无《毁灭之王》扩展包
-的标准版《暗黑破坏神 2》"
-ui.json,hireComparisonTooltip,按住Shift进行比较,按住 Shift 进行比较
-ui.json,CurrentTooltipInfo,正在查看%d/%d,正在查看 %d/%d
-ui.json,stratleastthreechars,名称不能少于2个字符。,名称不能少于 2 个字符。
-ui.json,StrIpAddressHeading,IP地址,IP 地址
-ui.json,GoOnlineNotification,你已经30天没有在线了。请在线开始游戏以验证产品许可。,你已经 30 天没有在线了。请在线开始游戏以验证产品许可。
-ui.json,OptionsMenuControlsKeyOne,按键1,按键 1
-ui.json,OptionsMenuControlsKeyTwo,按键2,按键 2
-ui.json,VfxLightingQuality,VFX光照质量,VFX 光照质量
-ui.json,OptionsMenuLegacyGameResolutionTooltip,"调整“经典版”模式的分辨率。
-3D缩放等级会在“重制版”模式中调整。","调整“经典版”模式的分辨率。
-3D 缩放等级会在“重制版”模式中调整。"
-ui.json,CopyrightText,©2025暴雪娱乐有限公司,©2025 暴雪娱乐有限公司
-ui.json,ReportTimeRemainingFormatString,您必须再等待%d秒才能提交下一份报告。,您必须再等待 %d 秒才能提交下一份报告。
-ui.json,LevelAndClassDescription,%d级%s,%d 级 %s
-ui.json,QuitGameConfirmation,你确定要退出《暗黑破坏神2》：重制版？,你确定要退出《暗黑破坏神 2》：重制版？
-ui.json,previousLadderSeasonStash,"天梯第%d赛季的储藏箱
-你只能移除该页空间栏里的物品","天梯第 %d 赛季的储藏箱
-你只能移除该页空间栏里的物品"
-ui.json,TutorialToolTipOnlineConsole,这会创建一个线上角色。线上角色保存在战网服务器上，只有线上角色才能使用跨平台进度与赛季天梯模式。线上角色需要有网络连接和关联的战网账号才能游戏。你需要%s才能与其他玩家游戏。,这会创建一个线上角色。线上角色保存在战网服务器上，只有线上角色才能使用跨平台进度与赛季天梯模式。线上角色需要有网络连接和关联的战网账号才能游戏。你需要 %s 才能与其他玩家游戏。
-ui.json,SoundOptionsMenuMonoModeTooltip,"启用后，该选项会阻止
-3D音效在扬声器之间平移。","启用后，该选项会阻止
-3D 音效在扬声器之间平移。"
-ui.json,SoundOptionsMenuVoicesTooltip,调整玩家、NPC和怪物对话的音量。,调整玩家、NPC 和怪物对话的音量。
-ui.json,SoundOptionsMenuPresetTooltip,储存和回调3组用户创建的音频选项。,储存和回调 3 组用户创建的音频选项。
-ui.json,CreateGamePasswordRequirements,密码必须是空或1到15个字符。,密码必须是空或 1 到 15 个字符。
-ui.json,PlaystationPremiumService,PlayStation®Plus会员,PlayStation®Plus 会员
-ui.json,XboxPremiumService,Xbox Live Gold付费用户,Xbox Live Gold 付费用户
-ui.json,NintendoPremiumService,Nintendo Switch Online会员,Nintendo Switch Online 会员
-ui.json,GameJoinDoesNotMatchLevel,你的角色等级必须在%d级到%d级之间。,你的角色等级必须在 %d 级到 %d 级之间。
-ui.json,GameJoinDoesNotMeetDifficulty,你必须要已经解锁%s难度。,你必须要已经解锁 %s 难度。
-ui.json,StrUIPromptPSN,你当前尚未登录你的PlayStation™Network账号。请登录后重试,你当前尚未登录你的 PlayStation™Network 账号。请登录后重试
-ui.json,StrUIPromptXboxLive,你当前尚未登录你的Xbox Live账号。请登录后重试,你当前尚未登录你的 Xbox Live 账号。请登录后重试
-ui.json,StrUIPromptSwitchOnline,你当前尚未登录你的Nintendo Switch™ Online账号。请登录后重试,你当前尚未登录你的 Nintendo Switch™ Online 账号。请登录后重试
-ui.json,timeSecondsFormatString,%d秒,%d 秒
-ui.json,timeMinutesFormatString,%d分钟,%d 分钟
-ui.json,LadderSeasonNotStarted,天梯第1赛季尚未开始,天梯第 1 赛季尚未开始
-ui.json,BetaWelcomeWelcome,欢迎参与《暗黑破坏神2》：重制版游戏内测！,欢迎参与《暗黑破坏神 2》：重制版游戏内测！
-ui.json,BetaWelcomeTeam,《暗黑破坏神2》：重制版制作团队,《暗黑破坏神 2》：重制版制作团队
-ui.json,BetaTerminatorHavingFun,我们希望你能喜欢《暗黑破坏神2》：重制版的内测游戏体验！,我们希望你能喜欢《暗黑破坏神 2》：重制版的内测游戏体验！
-ui.json,BetaTerminatorDescriptionB,如果你还没有预购，但想要这样做，请点击下方的预购按钮，以便在《暗黑破坏神2》：重制版于9月发售时成为第一批勇闯地狱的玩家。同时，你还会收到《暗黑破坏神2I》的“亚瑞特的遗产”的野蛮人幻化装备！,如果你还没有预购，但想要这样做，请点击下方的预购按钮，以便在《暗黑破坏神 2》：重制版于 9 月发售时成为第一批勇闯地狱的玩家。同时，你还会收到《暗黑破坏神 2I》的“亚瑞特的遗产”的野蛮人幻化装备！
-ui.json,BetaTerminatorTeam,《暗黑破坏神2》：重制版制作团队,《暗黑破坏神 2》：重制版制作团队
-ui.json,OptionsMenuGraphicsModeTooltip,在每秒60帧的性能模式和每秒30帧的高画质模式之间选择。,在每秒 60 帧的性能模式和每秒 30 帧的高画质模式之间选择。
-ui.json,PublicChannelJoinError,无法加入%s。你已经加入了太多的公共频道。,无法加入 %s。你已经加入了太多的公共频道。
-ui.json,PrivateChannelJoinError,无法加入%s。你已经加入了太多的私人频道。,无法加入 %s。你已经加入了太多的私人频道。
-ui.json,SameNameChannelJoinError,无法加入%s。你已经加入了一个名称相同的频道。,无法加入 %s。你已经加入了一个名称相同的频道。
-ui.json,UnlockPVPDescription,达到9级,达到 9 级
-ui.json,OnGameInviteReceived,%s向你发送了一个游戏邀请。,%s 向你发送了一个游戏邀请。
-ui.json,OnFriendInviteReceived,%s请求成为你的好友。,%s 请求成为你的好友。
-ui.json,WhisperedWithTooManyWhispersOpen,%s试图向你发送密语，但你已经加入了太多的频道。离开一个密语频道后才能回复。,%s 试图向你发送密语，但你已经加入了太多的频道。离开一个密语频道后才能回复。
-ui.json,WhisperChannelJoinError,无法向%s发送密语。你已经加入了太多的密语频道。,无法向 %s 发送密语。你已经加入了太多的密语频道。
-ui.json,ChinesePublisherLine1,ISBN：7-900614-79-6；审批文号：新出音管（1997）518号；著作权人：Blizzard Entertainment Inc。,ISBN：7-900614-79-6；审批文号：新出音管（1997）518 号；著作权人：Blizzard Entertainment Inc。
-ui.json,ChineseWarningsAndDisclaimers,"ÿc5适龄提示：
-ÿc1本游戏仅允许年满18周岁的玩家登录及游戏。
+法师各派系曾经有过闪耀而短暂的辉煌时刻，他们一度放下了彼此的分歧，努力对抗共同的敌人。
 
-ÿc5本公司积极履行《网络游戏行业防沉迷自律公约》
+赫拉迪姆在东方帝国的遗迹中不知疲倦地追寻着三魔神的踪迹，甚至踏进了西方的未知领地，让大天使泰瑞尔无需费力出手。
 
-健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。
+后来连赫拉迪姆都认为三魔神已经伏诛，成员之间的战友关系变得越发脆弱。他们抛弃了保卫三颗灵魂石的神圣使命，法师各派系开始为一些不同的意见发生争执，渐渐变得四分五裂。
 
-根据国家新闻出版署《关于防止未成年人沉迷网络游戏的通知》《关于进一步严格管理切实防止未成年人沉迷网络游戏的通知》，所有用户必须用本人身份信息进行实名登记，未成年人将纳入防沉迷限制。","ÿc5适龄提示：
-ÿc1本游戏仅允许年满 18 周岁的玩家登录及游戏。
+他们之间的冲突不仅让赫拉迪姆的兄弟情谊终结，也让被他们埋葬在冰冷地底的邪恶再度变得强大。","穿过这道传送门，追寻者就可以找到塔·拉夏之墓。但要记住，我的神秘避难所中闪光的那些标记代表的是六座错误的古墓。
 
-ÿc5本公司积极履行《网络游戏行业防沉迷自律公约》
+缺失的第七个标记所标识的才是塔·拉夏之墓……在很多人心目中，他的名字几乎代表着赫拉迪姆。
 
-健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。
+法师各派系曾经有过闪耀而短暂的辉煌时刻，他们一度放下了彼此的分歧，努力对抗共同的敌人。
 
-根据国家新闻出版署《关于防止未成年人沉迷网络游戏的通知》《关于进一步严格管理切实防止未成年人沉迷网络游戏的通知》，所有用户必须用本人身份信息进行实名登记，未成年人将纳入防沉迷限制。"
-ui.json,ChineseDiabloTitle,《暗黑破坏神2》重制版,《暗黑破坏神 2》重制版
-ui.json,ChineseAgeTip1,1、本游戏适用于年满18周岁及以上的用户（本游戏暂不允许未满18周岁的未成年人用户使用）。本游戏为虚拟场景和情节，现实生活中请勿沉浸游戏、模仿相关行为。,1、本游戏适用于年满 18 周岁及以上的用户（本游戏暂不允许未满 18 周岁的未成年人用户使用）。本游戏为虚拟场景和情节，现实生活中请勿沉浸游戏、模仿相关行为。
-ui.json,GameCreateTimeRemainingFormatString,您必须再等待%d秒才能创建游戏。,您必须再等待 %d 秒才能创建游戏。
-ui.json,GameJoinTimeRemainingFormatString,您必须再等待%d秒才能加入游戏。,您必须再等待 %d 秒才能加入游戏。
-ui.json,SimpleTimeRemainingFormatTooltipString,剩余%d秒,剩余 %d 秒
-ui.json,LogonQueueEstimatedQueueTimeS,预计时间：%d秒,预计时间：%d 秒
-ui.json,LogonQueueEstimatedQueueTimeCapped,预计时间：%d小时以上,预计时间：%d 小时以上
-ui.json,OptionsMenuDisplayActiveSkillBindingTooltip,启动此选项可以在游戏内UI上显示已经绑定热键的技能,启动此选项可以在游戏内 UI 上显示已经绑定热键的技能
-ui.json,LogonQueueEstimatedQueueTimeSoon,预计时间：少于%d分钟,预计时间：少于 %d 分钟
-ui.json,LadderSeasonEndingSoonSharedStashWarningXMinsXSecs,当前天梯赛季将于%d分%d秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。,当前天梯赛季将于 %d 分 %d 秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。
-ui.json,LadderSeasonEndingSoonSharedStashWarningOneMinXSecs,当前天梯赛季将于1分%d秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。,当前天梯赛季将于 1 分 %d 秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。
-ui.json,LadderSeasonEndingSoonSharedStashWarningXSecs,当前天梯赛季将于%d秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。,当前天梯赛季将于 %d 秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。
-ui.json,LadderSeasonEndingSoonSharedStashWarningXMins,当前天梯赛季将于%d分钟后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。,当前天梯赛季将于 %d 分钟后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。
-ui.json,LadderSeasonEndingSoonSharedStashWarningOneMin,当前天梯赛季将于1分钟后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。,当前天梯赛季将于 1 分钟后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。
-ui.json,LadderSeasonEndingSoonRealmShutdownWarningXMinsXSecs,当前天梯赛季将于%d分%d秒后结束，届时该服务器将关闭。,当前天梯赛季将于 %d 分 %d 秒后结束，届时该服务器将关闭。
-ui.json,LadderSeasonEndingSoonRealmShutdownWarningOneMinXSecs,当前天梯赛季将于1分%d秒后结束，届时该服务器将关闭。,当前天梯赛季将于 1 分 %d 秒后结束，届时该服务器将关闭。
-ui.json,LadderSeasonEndingSoonRealmShutdownWarningXSecs,当前天梯赛季将于%d秒后结束，届时该服务器将关闭。,当前天梯赛季将于 %d 秒后结束，届时该服务器将关闭。
-ui.json,LadderSeasonEndingSoonRealmShutdownWarningXMins,当前天梯赛季将于%d分钟后结束，届时该服务器将关闭。,当前天梯赛季将于 %d 分钟后结束，届时该服务器将关闭。
-ui.json,LadderSeasonEndingSoonRealmShutdownWarningOneMin,当前天梯赛季将于1分钟后结束，届时该服务器将关闭。,当前天梯赛季将于 1 分钟后结束，届时该服务器将关闭。
-ui.json,LadderSeasonBegins,第%d天梯赛季正式开幕！,第 %d 天梯赛季正式开幕！
-ui.json,LadderSeasonCountdown,第%d赛季开始倒计时：%s,第 %d 赛季开始倒计时：%s
-ui.json,VfxQuality,VFX质量,VFX 质量
-ui.json,strOfflineDifficultyIncrease,游戏难度设为%i，迪亚波罗的爪牙变强了。,游戏难度设为 %i，迪亚波罗的爪牙变强了。
-ui.json,strOfflineDifficultyDecrease,游戏难度设为%i，迪亚波罗的爪牙变弱了。,游戏难度设为 %i，迪亚波罗的爪牙变弱了。
-ui.json,LegacyGraphicsModeTooltip,"GDI模拟一个没有滤波的软件光栅化程序。
-Glide模拟原版图像的3DFX滤波。
-“重制版”处理3DFX模式的工件。","GDI 模拟一个没有滤波的软件光栅化程序。
-Glide 模拟原版图像的 3DFX 滤波。
-“重制版”处理 3DFX 模式的工件。"
-ui.json,GameCreatedByTooltip,由%s创建,由 %s 创建
-ui.json,ReportOffensiveGameNameQuestion,按下并按住以举报游戏名称%s。,按下并按住以举报游戏名称 %s。
-ui.json,BaseDesecratedFormat,腐化的余震正在袭击%s！,腐化的余震正在袭击 %s！
-ui.json,BaseRemoveDesecratedFormat,腐化的余震从%s逐渐退去了。,腐化的余震从 %s 逐渐退去了。
-ui.json,DesecratedHUDRemainder,+%d个,+%d 个
-ui.json,DesecratedZoneUniqueSpawnedLevel,使者正在%s追猎你！,使者正在 %s 追猎你！
-ui.json,NotCurrentSeason,当前赛季为第%d赛季,当前赛季为第 %d 赛季
-ui.json,SharedStashPage,第%u/%u页,第%u/%u 页
-ui.json,DefaultRuleName,规则%d,规则 %d
-ui.json,TooltipGardenToggle,"切换花园模式
+赫拉迪姆在东方帝国的遗迹中不知疲倦地追寻着三魔神的踪迹，甚至踏进了西方的未知领地，让大天使泰瑞尔无需费力出手。
 
-启用花园模式游玩
-《暗黑破坏神2》","切换花园模式
+后来连赫拉迪姆都认为三魔神已经伏诛，成员之间的战友关系变得越发脆弱。他们抛弃了保卫三颗灵魂石的神圣使命，法师各派系开始为一些不同的意见发生争执，渐渐变得四分五裂。
 
-启用花园模式游玩
-《暗黑破坏神 2》"
-ui.json,strGardenConvert3,警告：将角色转换到“术士君临”后，就无法在《暗黑破坏神2》扩展内容里游戏。,警告：将角色转换到“术士君临”后，就无法在《暗黑破坏神 2》扩展内容里游戏。
-ui.json,InventoryItemTooltipAppenderBulkMovePostfix, （右键点击移动%u个）, （右键点击移动%u 个）
-vo.json,AlkorGossip5,50最近这里有个非常胖的人在打听库·耶雷的金鸟。,50 最近这里有个非常胖的人在打听库·耶雷的金鸟。
-vo.json,OrmusGossip2,65你的救赎只能通过仇恨来实现。一个奇怪的命运，但却是真实的。,65 你的救赎只能通过仇恨来实现。一个奇怪的命运，但却是真实的。
+他们之间的冲突不仅让赫拉迪姆的兄弟情谊终结，也让被他们埋葬在冰霜地底的邪恶再度变得强大。"
+vo.json,AlkorGossip4,我收集了很多书卷，有经文考据，也有异端邪著，还有医书药典。,我收集了很多书卷，有经文考据，也有异端邪着，还有医书药典。

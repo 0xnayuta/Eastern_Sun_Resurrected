@@ -694,7 +694,7 @@
     "jaJP": "%dの雷ダメージを与える  \nまたは  \nターゲットの現在のライフの%d%%に等しい雷ダメージを与える",
     "ptBR": "Causa %d de Dano de Raio  \nou  \nCausa Dano de Raio Igual a %d%% da Vida Atual do Alvo",
     "ruRU": "Наносит %d ед. урона от молнии\nили\nнаносит урон от молнии в размере %d%% от текущего здоровья цели",
-    "zhCN": "造成 %d 点闪电伤害\n或\n造成目标当前生命值 %d%% 的闪电伤害"
+    "zhCN": "造成 %d 点闪电伤害\n或\n造成目标当前生命 %d%% 的闪电伤害"
   },
   {
     "id": 4286,
@@ -796,7 +796,7 @@
     "jaJP": "ダメージ: %d-%d%% の死体ライフ",
     "ptBR": "Dano: %d-%d%% da Vida do corpo",
     "ruRU": "Урон: %d-%d%% от здоровья трупа",
-    "zhCN": "伤害：残骸生命值的 %d-%d%%"
+    "zhCN": "伤害：残骸生命的 %d-%d%%"
   },
   {
     "id": 4302,
@@ -3057,7 +3057,7 @@
     "jaJP": "アクティブ時、オーラはあなたとあなたのパーティの\nライフをゆっくりと再生します。",
     "ptBR": "quando ativa, a aura regenera lentamente\na vida de você e seu grupo",
     "ruRU": "активная аура медленно восполняет\nздоровье вам и вашей группе",
-    "zhCN": "激活时，这个光环会为你和\n小队成员缓慢恢复生命值"
+    "zhCN": "激活时，这个光环会为你和\n小队成员缓慢恢复生命"
   },
   {
     "id": 4773,
@@ -4961,7 +4961,7 @@
     "jaJP": "死体爆発ダメージ: %d-%d%% の死体のライフを火として扱う",
     "ptBR": "Dano da Explosão de Cadáver: %d-%d%% da Vida do cadáver como Fogo",
     "ruRU": "Урон от взрыва трупа: %d-%d%% от здоровья трупа в виде огня",
-    "zhCN": "邪爆伤害：残骸生命值的 %d-%d%%"
+    "zhCN": "邪爆伤害：残骸生命的 %d-%d%%"
   },
   {
     "id": 10997,
@@ -5063,7 +5063,7 @@
     "jaJP": "近くの敵に現在の健康状態またはリストされた\n雷ダメージのいずれか大きい方に基づいて\nダメージを与える電気フィールドを作成します。",
     "ptBR": "Crie um campo elétrico que causa dano a inimigos\npróximos com base em sua saúde atual ou\nno dano de raio listado, o que for maior.",
     "ruRU": "Создает электрическое поле, наносящее ближайшим врагам урон\nв зависимости от их текущего здоровья или указанного урона от молнии\n(выбирается большее значение)",
-    "zhCN": "创造一个电场，对附近敌人造成伤害，\n基于其当前生命值或指定的闪电伤害，以较高者为准。"
+    "zhCN": "创造一个电场，对附近敌人造成伤害，\n基于其当前生命或指定的闪电伤害，以较高者为准。"
   },
   {
     "id": 11022,
@@ -6202,7 +6202,7 @@
     "jaJP": "ショックウェブ",
     "ptBR": "Teia de Choque",
     "ruRU": "Шоковая сеть",
-    "zhCN": "雷电网"
+    "zhCN": "闪电网"
   },
   {
     "id": 22180,
@@ -6423,7 +6423,7 @@
     "jaJP": "雷の爪",
     "ptBR": "Garras do Trovão",
     "ruRU": "Когти грома",
-    "zhCN": "雷电爪"
+    "zhCN": "闪电爪"
   },
   {
     "id": 22234,
@@ -11557,7 +11557,7 @@
     "jaJP": "ÿc@1% 火の呪文ダメージと、3秒間に毎1%の火の抵抗につき3-6の火のダメージを攻撃に与える  \nアノイテッドアイテムが15個以上ある場合、敵を倒すと25%の確率で獲得します",
     "ptBR": "ÿc@1% Dano de Feitiço de Fogo e 3-6 Dano de Fogo em Ataques para cada 1% de Resistência ao Fogo por 3 segundos  \nSe você tiver 15 ou mais Itens Ungidos, você tem 25% de chance ao matar para ganhar",
     "ruRU": "ÿc@+1% к урону заклинаний огня и 3-6 ед. урона от огня к атакам за каждый 1% сопротивления огню на 3 сек.\nЕсли на вас надето не менее 15 помазанных предметов, вы с вероятностью 25% при убийстве получаете",
-    "zhCN": "ÿc@每 1% 火焰抗性获得 1% 火焰法术伤害和 3-6 点火焰伤害，持续 3 秒\n如果您有 15 件或更多*祝福*物品，您有 25% 机率在击杀时获得"
+    "zhCN": "ÿc@每 1% 火焰抗性获得 1% 火焰法术伤害和 3-6 点火焰伤害，持续 3 秒\n如果您有 15 件或更多*祝福*物品，您有 25% 几率在击杀时获得"
   },
   {
     "id": 47651,
@@ -12305,7 +12305,7 @@
     "jaJP": "命中した敵に氷の隕石を降らせる\n凍結ジャベリンを激しく投げる\nジャベリンが必要\n常に命中",
     "ptBR": "Lança violentamente uma javelina congelante que chama\nmeteoros gelados sobre os inimigos atingidos\nRequer uma javelina\nSempre acerta",
     "ruRU": "С силой метает морозный дротик, обрушивающий\nледяные метеоры на пораженных врагов\nТребуется дротик\nВсегда попадает в цель",
-    "zhCN": "猛烈地投掷一根冰冻标枪，对被击中的\n敌人召唤冰冷的陨石降落\n需要标枪类武器\n总是命中"
+    "zhCN": "猛烈地投掷一根冰冻标枪，对被击中的\n敌人召唤冰霜的陨石降落\n需要标枪类武器\n总是命中"
   },
   {
     "id": 64456,
@@ -12424,7 +12424,7 @@
     "jaJP": "冷気貫通、守備力、物理ダメージを増加させる",
     "ptBR": "Aumenta sua penetração de frio, classificação de defesa e dano físico",
     "ruRU": "Повышает пробивание сопротивления холоду, защиту и физический урон",
-    "zhCN": "增加你的冰冷穿透、防御评级和物理伤害"
+    "zhCN": "增加你的冰霜穿透、防御评级和物理伤害"
   },
   {
     "id": 64488,
@@ -12560,7 +12560,7 @@
     "jaJP": "パッシブ - より良いアイテムを見つける\n確率と見つかるゴールドの量を増加させる",
     "ptBR": "passiva - aumenta a chance de encontrar itens\nmelhores e a quantidade de ouro encontrado",
     "ruRU": "пассивное умение — повышает вероятность найти магические предметы\nи количество находимого золота",
-    "zhCN": "被动 - 提升寻找更好物品的机率\n以及找到的金币数量"
+    "zhCN": "被动 - 提升寻找更好物品的几率\n以及找到的金币数量"
   },
   {
     "id": 64522,
@@ -12577,7 +12577,7 @@
     "jaJP": "パッシブ - 生命力、移動速度を増加させる  \nレベルごとに総生命の0.15%に相当する追加のライフ回復を提供します",
     "ptBR": "passiva - aumenta vitalidade, velocidade de corrida/caminhada  \nFornece reposição adicional de vida igual a 0,15% da vida total por nível base",
     "ruRU": "пассивное умение — повышает живучесть и скорость бега и ходьбы\nДополнительно восполняет здоровье в размере 0,15% от макс. запаса за базовый уровень",
-    "zhCN": "被动 - 增加生命值、跑步/行走速度  \n每基础等级提供额外的生命回复，等于总生命的 0.15%"
+    "zhCN": "被动 - 增加生命、跑步/行走速度  \n每基础等级提供额外的生命回复，等于总生命的 0.15%"
   },
   {
     "id": 64525,
@@ -12900,7 +12900,7 @@
     "jaJP": "敵を攻撃して純粋なエネルギーのノヴァを放ち、壊滅させよ\n失ったライフ25%ごとに、追加のノヴァを放つ",
     "ptBR": "Golpeie seus inimigos e libere novas de pura energia para devastar tudo\nLibera uma nova adicional para cada 25% de vida perdida",
     "ruRU": "Поражает врагов, выпуская кольца чистой энергии\nВыпускает дополнительное кольцо за каждые 25% недостающего здоровья",
-    "zhCN": "击打你的敌人，释放纯净能量新星以摧毁一切\n每失去 25% 的生命值额外释放一圈新星"
+    "zhCN": "击打你的敌人，释放纯净能量新星以摧毁一切\n每失去 25% 的生命额外释放一圈新星"
   },
   {
     "id": 46600,
@@ -13291,7 +13291,7 @@
     "jaJP": "フィニッシングムーブ\n\n敵に壊滅的なキックを放ち、\n全体のダメージを一時的に増加させる\nキックにチャージされたボーナスを追加\n常に命中する",
     "ptBR": "Movimento Final\n\nAcerte seu inimigo com um chute devastador\nque aumenta brevemente o dano total\nAdiciona bônus carregados ao chute\nSempre acerta",
     "ruRU": "Завершающий прием\n\nПоражает врага сокрушительным ударом ноги,\nненадолго повышая общий урон\nВысвобождает накопленные заряды\nВсегда попадает в цель",
-    "zhCN": "终结技\n以毁灭性的踢击打击敌人，\n短暂提升整体伤害。\n踢击附加集气效果。\n必定命中。"
+    "zhCN": "终结技\n以毁灭性的踢击打击敌人，\n短暂提升整体伤害。\n踢击附加充能效果。\n必定命中。"
   },
   {
     "id": 46728,
@@ -13308,7 +13308,7 @@
     "jaJP": "フィニッシングムーブ\n\n爆発的なキックで敵をノックバック\nキックにチャージされたボーナスを追加\n常にヒット",
     "ptBR": "Movimento Final\n\nempurre seus inimigos com um chute explosivo  \nadiciona bônus carregados ao chute  \nSempre acerta",
     "ruRU": "Завершающий прием\n\nОтбрасывает врагов взрывным ударом ноги\nВысвобождает накопленные заряды\nВсегда попадает в цель",
-    "zhCN": "终结技\n以爆裂踢击击退敌人，\n踢击附加集气效果。\n必定命中。"
+    "zhCN": "终结技\n以爆裂踢击击退敌人，\n踢击附加充能效果。\n必定命中。"
   },
   {
     "id": 46731,
@@ -13359,7 +13359,7 @@
     "jaJP": "チャージアップ・スキル\n\n連続ヒットでフィニッシング・ムーブに特殊な炎効果を付与します\n爪クラスの武器専用\nチャージを解放するにはドラゴン・フィニッシング・ムーブか\n通常攻撃を繰り出す必要があります\n必中",
     "ptBR": "Habilidade de carga\n\nAcertos consecutivos adicionam efeitos de fogo especiais a golpes finalizadores\nSó pode ser usada com armas da classe garra\nDeve usar um golpe finalizador de dragão ou\num ataque normal para liberar as cargas\nSempre acerta",
     "ruRU": "Умение накопления заряда\n\nПоследовательные удары добавляют огненные эффекты к завершающим приемам\nИспользуется только с когтями\nДля разрядки используйте завершающий прием дракона или обычную атаку\nВсегда попадает в цель",
-    "zhCN": "集气技能\n连续命中为终结技增加特殊火焰效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放集气\n必定命中"
+    "zhCN": "充能技能\n连续命中为终结技增加特殊火焰效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能\n必定命中"
   },
   {
     "id": 46748,
@@ -13376,7 +13376,7 @@
     "jaJP": "チャージアップ・スキル\n\n連続ヒットでフィニッシング・ムーブに特殊な電撃効果を付与します\n爪クラスの武器専用\nチャージを解放するにはドラゴン・フィニッシング・ムーブか\n通常攻撃を繰り出す必要があります\n必中",
     "ptBR": "Habilidade de carga\n\nAcertos consecutivos adicionam efeitos de relâmpago especiais a golpes finalizadores\nSó pode ser usada com armas da classe garra\nDeve usar um golpe finalizador de dragão ou\num ataque normal para liberar as cargas\nSempre acerta",
     "ruRU": "Умение накопления заряда\n\nПоследовательные удары добавляют эффекты молнии к завершающим приемам\nИспользуется только с когтями\nДля разрядки используйте завершающий прием дракона или обычную атаку\nВсегда попадает в цель",
-    "zhCN": "集气技能\n连续命中为终结技增加特殊闪电效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放集气\n必定命中"
+    "zhCN": "充能技能\n连续命中为终结技增加特殊闪电效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能\n必定命中"
   },
   {
     "id": 46749,
@@ -13393,7 +13393,7 @@
     "jaJP": "チャージアップ・スキル\n\n連続ヒットでフィニッシング・ムーブに特殊な冷気効果を付与します\n爪クラス의武器専用\nチャージを解放するにはドラゴン・フィニッシング・ムーブか\n通常攻撃を繰り出す必要があります\n最後のチャージの氷弾は敵を鈍足化させる代わりに凍結させます\n必中",
     "ptBR": "Habilidade de carga\n\nAcertos consecutivos adicionam efeitos de frio especiais a golpes finalizadores\nSó pode ser usada com armas da classe garra\nDeve usar um golpe finalizador de dragão ou\num ataque normal para liberar as cargas\nA última carga de setas de gelo congela os inimigos em vez de reduzi-los\nSempre acerta",
     "ruRU": "Умение накопления заряда\n\nПоследовательные удары добавляют эффекты холода к завершающим приемам\nИспользуется только с когтями\nДля разрядки используйте завершающий прием дракона или обычную атаку\nНа последнем заряде ледяные стрелы замораживают врагов вместо замедления\nВсегда попадает в цель",
-    "zhCN": "集气技能\n连续命中为终结技增加特殊冰霜效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放集气\n最后集气冰箭冻结敌人而非减缓\n必定命中"
+    "zhCN": "充能技能\n连续命中为终结技增加特殊冰霜效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能\n最后充能冰箭冻结敌人而非减缓\n必定命中"
   },
   {
     "id": 46752,
@@ -13410,7 +13410,7 @@
     "jaJP": "チャージ 3 - 集束ファイアノヴァ: %d-%d 火炎ダメージ",
     "ptBR": "Carga 3 - Nova de Fogo Convergente: %d-%d Dano de Fogo",
     "ruRU": "Заряд 3 — сходящееся кольцо огня: %d-%d ед. урона от огня",
-    "zhCN": "集气 3 - 汇聚火焰新星：%d-%d 火焰伤害"
+    "zhCN": "充能 3 - 汇聚火焰新星：%d-%d 火焰伤害"
   },
   {
     "id": 46755,
@@ -13427,7 +13427,7 @@
     "jaJP": "チャージ 3 - コンバージング・ライトニング・ボルト: %d-%d 電撃ダメージ",
     "ptBR": "Carga 3 - Raios Convergentes: %d-%d Dano de Raio",
     "ruRU": "Заряд 3 — сходящиеся разряды молнии: %d-%d ед. урона от молнии",
-    "zhCN": "集气 3 - 聚合闪电箭：%d-%d 闪电伤害"
+    "zhCN": "充能 3 - 聚合闪电箭：%d-%d 闪电伤害"
   },
   {
     "id": 46758,
@@ -13444,7 +13444,7 @@
     "jaJP": "チャージ 3 - ホーミングアイスボルト: %d-%d 冷気ダメージ",
     "ptBR": "Carga 3 - Flechas de Gelo Guiadas: %d-%d Dano Frio",
     "ruRU": "Заряд 3 — самонаводящиеся ледяные стрелы: %d-%d ед. урона от холода",
-    "zhCN": "集气 3 - 追踪冰箭：%d-%d 冰霜伤害"
+    "zhCN": "充能 3 - 追踪冰箭：%d-%d 冰霜伤害"
   },
   {
     "id": 46765,
@@ -13461,7 +13461,7 @@
     "jaJP": "チャージアップスキル\n\n連続ヒットでフィニッシングムーブに特別な手裏剣効果を追加\n爪クラスの武器でのみ使用可能\nドラゴンフィニッシングムーブまたは\n通常攻撃を使用してチャージを解放する必要がある",
     "ptBR": "Habilidade de Acúmulo\n\nAcertos consecutivos adicionam efeitos especiais de shuriken aos golpes finais\npode ser usado apenas com armas da classe garras\ndeve usar um golpe final de dragão ou\nataque normal para liberar cargas",
     "ruRU": "Умение накопления заряда\n\nПоследовательные удары добавляют эффекты сюрикенов к завершающим приемам\nИспользуется только с когтями\nДля разрядки используйте завершающий прием дракона или обычную атаку",
-    "zhCN": "集气技能\n连续命中为终结技增加特殊手里剑效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放集气"
+    "zhCN": "充能技能\n连续命中为终结技增加特殊手里剑效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能"
   },
   {
     "id": 46768,
@@ -13478,7 +13478,7 @@
     "jaJP": "最大%dシュリケン  \nチャージ3 - シュリケンの乱れ撃ち: %d%% 武器ダメージ",
     "ptBR": "Até %d Shurikens  \nCarga 3 - Rajada de Shurikens: %d%% Dano de Arma",
     "ruRU": "До %d сюрикенов\nЗаряд 3 — шквал сюрикенов: %d%% урона от оружия",
-    "zhCN": "最多 %d 个手里剑\n集气 3 - 手里剑乱舞：%d%% 武器伤害"
+    "zhCN": "最多 %d 个手里剑\n充能 3 - 手里剑乱舞：%d%% 武器伤害"
   },
   {
     "id": 46772,
@@ -13495,7 +13495,7 @@
     "jaJP": "手裏剣の数: %d  \nチャージ 3 - 手裏剣生成器: %d%% 武器ダメージ",
     "ptBR": "Número de Shurikens: %d  \nCarga 3 - Gerador de Shuriken: %d%% Dano de Arma",
     "ruRU": "Число сюрикенов: %d\nЗаряд 3 — вихрь сюрикенов: %d%% урона от оружия",
-    "zhCN": "手里剑数量：%d\n集气 3 - 手里剑生成：%d%% 武器伤害"
+    "zhCN": "手里剑数量：%d\n充能 3 - 手里剑生成：%d%% 武器伤害"
   },
   {
     "id": 46811,
@@ -13546,7 +13546,7 @@
     "jaJP": "発動中、オーラが自分とパーティーのクラッシング・ブロー確率と\n総攻撃速度を上昇させる",
     "ptBR": "Quando ativa, a aura aumenta a chance de golpe esmagador\ne a velocidade total de ataque para você e seu grupo",
     "ruRU": "Активная аура повышает вероятность сокрушительного удара\nи общую скорость атаки для вас и вашей группы",
-    "zhCN": "启动时，光环提升您及队友的粉碎性打击机率及总攻击速度"
+    "zhCN": "启动时，光环提升您及队友的粉碎性打击几率及总攻击速度"
   },
   {
     "id": 46825,
@@ -14022,7 +14022,7 @@
     "jaJP": "大地からゴーレムを生み出し、共に戦わせて敵を減速させる\n近接攻撃時に25%の確率で敵に岩の雨を降らせる",
     "ptBR": "Cria um golem de terra que luta ao seu lado e desacelera os inimigos\nTem 25% de chance de fazer chover pedras sobre os inimigos em ataques corpo a corpo",
     "ruRU": "Создает голема из земли, который сражается на вашей стороне и замедляет врагов\nС вероятностью 25% обрушивает камнепад на врагов при атаках в ближнем бою",
-    "zhCN": "以大地创造魔像，为你作战并减缓敌人\n近战攻击有 25% 几率对敌人降下落石"
+    "zhCN": "以大地创造傀儡，为你作战并减缓敌人\n近战攻击有 25% 几率对敌人降下落石"
   },
   {
     "id": 46961,
@@ -14039,7 +14039,7 @@
     "jaJP": "自分の血を使ってゴーレムを作成し、\n敵にライフリーチの呪いをかけることができます。\nこの呪いはあなたの呪いと重複します。",
     "ptBR": "Crie um golem usando seu sangue que pode\nlançar uma maldição de drenagem de vida nos inimigos\nEssa maldição se acumula com suas maldições",
     "ruRU": "Создает голема из вашей крови, способного накладывать\nна врагов проклятие похищения жизни\nЭто проклятие суммируется с вашими проклятиями",
-    "zhCN": "召唤血魔像，施放生命吸取诅咒，可与其他诅咒叠加  "
+    "zhCN": "召唤血傀儡，施放生命吸取诅咒，可与其他诅咒叠加  "
   },
   {
     "id": 46962,
@@ -14056,7 +14056,7 @@
     "jaJP": "茨のオーラを纏ったゴーレムを大地から生成する",
     "ptBR": "Cria um golem da terra com uma aura de espinhos",
     "ruRU": "Создает из земли голема с аурой 'Шипы'",
-    "zhCN": "从大地中创造一个具有荆棘光环的魔像"
+    "zhCN": "从大地中创造一个具有荆棘光环的傀儡"
   },
   {
     "id": 46963,
@@ -14073,7 +14073,7 @@
     "jaJP": "炎のゴーレムを生成する。25%の確率でファイア・ノヴァを放ち\nゴーレムの物理ダメージの100%を火属性に変換する",
     "ptBR": "Cria um golem flamejante que tem 25% de chance de conjurar uma nova flamejante\nque converte 100% do dano físico do golem em dano de fogo",
     "ruRU": "Создает огненного голема, который с вероятностью 25% выпускает кольцо огня,\nпреобразуя 100% физического урона голема в урон от огня",
-    "zhCN": "创造火焰魔像，有 25% 几率释放火焰新星\n新星将魔像 100% 的物理伤害转化为火焰伤害"
+    "zhCN": "创造火焰傀儡，有 25% 几率释放火焰新星\n新星将傀儡 100% 的物理伤害转化为火焰伤害"
   },
   {
     "id": 46965,
@@ -14158,7 +14158,7 @@
     "jaJP": "あなたと近くの味方の武器にボーナスの\n冷気ダメージと命中率を付与します",
     "ptBR": "Encanta suas armas e as armas aliadas próximas\ncom dano de frio bônus e chance de acerto.",
     "ruRU": "Зачаровывает ваше оружие и оружие ближайших союзников,\nдобавляя урон от холода и повышая рейтинг атаки",
-    "zhCN": "为你和附近盟友的武器附加\n额外的冰冷伤害和命中几率"
+    "zhCN": "为你和附近盟友的武器附加\n额外的冰霜伤害和命中几率"
   },
   {
     "id": 47078,
@@ -14226,7 +14226,7 @@
     "jaJP": "パッシブ - 敵のダメージを回避するチャンスがあります",
     "ptBR": "passiva - você tem uma chance de desviar do dano inimigo",
     "ruRU": "пассивное умение — дает вероятность уклониться от вражеской атаки",
-    "zhCN": "被动：有机率闪避敌人攻击"
+    "zhCN": "被动：有几率闪避敌人攻击"
   },
   {
     "id": 63791,
@@ -14328,7 +14328,7 @@
     "jaJP": "命中時に標的へと収束する槍の嵐を放つ\n致命打の発生源と重複するダブルダメージを与える確率がある\nジャベリンまたは槍が必要",
     "ptBR": "Libera uma enxurrada de lanças ao atingir que convergem de volta no alvo\nTem chance de causar dano duplo acumulável com fontes de golpe mortal\nRequer uma javelina ou lança",
     "ruRU": "При ударе выпускает шквал копий, сходящихся обратно на цели\nС некоторой вероятностью наносит двойной урон (суммируется со смертельным ударом)\nТребуется дротик или копье",
-    "zhCN": "攻击时释放枪雨，回旋集中于目标\n有机率造成双倍伤害，可与致命一击效果叠加 \n需要标枪或长矛类武器"
+    "zhCN": "攻击时释放枪雨，回旋集中于目标\n有几率造成双倍伤害，可与致命一击效果叠加 \n需要标枪或长矛类武器"
   },
   {
     "id": 64412,
@@ -14362,7 +14362,7 @@
     "jaJP": "あなたの核心から力を引き出し、周囲の敵の時間を止めて、\n彼らをあなたの慈悲に委ねます  \nあなたの総マナによって増加した雷ダメージを与えます  \n\n最大マナ100ごとに1%のシナジーボーナスダメージを獲得します",
     "ptBR": "Canalize o poder do seu próprio núcleo, parando o tempo para\ntodos os inimigos ao redor, deixando-os à sua mercê.  \nCausa dano de relâmpago aumentado pelo seu total de mana.  \n\nGanhe 1% de bônus de dano de sinergia para cada 100 de mana máxima.",
     "ruRU": "Высвобождает силу из глубин вашей души, останавливая время\nдля всех окружающих врагов и оставляя их в вашей власти\nНаносит урон от молнии, усиливаемый общим запасом маны\n\n+1% к урону от синергии за каждые 100 ед. макс. запаса маны",
-    "zhCN": "从你的核心引导力量，暂停周围所有敌人的时间，让他们任你摆布  \n造成的闪电伤害会根据你的总魔法值增加  \n每 100 点最大魔法值获得 1% 的协同增益伤害"
+    "zhCN": "从你的核心引导力量，暂停周围所有敌人的时间，让他们任你摆布  \n造成的闪电伤害会根据你的总法力增加  \n每 100 点最大法力获得 1% 的协同增益伤害"
   },
   {
     "id": 64416,
@@ -14719,7 +14719,7 @@
     "jaJP": "移動する氷の壁を作り出し、\n敵を凍着させノックバックする",
     "ptBR": "cria uma parede de gelo em movimento\nque desacelera e empurra seus inimigos",
     "ruRU": "создает движущуюся стену льда,\nохлаждающую и отбрасывающую врагов",
-    "zhCN": "创造一道移动的冰墙\n使敌人冰冷减速并击退敌人"
+    "zhCN": "创造一道移动的冰墙\n使敌人冰霜减速并击退敌人"
   },
   {
     "id": 46385,
@@ -15314,7 +15314,7 @@
     "jaJP": "敵を貫通する確率 %d%%",
     "ptBR": "%d%% Chance de Atingir Inimigos",
     "ruRU": "Вероятность пронзить врагов: %d%%",
-    "zhCN": "%d%% 穿透敌人机率"
+    "zhCN": "%d%% 穿透敌人几率"
   },
   {
     "id": 46842,
@@ -15790,7 +15790,7 @@
     "jaJP": "% クラッシングブローのチャンス",
     "ptBR": "% Chance de Golpe Destruidor",
     "ruRU": "% вероятности сокрушительного удара",
-    "zhCN": "% 粉碎性打击机率"
+    "zhCN": "% 粉碎性打击几率"
   },
   {
     "id": 64428,
@@ -16487,7 +16487,7 @@
     "jaJP": "チャージ 1 - ファイアノーヴァ: %d-%d 火炎ダメージ",
     "ptBR": "Carga 1 - Nova de Fogo: %d-%d Dano de Fogo",
     "ruRU": "Заряд 1 — кольцо огня: %d-%d ед. урона от огня",
-    "zhCN": "集气 1 - 火焰新星：%d-%d 火焰伤害"
+    "zhCN": "充能 1 - 火焰新星：%d-%d 火焰伤害"
   },
   {
     "id": 46753,
@@ -16504,7 +16504,7 @@
     "jaJP": "チャージ 2 - ホーミング ライトニング: %d-%d ライトニング ダメージ",
     "ptBR": "Carga 2 - Raio Guiado: %d-%d Dano de Raio",
     "ruRU": "Заряд 2 — самонаводящиеся молнии: %d-%d ед. урона от молнии",
-    "zhCN": "集气 2 - 追踪闪电：%d-%d 闪电伤害"
+    "zhCN": "充能 2 - 追踪闪电：%d-%d 闪电伤害"
   },
   {
     "id": 46756,
@@ -16521,7 +16521,7 @@
     "jaJP": "チャージ 1 - コールドノヴァ: %d-%d コールドダメージ",
     "ptBR": "Carga 1 - Nova Fria: %d-%d Dano Frio",
     "ruRU": "Заряд 1 — кольцо холода: %d-%d ед. урона от холода",
-    "zhCN": "集气 1 - 冰霜新星：%d-%d 冰霜伤害"
+    "zhCN": "充能 1 - 冰霜新星：%d-%d 冰霜伤害"
   },
   {
     "id": 46763,
@@ -16555,7 +16555,7 @@
     "jaJP": "スタン時間: %d 秒  \nチャージ 1 - スタンニングノヴァ: 100%% 武器ダメージ",
     "ptBR": "Duração do Atordoamento: %d segundos  \nCarga 1 - Nova Atordoante: 100%% Dano de Arma",
     "ruRU": "Длительность оглушения: %d сек.\nЗаряд 1 — оглушающее кольцо: 100%% урона от оружия",
-    "zhCN": "震晕持续时间：%d 秒\n集气 1 - 震晕新星：100%% 武器伤害"
+    "zhCN": "震晕持续时间：%d 秒\n充能 1 - 震晕新星：100%% 武器伤害"
   },
   {
     "id": 46770,
@@ -16572,7 +16572,7 @@
     "jaJP": "自己回復: %d%% 最大ライフ  \nチャージ 1 - 遅延手裏剣ノヴァ: %d%% 武器ダメージ",
     "ptBR": "Cura Própria: %d%% da Vida Máxima  \nCarga 1 - Nova de Shuriken Atrasada: %d%% de Dano de Arma",
     "ruRU": "Восполнение здоровья: %d%% от макс. запаса\nЗаряд 1 — отложенное кольцо сюрикенов: %d%% урона от оружия",
-    "zhCN": "自我恢复：%d%% 最大生命\n集气 1 - 延迟手里剑新星：%d%% 武器伤害"
+    "zhCN": "自我恢复：%d%% 最大生命\n充能 1 - 延迟手里剑新星：%d%% 武器伤害"
   },
   {
     "id": 46836,
@@ -17558,7 +17558,7 @@
     "jaJP": "ゴーレムの最大数: %d",
     "ptBR": "Número máximo de golems: %d",
     "ruRU": "Макс. големов: %d",
-    "zhCN": "最大魔像数量：%d"
+    "zhCN": "最大傀儡数量：%d"
   },
   {
     "id": 46956,
@@ -18153,7 +18153,7 @@
     "jaJP": "%s: %+d%% 物理ダメージがレベルごとに冷気ダメージに変換される",
     "ptBR": "%s: %+d%% Dano Físico Convertido em Dano Frio por Nível",
     "ruRU": "%s: %+d%% физического урона преобразуется в урон от холода за уровень",
-    "zhCN": "%s：每级 %+d%% 物理伤害转化为冰冷伤害"
+    "zhCN": "%s：每级 %+d%% 物理伤害转化为冰霜伤害"
   },
   {
     "id": 46706,
@@ -18646,7 +18646,7 @@
     "jaJP": "チャージ 2 - ホーミングファイアボルト: %d-%d 火のダメージ",
     "ptBR": "Carga 2 - Flechas de Fogo Guiadas: %d-%d de Dano Físico",
     "ruRU": "Заряд 2 — самонаводящиеся огненные стрелы: %d-%d ед. урона от огня",
-    "zhCN": "集气 2 - 追踪火焰箭：%d-%d 火焰伤害"
+    "zhCN": "充能 2 - 追踪火焰箭：%d-%d 火焰伤害"
   },
   {
     "id": 46754,
@@ -18663,7 +18663,7 @@
     "jaJP": "チャージ 1 - ライトニングノヴァ: %d-%d ライトニングダメージ",
     "ptBR": "Carga 1 - Nova de Relâmpago: %d-%d Dano de Relâmpago",
     "ruRU": "Заряд 1 — кольцо молний: %d-%d ед. урона от молнии",
-    "zhCN": "集气 1 - 闪电新星：%d-%d 闪电伤害"
+    "zhCN": "充能 1 - 闪电新星：%d-%d 闪电伤害"
   },
   {
     "id": 46757,
@@ -18680,7 +18680,7 @@
     "jaJP": "チャージ 2 - 落下する冷たい破片: %d-%d 冷気ダメージ",
     "ptBR": "Carga 2 - Fragmentos Frios Caindo: %d-%d de Dano Frio",
     "ruRU": "Заряд 2 — падающие ледяные осколки: %d-%d ед. урона от холода",
-    "zhCN": "集气 2 - 坠落冰霜碎片：%d-%d 冰霜伤害"
+    "zhCN": "充能 2 - 坠落冰霜碎片：%d-%d 冰霜伤害"
   },
   {
     "id": 46767,
@@ -18697,7 +18697,7 @@
     "jaJP": "最大 %d シュリケン  \nノヴァの数: %d  \nチャージ 2 - 定期的なホーミングシュリケンノヴァ: 75%% 武器ダメージ",
     "ptBR": "Até %d Shurikens  \nNúmero de Novas: %d  \nCarga 2 - Novas de Shuriken com Rastreio Periódico: 75%% Dano de Arma",
     "ruRU": "До %d сюрикенов\nЧисло колец: %d\nЗаряд 2 — периодические самонаводящиеся кольца сюрикенов: 75%% урона от оружия",
-    "zhCN": "最多 %d 个手里剑\n新星数量：%d\n集气 2 - 定期追踪手里剑新星：75%% 武器伤害"
+    "zhCN": "最多 %d 个手里剑\n新星数量：%d\n充能 2 - 定期追踪手里剑新星：75%% 武器伤害"
   },
   {
     "id": 46771,
@@ -18714,7 +18714,7 @@
     "jaJP": "チャージ 2 - 連鎖する収束する手裏剣ノヴァ: %d%% 武器ダメージ",
     "ptBR": "Carga 2 - Novas de Shuriken Convergentes Encadeadas: %d%% Dano de Arma",
     "ruRU": "Заряд 2 — цепные сходящиеся кольца сюрикенов: %d%% урона от оружия",
-    "zhCN": "集气 2 - 连锁汇聚手里剑新星：%d%% 武器伤害"
+    "zhCN": "充能 2 - 连锁汇聚手里剑新星：%d%% 武器伤害"
   },
   {
     "id": 46834,
@@ -18918,7 +18918,7 @@
     "jaJP": "攻撃時に最大 %d 生命力を得る",
     "ptBR": "Até %d Vida ao Atacar",
     "ruRU": "До %d ед. здоровья при ударе",
-    "zhCN": "击中时最多 %d 生命值"
+    "zhCN": "击中时最多 %d 生命"
   },
   {
     "id": 47075,
@@ -19785,7 +19785,7 @@
     "jaJP": "攻撃評価:",
     "ptBR": "Classificação de Ataque:",
     "ruRU": "Рейтинг атаки: ",
-    "zhCN": "准确率："
+    "zhCN": "命中值："
   },
   {
     "id": 64135,
@@ -20176,7 +20176,7 @@
     "jaJP": "発動中にライフを急速に消耗させ\n最大ライフを増加させる致命的な契約を結ぶ\nライフパクトは最大ライフの20%未満までライフを減少させることはできない\nいつでも解除可能",
     "ptBR": "Realize um pacto mortal que drena rapidamente sua vida\nenquanto ativo para ganhar um aumento na vida máxima\nPacto de Vida não pode drenar sua vida abaixo de 20% da Vida Máxima\nPode ser desativado a qualquer momento",
     "ruRU": "Заключает смертельный пакт, стремительно поглощающий здоровье,\nпока умение активно, но увеличивающий макс. запас здоровья\n'Пакт жизни' не может снизить здоровье ниже 20% от макс. запаса\nМожно отключить в любой момент",
-    "zhCN": "执行一个致命的契约，在启动时快速消耗你的生命\n以获得增加的最大生命值\n生命契约消耗的生命值不会低于最大生命值的 20%\n可随时停用"
+    "zhCN": "执行一个致命的契约，在启动时快速消耗你的生命\n以获得增加的生命最大值\n生命契约消耗的生命不会低于生命最大值的 20%\n可随时停用"
   },
   {
     "id": 50036,
@@ -20584,7 +20584,7 @@
     "jaJP": "%s: 回転中、2レベルごとに %+d%% 回避率",
     "ptBR": "%s: %+d%% Chance de Esquiva a cada 2 Níveis enquanto gira",
     "ruRU": "%s: %+d%% к вероятности уклонения за каждые 2 уровня во время 'Вихря'",
-    "zhCN": "%s：旋风斩期间每 2 级增加 %+d%% 闪避机率"
+    "zhCN": "%s：旋风斩期间每 2 级增加 %+d%% 闪避几率"
   },
   {
     "id": 50065,
@@ -20634,7 +20634,7 @@
     "plPL": "Podwój całkowitą wartość oceny ataku z umiejętności  \nJeśli zarówno Hatchet Flurry, jak i Precision Mastery mają 20 poziomów:",
     "ptBR": "Dobre a Quantidade Total de Classificação de Ataque da Habilidade  \nSe tanto Fúria do Machado quanto Maestria em Arremesso tiverem 20 níveis:",
     "ruRU": "Удваивает общий бонус к рейтингу атаки от умения\nЕсли 'Шквал топориков' и 'Мастерство меткости' развиты до 20-го уровня:",
-    "zhCN": "将技能获得的攻击准确率总量翻倍\n若「飞斧乱舞」与「精准专精」皆拥有 20 级：",
+    "zhCN": "将技能获得的攻击命中值总量翻倍\n若「飞斧乱舞」与「精准专精」皆拥有 20 级：",
     "jaJP": "スキルからの攻撃評価の合計を2倍にする  \nハチェットフルーリーとスローイングマスタリーの両方が20レベルの場合："
   },
   {
@@ -21143,7 +21143,7 @@
     "plPL": "Taniec Śmierci ma 15% szansy na zadanie 4 razy większych obrażeń zamiast tego  \nJeśli zarówno Taniec Śmierci, jak i Burza Włosów mają 20 poziomów:",
     "ptBR": "A Dança da Morte tem 15% de chance de causar 4 vezes mais dano em vez disso.  \nSe tanto a Dança da Morte quanto a Tempestade de Lança tiverem 20 níveis:",
     "ruRU": "'Танец смерти' с вероятностью 15% наносит четырехкратный урон вместо двойного\nЕсли 'Танец смерти' и 'Шквал копий' развиты до 20-го уровня:",
-    "zhCN": "死亡之舞有 15% 机率造成 4 倍伤害\n若「死亡之舞」与「长矛风暴」皆拥有 20 级：",
+    "zhCN": "死亡之舞有 15% 几率造成 4 倍伤害\n若「死亡之舞」与「长矛风暴」皆拥有 20 级：",
     "jaJP": "死の舞踏は、代わりに4倍のダメージを与える15%の確率があります  \n死の舞踏と槍嵐の両方が20レベルの場合：",
     "esMX": "La Danza de la Muerte tiene un 15% de probabilidad de causar 4 veces más daño en su lugar.  \nSi tanto la Danza de la Muerte como Tormenta de Lanza tienen 20 niveles:"
   },
@@ -21179,7 +21179,7 @@
     "jaJP": "%d%% ダメージを2倍にするチャンス",
     "ptBR": "%d%% Chance de Causar Dano Duplo",
     "ruRU": "Вероятность нанести двойной урон: %d%%",
-    "zhCN": "%d%% 机率造成双倍伤害"
+    "zhCN": "%d%% 几率造成双倍伤害"
   },
   {
     "id": 50103,
@@ -21196,7 +21196,7 @@
     "jaJP": "スピアストーム: +0.5% ダブルダメージを与えるチャンス",
     "ptBR": "Tempestade de Lança: +0,5% Chance de Causar Dano Dobrado",
     "ruRU": "Шквал копий: +0,5% к вероятности нанести двойной урон",
-    "zhCN": "长矛风暴：+0.5% 机率造成双倍伤害"
+    "zhCN": "长矛风暴：+0.5% 几率造成双倍伤害"
   },
   {
     "id": 50104,
@@ -21246,7 +21246,7 @@
     "jaJP": "あなたは2倍のチャージボルトを放出する10%の確率があります  \nメイルストロムカスケードとシャープンフォーカスの両方が20レベルの場合：",
     "ptBR": "Você tem 10% de chance de liberar o dobro de raios carregados  \nSe tanto Maelstrom Cascade quanto Sharpened Focus tiverem 20 níveis:",
     "ruRU": "С вероятностью 10% выпускает вдвое больше зарядов молнии\nЕсли 'Каскад водоворота' и 'Отточенный фокус' развиты до 20-го уровня:",
-    "zhCN": "你有 10% 的机率释放两倍数量的充能箭矢。  \n若「漩涡瀑流」与「锐利专注」皆拥有 20 级：",
+    "zhCN": "你有 10% 的几率释放两倍数量的充能箭矢。  \n若「漩涡瀑流」与「锐利专注」皆拥有 20 级：",
     "esMX": "Tienes un 10% de probabilidad de liberar el doble de rayos cargados  \nSi tanto Maelstrom Cascade como Sharpened Focus tienen 20 niveles:"
   },
   {
@@ -21263,7 +21263,7 @@
     "plPL": "Rozszczepiająca się włócznia ma 50% szans na uwolnienie dwa razy więcej odłamków.  \nJeśli zarówno Rozszczepiająca się włócznia, jak i Oko Orła mają 20 poziomów:",
     "ptBR": "A Lança Fragmentadora tem 50% de chance de liberar o dobro de fragmentos  \nSe tanto a Lança Fragmentadora quanto o Olho de Águia tiverem 20 níveis:",
     "ruRU": "'Расщепляющийся дротик' с вероятностью 50% выпускает вдвое больше осколков\nЕсли 'Расщепляющийся дротик' и 'Орлиный глаз' развиты до 20-го уровня:",
-    "zhCN": "碎裂标枪有 50% 机率额外释放两倍碎片\n若「碎裂标枪」与「鹰眼」皆拥有 20 级：",
+    "zhCN": "碎裂标枪有 50% 几率额外释放两倍碎片\n若「碎裂标枪」与「鹰眼」皆拥有 20 级：",
     "jaJP": "スプリンタージャベリンは50%の確率で2倍のスプリントを放出します  \nスプリンタージャベリンとイーグルアイの両方が20レベルの場合："
   },
   {
@@ -21279,7 +21279,7 @@
     "plPL": "Masz 50% szansy na podwojenie obszaru działania  \nJeśli zarówno Dragon Tail, jak i Weapon Mastery mają 20 poziomów:",
     "ptBR": "Você tem 50% de chance de dobrar a área de efeito  \nSe tanto Cauda de Dragão quanto Maestria em Armas tiverem 20 níveis:",
     "ruRU": "С вероятностью 50% удваивает область поражения\nЕсли 'Хвост дракона' и 'Мастерство оружия' развиты до 20-го уровня:",
-    "zhCN": "有 50% 机率效果范围加倍\n若「龙尾」与「武器精通」皆拥有 20 级：",
+    "zhCN": "有 50% 几率效果范围加倍\n若「龙尾」与「武器精通」皆拥有 20 级：",
     "jaJP": "効果範囲を倍にする確率は50%です  \nドラゴンテイルと武器マスタリーの両方が20レベルの場合：",
     "esMX": "Tienes un 50% de probabilidad de duplicar el área de efecto  \nSi tanto Cola de Dragón como Maestría en Armas tienen 20 niveles:"
   },
@@ -21450,7 +21450,7 @@
     "plPL": "Masz 10% szans na podwojenie liczby celów i zasięgu wyszukiwania\nJeśli zarówno Smocze Ostrze, jak i Mistrzostwo we władaniu bronią mają 20 poziomów:",
     "ptBR": "Você tem 10% de chance de dobrar o número de alvos e o alcance de busca\nSe tanto a Lâmina do Dragão quanto a Maestria em Armas tiverem 20 níveis:",
     "ruRU": "С вероятностью 10% удваивает число целей и дальность поиска\nЕсли 'Клинок дракона' и 'Мастерство оружия' развиты до 20-го уровня:",
-    "zhCN": "你有 10% 的机率使目标数量和寻敌范围翻倍\n若「龙刃」与「武器精通」皆拥有 20 级：",
+    "zhCN": "你有 10% 的几率使目标数量和寻敌范围翻倍\n若「龙刃」与「武器精通」皆拥有 20 级：",
     "zhTW": "你有10%的機率使目標數量和尋敵範圍翻倍\n如果龍之刃和武器精通都達到20級："
   },
   {
@@ -21483,7 +21483,7 @@
     "plPL": "Masz 25% szansy na uwolnienie dwóch serii shurikenów  \nJeśli zarówno Dragon Fury, jak i Dragon Talon mają 20 poziomów:",
     "ptBR": "Você tem 25% de chance de liberar duas rajadas de shurikens  \nSe tanto Fúria do Dragão quanto Talon do Dragão tiverem 20 níveis:",
     "ruRU": "С вероятностью 25% выпускает два шквала сюрикенов\nЕсли 'Ярость дракона' и 'Коготь дракона' развиты до 20-го уровня:",
-    "zhCN": "你有 25% 的机率释放 2 次手里剑乱舞\n若「龙之狂怒」与「龙爪」皆拥有 20 级：",
+    "zhCN": "你有 25% 的几率释放 2 次手里剑乱舞\n若「龙之狂怒」与「龙爪」皆拥有 20 级：",
     "jaJP": "あなたは2回の手裏剣の乱れを放つ25％の確率があります  \nドラゴンフューリーとドラゴンタロンの両方が20レベルの場合：",
     "esMX": "Tienes un 25% de probabilidad de liberar dos ráfagas de shurikens  \nSi tanto Furia de Dragón como Garra de Dragón tienen 20 niveles:"
   },
@@ -21500,7 +21500,7 @@
     "plPL": "Samoleczenie z pierwszego ładunku jest podwójne  \nJeśli zarówno Execute, jak i Iaigiri mają 20 poziomów:",
     "ptBR": "Cura própria do primeiro carregamento é dobrada  \nSe tanto Execute quanto Iaigiri tiverem 20 níveis:",
     "ruRU": "Восполнение здоровья от первого заряда удваивается\nЕсли 'Казнь' и 'Иайгири' развиты до 20-го уровня:",
-    "zhCN": "首次集气自我恢复加倍\n若「处决」与「居合斩」皆拥有 20 级：",
+    "zhCN": "首次充能自我恢复加倍\n若「处决」与「居合斩」皆拥有 20 级：",
     "jaJP": "最初のチャージからの自己回復が2倍になる  \nExecuteとIaigiriの両方が20レベルの場合：",
     "esMX": "La auto-sanación del primer cargo se duplica  \nSi tanto Execute como Iaigiri tienen 20 niveles:"
   },
@@ -21517,7 +21517,7 @@
     "plPL": "Masz 25% szansy na uwolnienie kolejnej konwergentnej nowy shuriken.  \nJeśli zarówno Execute, jak i Dragon Talon mają 20 poziomów:",
     "ptBR": "Você tem 25% de chance de liberar outra nova de shuriken convergente  \nSe tanto Execute quanto Dragon Talon tiverem 20 níveis:",
     "ruRU": "С вероятностью 25% выпускает дополнительное сходящееся кольцо сюрикенов\nЕсли 'Казнь' и 'Коготь дракона' развиты до 20-го уровня:",
-    "zhCN": "你有 25% 的机率释放另一个汇聚手里剑新星\n若「处决」与「龙爪」皆拥有 20 级：",
+    "zhCN": "你有 25% 的几率释放另一个汇聚手里剑新星\n若「处决」与「龙爪」皆拥有 20 级：",
     "jaJP": "別の収束する手裏剣ノヴァを放出する確率は25%です  \nExecuteとDragon Talonの両方が20レベルの場合：",
     "esMX": "Tienes un 25% de probabilidad de liberar otra nova de shuriken convergente  \nSi tanto Ejecutar como Garra de Dragón tienen 20 niveles:"
   },
@@ -21534,7 +21534,7 @@
     "plPL": "Masz 10% szansy na potrojenie liczby trafień  \nJeśli zarówno Psychiczny Młot, jak i Eksplozja Umysłu mają 20 poziomów:",
     "ptBR": "Você tem 10% de chance de triplicar o número de acertos  \nSe tanto o Martelo Psíquico quanto a Explosão Mental tiverem 20 níveis:",
     "ruRU": "С вероятностью 10% утраивает число ударов\nЕсли 'Психический молот' и 'Взрыв разума' развиты до 20-го уровня:",
-    "zhCN": "有 10% 机率立即重置冷却\n若「心灵之锤」与「精神冲击」皆拥有 20 级：",
+    "zhCN": "有 10% 几率立即重置冷却\n若「心灵之锤」与「精神冲击」皆拥有 20 级：",
     "jaJP": "ヒット数を3倍にする確率は10%です  \nサイキックハンマーとマインドブラストの両方が20レベルの場合：",
     "esMX": "Tienes un 10% de probabilidad de triplicar el número de golpes  \nSi tanto Martillo Psíquico como Explosión Mental tienen 20 niveles:"
   },
@@ -21551,7 +21551,7 @@
     "plPL": "Masz 10% szansy na natychmiastowe odnowienie czasu odnowienia  \nJeśli zarówno Mind Blast, jak i Psychic Hammer mają 20 poziomów:",
     "ptBR": "Você tem 10% de chance de recarregar o tempo de recarga instantaneamente  \nSe tanto Explosão Mental quanto Martelo Psíquico tiverem 20 níveis:",
     "ruRU": "С вероятностью 10% мгновенно завершает время восстановления\nЕсли 'Взрыв разума' и 'Психический молот' развиты до 20-го уровня:",
-    "zhCN": "有 10% 机率立即重置冷却\n若「精神冲击」与「心灵之锤」皆拥有 20 级：",
+    "zhCN": "有 10% 几率立即重置冷却\n若「精神冲击」与「心灵之锤」皆拥有 20 级：",
     "jaJP": "クールダウンを即座にリフレッシュする確率は10%です  \nマインドブラストとサイキックハンマーの両方が20レベルの場合：",
     "esMX": "Tienes un 10% de probabilidad de refrescar el tiempo de reutilización instantáneamente  \nSi tanto Explosión Mental como Martillo Psíquico tienen 20 niveles:"
   },
@@ -21587,7 +21587,7 @@
     "jaJP": "手裏剣は追加で20%の確率で分裂します（手裏剣）  \nあなたは20%の確率でターゲットの数を倍増させ、射程を求めます（投げナイフ）  \nリコシェと手裏剣のフルーリーの両方が20レベルの場合：",
     "ptBR": "Shurikens têm 20% de chance de se dividir uma vez adicionalmente (Shurikens)  \nVocê tem 20% de chance de dobrar o número de alvos e o alcance de busca (Facas de Arremesso)  \nSe tanto Ricochete quanto Tempestade de Shurikens tiverem 20 níveis:",
     "ruRU": "Сюрикены с вероятностью 20% разделяются еще один раз (сюрикены)\nС вероятностью 20% удваивает число целей и дальность поиска (метательные ножи)\nЕсли 'Рикошет' и 'Шквал сюрикенов' развиты до 20-го уровня:",
-    "zhCN": "手里剑有 20% 机率再分裂一次（手里剑）\n你有 20% 机率使投掷匕首的目标数量与追踪范围加倍（投掷匕首）\n当「弹射」与「手里剑乱舞」皆拥有 20 级："
+    "zhCN": "手里剑有 20% 几率再分裂一次（手里剑）\n你有 20% 几率使投掷匕首的目标数量与追踪范围加倍（投掷匕首）\n当「弹射」与「手里剑乱舞」皆拥有 20 级："
   },
   {
     "id": 50129,
@@ -21636,7 +21636,7 @@
     "plPL": "Masz 10% szansy na podwojenie liczby trafień  \nJeśli zarówno Freezing Claws, jak i Fire Claws mają 20 poziomów:",
     "ptBR": "Você tem 10% de chance de dobrar o número de acertos  \nSe tanto Garras Congelantes quanto Garras de Fogo tiverem 20 níveis:",
     "ruRU": "С вероятностью 10% удваивает число ударов\nЕсли 'Ледяные когти' и 'Огненные когти' развиты до 20-го уровня:",
-    "zhCN": "有 10% 机率命中数加倍\n若「冰冻之爪」与「火焰之爪」皆拥有 20 级：",
+    "zhCN": "有 10% 几率命中数加倍\n若「冰冻之爪」与「火焰之爪」皆拥有 20 级：",
     "jaJP": "ヒット数が2倍になる確率は10%です  \nフリージングクローとファイアクローの両方が20レベルの場合：",
     "esMX": "Tienes un 10% de probabilidad de duplicar el número de golpes  \nSi tanto Garras Congelantes como Garras de Fuego tienen 20 niveles:"
   },
@@ -21772,7 +21772,7 @@
     "plPL": "Masz 20% szansy na zadanie 4 razy większych obrażeń głównemu celowi.  \nJeśli zarówno Fala Uderzeniowa, jak i Niedźwiedź mają 20 poziomów:",
     "ptBR": "Você tem 20% de chance de causar 4 vezes mais dano contra o alvo principal  \nSe tanto Onda de Choque quanto Urso Pardo tiverem 20 níveis:",
     "ruRU": "С вероятностью 20% наносит четырехкратный урон основной цели\nЕсли 'Ударная волна' и 'Облик медведя' развиты до 20-го уровня:",
-    "zhCN": "有 20% 机率对主要目标造成 4 倍伤害\n若「震波」与「熊人形态」皆拥有 20 级：",
+    "zhCN": "有 20% 几率对主要目标造成 4 倍伤害\n若「震波」与「熊人形态」皆拥有 20 级：",
     "jaJP": "メインターゲットに対して4倍のダメージを与える20%の確率があります  \nショックウェーブとウェアベアの両方が20レベルの場合：",
     "esMX": "Tienes un 20% de probabilidad de hacer 4 veces más daño contra el objetivo principal.  \nSi tanto Onda de Choque como Oso Hombre tienen 20 niveles:"
   },
@@ -21806,7 +21806,7 @@
     "plPL": "Poprawia twoje umiejętności w zakresie Trującej Broni, Żniwiarza Dusz i Zbroi Kości.  \nŻniwiarz Dusz ma szansę na uwolnienie niszczycielskiej nowy kości.",
     "ptBR": "Melhora suas capacidades com Arma Envenenada, Ceifar Almas e Armadura de Osso  \nCeifar Almas tem uma chance de liberar uma devastadora nova de osso",
     "ruRU": "Усиливает 'Отравленное оружие', 'Жатву душ' и 'Костяной доспех'\n'Жатва душ' с некоторой вероятностью выпускает сокрушительное кольцо костей",
-    "zhCN": "提升毒性武器、收割灵魂与骨甲能力\n收割灵魂有机率释放毁灭性骸骨新星",
+    "zhCN": "提升毒性武器、收割灵魂与骨甲能力\n收割灵魂有几率释放毁灭性骸骨新星",
     "jaJP": "毒の武器、魂の収穫、骨の鎧の能力を向上させます  \n魂の収穫は、壊滅的な骨のノヴァを放つチャンスがあります",
     "esMX": "Mejora tus capacidades con Arma Venenosa, Segar Almas y Armadura de Huesos  \nSegar Almas tiene una oportunidad de liberar una devastadora nova de huesos"
   },
@@ -21825,7 +21825,7 @@
     "jaJP": "ボーンノヴァのチャンス: %d%%",
     "ptBR": "Chance de Nova Óssea: %d%%",
     "ruRU": "Вероятность кольца костей: %d%%",
-    "zhCN": "骸骨新星机率：%d%%"
+    "zhCN": "骸骨新星几率：%d%%"
   },
   {
     "id": 50145,
@@ -22012,7 +22012,7 @@
     "jaJP": "エンパワーチャンス: %d%%",
     "ptBR": "Chance de Empoderamento: %d%%",
     "ruRU": "Вероятность усиления: %d%%",
-    "zhCN": "强化机率：%d%%"
+    "zhCN": "强化几率：%d%%"
   },
   {
     "id": 50156,
@@ -22095,7 +22095,7 @@
     "plPL": "Zapał ma 10% szansy na podwojenie liczby ciosów  \nJeśli zarówno Zapał, jak i Moc mają 20 poziomów:",
     "ptBR": "Zelo tem 10% de Chance de Dobrar o Número de Acertos  \nSe tanto Zelo quanto Poder tiverem 20 níveis:",
     "ruRU": "'Рвение' с вероятностью 10% удваивает число ударов\nЕсли 'Рвение' и 'Мощь' развиты до 20-го уровня:",
-    "zhCN": "狂热有 10% 机率命中数加倍\n若「狂热」与「力量」皆拥有 20 级：",
+    "zhCN": "狂热有 10% 几率命中数加倍\n若「狂热」与「力量」皆拥有 20 级：",
     "jaJP": "ゼアルはヒット数を2倍にする10%の確率を持っています  \nゼアルとマイトの両方が20レベルの場合：",
     "esMX": "El Zelo tiene un 10% de probabilidad de duplicar el número de golpes.  \nSi tanto el Zelo como el Poder tienen 20 niveles:"
   },
@@ -22180,7 +22180,7 @@
     "plPL": "Święty Deszcz ma 15% szansy na podwojenie liczby kul i celów.  \nJeśli zarówno Święty Deszcz, jak i Święta Zbroja mają 20 poziomów:",
     "ptBR": "A Chuva Sagrada tem 15% de chance de dobrar o número de orbes e alvos  \nSe tanto a Chuva Sagrada quanto a Armadura Sagrada tiverem 20 níveis:",
     "ruRU": "'Священный дождь' с вероятностью 15% удваивает число сфер и целей\nЕсли 'Священный дождь' и 'Священный доспех' развиты до 20-го уровня:",
-    "zhCN": "圣雨有 15% 机率使光球与目标数量加倍\n若「圣雨」与「神圣护甲」皆拥有 20 级：",
+    "zhCN": "圣雨有 15% 几率使光球与目标数量加倍\n若「圣雨」与「神圣护甲」皆拥有 20 级：",
     "jaJP": "ホーリーレインは、オーブとターゲットの数を倍にする15%の確率があります。  \nホーリーレインとホーリーアーマーの両方が20レベルの場合：",
     "esMX": "La Lluvia Sagrada tiene un 15% de probabilidad de duplicar el número de orbes y objetivos.  \nSi tanto la Lluvia Sagrada como la Armadura Sagrada tienen 20 niveles:"
   },
@@ -22265,7 +22265,7 @@
     "plPL": "Trinity ma 10% szansy na uwolnienie podwójnej ilości świętych pocisków.  \nJeśli zarówno Trinity, jak i Święta Zbroja mają 20 poziomów:",
     "ptBR": "A Trinity tem 10% de chance de liberar o dobro de quantidade de raios sagrados.  \nSe tanto a Trinity quanto a Armadura Sagrada tiverem 20 níveis:",
     "ruRU": "'Троица' с вероятностью 10% выпускает вдвое больше зарядов света\nЕсли 'Троица' и 'Священный доспех' развиты до 20-го уровня:",
-    "zhCN": "三位一体有 10% 机率释放双倍神圣箭\n若「三位一体」与「神圣护甲」皆拥有 20 级：",
+    "zhCN": "三位一体有 10% 几率释放双倍神圣箭\n若「三位一体」与「神圣护甲」皆拥有 20 级：",
     "jaJP": "トリニティは、聖なるボルトの量を2倍に放出する10%の確率があります  \nトリニティと聖なる鎧の両方が20レベルの場合：",
     "esMX": "Trinidad tiene un 10% de probabilidad de liberar el doble de la cantidad de bolts sagrados.  \nSi tanto Trinidad como Armadura Sagrada tienen 20 niveles:"
   },
@@ -22284,7 +22284,7 @@
     "jaJP": "%s: %+d%% ブロックボーナス確率（レベルごとに）を与えるスミーティング中",
     "ptBR": "%s: %+d%% Chance de Bloqueio Bônus por Nível enquanto Golpeando",
     "ruRU": "%s: %+d%% к вероятности блока за уровень во время 'Удара щитом'",
-    "zhCN": "%s：惩击时每级 %+d%% 额外格挡机率"
+    "zhCN": "%s：惩击时每级 %+d%% 额外格挡几率"
   },
   {
     "id": 50173,
@@ -22352,7 +22352,7 @@
     "jaJP": "スマイト中のブロック確率: %+d%%",
     "ptBR": "Chance de Bloqueio enquanto Golpeando: %+d%%",
     "ruRU": "Вероятность блока во время 'Удара щитом': %+d%%",
-    "zhCN": "惩击时格挡机率：%+d%%"
+    "zhCN": "惩击时格挡几率：%+d%%"
   },
   {
     "id": 50177,
@@ -22537,7 +22537,7 @@
     "plPL": "Ślady błyskawic mają 50% szansy na łańcuchowe działanie 2 razy więcej.  \nJeśli zarówno Uderzenie Thunder, jak i Burza Starych Bogów mają 20 poziomów:",
     "ptBR": "Os Rastros de Raio têm 50% de chance de encadear mais 2 vezes  \nSe tanto o Golpe do Trovão quanto a Tempestade dos Antigos Deuses tiverem 20 níveis:",
     "ruRU": "Следы молнии с вероятностью 50% перескакивают еще 2 раза\nЕсли 'Удар грома' и 'Буря Древних богов' развиты до 20-го уровня:",
-    "zhCN": "闪电轨迹有 50% 机率额外连锁 2 次\n若「雷霆打击」与「远古神灵之风暴」皆拥有 20 级：",
+    "zhCN": "闪电轨迹有 50% 几率额外连锁 2 次\n若「雷霆打击」与「远古神灵之风暴」皆拥有 20 级：",
     "jaJP": "雷の軌跡は50%の確率でさらに2回連鎖します  \nサンダーストライクと古の神々の嵐の両方が20レベルの場合：",
     "esMX": "Los Senderos de Rayos tienen un 50% de probabilidad de encadenarse 2 veces más.  \nSi tanto Golpe de Trueno como Tormenta de los Antiguos Dioses tienen 20 niveles:"
   },
@@ -22624,7 +22624,7 @@
     "jaJP": "攻撃時のライフとマナ、ダメージ軽減が3倍になる  \nすべてのエレメンタルアーマーが20レベルの場合：  \nファナティックスイングはヒット数を2倍にする30%の確率を持つ  \nファナティックスイングとメテオシャワーの両方が20レベルの場合：",
     "ptBR": "Vida e mana ao atingir e redução de dano são triplicados  \nSe todas as Armaduras Elementais tiverem 20 níveis:  \nGolpe Fanático tem 30% de chance de dobrar o número de acertos  \nSe tanto Golpe Fanático quanto Chuva de Meteoros tiverem 20 níveis:",
     "ruRU": "Здоровье и мана при ударе, а также снижение урона утраиваются\nЕсли все стихийные доспехи развиты до 20-го уровня:\n'Фанатичный взмах' с вероятностью 30% удваивает число ударов\nЕсли 'Фанатичный взмах' и 'Метеоритный дождь' развиты до 20-го уровня:",
-    "zhCN": "生命、法力击中恢复与伤害减免增加 3 倍\n若「所有元素护甲」皆拥有 20 级：\n狂热挥击有 30% 机率命中数加倍\n若「狂热挥击」与「流星雨」皆拥有 20 级："
+    "zhCN": "生命、法力击中恢复与伤害减免增加 3 倍\n若「所有元素护甲」皆拥有 20 级：\n狂热挥击有 30% 几率命中数加倍\n若「狂热挥击」与「流星雨」皆拥有 20 级："
   },
   {
     "id": 50193,
@@ -22709,7 +22709,7 @@
     "jaJP": "各流星は、50%の確率で5倍のセカンダリーボルトを生成します  \nメテオシャワーとエンチャントの両方が20レベルの場合：",
     "ptBR": "Cada meteoro tem 50% de chance de gerar 5 vezes mais raios secundários.  \nSe tanto Chuva de Meteoros quanto Encantamento tiverem 20 níveis:",
     "ruRU": "Каждый метеор с вероятностью 50% порождает в 5 раз больше вторичных разрядов\nЕсли 'Метеоритный дождь' и 'Чары' развиты до 20-го уровня:",
-    "zhCN": "每颗流星有 50% 机率生成 5 倍次级箭矢\n若「流星雨」与「附魔」皆拥有 20 级："
+    "zhCN": "每颗流星有 50% 几率生成 5 倍次级箭矢\n若「流星雨」与「附魔」皆拥有 20 级："
   },
   {
     "id": 50198,
@@ -22726,7 +22726,7 @@
     "jaJP": "古の神々の嵐は、連続して2回攻撃する20%の確率を持っています  \n古の神々の嵐とサンダーストライクの両方が20レベルの場合：",
     "ptBR": "Tempestade dos Antigos Deuses tem 20% de chance de atingir duas vezes seguidas  \nSe tanto Tempestade dos Antigos Deuses quanto Golpe do Trovão tiverem 20 níveis:",
     "ruRU": "'Буря Древних богов' с вероятностью 20% бьет дважды подряд\nЕсли 'Буря Древних богов' и 'Удар грома' развиты до 20-го уровня:",
-    "zhCN": "远古神灵之风暴有 20% 机率连续打击 2 次\n若「远古神灵之风暴」与「雷霆打击」皆拥有 20 级："
+    "zhCN": "远古神灵之风暴有 20% 几率连续打击 2 次\n若「远古神灵之风暴」与「雷霆打击」皆拥有 20 级："
   },
   {
     "id": 50199,
@@ -22743,7 +22743,7 @@
     "jaJP": "古の神々の嵐は10%の確率で2倍のダメージを与えます  \n古の神々の嵐と古代の力の両方が20レベルの場合：",
     "ptBR": "Tempestade dos Velhos Deuses tem 10% de chance de causar dano dobrado  \nSe tanto a Tempestade dos Velhos Deuses quanto a Força dos Antigos tiverem 20 níveis:",
     "ruRU": "'Буря Древних богов' с вероятностью 10% наносит двойной урон\nЕсли 'Буря Древних богов' и 'Сила Древних' развиты до 20-го уровня:",
-    "zhCN": "远古神灵之风暴有 10% 机率造成双倍伤害\n若「远古神灵之风暴」与「远古之力」皆拥有 20 级："
+    "zhCN": "远古神灵之风暴有 10% 几率造成双倍伤害\n若「远古神灵之风暴」与「远古之力」皆拥有 20 级："
   },
   {
     "id": 50200,
@@ -23592,7 +23592,7 @@
     "plPL": "Wystrzel lodową kulę, która uwalnia mroźne wiatry poszukujące pobliskich wrogów.",
     "ptBR": "Lance um orbe gelado que libera ventos congelantes que buscam inimigos próximos.",
     "ruRU": "Выпускает ледяную сферу, порождающую морозные ветры, которые преследуют ближайших врагов",
-    "zhCN": "发射一颗冰冻之球，释放冰冷之风追寻附近的敌人",
+    "zhCN": "发射一颗冰冻之球，释放冰霜之风追寻附近的敌人",
     "zhTW": "發射一個冰冷的球體，釋放尋找附近敵人的冰風"
   },
   {
@@ -23610,7 +23610,7 @@
     "plPL": "ÿc@mają 25% szansy na uwolnienie się podwójnie przy wyładowaniu.  \nPięści Ognia, Pazury Thunder i Ostrza Lodu",
     "ptBR": "ÿc@tem 25% de chance de liberar duas vezes ao descarregar.  \nPunhos de Fogo, Garras de Trovão e Lâminas de Gelo",
     "ruRU": "ÿc@с вероятностью 25% срабатывают дважды при разрядке.\nОгненные кулаки, Когти грома и Ледяные клинки",
-    "zhCN": "ÿc@烈火拳、雷电爪和寒冰刃，在释放时有 25% 机率触发两次"
+    "zhCN": "ÿc@烈火拳、闪电爪和寒冰刃，在释放时有 25% 几率触发两次"
   },
   {
     "id": 50264,
@@ -23745,7 +23745,7 @@
     "plPL": "Pazury Thunder Discharge",
     "ptBR": "Garras do Trovão Descarregar",
     "ruRU": "Разрядка когтей грома",
-    "zhCN": "雷电爪释放",
+    "zhCN": "闪电爪释放",
     "zhTW": "雷霆之爪釋放"
   },
   {
@@ -23882,7 +23882,7 @@
     "jaJP": "ÿc@効果の再使用クールダウン: 300秒\n致死ダメージを受けるとライフとマナが 전회복し、1秒間無敵状態になるÿc0",
     "ptBR": "ÿc@Tempo de recarga do efeito: 300 segundos\nSofrer um golpe fatal restaura toda a sua vida e mana e concede 1 segundo de invulnerabilidadeÿc0",
     "ruRU": "ÿc@Время восстановления эффекта: 300 сек.\nи ману, а также дарует неуязвимость на 1 сек.\nСмертельный удар полностью восполняет вам здоровье",
-    "zhCN": "ÿc@效果冷却时间：300 秒\n受到致命打击时恢复满生命值与法力，并获得 1 秒无敌效果ÿc0"
+    "zhCN": "ÿc@效果冷却时间：300 秒\n受到致命打击时恢复满生命与法力，并获得 1 秒无敌效果ÿc0"
   },
   {
     "id": 50283,
@@ -23932,7 +23932,7 @@
     "jaJP": "ÿc@冷気ダメージの25%に相当し、0.6秒間スタンさせるÿc6。ÿc@  \nフローズンブラストは、雷ダメージも与えるようになりました。",
     "ptBR": "ÿc@igual a 25% do dano de frio e atordoa por 0,6 segundosÿc6.ÿc@  \nExplosão Congelante agora também causa dano de relâmpago",
     "ruRU": "ÿc@в размере 25% от урона холодом и оглушает на 0,6 сек.ÿc6.ÿc@\n'Морозный взрыв' теперь также наносит урон от молнии",
-    "zhCN": "ÿc@等同于冰冷伤害的 25% 并晕眩 0.6 秒ÿc6.ÿc@\n冰霜冲击现在也会造成闪电伤害",
+    "zhCN": "ÿc@等同于冰霜伤害的 25% 并晕眩 0.6 秒ÿc6.ÿc@\n冰霜冲击现在也会造成闪电伤害",
     "zhTW": "ÿc@等於25%的冰冷傷害並使目標眩暈0.6秒ÿc6。ÿc@  \n冰凍爆炸現在也會造成閃電傷害"
   },
   {
@@ -23966,7 +23966,7 @@
     "jaJP": "ÿc@モンスーンは、氷の風の代わりに3秒間に10の氷のノヴァを放出します。",
     "ptBR": "ÿc@Monção agora libera 10 novas gélidas em 3 segundos em vez de ventos gélidos.",
     "ruRU": "ÿc@'Муссон' теперь выпускает 10 ледяных колец за 3 сек. вместо ледяных ветров",
-    "zhCN": "ÿc@季风现在释放 10 个冰冻新星，持续 3 秒，而非冰冷之风",
+    "zhCN": "ÿc@季风现在释放 10 个冰冻新星，持续 3 秒，而非冰霜之风",
     "zhTW": "ÿc@季風現在在3秒內釋放10個冰霜新星，而不是冰風。"
   },
   {
@@ -24035,7 +24035,7 @@
     "jaJP": "ÿc@聖なるオーラが5%の確率で5倍のダメージを得るようになる",
     "ptBR": "ÿc@Suas auras sagradas agora têm 5% de chance de obter 5 vezes mais dano",
     "ruRU": "ÿc@Ваши священные ауры с вероятностью 5% наносят пятикратный урон",
-    "zhCN": "ÿc@你的神圣光环现在有 5% 的机率以 5 倍伤害脉冲"
+    "zhCN": "ÿc@你的神圣光环现在有 5% 的几率以 5 倍伤害脉冲"
   },
   {
     "id": 50299,
@@ -24256,7 +24256,7 @@
     "jaJP": "ÿc@この効果は累積する\n火の拳、氷の刃、または雷の爪のレベルごとに、それぞれ\n45%の確率で5%の火、冷気、または雷の呪文ダメージを得る",
     "ptBR": "ÿc@Este efeito pode acumular\npor cada nível de Punhos de Fogo, Lâminas de Gelo ou Garras de Trovão, respectivamente\nVocê tem 45% de chance de ganhar 5% de dano de feitiço de fogo, frio ou relâmpago",
     "ruRU": "ÿc@Этот эффект может суммироваться\nза каждый уровень 'Огненных кулаков', 'Ледяных клинков' или 'Когтей грома' соответственно\nС вероятностью 45% вы получаете 5% урона заклинаний огня, холода или молнии",
-    "zhCN": "ÿc@此效果可以叠加\n分别依火焰之拳、冰之刃或雷电之爪的每个等级\n你有 45% 的机率获得 5% 火焰、寒冷或闪电法术伤害"
+    "zhCN": "ÿc@此效果可以叠加\n分别依火焰之拳、冰之刃或闪电之爪的每个等级\n你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害"
   },
   {
     "id": 50315,
@@ -24358,7 +24358,7 @@
     "jaJP": "ÿc@攻撃は、10%の確率で合計ダメージが3倍になります。",
     "ptBR": "ÿc@Os ataques têm 10% de chance de causar três vezes mais dano total",
     "ruRU": "ÿc@Атаки с вероятностью 10% наносят тройной общий урон",
-    "zhCN": "ÿc@攻击有 10% 机率造成三倍总伤害"
+    "zhCN": "ÿc@攻击有 10% 几率造成三倍总伤害"
   },
   {
     "id": 50322,
@@ -24392,7 +24392,7 @@
     "jaJP": "ÿc@あなたは3倍の合計ダメージを与える10%の確率があります。",
     "ptBR": "ÿc@Você tem 10% de chance de causar três vezes mais dano total",
     "ruRU": "ÿc@Вы с вероятностью 10% наносите тройной общий урон",
-    "zhCN": "ÿc@你有 10% 机率造成三倍总伤害"
+    "zhCN": "ÿc@你有 10% 几率造成三倍总伤害"
   },
   {
     "id": 50327,
@@ -24545,7 +24545,7 @@
     "jaJP": "3秒間、あなたの魂を冥界に送り、最大ライフの150%を3秒間かけて\n吸収しますが、その間は途方もない力を与えます。  \n3秒が経過した後、あなたのライフとマナは完全に回復します。",
     "ptBR": "Envie sua alma para o submundo por 3 segundos, drenando 150% da vida máxima em 3 segundos,\nmas concedendo imenso poder durante o efeito.  \nApós os 3 segundos terem se passado, sua vida e mana são totalmente restauradas.",
     "ruRU": "Отправляет вашу душу в Преисподнюю на 3 сек., поглощая 150% от макс. запаса\nздоровья за 3 сек., но даруя невероятную мощь на время действия\nПо истечении 3 сек. ваши здоровье и мана полностью восполняются",
-    "zhCN": "将灵魂送入冥界 3 秒，在此期间累计消耗 150% 最大生命值\n持续 3 秒，但在效果期间获得强大的力量\n3 秒结束后，生命与法力完全恢复"
+    "zhCN": "将灵魂送入冥界 3 秒，在此期间累计消耗 150% 生命最大值\n持续 3 秒，但在效果期间获得强大的力量\n3 秒结束后，生命与法力完全恢复"
   },
   {
     "id": 50340,
@@ -24647,7 +24647,7 @@
     "jaJP": "ÿc@攻撃は3%の確率で合計ダメージの5倍を与えます。",
     "ptBR": "ÿc@Ataques têm 3% de chance de causar cinco vezes mais dano total",
     "ruRU": "ÿc@Атаки с вероятностью 3% наносят пятикратный общий урон",
-    "zhCN": "ÿc@攻击有 3% 的机率造成五倍的总伤害"
+    "zhCN": "ÿc@攻击有 3% 的几率造成五倍的总伤害"
   },
   {
     "id": 50348,
@@ -25038,7 +25038,7 @@
     "jaJP": "手裏剣の乱舞は10%の確率で2倍の手裏剣を放つ  \n手裏剣の乱舞と武器熟練度の両方が20レベルの場合：",
     "ptBR": "Flurry of Shurikens tem 10% de chance de liberar o dobro de shurikens  \nSe tanto Flurry of Shurikens quanto Weapon Mastery tiverem 20 níveis:",
     "ruRU": "'Шквал сюрикенов' с вероятностью 10% выпускает вдвое больше сюрикенов\nЕсли 'Шквал сюрикенов' и 'Мастерство оружия' развиты до 20-го уровня:",
-    "zhCN": "手里剑乱舞有 10% 机率释放两倍数量的手里剑。\n若「手里剑乱舞」与「武器专精」皆拥有 20 级："
+    "zhCN": "手里剑乱舞有 10% 几率释放两倍数量的手里剑。\n若「手里剑乱舞」与「武器专精」皆拥有 20 级："
   },
   {
     "id": 50374,
@@ -25395,7 +25395,7 @@
     "jaJP": "冷気の本質で力を得て、\nスキルのクールダウン短縮と冷気耐性を増加させる。",
     "ptBR": "Torne-se fortalecido com a essência do frio,\naumentando a redução do tempo de recarga das habilidades e a resistência ao frio.",
     "ruRU": "Наполняет вас сущностью холода,\nускоряя восстановление умений и повышая сопротивление холоду",
-    "zhCN": "获得寒冰之力的灌注，提升技能冷却缩减与冰冷抗性"
+    "zhCN": "获得寒冰之力的灌注，提升技能冷却缩减与冰霜抗性"
   },
   {
     "id": 50398,
@@ -25497,7 +25497,7 @@
     "jaJP": "敵の冷気耐性が最大: -%d%%",
     "ptBR": "Resistência ao Frio do Inimigo até: -%d%%",
     "ruRU": "Сопротивление врагов холоду до: -%d%%",
-    "zhCN": "敌人冰冷抗性最多降低：-%d%%"
+    "zhCN": "敌人冰霜抗性最多降低：-%d%%"
   },
   {
     "id": 50404,
@@ -25531,7 +25531,7 @@
     "jaJP": "凍結する確率: %d%%",
     "ptBR": "Chance de congelar: %d%%",
     "ruRU": "Вероятность заморозки: %d%%",
-    "zhCN": "冰冻机率：%d%%"
+    "zhCN": "冰冻几率：%d%%"
   },
   {
     "id": 50406,
@@ -25565,7 +25565,7 @@
     "jaJP": "対象地点に神秘的な氷の玉を召喚し、\n近くの敵を包み込み、\n冷気耐性を下げる激しい氷の嵐を引き起こします。",
     "ptBR": "Conjure um orbe de gelo místico na localização alvo\nque libera uma tempestade violenta de frio,\nenvolvendo inimigos próximos e reduzindo sua resistência ao frio.",
     "ruRU": "Призывает в указанную точку мистическую ледяную сферу,\nвысвобождающую яростную метель, которая окутывает\nближайших врагов и снижает их сопротивление холоду.",
-    "zhCN": "在目标位置召唤一颗神秘冰球，释放猛烈的霜暴，吞噬附近敌人，并降低其冰冷抗性。"
+    "zhCN": "在目标位置召唤一颗神秘冰球，释放猛烈的霜暴，吞噬附近敌人，并降低其冰霜抗性。"
   },
   {
     "id": 50408,
@@ -25888,7 +25888,7 @@
     "jaJP": "1秒あたりの失われるライフ: 最大ライフの %+d%%",
     "ptBR": "Vida perdida por segundo: %+d%% da Vida Máxima",
     "ruRU": "Потеря здоровья в сек.: %+d%% от макс. запаса здоровья",
-    "zhCN": "每秒损失生命：最大生命值的 %+d%%"
+    "zhCN": "每秒损失生命：生命最大值的 %+d%%"
   },
   {
     "id": 50428,
@@ -25939,7 +25939,7 @@
     "jaJP": "呪文のクリティカルヒット率: %+d%%",
     "ptBR": "Chance de Feitiços Críticos: %+d%%",
     "ruRU": "Вероятность критического удара заклинаний: %+d%%",
-    "zhCN": "法术致命一击机率：%+d%%"
+    "zhCN": "法术致命一击几率：%+d%%"
   },
   {
     "id": 50431,
@@ -26041,7 +26041,7 @@
     "jaJP": "冷気耐性5%ごとにスピリットの総ダメージ乗数が1%増加",
     "ptBR": "O espírito ganha 1% de multiplicador de dano total para cada 5% de resistência a frio",
     "ruRU": "Дух получает +1% к множителю общего урона за каждые 5% сопротивления холоду",
-    "zhCN": "每有 5% 冰冷抗性，灵体获得 1% 总伤害乘数"
+    "zhCN": "每有 5% 冰霜抗性，灵体获得 1% 总伤害乘数"
   },
   {
     "id": 50438,
@@ -26245,7 +26245,7 @@
     "jaJP": "冷気ダメージを与えるあらゆるスキル",
     "ptBR": "Qualquer habilidade que cause Dano de Frio",
     "ruRU": "Любое умение, наносящее урон от холода",
-    "zhCN": "任意冰冷伤害技能"
+    "zhCN": "任意冰霜伤害技能"
   },
   {
     "id": 50450,
@@ -27027,7 +27027,7 @@
     "jaJP": "平均冷気ダメージ: 1秒あたり %d-%d",
     "ptBR": "Dano Frio Médio: %d-%d por segundo",
     "ruRU": "Средний урон от холода: %d-%d в сек.",
-    "zhCN": "平均冰冷伤害：%d-%d 每秒"
+    "zhCN": "平均冰霜伤害：%d-%d 每秒"
   },
   {
     "id": 50497,
@@ -27061,7 +27061,7 @@
     "jaJP": "発動時、オーラは近くの敵に火炎ダメージを与え\n1秒ごとに最大ライフの 90% を火炎ダメージとして消費する\n最大ライフ 100 ごとに 1% のボーナスダメージを獲得する",
     "ptBR": "Quando ativa, a aura causa dano de fogo aos inimigos próximos\ne drena 90% da vida máxima por segundo como dano de fogo\nGanha 1% de dano bônus a cada 100 de vida máxima",
     "ruRU": "Активная аура наносит урон от огня ближайшим врагам\nи поглощает 90% от макс. запаса здоровья в сек. в виде урона от огня\n+1% к урону за каждые 100 ед. макс. запаса здоровья",
-    "zhCN": "激活时，灵气对附近的敌人造成火焰伤害\n并每秒消耗 90% 的最大生命值作为火焰伤害\n每 100 点最大生命值获得 1% 的伤害加成"
+    "zhCN": "激活时，光环对附近的敌人造成火焰伤害\n并每秒消耗 90% 的生命最大值作为火焰伤害\n每 100 点生命最大值获得 1% 的伤害加成"
   },
   {
     "id": 50499,
@@ -27078,7 +27078,7 @@
     "jaJP": "アンプリファイ・ダメージ・オーラ",
     "ptBR": "Aura de Amplificar Dano",
     "ruRU": "Аура усиления урона",
-    "zhCN": "伤害加深灵气"
+    "zhCN": "伤害加深光环"
   },
   {
     "id": 50500,
@@ -27299,7 +27299,7 @@
     "jaJP": "影の中に消え、獲物の渦中に再出現し、着地した場所には破滅だけを残す",
     "ptBR": "Desapareça nas sombras e reapareça no meio de suas presas, deixando apenas ruína onde aterrisar",
     "ruRU": "Растворяется в тенях и возникает среди добычи, оставляя лишь руины на месте приземления",
-    "zhCN": "消失在阴影中，并在猎物中间重新出现，著陆点只留下毁灭"
+    "zhCN": "消失在阴影中，并在猎物中间重新出现，着陆点只留下毁灭"
   },
   {
     "id": 50513,
@@ -28047,7 +28047,7 @@
     "jaJP": "発動時、オーラは近くの敵に冷気ダメージを与え、\n1秒ごとに最大マナの150%を冷気ダメージとして吸収する\n最大マナ100ごとに1%のボーナスダメージを獲得する",
     "ptBR": "Quando ativa, a aura causa dano frio aos inimigos próximos\ne drena 150% da mana máxima por segundo como dano frio\nGanha 1% de dano bônus a cada 100 de mana máxima",
     "ruRU": "Активная аура наносит урон от холода ближайшим врагам\nи поглощает 150% от макс. запаса маны в сек. в виде урона от холода\n+1% к дополнительному урону за каждые 100 ед. макс. маны",
-    "zhCN": "启用时，光环对附近的敌人造成冰冷伤害\n并且每秒消耗最大法力值的 150% 转化为冰冷伤害\n每 100 点最大法力值获得 1% 伤害加成"
+    "zhCN": "启用时，光环对附近的敌人造成冰霜伤害\n并且每秒消耗最大法力值的 150% 转化为冰霜伤害\n每 100 点最大法力值获得 1% 伤害加成"
   },
   {
     "id": 50559,
@@ -28370,7 +28370,7 @@
     "jaJP": "磔刑、復讐、審判: レベルごとに攻撃命中率 %+d%%",
     "ptBR": "Crucificar, Vingança, Julgamento: %+d%% de taxa de ataque por nível",
     "ruRU": "Распятие, Отмщение, Суд: %+d%% к рейтингу атаки за уровень",
-    "zhCN": "钉十字、复仇、审判：%+d%% 每级攻击准确率"
+    "zhCN": "钉十字、复仇、审判：%+d%% 每级攻击命中值"
   },
   {
     "id": 50580,
@@ -28387,7 +28387,7 @@
     "jaJP": "武器ダメージが5%増加するが、貫通確率が100%低いものとして扱われる\n「伝説の矢」と「貫通」のの両方がレベル20の場合:",
     "ptBR": "Aumenta o dano da arma em 5%, mas sua chance de perfuração é tratada como 100% menor\nSe tanto Flecha Lendária quanto Perfurar tiverem nível 20:",
     "ruRU": "Увеличивает урон от оружия на 5%, но ваша вероятность пронзания считается ниже на 100%\nЕсли 'Легендарная стрела' и 'Пронзание' развиты до 20-го уровня:",
-    "zhCN": "增加 5% 武器伤害，但你的穿透机率被视为降低 100%\n若「传奇之箭」与「贯穿攻势」皆拥有 20 级："
+    "zhCN": "增加 5% 武器伤害，但你的穿透几率被视为降低 100%\n若「传奇之箭」与「贯穿攻势」皆拥有 20 级："
   },
   {
     "id": 50581,
@@ -28693,7 +28693,7 @@
     "jaJP": "範囲と攻撃定格ボーナスが2倍になる確率50%\n「劈開」と「エルドリッチ・ブラスト」のの両方がレベル20の場合:",
     "ptBR": "Você tem 50% de chance de dobrar o raio e o bônus de taxa de ataque\nSe tanto Clivar quanto Explosão Sobrenatural tiverem nível 20:",
     "ruRU": "У вас есть 50% шанс удвоить радиус и бонус к рейтингу атаки\nЕсли и Рассечение, и потусторонний взрыв имеют 20 уровень:",
-    "zhCN": "有 50% 几率使作用范围和准确率加成翻倍\n当劈斩与邪术冲击均达到 20 级时："
+    "zhCN": "有 50% 几率使作用范围和命中值加成翻倍\n当劈斩与邪术冲击均达到 20 级时："
   },
   {
     "id": 50599,
@@ -29101,7 +29101,7 @@
     "jaJP": "パッシブ - 大食いを強化し、召喚体が25%の\n確率で最大生命力に基づいたボーナスダメージのクリティカルを与えるようになる",
     "ptBR": "Passiva - melhora Empanturrar, fazendo com que suas invocações tenham 25%\nde chance de acerto crítico com dano bônus baseado na sua vida máxima",
     "ruRU": "Пассивное - улучшает Заглатывание: ваши призванные существа получают 25%\nшанс нанести критический урон с бонусом от вашего максимального здоровья",
-    "zhCN": "被动：强化饕餮吞食，使召唤物有 25% 几率\n造成暴击，额外伤害取决于你的最大生命值"
+    "zhCN": "被动：强化饕餮吞食，使召唤物有 25% 几率\n造成暴击，额外伤害取决于你的生命最大值"
   },
   {
     "id": 50623,
@@ -29135,7 +29135,7 @@
     "jaJP": "最大生命力1000につき\n召喚体のクリティカルで+%d%%のボーナスダメージ",
     "ptBR": "A cada 1000 da sua vida máxima\nas invocações causam +%d%% de dano bônus crítico",
     "ruRU": "За каждые 1000 единиц вашего максимального здоровья\nпризванные существа наносят +%d%% дополнительного урона при критическом ударе",
-    "zhCN": "每 1000 点最大生命值\n召唤物暴击造成 +%d%% 额外伤害"
+    "zhCN": "每 1000 点生命最大值\n召唤物暴击造成 +%d%% 额外伤害"
   },
   {
     "id": 50625,
@@ -29186,7 +29186,7 @@
     "jaJP": "%s: %dレベルごとに追加の総最大生命力+1%%",
     "ptBR": "%s: +1%% de Vida Máxima Total a cada %d Níveis",
     "ruRU": "%s: +1%% к общему максимальному здоровью за каждые %d уровней",
-    "zhCN": "%s：每 %d 级额外 +1%% 总最大生命值"
+    "zhCN": "%s：每 %d 级额外 +1%% 总生命最大值"
   },
   {
     "id": 50628,
@@ -29441,7 +29441,7 @@
     "jaJP": "レベル80時: ゴーレムの最大召喚数 +%d",
     "ptBR": "No nível 80: +%d no Número Máximo de Gólems",
     "ruRU": "На уровне 80: +%d к максимальному числу големов",
-    "zhCN": "等级 80 时：魔像数量上限 +%d"
+    "zhCN": "等级 80 时：傀儡数量上限 +%d"
   },
   {
     "id": 50643,
@@ -29475,7 +29475,7 @@
     "jaJP": "ファイア・ゴーレム: 火炎ダメージ\nブラッド・ゴーレム: 冷気ダメージ\nクレイ・ゴーレム: 電撃ダメージ\n基本レベル20におけるオーラの反射ダメージ:\n各ゴーレムスキルはソーンに新しい属性を追加します",
     "ptBR": "Golem de Fogo: Dano de Fogo\nGolem de Sangue: Dano de Frio\nGolem de Argila: Dano de Raio\nDano refletido da aura no nível base 20:\nCada habilidade de golem adiciona um novo elemento aos espinhos",
     "ruRU": "Огненный голем: Урон огнем\nКровавый голем: Урон холодом\nГлиняный голем: Урон молнией\nОтраженный урон ауры на базовом уровне 20:\nКаждое умение голема добавляет новый элемент к шипам",
-    "zhCN": "火焰魔像：火焰伤害\n鲜血魔像：冰冷伤害\n黏土魔像：闪电伤害\n基础等级达到 20 级时，荆棘光环新增对应的反弹伤害：\n每种魔像技能都会为荆棘光环增加一种元素"
+    "zhCN": "火焰傀儡：火焰伤害\n鲜血傀儡：冰霜伤害\n黏土傀儡：闪电伤害\n基础等级达到 20 级时，荆棘光环新增对应的反弹伤害：\n每种傀儡技能都会为荆棘光环增加一种元素"
   },
   {
     "id": 50645,
@@ -29577,7 +29577,7 @@
     "jaJP": "束縛するにはターゲットの生命力が50%未満である必要があります",
     "ptBR": "O alvo deve estar com menos de 50% de vida para ser vinculado",
     "ruRU": "У цели должно быть менее 50% здоровья, чтобы ее можно было связать",
-    "zhCN": "目标生命值必须低于 50% 才能束缚"
+    "zhCN": "目标生命必须低于 50% 才能束缚"
   },
   {
     "id": 50652,
@@ -29934,7 +29934,7 @@
     "jaJP": "耐火の祠",
     "ptBR": "Santuário de Resistência ao Fogo",
     "ruRU": "Святилище сопротивления огню",
-    "zhCN": "抗火圣坛"
+    "zhCN": "抗火魔坛"
   },
   {
     "id": 50673,
@@ -29951,7 +29951,7 @@
     "jaJP": "耐冷の祠",
     "ptBR": "Santuário de Resistência ao Frio",
     "ruRU": "Святилище сопротивления холоду",
-    "zhCN": "抗寒圣坛"
+    "zhCN": "抗寒魔坛"
   },
   {
     "id": 50674,
@@ -29968,7 +29968,7 @@
     "jaJP": "耐雷の祠",
     "ptBR": "Santuário de Resistência ao Raio",
     "ruRU": "Святилище сопротивления молнии",
-    "zhCN": "抗电圣坛"
+    "zhCN": "抗电魔坛"
   },
   {
     "id": 50675,
@@ -29985,7 +29985,7 @@
     "jaJP": "耐毒の祠",
     "ptBR": "Santuário de Resistência ao Veneno",
     "ruRU": "Святилище сопротивления яду",
-    "zhCN": "抗毒圣坛"
+    "zhCN": "抗毒魔坛"
   },
   {
     "id": 50676,

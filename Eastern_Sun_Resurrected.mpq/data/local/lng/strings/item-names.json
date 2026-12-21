@@ -10706,7 +10706,7 @@
     "esMX": "Hacha de guerra",
     "jaJP": "トマホーク",
     "ptBR": "Tomahawk",
-    "zhCN": "土著战斧",
+    "zhCN": "土着战斧",
     "ruRU": "Томагавк"
   },
   {
@@ -22198,7 +22198,7 @@
     "esMX": "La Captivación de Motoko",
     "jaJP": "素子の魅了",
     "ptBR": "A Cativação de Motoko",
-    "zhCN": "元子的著迷",
+    "zhCN": "元子的着迷",
     "ruRU": "Очарование Мотоко"
   },
   {
@@ -54090,7 +54090,7 @@
     "esMX": "Los bonos de bloqueo aumentan la probabilidad a una tasa del 25%.",
     "jaJP": "ブロックボーナスは、25%の割合でチャンスを増加させます。",
     "ptBR": "Os bônus de bloqueio aumentam a chance em uma taxa de 25%",
-    "zhCN": "格挡加成增加 25% 的机率",
+    "zhCN": "格挡加成增加 25% 的几率",
     "ruRU": "Бонусы к блоку увеличивают шанс на 25% от своей величины"
   },
   {
@@ -54107,7 +54107,7 @@
     "esMX": "Probabilidad de Golpe Aplastante al Impactar",
     "jaJP": "ヒット時のクラッシングブローの確率",
     "ptBR": "Chance de Golpe Devastador ao Acertar",
-    "zhCN": "击中时致命一击机率",
+    "zhCN": "击中时致命一击几率",
     "ruRU": "к вероятности сокрушительного удара при попадании"
   },
   {
@@ -54413,7 +54413,7 @@
     "esMX": "Vida en Golpear",
     "jaJP": "ストライキングの命",
     "ptBR": "Vida ao Golpear",
-    "zhCN": "击中时获得 生命值",
+    "zhCN": "击中时获得 生命",
     "ruRU": "к здоровью при ударе"
   },
   {
@@ -58817,7 +58817,7 @@
     "jaJP": "ÿc@この効果は最大20回重複し、2秒間持続します\nそれを拾うと15%の総物理ダメージと15%の最大ライフを付与します\n敵にヒットした際に、戦場に光の炎の beacon を召喚する小さなチャンスがあります",
     "ptBR": "ÿc@Esse efeito empilha até 20 vezes e dura 2 segundos  \nque concedem 15% de Dano Físico Total e 15% de Vida Máxima ao coletá-los  \nVocê tem uma pequena chance de invocar os Faróis Flamejantes da Luz no campo de batalha ao atingir um inimigo",
     "ruRU": "ÿc@Эффект суммируется до 20 раз и длится 2 сек.\nкоторые дают +15% к общему физ. урону атак и +15% к макс. здоровью при подборе\nПри попадании по врагу есть небольшой шанс призвать на поле боя Огненные маяки Света",
-    "zhCN": "ÿc@此效果最多堆叠 20 次，持续 2 秒  \n拾取时获得 15% 总物理伤害与 15% 最大生命\n击中敌人时有小机率在战场上召唤光之烈焰信标"
+    "zhCN": "ÿc@此效果最多堆叠 20 次，持续 2 秒  \n拾取时获得 15% 总物理伤害与 15% 最大生命\n击中敌人时有小几率在战场上召唤光之烈焰信标"
   },
   {
     "id": 28244,

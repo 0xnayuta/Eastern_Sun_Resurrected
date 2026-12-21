@@ -34,7 +34,7 @@ ZH_RE = re.compile(r'^(\s*)"zhCN":\s*"((?:[^"\\]|\\.)*)"(,?)(\r?\n)?$')
 PROTECT = [
     re.compile(r"ÿc[0-9a-zA-Z;:@]"),
     re.compile(r"https?://[^\s\n]+"),
-    re.compile(r"/[^\s,，]+"),  # 聊天命令 token，如 /?、/我
+    re.compile(r"<[^>\n]*>"),  # D2 文本标记，如 <STAR>
     re.compile(r"%\d"),
     re.compile(r"R\.I\.P\."),
 ]
@@ -46,10 +46,7 @@ SKIP_KEYS = {"ConcatenatedStringEnding"}
 TERM_N3 = [
     ("最大生命值", "生命最大值"),
     ("生命值", "生命"),
-    ("冰冷抗性", "冰霜抗性"),
-    ("冰冷伤害", "冰霜伤害"),
-    ("冰冷法术", "冰霜法术"),
-    ("冰冷攻击", "冰霜攻击"),
+    ("冰冷", "冰霜"),
     ("集气", "充能"),
     ("魔像", "傀儡", None, {"item-names.json"}),
     ("著", "着"),
@@ -92,7 +89,7 @@ def restore(text, store):
 def fix_punctuation(text):
     text = re.sub(r":[ \t]*", "：", text)
     text = re.sub(r",[ \t]*", "，", text)
-    text = text.replace("?", "？")
+    text = re.sub(r"(?<!/)\?", "？", text)
     text = re.sub(r"[ \t]*\(", "（", text)
     text = re.sub(r"\)[ \t]*", "）", text)
     text = re.sub(r"\.{2,}", "……", text)
@@ -111,7 +108,16 @@ def fix_spacing(text):
     return text
 
 
+# 官方保留“冰冷”的固定说法：地名、怪物名、Cold Length
+GUARDS = ["冰冷之原", "冰冷乌鸦", "冰冷时间"]
+
+
 def apply_terms(text, rules, file_name):
+    store = []
+    for g in GUARDS:
+        if g in text:
+            store.append(g)
+            text = text.replace(g, chr(0xF400 + len(store) - 1))
     for rule in rules:
         old, new = rule[0], rule[1]
         allow = rule[2] if len(rule) > 2 else None
@@ -120,7 +126,12 @@ def apply_terms(text, rules, file_name):
             continue
         if deny is not None and file_name in deny:
             continue
+        if old == "著":
+            text = re.sub(r"(?<!显)著", "着", text)
+            continue
         text = text.replace(old, new)
+    for i, g in enumerate(store):
+        text = text.replace(chr(0xF400 + i), g)
     return text
 
 
