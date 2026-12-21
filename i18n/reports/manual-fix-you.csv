@@ -1,0 +1,35 @@
+﻿file,key,field,value,note
+skills.json,skillld68,zhCN,"召唤骸骨之环环绕身边，
+强化你的近战和施法能力",统一敬称“您”→“你”
+skills.json,lichkingessencefiredesc,zhCN,"ÿc@每 1% 火焰抗性获得 1% 火焰法术伤害和 3-6 点火焰伤害，持续 3 秒
+如果你有 15 件或更多*祝福*物品，你有 25% 几率在击杀时获得",统一敬称“您”→“你”
+skills.json,bonemastery23,zhCN,"提升你对骨浪、骨牢和骨甲的能力
+骨浪现为每个命中的敌人生成一个游魂",统一敬称“您”→“你”
+skills.json,sacrificialoffering3,zhCN,"召唤并牺牲若干忠诚追随者，
+利用其尸体为你效力",统一敬称“您”→“你”
+skills.json,sway3,zhCN,被动 - 提升你的防御力,统一敬称“您”→“你”
+skills.json,lighthydra3,zhCN,"召唤多头闪电兽，
+将你的敌人化为灰烬",统一敬称“您”→“你”
+skills.json,tstrike3,zhCN,"释放一系列混乱移动的闪电轨迹摧毁敌人
+使用雷霆一击短时间内提升你的闪电穿透",统一敬称“您”→“你”
+skills.json,twave3,zhCN,"召唤远古之怒环绕你，
+以闪电击倒你的敌人",统一敬称“您”→“你”
+skills.json,plasmarain3,zhCN,"召唤一场巨大的电风暴
+摧毁你的敌人",统一敬称“您”→“你”
+skills.json,judgement3,zhCN,"召唤天堂之怒攻击你的敌人，
+仅留下毁灭",统一敬称“您”→“你”
+skills.json,holyArmor3,zhCN,"神圣护盾包围你，
+保护你免受邪恶侵害",统一敬称“您”→“你”
+skills.json,frozenblast3,zhCN,"召唤脉动冰球
+摧毁你的敌人",统一敬称“您”→“你”
+skills.json,wisdomofathulua3,zhCN,"被动 - 利用亚马逊女神智慧
+根据你的属性获得各种加成。
+属性需求随等级降低",统一敬称“您”→“你”
+skills.json,psychichammer3,zhCN,"利用心灵力量将敌人脑部化为浆糊
+此举极为耗神，使你在物理世界中易受攻击
+必定命中",统一敬称“您”→“你”
+skills.json,blessedaim23,zhCN,激活时，光环提升你及队友的粉碎打击几率及总攻击速度,统一敬称“您”→“你”
+skills.json,thorns23,zhCN,"激活时，光环将你及队友受到的近战伤害反射给攻击者
+根据攻击者承受伤害属性提升物理伤害",统一敬称“您”→“你”
+item-modifiers.json,aegisofcorruptiondesc,zhCN,"ÿc@具有基础冷却时间的法术其总伤害翻倍
+如果你装备 20 件或更多腐化物品，你的直接伤害",统一敬称“您”→“你”

@@ -2207,7 +2207,7 @@
     "jaJP": "ダメージを受けたときに生命力の代わりに\nマナを消費する魔法の盾を作り出します\n毒は依然としてライフにダメージを与えます",
     "ptBR": "cria um escudo mágico que consome mana\nem vez de saúde quando você recebe dano\nVeneno ainda causa dano à vida",
     "ruRU": "создает магический щит, который потребляет ману\nвместо здоровья, когда вы получаете урон\nЯд по-прежнему наносит урон здоровью",
-    "zhCN": "创造出魔法护盾，当你受到伤害时\n将消耗法力而非生命"
+    "zhCN": "创造出魔法护盾，当你受到伤害时\n将消耗法力而非生命\n毒素仍会伤害生命"
   },
   {
     "id": 4609,
@@ -2377,7 +2377,7 @@
     "jaJP": "近接攻撃と魔法使いの能力を\n強化する骨のリングで自分を囲みなさい。",
     "ptBR": "Cerque-se com um anel de ossos que\npotencializa suas habilidades de combate corpo a corpo e de conjuração.",
     "ruRU": "Окружает вас кольцом костей, усиливающим\nваши способности в ближнем бою и магии",
-    "zhCN": "召唤骸骨之环环绕身边，\n强化您的近战和施法能力"
+    "zhCN": "召唤骸骨之环环绕身边，\n强化你的近战和施法能力"
   },
   {
     "id": 4649,
@@ -2989,7 +2989,7 @@
     "jaJP": "盾で敵を叩いて一時的にスタンさせる  \nシナジーからのボーナスは短時間持続します",
     "ptBR": "Atordoe temporariamente seu inimigo ao golpeá-lo com seu escudo  \nOs bônus das sinergias duram por um curto período de tempo",
     "ruRU": "Временно оглушает врага мощным ударом щита\nБонусы от синергий действуют в течение короткого времени",
-    "zhCN": "用盾牌猛击敌人，暂时让对手昏迷\n协同作用的加成效果会持续一小段时间"
+    "zhCN": "用盾牌猛击敌人，暂时让对手击晕\n协同作用的加成效果会持续一小段时间"
   },
   {
     "id": 4765,
@@ -5249,7 +5249,7 @@
     "plPL": "Wezwij gniew starożytnych, przywołując ich\nduchy do walki, ścigając wrogów, aby ich zniszczyć.",
     "ptBR": "Clame a fúria dos antigos, convocando seus\nespíritos para a batalha, perseguindo inimigos para destruí-los.",
     "ruRU": "Взывает к ярости Древних, призывая их духов\nв бой, чтобы преследовать и уничтожать врагов",
-    "zhCN": "召唤上古之怒，在战斗中召唤他们的\n灵魂，追击敌人以摧毁他们",
+    "zhCN": "唤起上古之怒，在战斗中召唤他们的\n灵魂，追击敌人以摧毁他们",
     "jaJP": "古代の怒りを呼び起こし、戦いで彼らの\n霊を召喚し、敵を追い詰めて破壊する"
   },
   {
@@ -5998,7 +5998,7 @@
     "jaJP": "ウルフまたはクマの形態のとき、3秒間怒り、\n現在のフェラルレイジまたはモールのチャージ数に基づいて、\n合計物理ダメージを増加させます。",
     "ptBR": "Quando em forma de lobisomem ou urso-lobisomem, enfureça-se por 3 segundos,\naumentando o dano físico total causado com base na quantidade\natual de cargas de Feral Rage ou Maul.",
     "ruRU": "В облике волка или медведя впадает в ярость на 3 сек., увеличивая\nобщий физический урон от атак в зависимости от текущего числа\nзарядов 'Дикого бешенства' или 'Терзания'",
-    "zhCN": "当处于狼人或熊形态时，狂怒持续 3 秒，根据当前的野性狂暴或猛击充能数量增加总物理伤害。"
+    "zhCN": "当处于狼人或熊形态时，狂怒持续 3 秒，根据当前的野性狂暴或猛槌充能数量增加总物理伤害。"
   },
   {
     "id": 22126,
@@ -6338,7 +6338,7 @@
     "jaJP": "近くの敵を盲目にする影を投げかけ、\n一定時間彼らの防御力を低下させる。",
     "ptBR": "lançar uma sombra para cegar inimigos próximos  \nreduzindo suas defesas por um período de tempo",
     "ruRU": "создает тень, ослепляющую ближайших врагов и временно\nснижающую их защиту и сопротивление физическому урону",
-    "zhCN": "创造出一片阴影，遮蔽附近的敌人\n暂时降低他们的防御值"
+    "zhCN": "创造出一片阴影，遮蔽附近的敌人\n暂时降低他们的防御值与物理抗性"
   },
   {
     "id": 22222,
@@ -8089,7 +8089,7 @@
     "jaJP": "すべての敵を地獄の炎で包み込むペンタグラムを召喚する\n敵の火炎耐性を5秒間低下させる",
     "ptBR": "Cria um pentagrama que envolve todos os inimigos em fogo infernal\nReduz a resistência ao fogo dos inimigos por 5 segundos",
     "ruRU": "Создает пентаграмму, сжигающую всех врагов в адском пламени\nСнижает сопротивление огню у врагов на 5 секунд",
-    "zhCN": "创造一个五芒星，将所有敌人吞没在地狱烈火中\n降低敌人对末日伤害的火焰抗性"
+    "zhCN": "创造一个五芒星，将所有敌人吞没在地狱烈火中\n降低敌人对末日伤害的火焰抗性，持续 5 秒"
   },
   {
     "id": 27434,
@@ -8106,7 +8106,7 @@
     "jaJP": "すべての敵を地獄の炎で包み込むペンタグラムを召喚する\n敵の火炎耐性を5秒間低下させる",
     "ptBR": "Cria um pentagrama que envolve todos os inimigos em fogo infernal\nReduz a resistência ao fogo dos inimigos por 5 segundos",
     "ruRU": "Создает пентаграмму, сжигающую всех врагов в адском пламени\nСнижает сопротивление огню у врагов на 5 секунд",
-    "zhCN": "创造一个五芒星，将所有敌人吞没在地狱烈火中\n降低敌人对末日伤害的火焰抗性"
+    "zhCN": "创造一个五芒星，将所有敌人吞没在地狱烈火中\n降低敌人对末日伤害的火焰抗性，持续 5 秒"
   },
   {
     "id": 27435,
@@ -11557,7 +11557,7 @@
     "jaJP": "ÿc@1% 火の呪文ダメージと、3秒間に毎1%の火の抵抗につき3-6の火のダメージを攻撃に与える  \nアノイテッドアイテムが15個以上ある場合、敵を倒すと25%の確率で獲得します",
     "ptBR": "ÿc@1% Dano de Feitiço de Fogo e 3-6 Dano de Fogo em Ataques para cada 1% de Resistência ao Fogo por 3 segundos  \nSe você tiver 15 ou mais Itens Ungidos, você tem 25% de chance ao matar para ganhar",
     "ruRU": "ÿc@+1% к урону заклинаний огня и 3-6 ед. урона от огня к атакам за каждый 1% сопротивления огню на 3 сек.\nЕсли на вас надето не менее 15 помазанных предметов, вы с вероятностью 25% при убийстве получаете",
-    "zhCN": "ÿc@每 1% 火焰抗性获得 1% 火焰法术伤害和 3-6 点火焰伤害，持续 3 秒\n如果您有 15 件或更多*祝福*物品，您有 25% 几率在击杀时获得"
+    "zhCN": "ÿc@每 1% 火焰抗性获得 1% 火焰法术伤害和 3-6 点火焰伤害，持续 3 秒\n如果你有 15 件或更多*祝福*物品，你有 25% 几率在击杀时获得"
   },
   {
     "id": 47651,
@@ -11879,7 +11879,7 @@
     "plPL": "Poprawia twoje umiejętności w zakresie Fali Kości, Więzienia Kości i Zbroi Kości  \nFala Kości teraz przywołuje wędrującą duszę za każdego trafionego wroga",
     "ptBR": "Melhora suas capacidades com Onda de Osso, Prisão de Osso e Armadura de Osso  \nA Onda de Osso agora gera uma alma errante para cada inimigo atingido",
     "ruRU": "Усиливает 'Костяную волну', 'Костяную тюрьму' и 'Костяной доспех'\n'Костяная волна' теперь порождает блуждающую душу за каждого пораженного врага",
-    "zhCN": "提升您对骨浪、骨牢和骨甲的能力\n骨浪现为每个命中的敌人生成一个游魂",
+    "zhCN": "提升你对骨浪、骨牢和骨甲的能力\n骨浪现为每个命中的敌人生成一个游魂",
     "jaJP": "ボーンウェーブ、ボーンプリズン、ボーンアーマーの能力が向上します  \nボーンウェーブは、ヒットした敵ごとにさまよう魂を生成します"
   },
   {
@@ -11998,7 +11998,7 @@
     "plPL": "Przywołaj i poświęć liczną grupę oddanych wyznawców,\naby wykorzystać ich ciała do swoich celów.",
     "ptBR": "Convocar e sacrificar um número de seguidores\ndevotados para usar seus corpos a seu serviço.",
     "ruRU": "Призывает и приносит в жертву преданных последователей,\nчтобы использовать их трупы по вашему усмотрению",
-    "zhCN": "召唤并牺牲若干忠诚追随者，\n利用其尸体为您效力",
+    "zhCN": "召唤并牺牲若干忠诚追随者，\n利用其尸体为你效力",
     "zhTW": "召喚並犧牲若干虔誠的追隨者，\n以便利用他們的屍體來達成你的目的。"
   },
   {
@@ -12288,7 +12288,7 @@
     "jaJP": "パッシブ - 防御力を向上させる",
     "ptBR": "Passiva: melhora sua defesa",
     "ruRU": "пассивное умение — повышает вашу защиту",
-    "zhCN": "被动 - 提升您的防御力"
+    "zhCN": "被动 - 提升你的防御力"
   },
   {
     "id": 64453,
@@ -12373,7 +12373,7 @@
     "jaJP": "雷撃貫通、守備力、\n総攻撃速度と移動速度を増加させる",
     "ptBR": "aumenta sua penetração de raio, classificação de\ndefesa e velocidade total de ataque e movimento",
     "ruRU": "повышает пробивание сопротивления молнии, защиту,\nа также базовую скорость атаки и передвижения",
-    "zhCN": "增加你的闪电穿透、\n护甲等级以及总攻击和移动速度"
+    "zhCN": "增加你的闪电穿透、\n防御值和基础攻击与移动速度"
   },
   {
     "id": 64476,
@@ -12441,7 +12441,7 @@
     "jaJP": "雷の多頭獣を召喚し、\n敵を灰にする",
     "ptBR": "invoca uma besta de relâmpago de múltiplas cabeças  \npara reduzir seus inimigos a cinzas",
     "ruRU": "призывает многоголового зверя молний,\nиспепеляющего ваших врагов",
-    "zhCN": "召唤多头闪电兽，\n将您的敌人化为灰烬"
+    "zhCN": "召唤多头闪电兽，\n将你的敌人化为灰烬"
   },
   {
     "id": 64492,
@@ -12474,7 +12474,7 @@
     "plPL": "Uwolnij serię chaotycznych, poruszających się śladów błyskawic, aby zniszczyć swoich wrogów  \nUżycie Thunder Strike zwiększa twoje przebicie błyskawic na krótki czas",
     "ptBR": "Libere uma série de trilhas de relâmpago caóticas em movimento para destruir seus inimigos  \nUsar Golpe do Trovão aumenta sua penetração de relâmpago por um curto período de tempo",
     "ruRU": "Выпускает серию хаотично движущихся следов молнии, испепеляющих врагов\nПрименение 'Удара грома' ненадолго повышает пробивание сопротивления молнии",
-    "zhCN": "释放一系列混乱移动的闪电轨迹摧毁敌人\n使用雷霆一击短时间内提升您的闪电穿透",
+    "zhCN": "释放一系列混乱移动的闪电轨迹摧毁敌人\n使用雷霆一击短时间内提升你的闪电穿透",
     "jaJP": "敵を破壊するために、一連の混沌とした動く雷の軌跡を放つ  \nサンダーストライクを使用すると、短時間の間、雷の貫通力が増加します"
   },
   {
@@ -12492,7 +12492,7 @@
     "jaJP": "古代の怒りをあなたの周りに呼び起こし、  \n雷の矢で敵を打ち倒せ",
     "ptBR": "Convoca a fúria dos antigos ao seu redor,  \nderrubando seus inimigos com raios de relâmpago.",
     "ruRU": "Призывает ярость Древних вокруг вас,\nпоражая врагов разрядами молнии",
-    "zhCN": "召唤远古之怒环绕您，\n以闪电击倒您的敌人"
+    "zhCN": "召唤远古之怒环绕你，\n以闪电击倒你的敌人"
   },
   {
     "id": 64507,
@@ -12526,7 +12526,7 @@
     "jaJP": "敵を破壊するために巨大な\n電気嵐を召喚する",
     "ptBR": "invoca uma tempestade elétrica massiva  \npara destruir seus inimigos",
     "ruRU": "Вызывает мощную электрическую бурю,\nуничтожающую ваших врагов",
-    "zhCN": "召唤一场巨大的电风暴\n摧毁您的敌人"
+    "zhCN": "召唤一场巨大的电风暴\n摧毁你的敌人"
   },
   {
     "id": 64516,
@@ -12696,7 +12696,7 @@
     "jaJP": "古代の怒りをもって叫び、近くの敵の\n元素と魔法の抵抗力を下げる",
     "ptBR": "Grite com a ira dos antigos, reduzindo as resistências\nelementares e mágicas dos inimigos próximos.",
     "ruRU": "Издает клич с яростью Древних, снижая сопротивление\nстихиям и магии у ближайших врагов",
-    "zhCN": "以古代的怒火吼叫，降低附近敌人的元素和魔法抗性"
+    "zhCN": "以上古之怒吼叫，降低附近敌人的元素和魔法抗性"
   },
   {
     "id": 64559,
@@ -12866,7 +12866,7 @@
     "jaJP": "天の怒りを敵に呼び寄せ、\nただ荒廃だけを残せ",
     "ptBR": "Chame a ira dos céus sobre seus inimigos  \ndeixando apenas devastação para trás",
     "ruRU": "Обрушивает гнев небес на врагов,\nоставляя после себя лишь опустошение",
-    "zhCN": "召唤天堂之怒攻击您的敌人，\n仅留下毁灭"
+    "zhCN": "召唤天堂之怒攻击你的敌人，\n仅留下毁灭"
   },
   {
     "id": 46570,
@@ -12883,7 +12883,7 @@
     "jaJP": "神の加護があなたを包み込み、\n悪からあなたを守ります。",
     "ptBR": "A proteção divina te envolve,  \nte protegendo do mal",
     "ruRU": "Окружает вас божественной защитой,\nоберегающей от сил зла",
-    "zhCN": "神圣护盾包围您，\n保护您免受邪恶侵害"
+    "zhCN": "神圣护盾包围你，\n保护你免受邪恶侵害"
   },
   {
     "id": 46574,
@@ -13002,7 +13002,7 @@
     "jaJP": "敵を滅ぼすために、\n脈打つ氷の玉を呼び出せ",
     "ptBR": "Convocar uma orbe pulsante de gelo\npara devastar seus inimigos.",
     "ruRU": "Призывает пульсирующую сферу льда,\nсокрушающую ваших врагов",
-    "zhCN": "召唤脉动冰球\n摧毁您的敌人"
+    "zhCN": "召唤脉动冰球\n摧毁你的敌人"
   },
   {
     "id": 46627,
@@ -13189,7 +13189,7 @@
     "jaJP": "パッシブ - アマゾン女神の知恵を活用して、\nあなたの属性に基づいたさまざまなボーナスを得る。  \n属性要件はレベルに応じて減少します。",
     "ptBR": "passiva - aproveite a sabedoria da deusa amazônica  \npara ganhar vários bônus com base em seus atributos.  \nOs requisitos de atributo diminuem com os níveis.",
     "ruRU": "пассивное умение — взывает к мудрости богини амазонок,\nдаруя бонусы в зависимости от ваших характеристик.\nТребования к характеристикам снижаются с уровнем",
-    "zhCN": "被动 - 利用亚马逊女神智慧\n根据您的属性获得各种加成。\n属性需求随等级降低"
+    "zhCN": "被动 - 利用亚马逊女神智慧\n根据你的属性获得各种加成。\n属性需求随等级降低"
   },
   {
     "id": 46696,
@@ -13325,7 +13325,7 @@
     "jaJP": "敵の脳をミンチにするために、あなたの心の力を使いなさい  \nその努力は非常に激しく、あなたを物理的な世界に対して脆弱にします  \n常に命中します",
     "ptBR": "Use o poder da sua mente para transformar os cérebros dos seus inimigos em mingau  \nO esforço é tão intenso que te deixa vulnerável ao mundo físico  \nSempre acerta",
     "ruRU": "Силой мысли превращает разум врагов в труху\nНапряжение столь велико, что делает вас уязвимым к физическим атакам\nВсегда попадает в цель",
-    "zhCN": "利用心灵力量将敌人脑部化为浆糊\n此举极为耗神，使您在物理世界中易受攻击\n必定命中"
+    "zhCN": "利用心灵力量将敌人脑部化为浆糊\n此举极为耗神，使你在物理世界中易受攻击\n必定命中"
   },
   {
     "id": 46744,
@@ -13529,7 +13529,7 @@
     "jaJP": "発動中、オーラが自分とパーティーのスタミナ回復速度、最大スタミナ、\n移動速度を上昇させる\n総スタミナに応じてゴールドドロップ率とマジックアイテムドロップ率が上昇する",
     "ptBR": "Quando ativa, a aura aumenta a taxa de recuperação de fôlego, o fôlego máximo\ne a velocidade de movimento para você e seu grupo\nAumenta o ouro e a chance de achar itens mágicos com base no fôlego total",
     "ruRU": "Активная аура ускоряет восполнение выносливости, увеличивает макс. запас\nвыносливости и скорость передвижения для вас и вашей группы\nПовышает вероятность найти золото и магические предметы в зависимости от макс. выносливости",
-    "zhCN": "启动时，光环提升您及队友的耐力恢复速度、最大耐力及移动速度\n根据总耐力提升金币及魔法物品掉落"
+    "zhCN": "激活时，光环提升你及队友的耐力恢复速度、最大耐力及移动速度\n根据总耐力提升金币及魔法物品掉落"
   },
   {
     "id": 46822,
@@ -13546,7 +13546,7 @@
     "jaJP": "発動中、オーラが自分とパーティーのクラッシング・ブロー確率と\n総攻撃速度を上昇させる",
     "ptBR": "Quando ativa, a aura aumenta a chance de golpe esmagador\ne a velocidade total de ataque para você e seu grupo",
     "ruRU": "Активная аура повышает вероятность сокрушительного удара\nи общую скорость атаки для вас и вашей группы",
-    "zhCN": "启动时，光环提升您及队友的粉碎性打击几率及总攻击速度"
+    "zhCN": "激活时，光环提升你及队友的粉碎打击几率及总攻击速度"
   },
   {
     "id": 46825,
@@ -13563,7 +13563,7 @@
     "jaJP": "発動中、オーラが自分とパーティーが受けた近接ダメージを\n攻撃者に反射する\n「攻撃者が受けるダメージ」のステータスに応じて物理ダメージが上昇する",
     "ptBR": "Quando ativa, a aura reflete o dano corpo a corpo causado a você\ne ao seu grupo de volta ao atacante\nAumenta o dano físico com base no atributo de dano recebido pelo atacante",
     "ruRU": "Активная аура возвращает полученный вами и вашей группой\nурон в ближнем бою обратно атакующему\nПовышает физический урон в зависимости от показателя 'Атакующий получает урон'",
-    "zhCN": "启动时，光环将您及队友受到的近战伤害反射给攻击者\n根据攻击者承受伤害属性提升物理伤害"
+    "zhCN": "激活时，光环将你及队友受到的近战伤害反射给攻击者\n根据攻击者承受伤害属性提升物理伤害"
   },
   {
     "id": 46826,
@@ -13580,7 +13580,7 @@
     "jaJP": "アクティブ時、攻撃に魔法ダメージを追加し、\n近くの敵の魔法耐性と移動速度を、あなたのアンデッドと\n悪魔に対する総ダメージ量に基づいて低下させます。",
     "ptBR": "Quando ativo, adiciona dano mágico aos ataques e\nreduz a resistência mágica e a velocidade de movimento dos inimigos próximos\ncom base na sua quantidade total de dano a mortos-vivos e demônios.",
     "ruRU": "Активная аура добавляет магический урон к атакам и снижает\nсопротивление магии и скорость передвижения ближайших врагов\nв зависимости от вашего бонуса урона по нежити и демонам",
-    "zhCN": "启动时，攻击附加魔法伤害\n并根据对不死族与恶魔的总伤害，降低附近敌人魔抗与移动速度"
+    "zhCN": "激活时，攻击附加魔法伤害\n并根据对亡灵与恶魔的总伤害，降低附近敌人魔抗与移动速度"
   },
   {
     "id": 46829,
@@ -13750,7 +13750,7 @@
     "jaJP": "原初の力をチャネルして、呪文を唱える能力とダメージの強化を得るが、\nその代償としてあなたの健康が損なわれる。  \nオンとオフを切り替えることができます。",
     "ptBR": "Canalize as forças primordiais para ganhar habilidades de\nfeitiçaria e dano aprimorado à custa do seu bem-estar.\nPode ser ativado e desativado.",
     "ruRU": "Направляет первобытные силы, даруя способность творить заклинания\nи повышенный урон ценой собственного здоровья\nМожно включать и выключать",
-    "zhCN": "引导原初之力，以获得法术施放能力与强化伤害\n但代价是牺牲自身的健康状况\n可随时开启或关闭"
+    "zhCN": "引导原初之力，以获得法术施放能力与强化伤害\n但代价是牺牲自身生命\n可随时开启或关闭"
   },
   {
     "id": 46869,
@@ -14005,7 +14005,7 @@
     "jaJP": "氷の渦を継続的にチャネリングし、  \n敵の冷気への抵抗を弱め、  \n凍った破片に粉砕します。",
     "ptBR": "Canalize continuamente um vórtice giratório de gelo,  \nenfraquecendo a resistência dos seus inimigos ao frio  \nantes de despedaçá-los em pedaços congelados.",
     "ruRU": "Поддерживает кружащийся ледяной вихрь,\nослабляющий сопротивление врагов холоду,\nпрежде чем разбить их на ледяные осколки",
-    "zhCN": "持续引导冰霜漩涡，削弱敌人抗寒，将其冻碎"
+    "zhCN": "持续引导冰霜漩涡，削弱敌人的冰霜抗性，将其冻碎"
   },
   {
     "id": 46953,
@@ -14328,7 +14328,7 @@
     "jaJP": "命中時に標的へと収束する槍の嵐を放つ\n致命打の発生源と重複するダブルダメージを与える確率がある\nジャベリンまたは槍が必要",
     "ptBR": "Libera uma enxurrada de lanças ao atingir que convergem de volta no alvo\nTem chance de causar dano duplo acumulável com fontes de golpe mortal\nRequer uma javelina ou lança",
     "ruRU": "При ударе выпускает шквал копий, сходящихся обратно на цели\nС некоторой вероятностью наносит двойной урон (суммируется со смертельным ударом)\nТребуется дротик или копье",
-    "zhCN": "攻击时释放枪雨，回旋集中于目标\n有几率造成双倍伤害，可与致命一击效果叠加\n需要标枪或长矛类武器"
+    "zhCN": "击中时释放一阵长矛，回旋集中于目标\n有几率造成双倍伤害，可与致命一击效果叠加\n需要标枪或长矛类武器"
   },
   {
     "id": 64412,
@@ -18391,7 +18391,7 @@
     "jaJP": "%s: %+d%% 物理ダメージ係数 ATD から 2 レベルごと",
     "ptBR": "%s: %+d%% Coeficiente de Dano Físico do ATD a cada 2 Níveis",
     "ruRU": "%s: %+d%% к коэффициенту физ. урона от возврата урона за 2 уровня",
-    "zhCN": "%s：每 2 级来自 ATD 的物理伤害系数 %+d%%"
+    "zhCN": "%s：每 2 级来自攻击者受到伤害的物理伤害系数 %+d%%"
   },
   {
     "id": 47183,
@@ -22369,7 +22369,7 @@
     "jaJP": "ATD while Smiting: %+d",
     "ptBR": "ATD enquanto Golpeando: %+d",
     "ruRU": "Возвращаемый урон во время 'Удара щитом': %+d",
-    "zhCN": "在施展重击时的 ATD：%+d"
+    "zhCN": "重击时攻击者受到伤害加成：%+d"
   },
   {
     "id": 50178,
@@ -22895,7 +22895,7 @@
     "plPL": "Teleportuj do docelowej lokalizacji, zadając niszczycielskie obrażenia\nzimnem otaczającym wrogom i zamrażając je.\nTen czar ignoruje limit redukcji czasu odnowienia.\nZyskuje bonus do obrażeń synergii z wszystkich bezpośrednich czarów zadających obrażenia zimnem.",
     "ptBR": "Teleporte para o local alvo, causando dano devastador\nde frio aos inimigos ao redor e os congelando.  \nEste feitiço ignora o limite de redução de tempo de recarga.  \nGanha bônus de dano de sinergia de todos os feitiços de frio que causam dano direto.",
     "ruRU": "Переносит вас в указанную точку, нанося сокрушительный\nурон от холода окружающим врагам и замораживая их\nИгнорирует предел сокращения времени восстановления\nПолучает бонус к урону от всех заклинаний холода прямого действия",
-    "zhCN": "传送至目标位置，对周围敌人造成毁灭性寒冷伤害并冻结\n此法术忽略冷却缩减上限\n从所有直接寒冷伤害法术获取协同伤害加成",
+    "zhCN": "传送至目标位置，对周围敌人造成毁灭性冰霜伤害并冻结\n此法术忽略冷却缩减上限\n从所有直接冰霜伤害法术获取协同伤害加成",
     "zhTW": "傳送到目標位置，對周圍敵人造成\n毀滅性的冰冷傷害並使其凍結  \n此法術忽略冷卻時間減少上限  \n從所有直接造成冰冷傷害的法術獲得協同傷害加成"
   },
   {
@@ -24664,7 +24664,7 @@
     "jaJP": "空中にジャンプして目標地点に着地し、\n影響を受けた敵の抵抗力を下げる手裏剣ノヴァを放つ  \nクールダウンはどの手段でも短縮できません",
     "ptBR": "Salte para o ar e aterrisse no local alvo,  \nliberando uma nova de shurikens que reduz as resistências dos inimigos impactados.  \nO tempo de recarga não pode ser reduzido de nenhuma forma.",
     "ruRU": "Подпрыгивает в воздух и приземляется в указанной точке,\nвыпуская кольцо сюрикенов, снижающее сопротивления пораженных врагов\nВремя восстановления нельзя сократить никакими способами",
-    "zhCN": "跳入空中并降落在目标位置，\n释放手里剑新星，降低命中敌人的抗性\n却时间无法以任何方式缩短"
+    "zhCN": "跳入空中并降落在目标位置，\n释放手里剑新星，降低命中敌人的抗性\n冷却时间无法以任何方式缩短"
   },
   {
     "id": 50350,
@@ -25327,7 +25327,7 @@
     "plPL": "Skorzystaj z mocy wszechświata, dając swoim zaklęciom szansę\nna krytyczne trafienie kosztem twojego dobrostanu.\nMożna włączyć i wyłączyć",
     "ptBR": "Aproveite o poder do universo, concedendo a seus feitiços uma\nchance de acerto crítico às custas do seu bem-estar.  \nPode ser ativado e desativado.",
     "ruRU": "Черпает силу вселенной, даруя вашим заклинаниям вероятность\nнанести критический удар ценой собственного здоровья.\nМожно включать и выключать",
-    "zhCN": "汲取宇宙之力，使你的法术有机会造成致命一击，\n但会以自身状态为代价。\n可切换开启或关闭"
+    "zhCN": "汲取宇宙之力，使你的法术有机会造成致命一击，\n但会以自身生命为代价。\n可切换开启或关闭"
   },
   {
     "id": 50394,
@@ -27010,7 +27010,7 @@
     "jaJP": "地獄から2つの氷のオーブを解き放ち、移動中に\n氷の炎の軌跡を残す。オーブは定期的にあなたに向かって振動する\n直接ダメージを与えるすべての冷気呪文から相乗効果によるダメージボーナスを獲得する",
     "ptBR": "Libere dois orbes gélidos do inferno, deixando rastros de fogos gélidos\nenquanto viajam. O orbe oscila periodicamente em sua direção\nGanha bônus de sinergia de dano de todos os feitiços de gelo de dano direto",
     "ruRU": "Выпускает из Преисподней две ледяные сферы, оставляющие в полете\nследы морозного пламени. Сферы периодически возвращаются к вам\nПолучает бонус к урону от всех заклинаний холода прямого действия",
-    "zhCN": "从地狱释放两个冰霜法球，移动时留下冰火轨迹。\n法球会定期向你摇摆\n从所有造成直接伤害的冰霜技能中获得协同伤害加成"
+    "zhCN": "从地狱释放两个冰霜法球，移动时留下冰霜火焰轨迹。\n法球会定期向你摇摆\n从所有造成直接伤害的冰霜技能中获得协同伤害加成"
   },
   {
     "id": 50496,

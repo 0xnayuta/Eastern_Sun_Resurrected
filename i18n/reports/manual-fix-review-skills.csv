@@ -1,0 +1,46 @@
+﻿file,key,field,value,note
+skills.json,ApocalypseLongDesc,zhCN,"创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人对末日伤害的火焰抗性，持续 5 秒",补 5 秒
+skills.json,ApocalypseShortDesc,zhCN,"创造一个五芒星，将所有敌人吞没在地狱烈火中
+降低敌人对末日伤害的火焰抗性，持续 5 秒",补 5 秒
+skills.json,skillld58,zhCN,"创造出魔法护盾，当你受到伤害时
+将消耗法力而非生命
+毒素仍会伤害生命",补毒素句
+skills.json,Skillld265,zhCN,"创造出一片阴影，遮蔽附近的敌人
+暂时降低他们的防御值与物理抗性",补物理抗性
+skills.json,shadowdescent23,zhCN,"跳入空中并降落在目标位置，
+释放手里剑新星，降低命中敌人的抗性
+冷却时间无法以任何方式缩短",缺字
+skills.json,shockarmor3,zhCN,"增加你的闪电穿透、
+防御值和基础攻击与移动速度",defense rating
+skills.json,Skillld364,zhCN,"击中时释放一阵长矛，回旋集中于目标
+有几率造成双倍伤害，可与致命一击效果叠加
+需要标枪或长矛类武器",on striking
+skills.json,blessedaim23,zhCN,激活时，光环提升您及队友的粉碎打击几率及总攻击速度,术语
+skills.json,thorns23,zhCN,"激活时，光环将您及队友受到的近战伤害反射给攻击者
+根据攻击者承受伤害属性提升物理伤害",aura
+skills.json,vigorlong3,zhCN,"激活时，光环提升你及队友的耐力恢复速度、最大耐力及移动速度
+根据总耐力提升金币及魔法物品掉落",aura+您
+skills.json,sanctuary23,zhCN,"激活时，攻击附加魔法伤害
+并根据对亡灵与恶魔的总伤害，降低附近敌人魔抗与移动速度",undead
+skills.json,iceblink23,zhCN,"传送至目标位置，对周围敌人造成毁灭性冰霜伤害并冻结
+此法术忽略冷却缩减上限
+从所有直接冰霜伤害法术获取协同伤害加成",cold
+skills.json,whirlpool3,zhCN,持续引导冰霜漩涡，削弱敌人的冰霜抗性，将其冻碎,cold resist
+skills.json,hellpendulum23,zhCN,"从地狱释放两个冰霜法球，移动时留下冰霜火焰轨迹。
+法球会定期向你摇摆
+从所有造成直接伤害的冰霜技能中获得协同伤害加成",icy fires
+skills.json,Skillld243,zhCN,当处于狼人或熊形态时，狂怒持续 3 秒，根据当前的野性狂暴或猛槌充能数量增加总物理伤害。,Maul
+skills.json,skillld97,zhCN,"用盾牌猛击敌人，暂时让对手击晕
+协同作用的加成效果会持续一小段时间",stun
+skills.json,skillld146,zhCN,"唤起上古之怒，在战斗中召唤他们的
+灵魂，追击敌人以摧毁他们",重复
+skills.json,ancientscall3,zhCN,以上古之怒吼叫，降低附近敌人的元素和魔法抗性,ancients
+skills.json,smitethornssynergydesc,zhCN,重击时攻击者受到伤害加成：%+d,ATD
+skills.json,thornsdamagesynergy,zhCN,%s：每 2 级来自攻击者受到伤害的物理伤害系数 %+d%%,ATD
+skills.json,elementalfury3,zhCN,"引导原初之力，以获得法术施放能力与强化伤害
+但代价是牺牲自身生命
+可随时开启或关闭",wellbeing
+skills.json,poweroverwhelming23,zhCN,"汲取宇宙之力，使你的法术有机会造成致命一击，
+但会以自身生命为代价。
+可切换开启或关闭",wellbeing
