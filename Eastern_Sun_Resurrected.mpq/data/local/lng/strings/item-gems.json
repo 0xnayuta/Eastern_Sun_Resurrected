@@ -625,7 +625,7 @@
     "plPL": "ÿc;Zerwany Ametyst",
     "ptBR": "ÿc;Ametista Lascada",
     "ruRU": "ÿc;Надколотый аметист",
-    "zhCN": "ÿc;碎裂的紫水晶",
+    "zhCN": "ÿc;碎裂的紫宝石",
     "zhTW": "ÿc;碎裂的紫水晶"
   },
   {
@@ -642,7 +642,7 @@
     "plPL": "ÿc9Oszlifowany Topaz",
     "ptBR": "ÿc9Topázio Lascado",
     "ruRU": "ÿc9Надколотый топаз",
-    "zhCN": "ÿc9碎裂的黄玉",
+    "zhCN": "ÿc9碎裂的黄宝石",
     "zhTW": "ÿc9碎裂的黃玉"
   },
   {
@@ -659,7 +659,7 @@
     "plPL": "ÿcQOszlifowany Szafir",
     "ptBR": "ÿcQSafira Lascada",
     "ruRU": "ÿcQНадколотый сапфир",
-    "zhCN": "ÿcQ碎蓝宝石",
+    "zhCN": "ÿcQ碎裂的蓝宝石",
     "zhTW": "ÿcQ碎藍寶石"
   },
   {
@@ -676,7 +676,7 @@
     "plPL": "ÿc2Oszlifowany Szmaragd",
     "ptBR": "ÿc2Esmeralda Lascada",
     "ruRU": "ÿc2Надколотый изумруд",
-    "zhCN": "ÿc2碎裂的翡翠",
+    "zhCN": "ÿc2碎裂的绿宝石",
     "zhTW": "ÿc2碎綠寶石"
   },
   {
@@ -711,7 +711,7 @@
     "jaJP": "欠けたダイヤモンド",
     "ptBR": "Diamante Lascado",
     "ruRU": "Надколотый алмаз",
-    "zhCN": "碎钻石"
+    "zhCN": "碎裂的钻石"
   },
   {
     "id": 2277,
@@ -728,7 +728,7 @@
     "jaJP": "ÿcN欠けた頭骨",
     "ptBR": "ÿcNCráneo Lascado",
     "ruRU": "ÿcNНадколотый череп",
-    "zhCN": "ÿcN碎裂的头骨"
+    "zhCN": "ÿcN碎裂的头骨宝石"
   },
   {
     "id": 40008,
@@ -931,7 +931,7 @@
     "plPL": "ÿc;Zniekształcony Ametyst",
     "ptBR": "ÿc;Ametista Imperfeita",
     "ruRU": "ÿc;Мутный аметист",
-    "zhCN": "ÿc;缺陷的紫水晶",
+    "zhCN": "ÿc;有瑕疵的紫宝石",
     "zhTW": "ÿc;瑕疵紫水晶"
   },
   {
@@ -948,7 +948,7 @@
     "plPL": "ÿc9Złoty Topaz",
     "ptBR": "ÿc9Topázio Imperfeito",
     "ruRU": "ÿc9Мутный топаз",
-    "zhCN": "ÿc9瑕疵黄玉",
+    "zhCN": "ÿc9有瑕疵的黄宝石",
     "zhTW": "ÿc9瑕疵黃玉"
   },
   {
@@ -965,7 +965,7 @@
     "plPL": "ÿcQZdefektowany Szafir",
     "ptBR": "ÿcQSafira Imperfeita",
     "ruRU": "ÿcQМутный сапфир",
-    "zhCN": "ÿcQ缺陷蓝宝石",
+    "zhCN": "ÿcQ有瑕疵的蓝宝石",
     "zhTW": "ÿcQ瑕疵藍寶石"
   },
   {
@@ -982,7 +982,7 @@
     "plPL": "ÿc2Zgniły Szmaragd",
     "ptBR": "ÿc2Esmeralda Imperfeita",
     "ruRU": "ÿc2Мутный изумруд",
-    "zhCN": "ÿc2瑕疵翡翠",
+    "zhCN": "ÿc2有瑕疵的绿宝石",
     "zhTW": "ÿc2瑕疵翡翠"
   },
   {
@@ -999,7 +999,7 @@
     "plPL": "ÿc1Zniekształcony Rubin",
     "ptBR": "ÿc1Rubí Imperfeito",
     "ruRU": "ÿc1Мутный рубин",
-    "zhCN": "ÿc1缺陷红宝石",
+    "zhCN": "ÿc1有瑕疵的红宝石",
     "zhTW": "ÿc1瑕疵紅寶石"
   },
   {
@@ -1017,7 +1017,7 @@
     "jaJP": "欠陥のダイヤモンド",
     "ptBR": "Diamante Imperfeito",
     "ruRU": "Мутный алмаз",
-    "zhCN": "瑕疵钻石"
+    "zhCN": "有瑕疵的钻石"
   },
   {
     "id": 2278,
@@ -1034,7 +1034,7 @@
     "jaJP": "ÿcN欠陥の頭蓋骨",
     "ptBR": "ÿcNCráneo Imperfeito",
     "ruRU": "ÿcNТреснувший череп",
-    "zhCN": "ÿcN缺陷骷髅"
+    "zhCN": "ÿcN有瑕疵的头骨宝石"
   },
   {
     "id": 40009,
@@ -1050,7 +1050,7 @@
     "plPL": "ÿc5Zniekształcony Obsidian",
     "ptBR": "ÿc5Obsidiana Imperfeita",
     "ruRU": "ÿc5Мутный обсидиан",
-    "zhCN": "ÿc5瑕疵黑曜石",
+    "zhCN": "ÿc5有瑕疵的黑曜石",
     "zhTW": "ÿc5瑕疵黑曜石"
   },
   {
@@ -1254,7 +1254,7 @@
     "plPL": "ÿc;Nieskazitelny Ametyst",
     "ptBR": "ÿc;Ametista Perfeita",
     "ruRU": "ÿc;Безупречный аметист",
-    "zhCN": "ÿc;完美紫水晶",
+    "zhCN": "ÿc;无瑕的紫宝石",
     "zhTW": "ÿc;完美紫水晶"
   },
   {
@@ -1271,7 +1271,7 @@
     "plPL": "ÿc9Nieskazitelny Topaz",
     "ptBR": "ÿc9Topázio Perfeito",
     "ruRU": "ÿc9Безупречный топаз",
-    "zhCN": "ÿc9完美黄玉",
+    "zhCN": "ÿc9无瑕的黄宝石",
     "zhTW": "ÿc9完美黃玉"
   },
   {
@@ -1288,7 +1288,7 @@
     "plPL": "ÿcQNieskazitelny Szafir",
     "ptBR": "ÿcQSafira Perfeita",
     "ruRU": "ÿcQБезупречный сапфир",
-    "zhCN": "ÿcQ完美蓝宝石",
+    "zhCN": "ÿcQ无瑕的蓝宝石",
     "zhTW": "ÿcQ完美藍寶石"
   },
   {
@@ -1305,7 +1305,7 @@
     "plPL": "ÿc2Nieskazitelny Szmaragd",
     "ptBR": "ÿc2Esmeralda Perfeita",
     "ruRU": "ÿc2Безупречный изумруд",
-    "zhCN": "ÿc2完美翡翠",
+    "zhCN": "ÿc2无瑕的绿宝石",
     "zhTW": "ÿc2完美綠寶石"
   },
   {
@@ -1322,7 +1322,7 @@
     "plPL": "ÿc1Nieskazitelny Rubin",
     "ptBR": "ÿc1Rubí Perfeito",
     "ruRU": "ÿc1Безупречный рубин",
-    "zhCN": "ÿc1完美红宝石",
+    "zhCN": "ÿc1无瑕的红宝石",
     "zhTW": "ÿc1完美紅寶石"
   },
   {
@@ -1340,7 +1340,7 @@
     "jaJP": "完璧なダイヤモンド",
     "ptBR": "Diamante Perfeito",
     "ruRU": "Безупречный алмаз",
-    "zhCN": "完美的钻石"
+    "zhCN": "无瑕的钻石"
   },
   {
     "id": 2280,
@@ -1357,7 +1357,7 @@
     "jaJP": "ÿcN完璧な頭骨",
     "ptBR": "ÿcNCráneo Perfeito",
     "ruRU": "ÿcNБезупречный череп",
-    "zhCN": "ÿcN完美头骨"
+    "zhCN": "ÿcN无瑕疵的头骨宝石"
   },
   {
     "id": 40002,
@@ -1373,7 +1373,7 @@
     "plPL": "ÿc;Perfekcyjny Ametyst",
     "ptBR": "ÿc;Ametista Perfeita",
     "ruRU": "ÿc;Совершенный аметист",
-    "zhCN": "ÿc;完美紫水晶",
+    "zhCN": "ÿc;完美的紫宝石",
     "zhTW": "ÿc;完美紫水晶"
   },
   {
@@ -1390,7 +1390,7 @@
     "plPL": "ÿc9Perfekcyjny Topaz",
     "ptBR": "ÿc9Topázio Perfeito",
     "ruRU": "ÿc9Совершенный топаз",
-    "zhCN": "ÿc9完美黄玉",
+    "zhCN": "ÿc9完美的黄宝石",
     "zhTW": "ÿc9完美黃玉"
   },
   {
@@ -1407,7 +1407,7 @@
     "plPL": "ÿcQPerfekcyjny Szafir",
     "ptBR": "ÿcQSafira Perfeita",
     "ruRU": "ÿcQСовершенный сапфир",
-    "zhCN": "ÿcQ完美蓝宝石",
+    "zhCN": "ÿcQ完美的蓝宝石",
     "zhTW": "ÿcQ完美藍寶石"
   },
   {
@@ -1424,7 +1424,7 @@
     "plPL": "ÿc2Perfekcyjny Szmaragd",
     "ptBR": "ÿc2Esmeralda Perfeita",
     "ruRU": "ÿc2Совершенный изумруд",
-    "zhCN": "ÿc2完美翡翠",
+    "zhCN": "ÿc2完美的绿宝石",
     "zhTW": "ÿc2完美綠寶石"
   },
   {
@@ -1441,7 +1441,7 @@
     "plPL": "ÿc1Perfekcyjny Rubin",
     "ptBR": "ÿc1Rubí Perfeito",
     "ruRU": "ÿc1Совершенный рубин",
-    "zhCN": "ÿc1完美红宝石",
+    "zhCN": "ÿc1完美的红宝石",
     "zhTW": "ÿc1完美紅寶石"
   },
   {
@@ -1458,7 +1458,7 @@
     "plPL": "Perfekcyjny Diament",
     "ptBR": "Diamante Perfeito",
     "ruRU": "Совершенный алмаз",
-    "zhCN": "完美钻石",
+    "zhCN": "完美的钻石",
     "zhTW": "完美鑽石"
   },
   {
@@ -1475,7 +1475,7 @@
     "plPL": "ÿc5Nieskazitelny Obsidian",
     "ptBR": "ÿc5Obsidiana Impecável",
     "ruRU": "ÿc5Безупречный обсидиан",
-    "zhCN": "ÿc5完美黑曜石",
+    "zhCN": "ÿc5无瑕的黑曜石",
     "zhTW": "ÿc5完美黑曜石"
   },
   {
@@ -1492,7 +1492,7 @@
     "plPL": "ÿc5Perfekcyjny Obsidian",
     "ptBR": "ÿc5Obsidiana Perfeita",
     "ruRU": "ÿc5Совершенный обсидиан",
-    "zhCN": "ÿc5完美黑曜石",
+    "zhCN": "ÿc5完美的黑曜石",
     "zhTW": "ÿc5完美黑曜石"
   },
   {
@@ -1509,7 +1509,7 @@
     "plPL": "ÿcNPerfekcyjna Czaszka",
     "ptBR": "ÿcNCráneo Perfeito",
     "ruRU": "ÿcNСовершенный череп",
-    "zhCN": "ÿcN完美骷髅",
+    "zhCN": "ÿcN完美的头骨宝石",
     "zhTW": "ÿcN完美骷髏頭"
   },
   {
@@ -1544,7 +1544,7 @@
     "jaJP": "パーフェクトアメジスト (6パック)",
     "ptBR": "Ametista Perfeita (Pacote de 6)",
     "ruRU": "Совершенный аметист (6 шт.)",
-    "zhCN": "完美紫宝石（6 件装）"
+    "zhCN": "完美的紫宝石（6 块装）"
   },
   {
     "id": 61301,
@@ -1561,7 +1561,7 @@
     "jaJP": "完璧なトパーズ (6個パック)",
     "ptBR": "Topázio Perfeito (Pacote de 6)",
     "ruRU": "Совершенный топаз (6 шт.)",
-    "zhCN": "完美黄宝石（6 块装）"
+    "zhCN": "完美的黄宝石（6 块装）"
   },
   {
     "id": 61302,
@@ -1578,7 +1578,7 @@
     "jaJP": "完璧なサファイア (6個パック)",
     "ptBR": "Sapphire Perfeito (Pacote de 6)",
     "ruRU": "Совершенный сапфир (6 шт.)",
-    "zhCN": "完美蓝宝石（6 件装）"
+    "zhCN": "完美的蓝宝石（6 块装）"
   },
   {
     "id": 61303,
@@ -1595,7 +1595,7 @@
     "jaJP": "パーフェクトエメラルド (6個パック)",
     "ptBR": "Esmeralda Perfeita (Pacote de 6)",
     "ruRU": "Совершенный изумруд (6 шт.)",
-    "zhCN": "完美绿宝石（6 件装）"
+    "zhCN": "完美的绿宝石（6 块装）"
   },
   {
     "id": 61304,
@@ -1612,7 +1612,7 @@
     "jaJP": "パーフェクトルビー (6個パック)",
     "ptBR": "Rubiná Perfeito (Pacote de 6)",
     "ruRU": "Совершенный рубин (6 шт.)",
-    "zhCN": "完美红宝石（6 件装）"
+    "zhCN": "完美的红宝石（6 块装）"
   },
   {
     "id": 61305,
@@ -1629,7 +1629,7 @@
     "jaJP": "パーフェクトダイヤモンド (6パック)",
     "ptBR": "Diamante Perfeito (Pacote de 6)",
     "ruRU": "Совершенный алмаз (6 шт.)",
-    "zhCN": "完美钻石（6 件装）"
+    "zhCN": "完美的钻石（6 块装）"
   },
   {
     "id": 61306,
@@ -1646,7 +1646,7 @@
     "jaJP": "パーフェクトスカル (6パック)",
     "ptBR": "Cráneo Perfeito (Pacote de 6)",
     "ruRU": "Совершенный череп (6 шт.)",
-    "zhCN": "完美骷髅石（6 件装）"
+    "zhCN": "完美的头骨宝石（6 块装）"
   },
   {
     "id": 61307,
@@ -1663,6 +1663,6 @@
     "jaJP": "完璧なオブシディアン (6パック)",
     "ptBR": "Obsidiana Perfeita (Pacote de 6)",
     "ruRU": "Совершенный обсидиан (6 шт.)",
-    "zhCN": "完美黑曜石（6 件装）"
+    "zhCN": "完美的黑曜石（6 块装）"
   }
 ]
