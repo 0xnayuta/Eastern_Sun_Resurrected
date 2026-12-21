@@ -102,16 +102,27 @@ official_only    2877
 
 ## 5. 术语表 `glossary.csv`
 
-字段：`key,enUS,official_zhCN,esr_zhCN,status,match,note`
+字段：`key,enUS,official_zhCN,esr_zhCN,match,decision,status,note`
 
-`status`：
+| 列 | 含义 |
+|---|---|
+| `match` | 现状：`SAME` 当前值与官方一致；`DIFF` 不一致 |
+| `decision` | 取舍：`official` 采用官方；`esr` 有意保留现值；`retranslate` mod 新增/改名自译；`pending` 待决策 |
+| `status` | `locked` 已定必须遵守；`provisional` 待评审 |
 
-- `locked`：已确认且当前值与官方一致，必须遵守；
-- `provisional`：待评审（含 mod 改名、mod 新增技能）。
+刷新命令（从当前字符串回填 `esr_zhCN`、`match`、`decision`）：
 
-`match` 为 `SAME`/`DIFF`，表示 ESR 当前值与官方是否一致。
+```bash
+python tools/i18n_glossary_sync.py --apply
+```
 
-当前 157 条，按 `note` 分类：
+`decision` 判定规则：`SAME` → `official`；mod 新增/改名 → `retranslate`；`DIFF` 且条目级已在 `overrides.csv` 登记 → `esr`；其余 `pending`。
+
+`overrides.csv` 与 `glossary.csv` 分工：前者是条目级证据（file + key + reason），后者是术语级决策，一个术语影响多条时只记一次。
+
+当前 157 条：`match` 为 SAME 127、DIFF 30；`decision` 为 official 127、retranslate 28、esr 2。
+
+按 `note` 分类：
 
 | note | 条数 | 说明 |
 |---|---|---|
