@@ -7935,7 +7935,7 @@
     "plPL": "ÿc2Cześć Rune",
     "ptBR": "ÿc2Oi Rune",
     "ruRU": "ÿc2Руна Хи",
-    "zhCN": "ÿc2嗨 符文",
+    "zhCN": "希 符文",
     "zhTW": "ÿc2嗨 符文"
   },
   {
@@ -7952,7 +7952,7 @@
     "plPL": "ÿc2Mo Runy",
     "ptBR": "ÿc2Mo Rune",
     "ruRU": "ÿc2Руна Мо",
-    "zhCN": "ÿc2摩符",
+    "zhCN": "摩 符文",
     "zhTW": "ÿc2摩符"
   },
   {
@@ -7969,7 +7969,7 @@
     "plPL": "ÿc4Brak runy",
     "ptBR": "ÿc4Sem Runa",
     "ruRU": "ÿc4Руна Но",
-    "zhCN": "ÿc4没有符文",
+    "zhCN": "诺 符文",
     "zhTW": "ÿc4沒有符文"
   },
   {
@@ -8003,7 +8003,7 @@
     "plPL": "ÿc4Runa Ro",
     "ptBR": "ÿc4Rune Ro",
     "ruRU": "ÿc4Руна Ро",
-    "zhCN": "ÿc4罗符",
+    "zhCN": "罗 符文",
     "zhTW": "ÿc4羅符"
   },
   {
@@ -8020,7 +8020,7 @@
     "plPL": "ÿc4Runy So",
     "ptBR": "ÿc4Runa So",
     "ruRU": "ÿc4Руна Со",
-    "zhCN": "ÿc4索 rune",
+    "zhCN": "索 符文",
     "zhTW": "ÿc4索 rune"
   },
   {
@@ -8054,7 +8054,7 @@
     "plPL": "ÿc4Nie Runa",
     "ptBR": "ÿc4Rune Ne",
     "ruRU": "ÿc4Руна Не",
-    "zhCN": "ÿc4尼符",
+    "zhCN": "尼 符文",
     "zhTW": "ÿc4聖符文"
   },
   {
@@ -8088,7 +8088,7 @@
     "plPL": "ÿc;Runy",
     "ptBR": "ÿc;A Runa",
     "ruRU": "ÿc;Руна Хе",
-    "zhCN": "ÿc;赫 rune",
+    "zhCN": "赫 符文",
     "zhTW": "ÿc;赫 rune"
   },
   {
@@ -8105,7 +8105,7 @@
     "plPL": "ÿc;Rune Nu",
     "ptBR": "ÿc;Runa Nu",
     "ruRU": "ÿc;Руна Ну",
-    "zhCN": "ÿc;怒符",
+    "zhCN": "怒 符文",
     "zhTW": "ÿc;努符"
   },
   {
@@ -8139,7 +8139,7 @@
     "plPL": "El Runy",
     "ptBR": "El Runa",
     "ruRU": "Руна Эл",
-    "zhCN": "El 符文",
+    "zhCN": "艾尔符文",
     "zhTW": "El 符文"
   },
   {
@@ -8156,7 +8156,7 @@
     "plPL": "Eld Runy",
     "ptBR": "Eld Runas",
     "ruRU": "Руна Элд",
-    "zhCN": "Eld 符文",
+    "zhCN": "艾德符文",
     "zhTW": "Eld 符文"
   },
   {
@@ -8173,7 +8173,7 @@
     "plPL": "Nef Runy",
     "ptBR": "Nef Runas",
     "ruRU": "Руна Неф",
-    "zhCN": "Nef 符文",
+    "zhCN": "奈夫符文",
     "zhTW": "Nef 符文"
   },
   {
@@ -8190,7 +8190,7 @@
     "plPL": "Eth Runy",
     "ptBR": "Eth Runas",
     "ruRU": "Руна Эт",
-    "zhCN": "Eth 符文",
+    "zhCN": "艾斯符文",
     "zhTW": "Eth 符文"
   },
   {
@@ -8207,7 +8207,7 @@
     "plPL": "Ith Runy",
     "ptBR": "Ith Runas",
     "ruRU": "Руна Ит",
-    "zhCN": "Ith 符文",
+    "zhCN": "伊司符文",
     "zhTW": "Ith 符文"
   },
   {
@@ -8224,7 +8224,7 @@
     "plPL": "Tal Runy",
     "ptBR": "Tal Runas",
     "ruRU": "Руна Тал",
-    "zhCN": "Tal 符文",
+    "zhCN": "塔尔符文",
     "zhTW": "Tal 符文"
   },
   {
@@ -8241,7 +8241,7 @@
     "plPL": "Ral Runy",
     "ptBR": "Ral Runas",
     "ruRU": "Руна Рал",
-    "zhCN": "Ral 符文",
+    "zhCN": "拉尔符文",
     "zhTW": "Ral 符文"
   },
   {
@@ -8258,7 +8258,7 @@
     "plPL": "Ort Runy",
     "ptBR": "Ort Runas",
     "ruRU": "Руна Орт",
-    "zhCN": "Ort 符文",
+    "zhCN": "欧特符文",
     "zhTW": "Ort 符文"
   },
   {
@@ -8275,7 +8275,7 @@
     "plPL": "Thul Runy",
     "ptBR": "Thul Runas",
     "ruRU": "Руна Тул",
-    "zhCN": "Thul 符文",
+    "zhCN": "图尔符文",
     "zhTW": "Thul 符文"
   },
   {
@@ -8292,7 +8292,7 @@
     "plPL": "Amn Runy",
     "ptBR": "Amn Runas",
     "ruRU": "Руна Амн",
-    "zhCN": "Amn 符文",
+    "zhCN": "安姆符文",
     "zhTW": "Amn 符文"
   },
   {
@@ -8309,7 +8309,7 @@
     "plPL": "Sol Runy",
     "ptBR": "Sol Runas",
     "ruRU": "Руна Сол",
-    "zhCN": "Sol 符文",
+    "zhCN": "索尔符文",
     "zhTW": "Sol 符文"
   },
   {
@@ -8326,7 +8326,7 @@
     "plPL": "Dol Rune",
     "ptBR": "Dol Runas",
     "ruRU": "Руна Дол",
-    "zhCN": "Dol 符文",
+    "zhCN": "多尔符文",
     "zhTW": "Dol 符文"
   },
   {
@@ -8343,7 +8343,7 @@
     "plPL": "Hel Runy",
     "ptBR": "Hel Runas",
     "ruRU": "Руна Хел",
-    "zhCN": "Hel 符文",
+    "zhCN": "海尔符文",
     "zhTW": "Hel 符文"
   },
   {
@@ -8360,7 +8360,7 @@
     "plPL": "Io Runy",
     "ptBR": "Io Runas",
     "ruRU": "Руна Ио",
-    "zhCN": "Io 符文",
+    "zhCN": "艾欧符文",
     "zhTW": "Io 符文"
   },
   {
@@ -8377,7 +8377,7 @@
     "plPL": "Lum Runy",
     "ptBR": "Lum Runas",
     "ruRU": "Руна Лум",
-    "zhCN": "Lum 符文",
+    "zhCN": "卢姆符文",
     "zhTW": "Lum 符文"
   },
   {
@@ -8394,7 +8394,7 @@
     "plPL": "Ko Runy",
     "ptBR": "Ko Runas",
     "ruRU": "Руна Ко",
-    "zhCN": "Ko 符文",
+    "zhCN": "科符文",
     "zhTW": "Ko 符文"
   },
   {
@@ -8411,7 +8411,7 @@
     "plPL": "Fal Runy",
     "ptBR": "Fal Runas",
     "ruRU": "Руна Фал",
-    "zhCN": "Fal 符文",
+    "zhCN": "法尔符文",
     "zhTW": "Fal 符文"
   },
   {
@@ -8428,7 +8428,7 @@
     "plPL": "Lem Runy",
     "ptBR": "Lem Runas",
     "ruRU": "Руна Лем",
-    "zhCN": "Lem 符文",
+    "zhCN": "兰姆符文",
     "zhTW": "Lem 符文"
   },
   {
@@ -8445,7 +8445,7 @@
     "plPL": "Pul Runy",
     "ptBR": "Pul Runas",
     "ruRU": "Руна Пул",
-    "zhCN": "Pul 符文",
+    "zhCN": "普尔符文",
     "zhTW": "Pul 符文"
   },
   {
@@ -8462,7 +8462,7 @@
     "plPL": "Um Runy",
     "ptBR": "Um Runas",
     "ruRU": "Руна Ум",
-    "zhCN": "Um 符文",
+    "zhCN": "乌姆符文",
     "zhTW": "Um 符文"
   },
   {
@@ -8479,7 +8479,7 @@
     "plPL": "Ist Runy",
     "ptBR": "Ist Runas",
     "ruRU": "Руна Ист",
-    "zhCN": "Ist 符文",
+    "zhCN": "伊司特符文",
     "zhTW": "Ist 符文"
   },
   {
@@ -8496,7 +8496,7 @@
     "plPL": "Gul Runy",
     "ptBR": "Gul Runas",
     "ruRU": "Руна Гул",
-    "zhCN": "Gul 符文",
+    "zhCN": "古尔符文",
     "zhTW": "Gul 符文"
   },
   {
@@ -8513,7 +8513,7 @@
     "plPL": "Vex Runy",
     "ptBR": "Vex Runas",
     "ruRU": "Руна Векс",
-    "zhCN": "Vex 符文",
+    "zhCN": "伐克斯符文",
     "zhTW": "Vex 符文"
   },
   {
@@ -8530,7 +8530,7 @@
     "plPL": "Ohm Runy",
     "ptBR": "Ohm Runas",
     "ruRU": "Руна Ом",
-    "zhCN": "Ohm 符文",
+    "zhCN": "欧姆符文",
     "zhTW": "Ohm 符文"
   },
   {
@@ -8547,7 +8547,7 @@
     "plPL": "Lo Runy",
     "ptBR": "Lo Runas",
     "ruRU": "Руна Ло",
-    "zhCN": "Lo 符文",
+    "zhCN": "罗符文",
     "zhTW": "Lo 符文"
   },
   {
@@ -8564,7 +8564,7 @@
     "plPL": "Sur Runy",
     "ptBR": "Sur Runas",
     "ruRU": "Руна Сур",
-    "zhCN": "Sur 符文",
+    "zhCN": "瑟符文",
     "zhTW": "Sur 符文"
   },
   {
@@ -8581,7 +8581,7 @@
     "plPL": "Ber Runy",
     "ptBR": "Ber Runas",
     "ruRU": "Руна Бер",
-    "zhCN": "Ber 符文",
+    "zhCN": "贝符文",
     "zhTW": "Ber 符文"
   },
   {
@@ -8598,7 +8598,7 @@
     "plPL": "Jah Runy",
     "ptBR": "Jah Runas",
     "ruRU": "Руна Джа",
-    "zhCN": "Jah 符文",
+    "zhCN": "扎哈符文",
     "zhTW": "Jah 符文"
   },
   {
@@ -8615,7 +8615,7 @@
     "plPL": "Cham Runy",
     "ptBR": "Cham Runas",
     "ruRU": "Руна Чам",
-    "zhCN": "Cham 符文",
+    "zhCN": "查姆符文",
     "zhTW": "Cham 符文"
   },
   {
@@ -8837,7 +8837,7 @@
     "jaJP": "ÿcN天のルーン",
     "ptBR": "ÿcNRuna do Paraíso",
     "ruRU": "ÿcNРуна Неба",
-    "zhCN": "ÿcN天符"
+    "zhCN": "天之符文"
   },
   {
     "id": 46795,
@@ -8870,7 +8870,7 @@
     "plPL": "ÿc;Runa Su",
     "ptBR": "ÿc;Runa Su",
     "ruRU": "ÿc;Руна Су",
-    "zhCN": "ÿc;苏符",
+    "zhCN": "苏 符文",
     "zhTW": "ÿc;蘇魯恩"
   },
   {
@@ -8887,7 +8887,7 @@
     "plPL": "Tir Runy",
     "ptBR": "Tir Runas",
     "ruRU": "Руна Тир",
-    "zhCN": "Tir 符文",
+    "zhCN": "提尔符文",
     "zhTW": "Tir 符文"
   },
   {
@@ -8904,7 +8904,7 @@
     "plPL": "Shael Runy",
     "ptBR": "Shael Runas",
     "ruRU": "Руна Шаэл",
-    "zhCN": "Shael 符文",
+    "zhCN": "沙伊符文",
     "zhTW": "Shael 符文"
   },
   {
@@ -8921,7 +8921,7 @@
     "plPL": "Mal Runy",
     "ptBR": "Mal Runas",
     "ruRU": "Руна Мал",
-    "zhCN": "Mal 符文",
+    "zhCN": "玛尔符文",
     "zhTW": "Mal 符文"
   },
   {
@@ -8938,7 +8938,7 @@
     "plPL": "Zod Runy",
     "ptBR": "Zod Runas",
     "ruRU": "Руна Зод",
-    "zhCN": "Zod 符文",
+    "zhCN": "佐德符文",
     "zhTW": "Zod 符文"
   },
   {

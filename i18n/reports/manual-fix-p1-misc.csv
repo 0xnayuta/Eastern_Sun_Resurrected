@@ -1,0 +1,21 @@
+﻿file,key,field,value,note
+item-names.json,77g,zhCN,"ÿc4（炮弩，暴雪炮弩）
+古代兑换券",繁体改简体
+item-names.json,Mythical Buriza-Do Kyanon,zhCN,暴雪炮弩,繁体改简体
+item-names.json,04p,zhCN,护盾药水,繁体改简体
+skills.json,multipleshotballista1,zhCN,多重箭弩炮,繁体改简体
+skills.json,multipleshotballista23,zhCN,"召唤一个静态构造体，向多个敌人发射多支箭矢。该构造体继承
+你的物理攻击伤害和除触发效果外的所有攻击修饰符
+每 50000 点防御可以额外召唤一台弩炮
+不受陷阱数量上限修饰符影响",繁体改简体
+vo.json,A3Q5EarlyReturnAlkor,zhCN,杀得越多越好。我对“过度”这个词有着病态的喜爱。,引号配对
+item-modifiers.json,theancientsblessingdesc,zhCN,"ÿc@此物品拥有的修补点数增加至三倍
+力量光环 每 100 点生命额外提供 1% 物理伤害",英文残留
+monsters.json,moncrimsonlurker,zhCN,堆叠物理抗性与减速减益 • 非常高的暴击几率与伤害,英文残留
+monsters.json,InvisoSpawner,zhCN,隐形生成器,英文残留
+skills.json,prismaticshot23,zhCN,"发射棱彩箭，在击中敌人
+后循环每种元素  
+100% 物理伤害转化为元素伤害  
+每提升 15 级获得 1 支额外箭矢，最多可达 4 支  
+箭矢无法穿透，但你在攻击时获得的总固定元素  
+伤害加成等于你的穿透几率",flat 误译

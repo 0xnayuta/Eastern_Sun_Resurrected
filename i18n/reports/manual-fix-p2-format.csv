@@ -1,0 +1,740 @@
+﻿file,key,field,value,note
+item-modifiers.json,StrSklTabItem9,zhCN,%+d 召唤术,P2 格式统一
+item-modifiers.json,StrSklTabItem24,zhCN,%+d 恶魔技能,P2 格式统一
+item-modifiers.json,StrSklTabItem22,zhCN,%+d 邪术技能,P2 格式统一
+item-modifiers.json,StrSklTabItem23,zhCN,%+d 混沌技能,P2 格式统一
+item-modifiers.json,ModStrge9,zhCN,%+d 术士技能,P2 格式统一
+item-modifiers.json,ChronicleRandomClassSkillLevel,zhCN,%+d 随机职业技能等级,P2 格式统一
+item-modifiers.json,moreskeletonkings,zhCN,"ÿc@每级额外提供 15%% 物理伤害和 5%% 召唤物伤害
+亡灵狂暴无冷却时间，收割灵魂现在
+但无法再召唤或复活其他仆从
+你可以额外召唤 %+d 个骷髅王，且无冷却时间",P2 格式统一
+item-modifiers.json,goblinrealmdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0包含大量 ÿc9寻宝哥布林ÿc0及若干 ÿc9黄金宝箱ÿc0
+
+ÿc0怪物等级：ÿc;104",P2 格式统一
+item-modifiers.json,critdamage,zhCN,%+d%% 致命一击伤害,P2 格式统一
+item-modifiers.json,cellarofpaindesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：棍棒和大锤 ÿc4古代兑换券ÿc0，ÿc5暗影石英ÿc0 矿石
+怪物等级：ÿc2100",P2 格式统一
+item-modifiers.json,chaosriftdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0首领房间包含两个随机的一阶首领
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：投掷武器 ÿc4古代兑换券ÿc0，ÿc4脉动蛋白ÿc0 矿石
+ÿc0怪物等级：ÿc9102",P2 格式统一
+item-modifiers.json,chasmofhorrorsdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：长柄武器和长矛 ÿc4古代兑换券ÿc0，ÿc3暗苍晶石ÿc0 矿石
+ÿc0怪物等级：ÿc2100",P2 格式统一
+item-modifiers.json,cryptofdamnationdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0没有地图首领
+普通精英怪群数量增加 100%
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：斧和匕首 ÿc4古代兑换券ÿc0，ÿc;污染碧玺ÿc0 矿石
+ÿc0怪物等级：ÿc2100",P2 格式统一
+item-modifiers.json,cursedossuarydesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc1传送门位置随机
+ÿc0怪物密度提高
+没有地图首领
+普通精英怪群数量增加 200%
+寻宝哥布林数量提高至三倍
+必定出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：盔甲 ÿc4古代兑换券ÿc0，ÿc@风暴琥珀ÿc0 矿石
+ÿc0怪物等级：ÿc1106",P2 格式统一
+item-modifiers.json,decayingdepthsdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0怪物密度提高
+普通精英怪群数量增加 150%
+没有地图首领
+寻宝哥布林数量提高至两倍
+必定出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：腰带 ÿc4古代兑换券ÿc0，ÿc1绯血原石ÿc0 矿石
+ÿc0怪物等级：ÿc@104",P2 格式统一
+item-modifiers.json,endlessabyssdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0首领房间的普通精英怪群数量增加 200%
+包含 10 层
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：ÿc9金币ÿc0，ÿc;器官ÿc0
+ÿc0怪物等级：ÿc@104",P2 格式统一
+item-modifiers.json,eyeofthestormdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0每次游戏的怪物组合不同
+怪物密度提高
+普通精英怪群数量增加 200%
+首领掉落特殊的 ÿc;祝圣材料
+ÿc0包含三场特殊首领战
+出现寻宝哥布林的地图中，其数量提高至三倍
+可能出现 ÿc9寻宝哥布林
+
+ÿc0权杖和钉锤 ÿc4古代兑换券ÿc0，ÿc1神秘朱砂ÿc0 矿石
+靴子 ÿc4古代兑换券ÿc0，ÿc9燃烧硫磺ÿc0 矿石
+头盔 ÿc4古代兑换券ÿc0，ÿc0固态水银 矿石
+职业专属物品 ÿc4古代兑换券ÿc0，ÿc;龙石ÿc0
+可能的偏向掉落
+ÿc0怪物等级：ÿc;108",P2 格式统一
+item-modifiers.json,frozenwastesdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0普通精英怪群数量增加 100%
+首领房间的普通精英怪群数量增加 400%
+ÿc1首领房间内不能使用传送技能
+ÿc0包含两个首领房间
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：手套 ÿc4古代兑换券ÿc0，ÿc3冰冻之魂ÿc0 矿石
+ÿc0怪物等级：ÿc@104",P2 格式统一
+item-modifiers.json,icecrowncitadeldesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0每次游戏的怪物组合不同
+怪物密度提高
+普通精英怪群数量增加 200%
+首领掉落各种暗金奖励
+包含两场特殊首领战
+出现寻宝哥布林的地图中，其数量提高至三倍
+可能出现 ÿc9寻宝哥布林
+
+ÿc9金币ÿc0，ÿc;器官ÿc0
+ÿc0长柄武器和长矛 ÿc4古代兑换券ÿc0，ÿc3暗苍晶石ÿc0 矿石
+投掷武器 ÿc4古代兑换券ÿc0，ÿc4脉动蛋白ÿc0 矿石
+弓和弩 ÿc4古代兑换券ÿc0，ÿc0完美宝石
+可能的偏向掉落
+ÿc0怪物等级：ÿc;108",P2 格式统一
+item-modifiers.json,infernalnexusdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0怪物密度提高
+没有地图首领
+普通精英怪群数量增加 150%
+寻宝哥布林数量提高至三倍
+必定出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：弓和弩 ÿc4古代兑换券ÿc0，ÿc0完美宝石
+怪物等级：ÿc1106",P2 格式统一
+item-modifiers.json,infestedlairdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0怪物种类减少
+出现寻宝哥布林的地图中，其数量提高至三倍
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：剑和盾牌 ÿc4古代兑换券ÿc0，ÿc:苦橄榄石ÿc0 矿石
+ÿc0怪物等级：ÿc9102",P2 格式统一
+item-modifiers.json,labyrinthofsufferingdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0首领房间的普通精英怪群数量增加 200%
+怪物密度提高
+怪物种类减少
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：靴子 ÿc4古代兑换券ÿc0，ÿc9燃烧硫磺ÿc0 矿石
+ÿc0怪物等级：ÿc9102",P2 格式统一
+item-modifiers.json,necropolisdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0首领房间的普通精英怪群数量增加 100%
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：权杖和钉锤 ÿc4古代兑换券ÿc0，ÿc1神秘朱砂ÿc0 矿石
+ÿc0怪物等级：ÿc2100",P2 格式统一
+item-modifiers.json,reliquaryoffalselightdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0每次游戏的怪物组合不同
+怪物密度提高
+普通精英怪群数量增加 200%
+包含一场特殊首领战，掉落专属的 ÿc@手工材料ÿc0
+出现寻宝哥布林的地图中，其数量提高至三倍
+可能出现 ÿc9寻宝哥布林
+
+ÿc0棍棒和大锤 ÿc4古代兑换券ÿc0，ÿc5暗影石英ÿc0 矿石
+法杖、魔杖和法珠 ÿc4古代兑换券ÿc0，ÿc2古墓玉石ÿc0 矿石
+腰带 ÿc4古代兑换券ÿc0，ÿc1绯血原石ÿc0 矿石
+盔甲 ÿc4古代兑换券ÿc0，ÿc@风暴琥珀ÿc0 矿石
+可能的偏向掉落
+ÿc0怪物等级：ÿc;108",P2 格式统一
+item-modifiers.json,reliquaryofsoulsdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0首领房间的普通精英怪群数量增加 200%
+普通精英怪群数量增加 100%
+包含 4 层
+出现寻宝哥布林的地图中，其数量提高至三倍
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：首饰 ÿc4古代兑换券ÿc0，ÿc@传奇消耗品ÿc0及符文
+ÿc0怪物等级：ÿc1106",P2 格式统一
+item-modifiers.json,sanctumofthedeaddesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0每次游戏的怪物组合不同
+怪物密度提高
+普通精英怪群数量增加 200%
+包含一场特殊首领战，掉落专属的 ÿc4暗金护身符ÿc0
+出现寻宝哥布林的地图中，其数量提高至三倍
+可能出现 ÿc9寻宝哥布林
+
+ÿc0斧和匕首 ÿc4古代兑换券ÿc0，ÿc;污染碧玺ÿc0 矿石
+剑和盾牌 ÿc4古代兑换券ÿc0，ÿc:苦橄榄石ÿc0 矿石
+手套 ÿc4古代兑换券ÿc0，ÿc3冰冻之魂ÿc0 矿石
+首饰 ÿc4古代兑换券ÿc0，ÿc@传奇消耗品ÿc0及符文
+可能的偏向掉落
+ÿc0怪物等级：ÿc;108",P2 格式统一
+item-modifiers.json,shrineofdestructiondesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0怪物密度提高
+普通精英怪群数量增加 150%
+首领房间的普通精英怪群数量增加五倍
+出现寻宝哥布林的地图中，其数量提高至三倍
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：职业专属物品 ÿc4古代兑换券ÿc0，ÿc;龙石
+ÿc0怪物等级：ÿc1106",P2 格式统一
+item-modifiers.json,twistedmazedesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0普通精英怪群数量增加 100%
+没有地图首领
+出现寻宝哥布林的地图中，其数量提高至三倍
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：头盔 ÿc4古代兑换券ÿc0，ÿc0固态水银 矿石
+ÿc0怪物等级：ÿc@104",P2 格式统一
+item-modifiers.json,ancienttombdesc,zhCN,"ÿc5退出并重新进入游戏后，区域才会刷新
+再次开启相同地图不会重置该区域
+仅可在地狱难度第五幕开启地图
+将此物品单独放入方块合成，开启通往终局区域的永久传送门
+
+ÿc0没有地图首领
+普通精英怪群数量增加 50%
+出现寻宝哥布林的地图中，其数量提高至两倍
+可能出现 ÿc9寻宝哥布林
+
+ÿc0偏向掉落：法杖、魔杖和法珠 ÿc4古代兑换券ÿc0，ÿc2古墓玉石ÿc0 矿石
+ÿc0怪物等级：ÿc9102",P2 格式统一
+item-modifiers.json,s50,zhCN,"产出：ÿc;无ÿc0
+放入赫拉迪克方块合成以选择产出
+与钥匙合成以取出
+与符文合成以存入",P2 格式统一
+item-modifiers.json,t01,zhCN,"（需要 3 点）
+产出：ÿc3魔法ÿc0 -> ÿc3魔法ÿc0 戒指
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t02,zhCN,"（需要 7 点）
+产出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 戒指
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t03,zhCN,"（需要 3 点）
+产出：ÿc9稀有ÿc0 -> ÿc9稀有ÿc0 戒指
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t04,zhCN,"（需要 7 点）
+产出：ÿc9稀有ÿc0 -> ÿc4暗金ÿc0 戒指
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t05,zhCN,"（需要 3 点）
+产出：ÿc3魔法ÿc0 -> ÿc3魔法ÿc0 项链
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t06,zhCN,"（需要 7 点）
+产出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 项链
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t07,zhCN,"（需要 3 点）
+产出：ÿc9稀有ÿc0 -> ÿc9稀有ÿc0 项链
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t08,zhCN,"（需要 7 点）
+产出：ÿc9稀有ÿc0 -> ÿc4暗金ÿc0 项链
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t09,zhCN,"（需要 3 点）
+产出：ÿc3魔法ÿc0 -> ÿc3魔法ÿc0 珠宝
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t10,zhCN,"（需要 7 点）
+产出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 珠宝
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t11,zhCN,"（需要 3 点）
+产出：ÿc9稀有ÿc0 -> ÿc9稀有ÿc0 珠宝
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t12,zhCN,"（需要 7 点）
+产出：ÿc9稀有ÿc0 -> ÿc4暗金ÿc0 珠宝
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t13,zhCN,"（需要 3 点）
+产出：ÿc3魔法ÿc0 -> ÿc3魔法ÿc0 小型护身符
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t15,zhCN,"（需要 3 点）
+产出：ÿc9稀有ÿc0 -> ÿc9稀有ÿc0 小型护身符
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t16,zhCN,"（需要 3 点）
+产出：ÿc3魔法ÿc0 -> ÿc3魔法ÿc0 大型护身符
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t18,zhCN,"（需要 3 点）
+产出：ÿc9稀有ÿc0 -> ÿc9稀有ÿc0 大型护身符
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t19,zhCN,"（需要 3 点）
+产出：ÿc3魔法ÿc0 -> ÿc3魔法ÿc0 超大型护身符
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t21,zhCN,"（需要 3 点）
+产出：ÿc9稀有ÿc0 -> ÿc9稀有ÿc0 超大型护身符
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t22,zhCN,"（需要 3 点）
+产出：ÿc3魔法ÿc0 -> ÿc3魔法ÿc0 箭矢
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t23,zhCN,"（需要 7 点）
+产出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 箭矢
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t24,zhCN,"（需要 3 点）
+产出：ÿc9稀有ÿc0 -> ÿc9稀有ÿc0 箭矢
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t25,zhCN,"（需要 7 点）
+产出：ÿc9稀有ÿc0 -> ÿc4暗金ÿc0 箭矢
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t26,zhCN,"（需要 3 点）
+产出：ÿc3魔法ÿc0 -> ÿc3魔法ÿc0 弩箭
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t27,zhCN,"（需要 7 点）
+产出：ÿc3魔法ÿc0 -> ÿc9稀有ÿc0 弩箭
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t28,zhCN,"（需要 3 点）
+产出：ÿc9稀有ÿc0 -> ÿc9稀有ÿc0 弩箭
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t29,zhCN,"（需要 7 点）
+产出：ÿc9稀有ÿc0 -> ÿc4暗金ÿc0 弩箭
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",P2 格式统一
+item-modifiers.json,t30,zhCN,"（需要 5 点）
+产出：ÿc4恶魔之食ÿc0 
+放入赫拉迪克方块合成以选择产出
+与钥匙合成以取出
+可制作恶魔之食
+与暗金戒指或项链合成",P2 格式统一
+item-modifiers.json,t51,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc4枫叶ÿc0",P2 格式统一
+item-modifiers.json,t52,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc;龙石ÿc0",P2 格式统一
+item-modifiers.json,t53,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc4解译器ÿc0",P2 格式统一
+item-modifiers.json,t54,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc9食谱ÿc0",P2 格式统一
+item-modifiers.json,t55,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc1牛排ÿc0",P2 格式统一
+item-modifiers.json,t56,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc1大脑ÿc0",P2 格式统一
+item-modifiers.json,t57,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc9眼球ÿc0",P2 格式统一
+item-modifiers.json,t58,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc5羽刺ÿc0",P2 格式统一
+item-modifiers.json,t59,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc;脾脏ÿc0",P2 格式统一
+item-modifiers.json,t60,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc@尾巴ÿc0",P2 格式统一
+item-modifiers.json,t61,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc4颚骨ÿc0",P2 格式统一
+item-modifiers.json,t62,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc5尖牙ÿc0",P2 格式统一
+item-modifiers.json,t63,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc:魔角ÿc0",P2 格式统一
+item-modifiers.json,t64,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc:魔皮ÿc0",P2 格式统一
+item-modifiers.json,t65,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc1心脏ÿc0",P2 格式统一
+item-modifiers.json,t66,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc3灵魂ÿc0",P2 格式统一
+item-modifiers.json,t67,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿcU世界之石碎片ÿc0",P2 格式统一
+item-modifiers.json,t68,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc1旗帜ÿc0",P2 格式统一
+item-modifiers.json,t69,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc@镶孔甜甜圈ÿc0",P2 格式统一
+item-modifiers.json,t70,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc1兑换券（普通）ÿc0",P2 格式统一
+item-modifiers.json,t71,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc5兑换券（扩展）ÿc0",P2 格式统一
+item-modifiers.json,t72,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc9兑换券（精英）ÿc0",P2 格式统一
+item-modifiers.json,t73,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc@替用券ÿc0",P2 格式统一
+item-modifiers.json,t74,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿc;全面回复药水ÿc0",P2 格式统一
+item-modifiers.json,t75,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：铁砧石",P2 格式统一
+item-modifiers.json,t76,zhCN,"与材料合成以存入
+与钥匙合成以取出
+放入赫拉迪克方块合成以选择产出
+产出：ÿcU世界之石碎片",P2 格式统一
+item-modifiers.json,xu0,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc3冰霜魂石ÿc0",P2 格式统一
+item-modifiers.json,xu1,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc5暗影石英ÿc0",P2 格式统一
+item-modifiers.json,xu2,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc1绯血原石ÿc0",P2 格式统一
+item-modifiers.json,xu3,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc9燃烧硫磺ÿc0",P2 格式统一
+item-modifiers.json,xu4,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc3暗苍晶石ÿc0",P2 格式统一
+item-modifiers.json,xu5,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc:苦橄榄石ÿc0",P2 格式统一
+item-modifiers.json,xu6,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc4脉动蛋白ÿc0",P2 格式统一
+item-modifiers.json,xu7,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc1神秘朱砂ÿc0",P2 格式统一
+item-modifiers.json,xu8,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc2古墓玉石ÿc0",P2 格式统一
+item-modifiers.json,xu9,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc0固态水银ÿc0",P2 格式统一
+item-modifiers.json,xux,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc@风暴琥珀ÿc0",P2 格式统一
+item-modifiers.json,xuy,zhCN,"与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc;污染碧玺ÿc0",P2 格式统一
+item-modifiers.json,elixirofattributesdesc,zhCN,45 秒内 %+d 所有属性,P2 格式统一
+item-modifiers.json,elixirofskilldesc,zhCN,45 秒内 %+d 所有技能,P2 格式统一
+item-modifiers.json,elixirofshieldingdesc,zhCN,45 秒内 %+d%% 所有最大抗性,P2 格式统一
+item-modifiers.json,elixirofslaughterdesc,zhCN,45 秒内 %+d%% 强化伤害,P2 格式统一
+item-modifiers.json,elixirofknowledgedesc,zhCN,45 秒内 %+d%% 获得经验,P2 格式统一
+item-modifiers.json,elixirofspeeddesc,zhCN,45 秒内 %+d%% 所有速度,P2 格式统一
+item-modifiers.json,elixirofluckdesc,zhCN,45 秒内 %+d%% 掉宝率与金币获取量,P2 格式统一
+item-modifiers.json,elixirofstealdesc,zhCN,45 秒内 %+d%% 生命与法力偷取,P2 格式统一
+item-modifiers.json,elixirofdeadlycritsdesc,zhCN,45 秒内 %+d%% 暴击伤害,P2 格式统一
+item-modifiers.json,elixirofquicknessdesc,zhCN,45 秒内 %+d%% 闪避,P2 格式统一
+item-modifiers.json,elixirofabsolutiondesc,zhCN,45 秒内 %+d%% 诅咒抗性与毒素持续时间缩短,P2 格式统一
+item-modifiers.json,elixirofpotencydesc,zhCN,45 秒内 %+d%% 法术伤害,P2 格式统一
+item-modifiers.json,elixirofthegiantdesc,zhCN,45 秒内 %+d%% 力量与粉碎打击加成,P2 格式统一
+item-modifiers.json,elixirofthefelinedesc,zhCN,45 秒内 %+d%% 敏捷与致死打击加成,P2 格式统一
+item-modifiers.json,elixirofthegorilladesc,zhCN,45 秒内 %+d%% 活力与总防御加成,P2 格式统一
+item-modifiers.json,elixiroftheravendesc,zhCN,45 秒内 %+d%% 能量与技能冷却缩减加成,P2 格式统一
+item-modifiers.json,extracurse,zhCN,%+d 诅咒上限,P2 格式统一
+item-modifiers.json,crushingblowdamage,zhCN,%+d%% 压碎性打击伤害,P2 格式统一
+skills.json,StrSkillCrushing,zhCN,%+d%% 几率粉碎打击,P2 格式统一
+skills.json,StrSkillPullChance,zhCN,%+d%% 拉拽几率,P2 格式统一
+skills.json,StrSkillFasterHitRecovery,zhCN,%+d 更快速打击回复,P2 格式统一
+skills.json,StrSkillLifeAfterKill,zhCN,每次消灭恢复的生命：%+d,P2 格式统一
+skills.json,StrSkillMagicResist,zhCN,魔法抗性：%+d%%,P2 格式统一
+skills.json,StrSkillManaAfterKill,zhCN,每次消灭恢复的法力：%+d,P2 格式统一
+skills.json,StrSkillCritChance,zhCN,暴击几率：%+d%%,P2 格式统一
+skills.json,StrSkillHealPercentDemon,zhCN,治疗恶魔生命：%+d%%,P2 格式统一
+skills.json,StrSkillEnemyAttackRating,zhCN,%+d%% 敌人命中值,P2 格式统一
+skills.json,StrSkillEnemyDefense,zhCN,%+d%% 敌人防御值,P2 格式统一
+skills.json,StrSkillConfuseChance,zhCN,激怒几率：%+d%%,P2 格式统一
+skills.json,StrSkillExplodeChance,zhCN,爆炸几率：%+d%%,P2 格式统一
+skills.json,ShadowMasteryMiasmaDurationIncrease,zhCN,瘴气持续时间 %+d 秒,P2 格式统一
+skills.json,ShadowMasteryMiasmaDamageIncrease,zhCN,%+d%% 瘴气伤害,P2 格式统一
+skills.json,ShadowMasteryAbyssRangeIncrease,zhCN,深渊半径加成：%+d 码,P2 格式统一
+skills.json,ShadowMasteryAbyssDamageIncrease,zhCN,%+d%% 深渊持续伤害,P2 格式统一
+skills.json,AMDImm,zhCN,%s：每等级 %+d%% 平均每秒魔法伤害 ,P2 格式统一
+skills.json,SynHealthRegenPerLvl,zhCN,%s：每等级 %+d 补充生命,P2 格式统一
+skills.json,SynEnemyHexDuration,zhCN,%s：每等级 %+d 秒咒术持续时间,P2 格式统一
+skills.json,SynHexSiphonLifeManaSteal,zhCN,%s：每等级 %+d 消灭恢复的生命和法力 ,P2 格式统一
+skills.json,SynHexPurgeChanceToErupt,zhCN,%s：每等级 %+d%% 爆炸几率,P2 格式统一
+skills.json,SynGoatmanCrushingBlowPerLevel,zhCN,%s：每等级 %+d%% 几率粉碎打击,P2 格式统一
+skills.json,SynDefenseFlatPerLevel,zhCN,%s：每等级 %+d 防御值,P2 格式统一
+skills.json,SynChanceToBindPerLevel,zhCN,%s：每等级 %+d%% 束缚恶魔几率,P2 格式统一
+skills.json,selfsynergyeffect,zhCN,每点基础技能点 %+d%% 总效果,P2 格式统一
+skills.json,commandmasterywarriorbonus,zhCN,每 20 级增加 %+d 最大暗影战士,P2 格式统一
+skills.json,commandmasterymasterbonus,zhCN,每 30 级增加 %+d 最大暗影大师,P2 格式统一
+skills.json,vigormfdesc,zhCN,每 2400 耐力增加 %+d%% 金币与魔法物品掉落,P2 格式统一
+skills.json,vigorlifedesc,zhCN,每 9600 耐力增加 %+d%% 最大生命,P2 格式统一
+skills.json,commandmasterywarriors,zhCN,额外暗影战士：%+d,P2 格式统一
+skills.json,commandmasterymasters,zhCN,额外暗影大师：%+d,P2 格式统一
+skills.json,valkyriemasterypets,zhCN,额外女武神：%+d,P2 格式统一
+skills.json,valkyriemasteryequipmentlevel,zhCN,女武神装备等级加成：%+d,P2 格式统一
+skills.json,valkyriemasterylevels,zhCN,女武神技能等级加成：%+d,P2 格式统一
+skills.json,divinitylightradiusbonus,zhCN,光照半径加成：%+d,P2 格式统一
+skills.json,vigormf,zhCN,耐力提供金币与魔法物品掉落：%+d%%,P2 格式统一
+skills.json,thornsdamage,zhCN,攻击者承受伤害属性提供物理伤害：%+d%%,P2 格式统一
+skills.json,valkyriemasterylife,zhCN,女武神生命加成：%+d%%,P2 格式统一
+skills.json,valkyriemasterydamage,zhCN,女武神伤害加成：%+d%%,P2 格式统一
+skills.json,feralmasterydamage,zhCN,所有德鲁伊召唤物总伤害：%+d%%,P2 格式统一
+skills.json,feralmasterygrizzlycb,zhCN,灰熊粉碎打击：%+d%%,P2 格式统一
+skills.json,skeletonkingdamagesynergy,zhCN,骷髅王伤害：%+d%%,P2 格式统一
+skills.json,leapspeed,zhCN,跳跃速度：%+d%%,P2 格式统一
+skills.json,skeletonkinglifesynergy,zhCN,骷髅王生命：%+d%%,P2 格式统一
+skills.json,vigorlife,zhCN,耐力提供最大生命：%+d%%,P2 格式统一
+skills.json,totalmaxlife,zhCN,总最大生命：%+d%%,P2 格式统一
+skills.json,thornsdamagereturnsynergy,zhCN,%s：每级 %+d%% 伤害反射,P2 格式统一
+skills.json,eachskillcoldlengthsynergy,zhCN,每项技能额外提供：每级 %+d%% 冰冻时间,P2 格式统一
+skills.json,feralmasterymaxhits,zhCN,双牙、凶猛撕咬、雷霆之爪：最大目标与命中数：%+d,P2 格式统一
+skills.json,feralmasterycontagion,zhCN,瘟疫传染：%+d%% 毒素持续时间,P2 格式统一
+skills.json,feralmasteryardefense,zhCN,所有德鲁伊召唤生物的攻击和防御评级：%+d%%,P2 格式统一
+skills.json,uptophysicaldamage,zhCN,最多 %+d%% 物理伤害,P2 格式统一
+skills.json,battlecommandsynergy,zhCN,每 20 累计战吼技能等级 %+d 全技能,P2 格式统一
+skills.json,lifeonstrikingskill,zhCN,击中时生命：%+d,P2 格式统一
+skills.json,manaonstrikingskill,zhCN,击中时法力：%+d,P2 格式统一
+skills.json,enemymagicresistdoublesynergy,zhCN,%s：每 2 等级 %+d%% 敌方魔法抗性,P2 格式统一
+skills.json,feralmasterylife,zhCN,所有德鲁伊召唤物生命：%+d%%,P2 格式统一
+skills.json,experiencegainsynergy,zhCN,%+d%% 经验值获得，每 4 累计技能等级于战吼技能中,P2 格式统一
+skills.json,gluttonycrit,zhCN,"每 1000 点生命最大值
+召唤物暴击造成 %+d%% 额外伤害",P2 格式统一
+skills.json,gluttonycritdesc,zhCN,当前暴击伤害加成：%+d%%,P2 格式统一
+skills.json,skeletonbleed,zhCN,骷髅流血伤害：1 秒内 %+d%%-%d%%,P2 格式统一
+skills.json,skeletondeadlystrike,zhCN,骷髅致命一击概率：%+d%%,P2 格式统一
+skills.json,skeletonspellcrit,zhCN,骷髅法师法术暴击概率：%+d%%,P2 格式统一
+skills.json,golemmasterydesc1,zhCN,等级 20 时：%+d%% 致命一击,P2 格式统一
+skills.json,golemmasterydesc2,zhCN,等级 40 时：%+d%% 压碎打击,P2 格式统一
+skills.json,golemmasterydesc4,zhCN,等级 80 时：傀儡数量上限 %+d,P2 格式统一
+skills.json,feralmasteryregularcb,zhCN,普通召唤物压碎打击：%+d%%,P2 格式统一
+skills.json,valkyriemasterattackspeed,zhCN,女武神装备等级加成：%+d%%,P2 格式统一
+ui.json,LimitedEventMagicFindPercent,zhCN,掉宝率：%+d%%,P2 格式统一
+ui.json,LimitedEventGoldFindPercent,zhCN,金币获取量：%+d%%,P2 格式统一
+ui.json,DesecratedHUDRemainder,zhCN,%+d 个,P2 格式统一

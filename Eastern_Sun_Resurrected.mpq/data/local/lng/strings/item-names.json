@@ -15109,7 +15109,7 @@
     "esMX": "Desgarrador de Espinas",
     "jaJP": "スピナリッパー",
     "ptBR": "Spinhastador",
-    "zhCN": "裂柱者 ",
+    "zhCN": "裂柱者",
     "ruRU": "Хребтодер"
   },
   {
@@ -46202,7 +46202,7 @@
     "esMX": "ÿc4(Ballista, Buriza-Do Kyanon)\nCupón Antiguo",
     "jaJP": "ÿc4(バリスタ, ブリザ-ド・キャノン)\n古代のクーポン",
     "ptBR": "ÿc4(Balestra, Buriza-Do Kyanon)\nCupom Antigo",
-    "zhCN": "ÿc4（炮弩，暴雪砲弩）\n古代兑换券",
+    "zhCN": "ÿc4（炮弩，暴雪炮弩）\n古代兑换券",
     "ruRU": "ÿc4(Баллиста, Буриза-До Кянон)\nДревний купон"
   },
   {
@@ -52254,7 +52254,7 @@
     "esMX": "Enfoca tus energías mágicas para incinerar a un enemigo objetivo.  \nCada lanzamiento de Escaldar otorga una pila de Iniciador de Fuego.  \nLas pilas de Iniciador de Fuego intensifican y propagan el fuego a enemigos cercanos.",
     "jaJP": "ターゲットの敵を焼き尽くすために魔法のエネルギーを集中させます  \nスコーチを唱えるごとに1つのファイヤースタータースタックが得られます  \nファイヤースタータースタックは強化され、近くの敵に火を広げます",
     "ptBR": "Concentre suas energias mágicas para incinerar um inimigo alvo  \nCada lançamento de Scorch concede uma pilha de Firestarter  \nPilhas de Firestarter intensificam e espalham o fogo para inimigos próximos",
-    "zhCN": "集中你的魔法能量来焚烧目标敌人  \n每次施放烧灼都会获得一个火焰启动器叠加  \n火焰启动器叠加会加强并将火焰扩散到附近的敌人",
+    "zhCN": "集中你的魔法能量来焚烧目标敌人\n每次施放烧灼都会获得一个火焰启动器叠加\n火焰启动器叠加会加强并将火焰扩散到附近的敌人",
     "ruRU": "Сосредоточьте магическую энергию, чтобы испепелить выбранного врага\nКаждое применение 'Ожога' дает заряд 'Поджигателя'\nЗаряды 'Поджигателя' усиливают и распространяют огонь на ближайших врагов"
   },
   {
@@ -55756,7 +55756,7 @@
     "esMX": "Buriza-Do Kyanon",
     "jaJP": "ブリザード・ド・キャノン",
     "ptBR": "Buriza-Do Kyanon",
-    "zhCN": "暴雪砲弩",
+    "zhCN": "暴雪炮弩",
     "ruRU": "Буриза-До Кянон"
   },
   {
@@ -58817,7 +58817,7 @@
     "jaJP": "ÿc@この効果は最大20回重複し、2秒間持続します\nそれを拾うと15%の総物理ダメージと15%の最大ライフを付与します\n敵にヒットした際に、戦場に光の炎の beacon を召喚する小さなチャンスがあります",
     "ptBR": "ÿc@Esse efeito empilha até 20 vezes e dura 2 segundos  \nque concedem 15% de Dano Físico Total e 15% de Vida Máxima ao coletá-los  \nVocê tem uma pequena chance de invocar os Faróis Flamejantes da Luz no campo de batalha ao atingir um inimigo",
     "ruRU": "ÿc@Эффект суммируется до 20 раз и длится 2 сек.\nкоторые дают +15% к общему физ. урону атак и +15% к макс. здоровью при подборе\nПри попадании по врагу есть небольшой шанс призвать на поле боя Огненные маяки Света",
-    "zhCN": "ÿc@此效果最多堆叠 20 次，持续 2 秒  \n拾取时获得 15% 总物理伤害与 15% 最大生命\n击中敌人时有小几率在战场上召唤光之烈焰信标"
+    "zhCN": "ÿc@此效果最多堆叠 20 次，持续 2 秒\n拾取时获得 15% 总物理伤害与 15% 最大生命\n击中敌人时有小几率在战场上召唤光之烈焰信标"
   },
   {
     "id": 28244,
@@ -61009,7 +61009,7 @@
     "plPL": "Eliksir tarczy",
     "ptBR": "Elixir de Proteção",
     "ruRU": "Эликсир щита",
-    "zhCN": "護盾药水",
+    "zhCN": "护盾药水",
     "zhTW": "護盾藥水"
   },
   {

@@ -1,0 +1,216 @@
+﻿file,key,field,value,note
+commands.json,D2CommandDesignateDescription,zhCN,指定另一名玩家成为私人频道的管理员。,P3 行尾空格
+item-modifiers.json,feralmasterymaxhitsdesc,zhCN,"目标和命中：每 20 级 +1
+双牙、凶猛撕咬、雷霆之爪最大数量",P3 行尾空格
+item-modifiers.json,maxgolemsdesc,zhCN,"
+每 25 级任何傀儡技能
++1 至最大召唤傀儡上限",P3 行尾空格
+item-modifiers.json,lifebreakertierone,zhCN,每 100 点缺失生命，获得 1% 法术伤害加成,P3 行尾空格
+item-modifiers.json,bcpdesc,zhCN,"野卡或重新抽取优惠券
+只能用于制作一个",P3 行尾空格
+item-modifiers.json,ib9desc,zhCN,"你现在可以把这本书卖掉换些金币，祝好运！
+
+ÿc4文档ÿc0 - https://celestialrayone.github.io/Eastern_Sun_Resurrected/docs
+ÿc4Discordÿc0 - https://discord.gg/Ne8TgStyES
+
+文档或访问 Discord 服务器寻求帮助
+如果你有任何问题，请随时咨询",P3 行尾空格
+item-modifiers.json,kb0,zhCN,"用宝石填充的立方体
+用开启器提取的立方体
+选择输出宝石的立方体
+输出：ÿc3蓝宝石ÿc0",P3 行尾空格
+item-modifiers.json,kg0,zhCN,"用宝石填充的立方体
+用开启器提取的立方体
+选择输出宝石的立方体
+输出：ÿc2翡翠ÿc0",P3 行尾空格
+item-modifiers.json,kk0,zhCN,"用宝石填充的立方体
+用开启器提取的立方体
+选择输出宝石的立方体
+输出：ÿc5黑曜石ÿc0",P3 行尾空格
+item-modifiers.json,ko1,zhCN,"（需要 5 点用于水晶）
+（需要 3 点）
+当前输出：瑕疵宝石/水晶
+立方体选择输出大小",P3 行尾空格
+item-modifiers.json,kr0,zhCN,"用宝石合成的立方体
+用开启器提取的立方体
+选择输出宝石的立方体
+输出：ÿc1红宝石ÿc0",P3 行尾空格
+item-modifiers.json,ks0,zhCN,"用宝石填充的立方体
+用开瓶器提取的立方体
+选择输出宝石的立方体
+输出：头骨",P3 行尾空格
+item-modifiers.json,kv0,zhCN,"用宝石填充的立方体
+用开启器提取的立方体
+选择输出宝石的立方体
+输出：ÿc;紫水晶ÿc0",P3 行尾空格
+item-modifiers.json,kw0,zhCN,"用宝石填充的立方体
+用开启器提取的立方体
+选择输出宝石的立方体
+输出：钻石",P3 行尾空格
+item-modifiers.json,ky0,zhCN,"用宝石合成的立方体
+用开瓶器提取的立方体
+选择输出宝石的立方体
+输出：ÿc9黄玉ÿc0",P3 行尾空格
+item-modifiers.json,lilithteardesc,zhCN,"与所有其他精通叠加。
+与任何武器转化以增加法术精通",P3 行尾空格
+item-modifiers.json,lucionfieryrelicdesc,zhCN,"珠宝只能被祝圣一次
+用珠宝转化祝圣它，赋予各种奖励。",P3 行尾空格
+item-modifiers.json,t30,zhCN,"（需要 5 点）
+产出：ÿc4恶魔之食ÿc0
+放入赫拉迪克方块合成以选择产出
+与钥匙合成以取出
+可制作恶魔之食
+与暗金戒指或项链合成",P3 行尾空格
+item-modifiers.json,tristramuberpart,zhCN,"用一次性随机奖励来涂抹它
+ÿc0用任何ÿc4暗金魅力转化所有风暴之眼首领部件",P3 行尾空格
+item-modifiers.json,AscendancyAwakenedTier5,zhCN,"+3 职业技能等级
+10% 受伤时施放 60 级毁灭",P3 行尾空格
+item-names.json,Spineripper,zhCN,裂柱者,P3 行尾空格
+item-names.json,flamewave23,zhCN,"集中你的魔法能量来焚烧目标敌人
+每次施放烧灼都会获得一个火焰启动器叠加
+火焰启动器叠加会加强并将火焰扩散到附近的敌人",P3 行尾空格
+item-names.json,celestialempowermentdesc,zhCN,"ÿc@此效果最多堆叠 20 次，持续 2 秒
+拾取时获得 15% 总物理伤害与 15% 最大生命
+击中敌人时有小几率在战场上召唤光之烈焰信标",P3 行尾空格
+skills.json,skilldesc1,zhCN,等级,P3 行尾空格
+skills.json,skillld46,zhCN,"在你身后创造火焰新星来焚烧你的敌人
+火焰轨迹会逐渐降低受影响敌人的火焰抗性",P3 行尾空格
+skills.json,skillld59,zhCN,"召唤一场巨大的冰暴来摧毁你的敌人
+每个碎片都有机会冻结敌人",P3 行尾空格
+skills.json,Skillld239,zhCN,"在狼人形态下
+撕咬敌人
+使其感染疾病
+并传染给其他怪物",P3 行尾空格
+skills.json,Skillld279,zhCN,"将几乎瞬间的毒素伤害添加到武器
+其他毒素伤害的攻击来源不再有效",P3 行尾空格
+skills.json,Eskillfinishmove,zhCN,终结技 -,P3 行尾空格
+skills.json,AMDImm,zhCN,%s：每等级 %+d%% 平均每秒魔法伤害,P3 行尾空格
+skills.json,SynHexSiphonLifeManaSteal,zhCN,%s：每等级 %+d 消灭恢复的生命和法力,P3 行尾空格
+skills.json,permafroststorm2,zhCN,"攻击敌人并召唤一场毁灭性的冰暴，
+冰暴会追寻附近的敌人
+每个冰暴分支反弹三次
+每 25 级增加一个额外的分支
+100% 物理伤害转化为冰霜伤害",P3 行尾空格
+skills.json,prismaticshot23,zhCN,"发射棱彩箭，在击中敌人
+后循环每种元素
+100% 物理伤害转化为元素伤害
+每提升 15 级获得 1 支额外箭矢，最多可达 4 支
+箭矢无法穿透，但你在攻击时获得的总固定元素
+伤害加成等于你的穿透几率",P3 行尾空格
+skills.json,vigor3,zhCN,"被动 - 增加生命、跑步/行走速度
+每基础等级提供额外的生命回复，等于总生命的 0.15%",P3 行尾空格
+skills.json,elementalfury3,zhCN,"引导原初之力，以获得法术施放能力与强化伤害
+但代价是牺牲自身的健康状况
+可随时开启或关闭",P3 行尾空格
+skills.json,valkyriemastery3,zhCN,强化你的女武神,P3 行尾空格
+skills.json,spiritofnature3,zhCN,召唤自然之灵，强化附近友军,P3 行尾空格
+skills.json,callofthewild3,zhCN,瞬移至指定位置，并短暂赋能附近友军,P3 行尾空格
+skills.json,summonspiritwolf3,zhCN,召唤来自灵界的狼与你并肩作战,P3 行尾空格
+skills.json,summondirewolf3,zhCN,召唤来自现世的狼与你并肩作战,P3 行尾空格
+skills.json,summongrizzly3,zhCN,召唤凶猛灰熊，以震撼波攻击敌人,P3 行尾空格
+skills.json,bloodgolem23,zhCN,召唤血傀儡，施放生命吸取诅咒，可与其他诅咒叠加,P3 行尾空格
+skills.json,raiseskeletalmage3,zhCN,从尸体中复苏骷髅法师，每位法师拥有独特法术,P3 行尾空格
+skills.json,twister3,zhCN,释放多道小旋风，造成小范围伤害,P3 行尾空格
+skills.json,Skillname379,zhCN,三位一体,P3 行尾空格
+skills.json,Skillname364,zhCN,死亡之舞,P3 行尾空格
+skills.json,Skillld364,zhCN,"攻击时释放枪雨，回旋集中于目标
+有几率造成双倍伤害，可与致命一击效果叠加
+需要标枪或长矛类武器",P3 行尾空格
+skills.json,Skillld367,zhCN,"从你的核心引导力量，暂停周围所有敌人的时间，让他们任你摆布
+造成的闪电伤害会根据你的总法力增加
+每 100 点最大法力获得 1% 的协同增益伤害",P3 行尾空格
+skills.json,lightningstrikedoublesynergy,zhCN,"你有 10% 的几率释放两倍数量的充能箭矢。
+若「漩涡瀑流」与「锐利专注」皆拥有 20 级：",P3 行尾空格
+skills.json,hungercooldownsynergy,zhCN,"冷却时间缩短 3 秒。
+若「原始狂暴」与「狼人形态」皆拥有 20 级：",P3 行尾空格
+skills.json,orpheusdesc,zhCN,"ÿc@最大叠加层数：40
+中毒、魔法和物理法术伤害持续 2 秒
+每层冥界赋能提供 5%",P3 行尾空格
+ui-controller.json,ControllerHelpEmote,zhCN,"（按下）交替武器
+（按住）表情滚轮",P3 行尾空格
+ui.json,chatmsg3,zhCN,（LVL,P3 行尾空格
+ui.json,TargetHealthBarTextSeparator,zhCN, •,P3 行尾空格
+vo.json,AtmaGossip6,zhCN,梅席夫很少来光顾我的生意。我想他更喜欢呆在他那漏水的船上吧。,P3 行尾空格
+vo.json,A2Q3EarlyReturnMeshif,zhCN,我已经受够了这场黑暗。我甚至不知道今天是什么日子了。,P3 行尾空格
+vo.json,HratliGossip10,zhCN,和你一起来的那个凯恩。他似乎有着极为强大的力量，但我在他身上感觉不到任何魔法。真是个谜一样的人。,P3 行尾空格
+vo.json,nec_act2_complete_taintedsun,zhCN,真可惜。我刚开始享受黑暗呢。,P3 行尾空格
+vo.json,CainAct5Gossip3,zhCN,"天使泰瑞尔自古以来一直关注着亚瑞特山守护者。我不认为巴尔和泰瑞尔是在为了几个无足轻重的灵魂而战。
+
+他们来此要解决的冲突与时间一样久远。",P3 行尾空格
+vo.json,CainAct5Gossip4,zhCN,"在赫拉迪姆的日子里，我们经常谈论亚瑞特山的本质。
+
+我们知道，野蛮人的各个氏族都狂热地将守卫圣山视为自己神圣的职责。然而，很多人把他们的狂热斥之为迷信……其中还糅杂了对外来者的敌意。
+
+那些跋涉到亚瑞特山的赫拉迪姆们后来杳无音讯……不过，我不相信他们是死于野蛮人之手。",P3 行尾空格
+vo.json,CainAct5Gossip5,zhCN,"每个研习魔法的人都知道亚瑞特山，但是很少有人明白它的真正本质。它是所有高深魔法的交汇节点。
+
+这也正是毁灭之王冲向亚瑞特山顶峰的目的，这可是不祥之兆。一旦让巴尔得到了他想要的，我担心整个世界的命运。
+",P3 行尾空格
+vo.json,CainAct5Gossip7,zhCN,"虽然哈洛加斯的长者议会不在了，但不少有能力的年轻领袖接替了他们的位置。
+
+安雅一定有足够的勇气和智慧来领导他们，如果他们能最终活下来的话。",P3 行尾空格
+vo.json,CainAct5Gossip8,zhCN,"啊，安雅简直就是女性力量的完美代表……
+
+她让我想起了我年青时认识的一位萨卡兰姆女牧师。那些牧师可不会许贞洁的诺言。
+",P3 行尾空格
+vo.json,CainAct5Gossip9,zhCN,"镇上能有一位技艺如此精湛的铁匠，真是幸运啊。
+
+拉苏克的制品肯定能让你如虎添翼。说真的，他要是加入了赫拉迪姆会非常受欢迎的。
+",P3 行尾空格
+vo.json,AnyaAct5IntroGossip1,zhCN,"你向我和我的人民证明了，你是一位真正的英雄。
+
+这是个黑暗的时刻，勇士。希望你能终结巴尔的毁灭统治。
+
+长老议会已经不在了——我父亲奥斯特也是其中一员。在陷入彻底绝望前，支撑我们的唯一动力就是向巴尔复仇。",P3 行尾空格
+vo.json,AnyaGossip8,zhCN,"要是拉苏克唱歌跳舞的技术能有他打铁的一半好，他早就结婚了。
+
+……看他那副厚实的肩膀。",P3 行尾空格
+vo.json,MalahAct5IntroGossip1,zhCN,"我是马拉，欢迎来到哈洛加斯，这里是秩序力量在亚瑞特山的最后一处据点。如果你是来对付毁灭之王巴尔的，那你就来对地方了。
+
+巴尔摧毁了我们的群山，以及山里的所有生灵。他的爪牙一刻不停地攻击着我们的城镇，而夸尔凯克和他的战士们已经完全无法与它们抗衡。巴尔仍在山里四处寻找着某种东西，但我不知道是什么。
+
+除了尼拉塞克，所有长老都死了。他们牺牲了自己的生命，为哈洛加斯布下了防御的结界。
+
+这里的一些人，尤其是尼拉塞克，并不欢迎你的到来。我们是一支骄傲的民族，要让我们接受别人的帮助并不容易。不过，我本人对你的到来表示欢迎。
+
+如果你需要治疗或是药水，请来找我。修理武器和护甲可以去找拉苏克。至于尼拉塞克，虽然他对你的看法有所保留，但他或许也可以帮你做一些事情。最后一位要介绍的是我们的军官——夸尔凯克，他在负责率领我们余下的力量抵御巴尔的大军。",P3 行尾空格
+vo.json,MalahAct5IntroSorGossip1,zhCN,"一个巫师……来到了哈洛加斯？
+
+曾经，我还是个孩子的时候，以为自己注定要走上像你这样的道路。然而，在学会最简单的几个法术后，我的魔法能力就一直止步不前。尽管我能花费时间和精力治愈大多数类型的伤口，但在对抗巴尔这件事情上我几乎无能为力。
+
+你瞧我都说到哪儿去了……光顾着回忆都忘了基本礼仪了。
+
+我是马拉，欢迎来到哈洛加斯，这里是秩序力量在亚瑞特山的最后一处据点。如果你是来对付毁灭之王巴尔的，那你就来对地方了。
+
+巴尔摧毁了我们的群山，以及山里的所有生灵。他的爪牙一刻不停地攻击着我们的城镇，而夸尔凯克和他的战士们已经完全无法与它们抗衡。巴尔仍在山里四处寻找着某种东西，但我不知道是什么。
+
+除了尼拉塞克，所有长老都死了。他们牺牲了自己的生命，为哈洛加斯布下了防御的结界。
+
+这里的一些人，尤其是尼拉塞克，并不欢迎你的到来。我们是一支骄傲的民族，要让我们接受别人的帮助并不容易。不过，我本人对你的到来表示欢迎。
+
+如果你需要治疗或是药水，请来找我。修理武器和护甲，可以去找拉苏克。至于尼拉塞克，虽然他对你的看法有所保留，但他或许也可以帮你做一些事情。最后一位要介绍的是我们的军官——夸尔凯克，他在负责率领我们余下的力量抵御巴尔的大军。",P3 行尾空格
+vo.json,MalahAct5IntroBarGossip1,zhCN,"在外远行的游子终于回家了，野蛮人。唉……在你走之后，哈洛加斯发生了许多事情。无数的邪恶在游荡，整个家园已经变得面目全非。
+
+但我有幸活到了现在。我看得出来，你一定经历了不少磨难。能再次见到你——我内心宽慰了许多。我祈祷你能拯救我们脱离这场苦难。
+
+巴尔摧毁了我们的群山，以及山里的所有生灵。他的爪牙一刻不停地攻击着我们的城镇，而夸尔凯克和他的战士们已经完全无法与它们抗衡。巴尔仍在山里四处寻找着某种东西，但我不知道是什么。
+
+尼拉塞克是长老议会仅存的幸存者，但我感觉他最近变了很多。其他的长老牺牲了自己，给哈洛加斯竖起一道防护结界。如果尼拉塞克对你怠慢无礼，可能是他在为我们今天这个局面而自责吧。他不想再派我们更多的人去送死。
+
+自从你走后发生了这么多的变化，我觉得我们此生都没什么希望了。
+
+如果你需要治疗或是药水，请来找我。修理武器和护甲，你可以去找拉苏克。至于尼拉塞克，虽然他对你态度不恭，但在有些事情上也许能帮到你一些。最后一位要介绍的是我们的军官——夸尔凯克，他在负责率领余下的力量抵御巴尔大军。",P3 行尾空格
+vo.json,NihlathakAct5IntroGossip1,zhCN,"真讨厌啊。这场围城让一切都变得稀缺……唯独不缺傻瓜。
+
+你来这里干什么，陌生人？难道你是一只秃鹫，前来蹲守我们阵亡士兵的残骸？
+
+无论你有何来意，这里不是你攫取功名的地方。圣山有我们守护。地狱军团的溃败只是时间问题。",P3 行尾空格
+vo.json,A5Q3AfterInitCain,zhCN,"我相信马拉的话。尼拉塞克的言谈举止充满了恶意，好像整个城镇的重担都压在了他的肩上一样。
+
+也许他还有我们不知道的故事。",P3 行尾空格
+vo.json,A5Q4AfterInitCain,zhCN,"很遗憾，我对这件圣器知之甚少。不过，如果其他人说的是真的，那就决不能让巴尔得到它。
+
+阻止尼拉塞克……否则一切都白费了。",P3 行尾空格
+vo.json,A5Q4EarlyReturnCain,zhCN,"噢……形势真是急转直下。
+
+我知道，你可能会有总是迟人一步的挫败感，我的朋友。但换个角度看……你在让邪恶疲于奔命。",P3 行尾空格

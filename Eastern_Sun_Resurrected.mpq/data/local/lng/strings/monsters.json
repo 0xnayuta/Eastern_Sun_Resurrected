@@ -4706,7 +4706,7 @@
     "jaJP": "インビゾ スポナー",
     "ptBR": "Invasor Invisível",
     "ruRU": "Невидимый генератор",
-    "zhCN": "Inviso Spawner"
+    "zhCN": "隐形生成器"
   },
   {
     "id": 3153,
@@ -11846,7 +11846,7 @@
     "jaJP": "物理耐性の重複とスローデバフ • 非常に高いクリティカルチャンスとダメージ",
     "ptBR": "Empilhamento de Resistência Física e Debuff de Lentidão • Chance Crítica e Dano Muito Altos",
     "ruRU": "С stacking Физической Сопротивляемости и Замедляющего Дебаффа • Очень Высокий Шанс Критического Удара и Урон",
-    "zhCN": "堆叠物理抗性与减速 debuff • 非常高的暴击几率与伤害"
+    "zhCN": "堆叠物理抗性与减速减益 • 非常高的暴击几率与伤害"
   },
   {
     "id": 55080,
