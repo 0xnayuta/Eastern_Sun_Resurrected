@@ -113,7 +113,7 @@ def main():
             continue
         index = payload["index"]
         for key, dups in payload["dups"].items():
-            add(name, key, "duplicate_key", "warning", f"重复 {dups} 次，后者覆盖前者")
+            add(name, key, "duplicate_key", "warning", f"重复 {dups} 次，游戏取哪条未验证")
         off_index = official.get(name, {}).get("index", {})
         for key, e in index.items():
             if not isinstance(key, str) or not key:
