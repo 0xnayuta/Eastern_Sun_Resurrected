@@ -1,136 +1,19 @@
 ﻿file,key,lines,flags,enUS,zhCN
-item-names.json,01l,2,latin,(I -> El)\nÿc4Ancient Decal,（I -> El）\nÿc4古老的贴花
-item-names.json,02i,2,latin,ÿc4Amulet II (The Eye of Etlich)\nAncient Coupon,ÿc4护身符 II（埃特利奇之眼）\n古代优惠券
-item-names.json,02j,2,latin,ÿc4Ring II (Manald Heal)\nAncient Coupon,ÿc4戒指 II（曼纳德之愈）\n古代优惠券
-item-names.json,02l,2,latin,(U -> Eld)\nÿc4Ancient Decal,（U -> Eld）\nÿc4古老的贴花
-item-names.json,03i,2,latin,ÿc4Amulet III (The Mahim-Oak Curio)\nAncient Coupon,ÿc4护身符 III（马希姆-橡树好物）\n古代优惠券
-item-names.json,03j,2,latin,ÿc4Ring III (The Stone of Jordan)\nAncient Coupon,ÿc4戒指 III（乔丹之石）\n古代优惠券
-item-names.json,03l,2,latin,(Shi -> Tir)\nÿc4Ancient Decal,（Shi -> Tir）\nÿc4古老的贴花
-item-names.json,04i,2,latin,ÿc4Amulet IV (Saracen's Chance)\nAncient Coupon,ÿc4护身符 IV（萨拉森的机会）\n古代优惠券
-item-names.json,04j,2,latin,ÿc4Ring IV (Dwarf Star)\nAncient Coupon,ÿc4戒指 IV（矮星）\n古代优惠券
-item-names.json,04l,2,latin,(Ka -> Nef)\nÿc4Ancient Decal,（Ka -> Nef）\nÿc4古老的贴花
-item-names.json,05l,2,latin,(N -> Eth)\nÿc4Ancient Decal,（N -> Eth）\nÿc4古老的贴花
-item-names.json,06i,2,latin,ÿc4Amulet VI (Crescent Moon)\nAncient Coupon,ÿc4护身符 VI（新月）\n古代优惠券
-item-names.json,06j,2,latin,ÿc4Ring VI (Bul-Kathos' Wedding Band)\nAncient Coupon,ÿc4戒指 VI（布尔-卡索的婚戒）\n古代优惠券
-item-names.json,06l,2,latin,(Ku -> Ith)\nÿc4Ancient Decal,（Ku -> Ith）\nÿc4古老的贴花
-item-names.json,07i,2,latin,ÿc4Amulet VII (Atma's Scarab)\nAncient Coupon,ÿc4护身符 VII（阿特玛的圣甲虫）\n古代优惠券
-item-names.json,07j,2,latin,ÿc4Ring VII (Carrion Wind)\nAncient Coupon,ÿc4戒指 VII（腐尸之风）\n古代优惠券
-item-names.json,07l,2,latin,(Yo -> Tal)\nÿc4Ancient Decal,（Yo -> Tal）\nÿc4古老的贴花
-item-names.json,08i,2,latin,ÿc4Amulet VIII (The Rising Sun)\nAncient Coupon,ÿc4护身符 VIII（旭日）\n古代优惠券
-item-names.json,08j,2,latin,ÿc4Ring VIII (Nature's Peace)\nAncient Coupon,ÿc4戒指 VIII（自然的宁静）\n古代优惠券
-item-names.json,08l,2,latin,(Ki -> Ral)\nÿc4Ancient Decal,（Ki -> Ral）\nÿc4古老的贴花
-item-names.json,09i,2,latin,ÿc4Amulet IX (Highlord's Wrath)\nAncient Coupon,ÿc4护身符 IX（高领主的愤怒）\n古代优惠券
-item-names.json,09j,2,latin,ÿc4Ring IX (Wisp Projector)\nAncient Coupon,ÿc4戒指 IX（幽灵投影仪）\n古代优惠券
-item-names.json,09l,2,latin,(Ri -> Ort)\nÿc4Ancient Decal,（Ri -> Ort）\nÿc4古老的贴花
-item-names.json,10l,2,latin,(Mi -> Thul)\nÿc4Ancient Decal,（Mi -> Thul）\nÿc4古老的贴花
-item-names.json,11i,2,latin,ÿc4Amulet XI (Seraph's Hymn)\nAncient Coupon,ÿc4护身符 XI（天使的赞歌）\n古代优惠券
-item-names.json,11j,2,latin,ÿc4Ring XI (Opalvein)\nAncient Coupon,ÿc4戒指 XI（蛋白石脉）\n古代优惠券
-item-names.json,11l,2,latin,(Ya -> Amn)\nÿc4Ancient Decal,（Ya -> Amn）\nÿc4古老的贴花
-item-names.json,12i,2,latin,ÿc4Amulet XII (Metalgrid)\nAncient Coupon,ÿc4护身符 XII（金属格子）\n古代优惠券
-item-names.json,12j,2,latin,ÿc4Ring XII (Sling)\nAncient Coupon,ÿc4戒指 XII（投石索）\n古代优惠券
-item-names.json,12l,2,latin,(A -> Sol)\nÿc4Ancient Decal,（A -> Sol）\nÿc4古老的贴花
-item-names.json,13i,2,latin,ÿc4Amulet XIII (Entropy Locket)\nAncient Coupon,ÿc4护身符 XIII（熵之护符）\n古代优惠券
-item-names.json,13l,2,latin,(Tsu -> Shael)\nÿc4Ancient Decal,（Tsu -> Shael）\nÿc4古老的贴花
-item-names.json,14l,2,latin,(Chi -> Dol)\nÿc4Ancient Decal,（Chi -> Dol）\nÿc4古老的贴花
-item-names.json,15l,2,latin,(Sa -> Hel)\nÿc4Ancient Decal,（Sa -> Hel）\nÿc4古老的贴花
-item-names.json,16l,2,latin,(Yu -> Io)\nÿc4Ancient Decal,（Yu -> Io）\nÿc4古老的贴花
-item-names.json,17e,2,latin,"ÿc4(Spired Helm II, Veil of Steel)\nAncient Coupon",ÿc4（巨角头盔 II，钢铁面纱）\n古代兑换券
-item-names.json,17l,2,latin,(Ke -> Lum)\nÿc4Ancient Decal,（Ke -> Lum）\nÿc4古老的贴花
-item-names.json,18l,2,latin,(E -> Ko)\nÿc4Ancient Decal,（E -> Ko）\nÿc4古老的贴花
-item-names.json,19l,2,latin,(Ko -> Fal)\nÿc4Ancient Decal,（Ko -> Fal）\nÿc4古老的贴花
-item-names.json,20l,2,latin,(Ra -> Lem)\nÿc4Ancient Decal,（Ra -> Lem）\nÿc4古老的贴花
-item-names.json,21l,2,latin,(Ho -> Pul)\nÿc4Ancient Decal,（Ho -> Pul）\nÿc4古老的贴花
-item-names.json,22l,2,latin,(Ru -> Um)\nÿc4Ancient Decal,（Ru -> Um）\nÿc4古老的贴花
-item-names.json,23l,2,latin,(To -> Mal)\nÿc4Ancient Decal,（To -> Mal）\nÿc4古老的贴花
-item-names.json,24l,2,latin,(Ha -> Ist)\nÿc4Ancient Decal,（Ha -> Ist）\nÿc4古老的贴花
-item-names.json,25l,2,latin,(Ni -> Gul)\nÿc4Ancient Decal,（Ni -> Gul）\nÿc4古老的贴花
-item-names.json,26l,2,latin,(Fu -> Vex)\nÿc4Ancient Decal,（Fu -> Vex）\nÿc4古老的贴花
-item-names.json,27l,2,latin,(Hi -> Ohm)\nÿc4Ancient Decal,（Hi -> Ohm）\nÿc4古老的贴花
-item-names.json,28l,2,latin,(No -> Lo)\nÿc4Ancient Decal,（No -> Lo）\nÿc4古老的贴花
-item-names.json,29l,2,latin,(Ro -> Sur)\nÿc4Ancient Decal,（Ro -> Sur）\nÿc4古老的贴花
-item-names.json,30l,2,latin,(Mu -> Ber)\nÿc4Ancient Decal,（Mu -> Ber）\nÿc4古老的贴花
-item-names.json,31l,2,latin,(Re -> Jah)\nÿc4Ancient Decal,（Re -> Jah）\nÿc4古老的贴花
-item-names.json,32l,2,latin,(He -> Cham)\nÿc4Ancient Decal,（He -> Cham）\nÿc4古老的贴花
-item-names.json,33l,2,latin,(Wo -> Zod)\nÿc4Ancient Decal,（Wo -> Zod）\nÿc4古老的贴花
-item-names.json,40e,2,latin,"ÿc4(Sacred Armor II, Tyrael's Might)\nAncient Coupon",ÿc4（神圣战甲 II，泰瑞尔之力）\n古代兑换券
-item-names.json,44h,2,latin,"ÿc4(Mighty Scepter II, The Redeemer)\nAncient Coupon",ÿc4（强大的权杖 II，救赎者）\n古代优惠券
-item-names.json,48h,2,latin,"ÿc4(Legendary Mallet II, Schaefer's Hammer)\nAncient Coupon",ÿc4（传说战锤 II，史恰佛之锤）\n古代兑换券
-item-names.json,51d,2,latin,"ÿc4(Death Mask II, Hellwarden's Will)\nAncient Coupon",ÿc4（死亡面具 II，地狱禁卫的意志）\n古代兑换券
-item-names.json,55h,2,latin,"ÿc4(Thunder Maul II, The Cranium Basher)\nAncient Coupon",ÿc4（雷霆重锤 II，碎脑锤）\n古代兑换券
-item-names.json,60h,2,latin,"ÿc4(Scourge II, Stormlash)\nAncient Coupon",ÿc4（罪罚连枷 II，暴风之鞭）\n古代兑换券
-item-names.json,62k,2,latin,"ÿc4(Phase Blade II, Azurewrath)\nAncient Coupon",ÿc4（幻化之刃 II，湛蓝之怒）\n古代兑换券
-item-names.json,Barbarian's Point Nightmare,1,latin,Barbarian's Point-NM (merc only),野蛮人尖刺-NM（仅佣兵）
-item-names.json,Barbarian's Shelter Nightmare,1,latin,Barbarian's Shelter-NM (merc only),野蛮人庇护-NM（仅佣兵）
-item-names.json,Barbarian's Visage Nightmare,1,latin,Barbarian's Visage-NM (merc only),野蛮人面甲-NM（仅佣兵）
-item-names.json,Iron Wolf's Broad Sword Night,1,latin,Iron Wolf's Broad Sword-NM (merc only),铁狼的宽剑-NM（仅佣兵）
-item-names.json,Iron Wolf's Coif Nightmare,1,latin,Iron Wolf's Coif-NM (merc only),铁狼之冠-NM（仅佣兵）
-item-names.json,Iron Wolf's Guard Nightmare,1,latin,Iron Wolf's Guard-NM (merc only),铁狼之卫-NM（仅佣兵）
-item-names.json,Iron Wolf's Robes Nightmare,1,latin,Iron Wolf's Robes-NM (merc only),铁狼长袍-NM（仅佣兵）
-item-names.json,Mercenary's Pike Nightmare,1,latin,Mercenary's Pike-NM (merc only),佣兵长矛-NM（仅佣兵）
-item-names.json,Mercenary's Shiek Nightmare,1,latin,Mercenary's Shiek-NM (merc only),佣兵之盾-NM（仅佣兵）
-item-names.json,Mercenary's Wraps Nightmare,1,latin,Mercenary's Wraps-NM (merc only),佣兵裹布-NM（仅佣兵）
-item-names.json,Rogue's Bow Nightmare,1,latin,Rogue's Bow-NM (merc only),盗贼之弓-NM（仅佣兵）
-item-names.json,Rogue's Cap Nightmare,1,latin,Rogue's Cap-NM (merc only),盗贼之帽-NM（仅佣兵）
-item-names.json,Rogue's Suit Nightmare,1,latin,Rogue's Suit-NM (merc only),盗贼套装-NM（仅佣兵）
-item-names.json,celestialempowermentdesc,3,short,ÿc@This effect stacks up to 20 times and lasts 2 seconds\nthat grant 15% Total Physical Attack Damage and 15% Maximum Life when you pick them up\nYou have a small chance to summon Light's Fiery Beacons on the battlefield on hitting an enemy,ÿc@此效果最多堆叠 20 次，持续 2 秒\n拾取时获得 15% 总物理伤害与 15% 最大生命\n击中敌人时有小几率在战场上召唤光之烈焰信标
-item-names.json,hitsandtargetslevel,2,num,target number every 20 levels\nGain one additional maximum hit and,每 20 级目标数值\n获得额外 1 点最大命中
-item-names.json,isc,1,latin,ÿc1+ÿc0ID,ÿc1+ÿc0ID
-item-names.json,r51l,1,latin,El,El
-item-names.json,r52l,1,latin,Eld,Eld
-item-names.json,r53l,1,latin,Tir,Tir
-item-names.json,r54l,1,latin,Nef,Nef
-item-names.json,r55l,1,latin,Eth,Eth
-item-names.json,r56l,1,latin,Ith,Ith
-item-names.json,r57l,1,latin,Tal,Tal
-item-names.json,r58l,1,latin,Ral,Ral
-item-names.json,r59l,1,latin,Ort,Ort
-item-names.json,r60l,1,latin,Thul,Thul
-item-names.json,r61l,1,latin,Amn,Amn
-item-names.json,r62l,1,latin,Sol,Sol
-item-names.json,r63l,1,latin,Shael,Shael
-item-names.json,r64l,1,latin,Dol,Dol
-item-names.json,r65l,1,latin,Hel,Hel
-item-names.json,r66l,1,latin,Io,Io
-item-names.json,r67l,1,latin,Lum,Lum
-item-names.json,r68l,1,latin,Ko,Ko
-item-names.json,r69l,1,latin,Fal,Fal
-item-names.json,r70l,1,latin,Lem,Lem
-item-names.json,r71l,1,latin,Pul,Pul
-item-names.json,r72l,1,latin,Um,Um
-item-names.json,r73l,1,latin,Mal,Mal
-item-names.json,r74l,1,latin,Ist,Ist
-item-names.json,r75l,1,latin,Gul,Gul
-item-names.json,r76l,1,latin,Vex,Vex
-item-names.json,r77l,1,latin,Ohm,Ohm
-item-names.json,r78l,1,latin,Lo,Lo
-item-names.json,r79l,1,latin,Sur,Sur
-item-names.json,r80l,1,latin,Ber,Ber
-item-names.json,r81l,1,latin,Jah,Jah
-item-names.json,r82l,1,latin,Cham,Cham
-item-names.json,r83l,1,latin,Zod,Zod
-item-names.json,tiesthatbinddesc,2,short,ÿc@causes their properties to double in magnitude\nWearing two different The Ties That Bind variants,ÿc@该装备属性数值加倍\n穿戴两种不同的「宿命之缚」变体时
-item-names.json,tsc,1,latin,ÿc3+ÿc0TP,ÿc3+ÿc0TP
-item-names.json,xxx,1,latin,xxx,xxx
-item-names.json,z01,1,num,ÿc4Cellar of Pain (Tier 1),ÿc4痛苦地窖（第一阶）
-item-names.json,z02,1,num,ÿc4Chasm of Horrors (Tier 1),ÿc4恐惧深渊（第一阶）
-item-names.json,z03,1,num,ÿc4Crypt of Damnation (Tier 1),ÿc4诅咒墓穴（第一阶）
-item-names.json,z04,1,num,ÿc4Necropolis (Tier 1),ÿc4死者之城（第一阶）
-item-names.json,z05,1,num,ÿc4Ancient Tomb (Tier 2),ÿc4远古陵墓（第二阶）
-item-names.json,z06,1,num,ÿc4Chaos Rift (Tier 2),ÿc4混乱裂隙（第二阶）
-item-names.json,z07,1,num,ÿc4Infested Lair (Tier 2),ÿc4感染巢穴（第二阶）
-item-names.json,z08,1,num,ÿc4Labyrinth of Suffering (Tier 2),ÿc4苦痛迷宫（第二阶）
-item-names.json,z09,1,num,ÿc4Decaying Depths (Tier 3),ÿc4腐朽深渊（第三阶）
-item-names.json,z10,1,num,ÿc4Endless Abyss (Tier 3),ÿc4无尽深渊（第三阶）
-item-names.json,z11,1,num,ÿc4Frozen Wastes (Tier 3),ÿc4冰封荒原（第三阶）
-item-names.json,z12,1,num,ÿc4Twisted Maze (Tier 3),ÿc4扭曲迷宫（第三阶）
-item-names.json,z13,1,num,ÿc4Cursed Ossuary (Tier 4),ÿc4诅咒纳骨堂（第四阶）
-item-names.json,z14,1,num,ÿc4Infernal Nexus (Tier 4),ÿc4炼狱连结（第四阶）
-item-names.json,z15,1,num,ÿc4Reliquary of Souls (Tier 4),ÿc4灵魂圣骨堂（第四阶）
-item-names.json,z16,1,num,ÿc4Shrine of Destruction (Tier 4),ÿc4毁灭神殿（第四阶）
-item-names.json,z17,1,num,ÿc4The Eye of the Storm (Tier 5),ÿc4风暴之眼（第五阶）
-item-names.json,z18,1,num,ÿc4The Icecrown Citadel (Tier 5),ÿc4寒冰皇冠城堡（第五阶）
-item-names.json,z19,1,num,ÿc4The Sanctum of the Dead (Tier 5),ÿc4亡者圣所（第五阶）
-item-names.json,z20,1,num,ÿc4The Reliquary of False Light (Tier 5),ÿc4虚光圣物库（第五阶）
+item-names.json,09d,2,num,"ÿc4(Demonhide Armor, Skin of the Flayed One)\nAncient Coupon",ÿc4（魔皮护甲，剥皮者之皮）\n古代兑换券
+item-names.json,20f,2,num,"ÿc4(Two-Handed Sword, Shadowfang)\nAncient Coupon",ÿc4（双手剑，暗影之牙）\n古代兑换券
+item-names.json,2hs,1,num,Two-Handed Sword,双手剑
+item-names.json,Army of One,1,num,Army of One,独军
+item-names.json,FlayedOne,1,num,Flayed One,剥皮者
+item-names.json,Nine Lives Stealer,1,num,Nine Lives Stealer,九命窃魂
+item-names.json,Skin of the Flayerd One,1,num,Skin of the Flayed One,剥皮者之皮
+item-names.json,The Dark One's Lie,1,num,The Dark One's Lie,黑暗者的谎言
+item-names.json,The Dark One's Mind,1,num,The Dark One's Mind,黑暗者的心智
+item-names.json,The Dark One's Shroud,1,num,The Dark One's Shroud,黑暗者的裹尸布
+item-names.json,The Dark One's Slicer,1,num,The Dark One's Slicer,黑暗者切肉刀
+item-names.json,The One Ring,1,num,The One Ring,至尊魔戒
+item-names.json,Void Crescent,1,num,Void Crescent of a Thousand Cuts,千刃虚月
+item-names.json,athulualasthuntdesc,2,num,"ÿc@twice as many javelins when below 33% Life\nPyre, Frost, Plague Javelin and Lightning Fury fire",ÿc@当生命低于 33% 时，发射两倍数量的标枪\n火焰、冰霜、瘟疫标枪和闪电之怒
+item-names.json,tiesthatbinddesc,2,num,ÿc@causes their properties to double in magnitude\nWearing two different The Ties That Bind variants,ÿc@该装备属性数值加倍\n穿戴两种不同的「宿命之缚」变体时
 item-names.json,012secplev,1,,: +0.20 Seconds per Level,：+每等级 0.20 秒
 item-names.json,01c,2,,"ÿc4(Buckler, Pelta Lunata)\nAncient Coupon",ÿc4（小圆盾，新月小盾）\n古代兑换券
 item-names.json,01d,2,,"ÿc4(War Hat, Peasant Crown)\nAncient Coupon",ÿc4（战帽，农夫王冠）\n古代兑换券
@@ -140,6 +23,7 @@ item-names.json,01g,2,,"ÿc4(Jo Staff, Razorswitch)\nAncient Coupon",ÿc4（棍�
 item-names.json,01h,2,,"ÿc4(Phase Blade I, Lightsabre)\nAncient Coupon",ÿc4（幻化之刃 I，光之军刀）\n古代兑换券
 item-names.json,01i,2,,ÿc4Amulet I (Nokozan Relic)\nAncient Coupon,ÿc4护身符 I（诺科赞遗物）\n古代优惠券
 item-names.json,01j,2,,ÿc4Ring I (Nagelring)\nAncient Coupon,ÿc4戒指 I（纳戈尔之戒）\n古代优惠券
+item-names.json,01l,2,,(I -> El)\nÿc4Ancient Decal,（I -> El）\nÿc4古老的贴花
 item-names.json,01p,1,,Elixir of Attributes,属性药水
 item-names.json,02c,2,,"ÿc4(Cap, Biggin's Bonnet)\nAncient Coupon",ÿc4（便帽，毕格因的软帽）\n古代兑换券
 item-names.json,02d,2,,"ÿc4(Ghost Armor, The Spirit Shroud)\nAncient Coupon",ÿc4（鬼魂战衣，灵魂帷幕）\n古代兑换券
@@ -147,7 +31,10 @@ item-names.json,02e,2,,"ÿc4(Vampirefang Belt, Nosferatu's Coil)\nAncient Coupon
 item-names.json,02f,2,,"ÿc4(Club, Felloak)\nAncient Coupon",ÿc4（短棒，魔橡树）\n古代兑换券
 item-names.json,02g,2,,"ÿc4(Edge Bow, Skystrike)\nAncient Coupon",ÿc4（锐弓，天击）\n古代兑换券
 item-names.json,02h,1,,Judgement Blade,审判之刃
+item-names.json,02i,2,,ÿc4Amulet II (The Eye of Etlich)\nAncient Coupon,ÿc4护身符 II（埃特利奇之眼）\n古代优惠券
+item-names.json,02j,2,,ÿc4Ring II (Manald Heal)\nAncient Coupon,ÿc4戒指 II（曼纳德之愈）\n古代优惠券
 item-names.json,02k,2,,"ÿc4(Caduceus, Astreon's Iron Ward)\nAncient Coupon",ÿc4（杖头蛇，阿斯特里昂的铁卫）\n古代优惠券
+item-names.json,02l,2,,(U -> Eld)\nÿc4Ancient Decal,（U -> Eld）\nÿc4古老的贴花
 item-names.json,02p,1,,Elixir of Skill,技能药水
 item-names.json,03c,2,,"ÿc4(Leather Gloves, The Hand of Broc)\nAncient Coupon",ÿc4（皮革手套，柏克之手）\n古代兑换券
 item-names.json,03d,2,,"ÿc4(Defender, Visceratuant)\nAncient Coupon",ÿc4（防卫者，维斯尔坦特）\n古代兑换券
@@ -155,6 +42,9 @@ item-names.json,03e,2,,"ÿc4(Shako, Harlequin Crest)\nAncient Coupon",ÿc4（军
 item-names.json,03f,2,,"ÿc4(Dagger, Gull)\nAncient Coupon",ÿc4（匕首，海鸥）\n古代兑换券
 item-names.json,03g,2,,"ÿc4(Gladius, Bloodletter)\nAncient Coupon",ÿc4（罗马短剑，放血者）\n古代兑换券
 item-names.json,03h,2,,"ÿc4(Bone Knife, Wizardspike)\nAncient Coupon",ÿc4（骸骨小刀，巫师之刺）\n古代兑换券
+item-names.json,03i,2,,ÿc4Amulet III (The Mahim-Oak Curio)\nAncient Coupon,ÿc4护身符 III（马希姆-橡树好物）\n古代优惠券
+item-names.json,03j,2,,ÿc4Ring III (The Stone of Jordan)\nAncient Coupon,ÿc4戒指 III（乔丹之石）\n古代优惠券
+item-names.json,03l,2,,(Shi -> Tir)\nÿc4Ancient Decal,（Shi -> Tir）\nÿc4古老的贴花
 item-names.json,03p,1,,Elixir of Phasing,移相药水
 item-names.json,04c,2,,"ÿc4(Boots, Hotspur)\nAncient Coupon",ÿc4（皮靴，热靴刺）\n古代兑换券
 item-names.json,04d,2,,"ÿc4(Demonhide Gloves, Venom Grip)\nAncient Coupon",ÿc4（魔皮手套，剧毒之握）\n古代兑换券
@@ -162,6 +52,9 @@ item-names.json,04e,2,,"ÿc4(Destroyer Helm, Demonhorn's Edge)\nAncient Coupon",
 item-names.json,04f,2,,"ÿc4(Wand, Torch of Iro)\nAncient Coupon",ÿc4（魔杖，伊洛的火炬）\n古代兑换券
 item-names.json,04g,2,,"ÿc4(Razor Bow, Riphook)\nAncient Coupon",ÿc4（剃刀弓，撕裂之钩）\n古代兑换券
 item-names.json,04h,2,,"ÿc4(Mighty Scepter I, Heaven's Light)\nAncient Coupon",ÿc4（强大的权杖 I，天之光）\n古代优惠券
+item-names.json,04i,2,,ÿc4Amulet IV (Saracen's Chance)\nAncient Coupon,ÿc4护身符 IV（萨拉森的机会）\n古代优惠券
+item-names.json,04j,2,,ÿc4Ring IV (Dwarf Star)\nAncient Coupon,ÿc4戒指 IV（矮星）\n古代优惠券
+item-names.json,04l,2,,(Ka -> Nef)\nÿc4Ancient Decal,（Ka -> Nef）\nÿc4古老的贴花
 item-names.json,04p,1,,Elixir of Shielding,护盾药水
 item-names.json,05c,2,,"ÿc4(Quilted Armor, Greyform)\nAncient Coupon",ÿc4（棉布甲，灰暮之形）\n古代兑换券
 item-names.json,05d,2,,"ÿc4(Demonhide Boots, Infernostride)\nAncient Coupon",ÿc4（魔皮长靴，地狱阔步）\n古代兑换券
@@ -171,6 +64,7 @@ item-names.json,05g,2,,"ÿc4(War Spear, The Impaler)\nAncient Coupon",ÿc4（征
 item-names.json,05h,2,,"ÿc4(Elegant Blade, Bloodmoon)\nAncient Coupon",ÿc4（典雅弯刀，血月）\n古代兑换券
 item-names.json,05i,2,,ÿc4Amulet V (The Cat's Eye)\nAncient Coupon,ÿc4护身符 V（猫眼）\n古代优惠券
 item-names.json,05j,2,,ÿc4Ring V (Raven Frost)\nAncient Coupon,ÿc4戒指 V（乌鸦之霜）\n古代优惠券
+item-names.json,05l,2,,(N -> Eth)\nÿc4Ancient Decal,（N -> Eth）\nÿc4古老的贴花
 item-names.json,05p,1,,Elixir of Slaughter,屠杀药水
 item-names.json,06c,2,,"ÿc4(Sash, Lenymo)\nAncient Coupon",ÿc4（束带，雷尼摩）\n古代兑换券
 item-names.json,06d,2,,"ÿc4(Demonhide Sash, String of Ears)\nAncient Coupon",ÿc4（魔皮束带，长串之耳）\n古代兑换券
@@ -178,6 +72,9 @@ item-names.json,06e,2,,"ÿc4(Mithril Coil, Verdungo's Hearty Cord)\nAncient Coup
 item-names.json,06f,2,,"ÿc4(Hand Axe, The Gnasher)\nAncient Coupon",ÿc4（手斧，噬咬者）\n古代兑换券
 item-names.json,06g,2,,"ÿc4(Quarterstaff, Ribcracker)\nAncient Coupon",ÿc4（长棍，肋骨粉碎者）\n古代兑换券
 item-names.json,06h,2,,"ÿc4(Legend Spike, Ghostflame)\nAncient Coupon",ÿc4（传说尖刀，鬼火）\n古代兑换券
+item-names.json,06i,2,,ÿc4Amulet VI (Crescent Moon)\nAncient Coupon,ÿc4护身符 VI（新月）\n古代优惠券
+item-names.json,06j,2,,ÿc4Ring VI (Bul-Kathos' Wedding Band)\nAncient Coupon,ÿc4戒指 VI（布尔-卡索的婚戒）\n古代优惠券
+item-names.json,06l,2,,(Ku -> Ith)\nÿc4Ancient Decal,（Ku -> Ith）\nÿc4古老的贴花
 item-names.json,06p,1,,Elixir of Knowledge,知识药水
 item-names.json,07c,2,,"ÿc4(Small Shield, Umbral Disk)\nAncient Coupon",ÿc4（小型盾，阴影圆盘）\n古代兑换券
 item-names.json,07d,2,,"ÿc4(Serpentskin Armor, Skin of the Vipermagi)\nAncient Coupon",ÿc4（海蛇皮甲，蛇魔法师之皮）\n古代兑换券
@@ -185,6 +82,9 @@ item-names.json,07e,2,,"ÿc4(Blood Spirit, Cerebus' Bite)\nAncient Coupon",ÿc4�
 item-names.json,07f,2,,"ÿc4(Spiked Club, Stoutnail)\nAncient Coupon",ÿc4（狼牙棒，特粗铁钉）\n古代兑换券
 item-names.json,07g,2,,"ÿc4(Cutlass, Coldsteel Eye)\nAncient Coupon",ÿc4（水手刀，冰钢之眼）\n古代兑换券
 item-names.json,07h,2,,"ÿc4(Devil Star, Baranar's Star)\nAncient Coupon",ÿc4（妖鬼钉头锤，巴拉那之星）\n古代兑换券
+item-names.json,07i,2,,ÿc4Amulet VII (Atma's Scarab)\nAncient Coupon,ÿc4护身符 VII（阿特玛的圣甲虫）\n古代优惠券
+item-names.json,07j,2,,ÿc4Ring VII (Carrion Wind)\nAncient Coupon,ÿc4戒指 VII（腐尸之风）\n古代优惠券
+item-names.json,07l,2,,(Yo -> Tal)\nÿc4Ancient Decal,（Yo -> Tal）\nÿc4古老的贴花
 item-names.json,07p,1,,Elixir of Speed,速度药水
 item-names.json,08c,2,,"ÿc4(Heavy Gloves, Bloodfist)\nAncient Coupon",ÿc4（厚皮手套，血拳）\n古代兑换券
 item-names.json,08d,2,,"ÿc4(Sallet, Rockstopper)\nAncient Coupon",ÿc4（便盔，石御）\n古代兑换券
@@ -192,13 +92,18 @@ item-names.json,08e,2,,"ÿc4(Scarabshell Boots, Sandstorm Trek)\nAncient Coupon"
 item-names.json,08f,2,,"ÿc4(Scepter, Knell Striker)\nAncient Coupon",ÿc4（权杖，丧钟打击者）\n古代优惠券
 item-names.json,08g,2,,"ÿc4(Poignard, Spineripper)\nAncient Coupon",ÿc4（刺击短剑，裂脊者）\n古代兑换券
 item-names.json,08h,2,,"ÿc4(Decapitator, Hellslayer)\nAncient Coupon",ÿc4（斩首斧，地狱杀戮者）\n古代兑换券
+item-names.json,08i,2,,ÿc4Amulet VIII (The Rising Sun)\nAncient Coupon,ÿc4护身符 VIII（旭日）\n古代优惠券
+item-names.json,08j,2,,ÿc4Ring VIII (Nature's Peace)\nAncient Coupon,ÿc4戒指 VIII（自然的宁静）\n古代优惠券
+item-names.json,08l,2,,(Ki -> Ral)\nÿc4Ancient Decal,（Ki -> Ral）\nÿc4古老的贴花
 item-names.json,08p,1,,Elixir of Luck,幸运药水
 item-names.json,09c,2,,"ÿc4(Heavy Boots, Gorefoot)\nAncient Coupon",ÿc4（重靴，血腥之足）\n古代兑换券
-item-names.json,09d,2,,"ÿc4(Demonhide Armor, Skin of the Flayed One)\nAncient Coupon",ÿc4（魔皮护甲，剥皮者之皮）\n古代兑换券
 item-names.json,09e,2,,"ÿc4(Bloodlord Skull, Darkforce Spawn)\nAncient Coupon",ÿc4（鲜血之王颅骨，魔力肇生）\n古代兑换券
 item-names.json,09f,2,,"ÿc4(Short Bow, Pluckeye)\nAncient Coupon",ÿc4（短弓，夺人目）\n古代兑换券
 item-names.json,09g,2,,"ÿc4(Arbalest, Langer Briser)\nAncient Coupon",ÿc4（钢弩，兰古布利萨）\n古代兑换券
 item-names.json,09h,2,,"ÿc4(Tyrant Club, Demon Limb)\nAncient Coupon",ÿc4（暴君棍棒，恶魔肢体）\n古代兑换券
+item-names.json,09i,2,,ÿc4Amulet IX (Highlord's Wrath)\nAncient Coupon,ÿc4护身符 IX（高领主的愤怒）\n古代优惠券
+item-names.json,09j,2,,ÿc4Ring IX (Wisp Projector)\nAncient Coupon,ÿc4戒指 IX（幽灵投影仪）\n古代优惠券
+item-names.json,09l,2,,(Ri -> Ort)\nÿc4Ancient Decal,（Ri -> Ort）\nÿc4古老的贴花
 item-names.json,09p,1,,Elixir of Steal,偷窃药水
 item-names.json,0ax,1,,Precision Cleaver,精准切割者
 item-names.json,0b0,1,,Dark Sword,黑暗之剑
@@ -281,6 +186,7 @@ item-names.json,10g,2,,"ÿc4(Fuscina, Kelpie Snare)\nAncient Coupon",ÿc4（矛�
 item-names.json,10h,2,,"ÿc4(War Spike, Cranebeak)\nAncient Coupon",ÿc4（战争尖刺，鹤嘴）\n古代优惠券
 item-names.json,10i,2,,ÿc4Amulet X (Mara's Kaleidoscope)\nAncient Coupon,ÿc4护身符 X（玛拉的万花筒）\n古代优惠券
 item-names.json,10j,2,,ÿc4Ring X (Constricting Ring)\nAncient Coupon,ÿc4戒指 X（束缚之戒）\n古代优惠券
+item-names.json,10l,2,,(Mi -> Thul)\nÿc4Ancient Decal,（Mi -> Thul）\nÿc4古老的贴花
 item-names.json,10p,1,,Elixir of Deadly Crits,致命一击药水
 item-names.json,11c,2,,"ÿc4(Light Belt, Snakecord)\nAncient Coupon",ÿc4（轻腰带，蛇索）\n古代兑换券
 item-names.json,11d,2,,"ÿc4(Sharkskin Gloves, Gravepalm)\nAncient Coupon",ÿc4（鲨皮手套，墓穴手掌）\n古代兑换券
@@ -288,13 +194,19 @@ item-names.json,11e,2,,"ÿc4(Kraken Shell, Leviathan)\nAncient Coupon",ÿc4（�
 item-names.json,11f,2,,"ÿc4(Spear, The Dragon Chang)\nAncient Coupon",ÿc4（长矛，龙枪）\n古代兑换券
 item-names.json,11g,2,,"ÿc4(Burnt Wand, Suicide Branch)\nAncient Coupon",ÿc4（焦木魔杖，自残枝桠）\n古代兑换券
 item-names.json,11h,2,,"ÿc4(Matriarchal Spear, Stoneraven)\nAncient Coupon",ÿc4（女杰长矛，石鸦）\n古代兑换券
+item-names.json,11i,2,,ÿc4Amulet XI (Seraph's Hymn)\nAncient Coupon,ÿc4护身符 XI（天使的赞歌）\n古代优惠券
+item-names.json,11j,2,,ÿc4Ring XI (Opalvein)\nAncient Coupon,ÿc4戒指 XI（蛋白石脉）\n古代优惠券
+item-names.json,11l,2,,(Ya -> Amn)\nÿc4Ancient Decal,（Ya -> Amn）\nÿc4古老的贴花
 item-names.json,11p,1,,Elixir of Quickness,迅捷药水
 item-names.json,12c,2,,"ÿc4(Large Shield, Stormguild)\nAncient Coupon",ÿc4（大型盾，风暴同盟）\n古代兑换券
 item-names.json,12d,2,,"ÿc4(Sharkskin Belt, Razortail)\nAncient Coupon",ÿc4（鲨皮腰带，剃刀之尾）\n古代兑换券
 item-names.json,12e,2,,"ÿc4(Shadow Plate, Steel Carapace)\nAncient Coupon",ÿc4（暗影铠甲，钢铁甲壳）\n古代兑换券
 item-names.json,12f,2,,"ÿc4(Large Axe, Axe of Fechmar)\nAncient Coupon",ÿc4（重斧，费屈玛之斧）\n古代兑换券
 item-names.json,12g,2,,"ÿc4(Cedar Bow, Kuko Shakaku)\nAncient Coupon",ÿc4（杉木弓，社角久子）\n古代兑换券
+item-names.json,12i,2,,ÿc4Amulet XII (Metalgrid)\nAncient Coupon,ÿc4护身符 XII（金属格子）\n古代优惠券
+item-names.json,12j,2,,ÿc4Ring XII (Sling)\nAncient Coupon,ÿc4戒指 XII（投石索）\n古代优惠券
 item-names.json,12k,2,,"ÿc4(Ogre Axe, Bonehew)\nAncient Coupon",ÿc4（巨魔斧，破骨）\n古代兑换券
+item-names.json,12l,2,,(A -> Sol)\nÿc4Ancient Decal,（A -> Sol）\nÿc4古老的贴花
 item-names.json,12p,1,,Elixir of Absolution,赦免药水
 item-names.json,13c,2,,"ÿc4(Hard Leather Armor, The Centurion)\nAncient Coupon",ÿc4（硬皮甲，百夫长）\n古代兑换券
 item-names.json,13d,2,,"ÿc4(Sharkskin Boots, Waterwalk)\nAncient Coupon",ÿc4（鲨皮靴，水上飘）\n古代兑换券
@@ -302,6 +214,8 @@ item-names.json,13e,2,,"ÿc4(Boneweave Boots, Marrowwalk)\nAncient Coupon",ÿc4�
 item-names.json,13f,2,,"ÿc4(Bardiche, Dimoak's Hew)\nAncient Coupon",ÿc4（月牙砍刀，迪马克的砍刀）\n古代兑换券
 item-names.json,13g,2,,"ÿc4(Shamshir, Hexfire)\nAncient Coupon",ÿc4（波斯弯刀，妖火）\n古代兑换券
 item-names.json,13h,2,,"ÿc4(Scourge I, Horizon's Tornado)\nAncient Coupon",ÿc4（罪罚连枷 I，地平线的龙卷风）\n古代兑换券
+item-names.json,13i,2,,ÿc4Amulet XIII (Entropy Locket)\nAncient Coupon,ÿc4护身符 XIII（熵之护符）\n古代优惠券
+item-names.json,13l,2,,(Tsu -> Shael)\nÿc4Ancient Decal,（Tsu -> Shael）\nÿc4古老的贴花
 item-names.json,13p,1,,Elixir of Potency,效能药水
 item-names.json,14c,2,,"ÿc4(Helm, Coif of Glory)\nAncient Coupon",ÿc4（头盔，光荣罩盔）\n古代兑换券
 item-names.json,14d,2,,"ÿc4(Trellised Armor, Iron Pelt)\nAncient Coupon",ÿc4（格网护甲，钢铁兽皮）\n古代兑换券
@@ -309,6 +223,7 @@ item-names.json,14e,2,,"ÿc4(Spired Helm I, Nightwing's Veil)\nAncient Coupon",�
 item-names.json,14f,2,,"ÿc4(Axe, Deathspade)\nAncient Coupon",ÿc4（斧，死亡之铲）\n古代兑换券
 item-names.json,14g,2,,"ÿc4(Cudgel, Dark Clan Crusher)\nAncient Coupon",ÿc4（斗棍，暗族碎灭者）\n古代兑换券
 item-names.json,14h,2,,"ÿc4(Ataghan, Djinn Slayer)\nAncient Coupon",ÿc4（土耳其弯刀，巨灵杀手）\n古代兑换券
+item-names.json,14l,2,,(Chi -> Dol)\nÿc4Ancient Decal,（Chi -> Dol）\nÿc4古老的贴花
 item-names.json,14p,1,,Elixir of the Giant,巨人药水
 item-names.json,15c,2,,"ÿc4(Ring Mail, Darkglow)\nAncient Coupon",ÿc4（环甲，暗光）\n古代兑换券
 item-names.json,15d,2,,"ÿc4(Casque, Stealskull)\nAncient Coupon",ÿc4（兜盔，盗窃颅盔）\n古代兑换券
@@ -316,6 +231,7 @@ item-names.json,15e,2,,"ÿc4(Earth Spirit, Spirit Keeper)\nAncient Coupon",ÿc4�
 item-names.json,15f,2,,"ÿc4(Light Crossbow, Leadcrow)\nAncient Coupon",ÿc4（轻弩，铅乌鸦）\n古代兑换券
 item-names.json,15g,2,,"ÿc4(Military Axe, Warlord's Trust)\nAncient Coupon",ÿc4（军斧，战爵之证）\n古代兑换券
 item-names.json,15h,2,,"ÿc4(Ward Bow, Widowmaker)\nAncient Coupon",ÿc4（庇护弓，寡妇制造者）\n古代兑换券
+item-names.json,15l,2,,(Sa -> Hel)\nÿc4Ancient Decal,（Sa -> Hel）\nÿc4古老的贴花
 item-names.json,15p,1,,Elixir of the Feline,灵猫药水
 item-names.json,16c,2,,"ÿc4(Skull Cap, Tarnhelm)\nAncient Coupon",ÿc4（颅帽，塔因头盔）\n古代兑换券
 item-names.json,16d,2,,"ÿc4(Linked Mail, Spirit Forge)\nAncient Coupon",ÿc4（炼扣战甲，灵魂熔炉）\n古代兑换券
@@ -323,12 +239,15 @@ item-names.json,16e,2,,"ÿc4(Ward, Spirit Ward)\nAncient Coupon",ÿc4（守护�
 item-names.json,16f,2,,"ÿc4(Mace, Crushflange)\nAncient Coupon",ÿc4（钉锤，碎击钉锤）\n古代兑换券
 item-names.json,16g,2,,"ÿc4(Cedar Staff, Chromatic Ire)\nAncient Coupon",ÿc4（杉木法杖，炫彩之怒）\n古代兑换券
 item-names.json,16h,2,,"ÿc4(Wrist Sword, Jade Talon)\nAncient Coupon",ÿc4（腕剑，碧玉爪）\n古代兑换券
+item-names.json,16l,2,,(Yu -> Io)\nÿc4Ancient Decal,（Yu -> Io）\nÿc4古老的贴花
 item-names.json,16p,1,,Elixir of the Gorilla,大猩猩药水
 item-names.json,17c,2,,"ÿc4(Spiked Shield, Swordback Hold)\nAncient Coupon",ÿc4（尖刺盾，剑棘之盾）\n古代兑换券
 item-names.json,17d,2,,"ÿc4(Scutum, Stormchaser)\nAncient Coupon",ÿc4（大圆盾，风暴追逐者）\n古代兑换券
+item-names.json,17e,2,,"ÿc4(Spired Helm II, Veil of Steel)\nAncient Coupon",ÿc4（巨角头盔 II，钢铁面纱）\n古代兑换券
 item-names.json,17f,2,,"ÿc4(Long Staff, Serpent Lord)\nAncient Coupon",ÿc4（长杖，海蛇之王）\n古代兑换券
 item-names.json,17g,2,,"ÿc4(War Fork, Soulfeast Tine)\nAncient Coupon",ÿc4（征战军叉，噬魂叉）\n古代兑换券
 item-names.json,17h,2,,"ÿc4(Unearthed Wand, Death's Web)\nAncient Coupon",ÿc4（埋骨魔杖，死亡之网）\n古代兑换券
+item-names.json,17l,2,,(Ke -> Lum)\nÿc4Ancient Decal,（Ke -> Lum）\nÿc4古老的贴花
 item-names.json,17p,1,,Elixir of the Raven,渡鸦药水
 item-names.json,18c,2,,"ÿc4(Chain Gloves, Chance Guards)\nAncient Coupon",ÿc4（炼甲手套，运气守护）\n古代兑换券
 item-names.json,18d,2,,"ÿc4(Barbed Shield, Lance Guard)\nAncient Coupon",ÿc4（倒刺盾，长枪守卫）\n古代兑换券
@@ -336,6 +255,7 @@ item-names.json,18e,2,,"ÿc4(Monarch, Stormshield)\nAncient Coupon",ÿc4（君�
 item-names.json,18f,2,,"ÿc4(Sabre, Skewer of Krintiz)\nAncient Coupon",ÿc4（军刀，克里维兹的肉叉）\n古代兑换券
 item-names.json,18g,2,,"ÿc4(Petrified Wand, Carin Shard)\nAncient Coupon",ÿc4（石木魔杖，凯林碎片）\n古代兑换券
 item-names.json,18h,2,,"ÿc4(Elder Staff, Ondal's Wisdom)\nAncient Coupon",ÿc4（长者法杖，温达的智慧）\n古代兑换券
+item-names.json,18l,2,,(E -> Ko)\nÿc4Ancient Decal,（E -> Ko）\nÿc4古老的贴花
 item-names.json,18p,1,,Greater Elixir of Attributes,高级属性药水
 item-names.json,19c,2,,"ÿc4(Chain Boots, Treads of Cthon)\nAncient Coupon",ÿc4（锁链靴，凯松的足靴）\n古代兑换券
 item-names.json,19d,2,,"ÿc4(Heavy Bracers, Ghoulhide)\nAncient Coupon",ÿc4（重型护腕，食尸鬼之皮）\n古代兑换券
@@ -343,6 +263,7 @@ item-names.json,19e,2,,"ÿc4(Blade Barrier, Spike Thorn)\nAncient Coupon",ÿc4�
 item-names.json,19f,2,,"ÿc4(Dirk, The Diggler)\nAncient Coupon",ÿc4（长匕首，迪格勒）\n古代兑换券
 item-names.json,19g,2,,"ÿc4(Tulwar, Blade of Ali Baba)\nAncient Coupon",ÿc4（印度弯刀，阿里巴巴之刃）\n古代兑换券
 item-names.json,19h,2,,"ÿc4(Champion Sword, Doombringer)\nAncient Coupon",ÿc4（豪杰大剑，末日使者）\n古代兑换券
+item-names.json,19l,2,,(Ko -> Fal)\nÿc4Ancient Decal,（Ko -> Fal）\nÿc4古老的贴花
 item-names.json,19p,1,,Greater Elixir of Skill,高级技能药水
 item-names.json,1bs,1,,Mage Staff,法师杖
 item-names.json,1cb,1,,Dark Bow,黑暗之弓
@@ -364,9 +285,9 @@ item-names.json,1ws,1,,Arcane Staff,奥术法杖
 item-names.json,20c,2,,"ÿc4(Scale Mail, Hawkmail)\nAncient Coupon",ÿc4（鳞甲，鹰甲）\n古代兑换券
 item-names.json,20d,2,,"ÿc4(Mesh Boots, Silkweave)\nAncient Coupon",ÿc4（铁网靴，纱织）\n古代兑换券
 item-names.json,20e,2,,"ÿc4(Ogre Gauntlets, Steelrend)\nAncient Coupon",ÿc4（巨魔护手，碎钢）\n古代兑换券
-item-names.json,20f,2,,"ÿc4(Two-Handed Sword, Shadowfang)\nAncient Coupon",ÿc4（轻剑，暗影之牙）\n古代兑换券
 item-names.json,20g,2,,"ÿc4(Siege Crossbow, Pus Spitter)\nAncient Coupon",ÿc4（攻城弩，吐脓毒弩）\n古代兑换券
 item-names.json,20h,2,,"ÿc4(Tomahawk, Razor's Edge)\nAncient Coupon",ÿc4（轻斧，剃刀锐斧）\n古代兑换券
+item-names.json,20l,2,,(Ra -> Lem)\nÿc4Ancient Decal,（Ra -> Lem）\nÿc4古老的贴花
 item-names.json,20p,1,,Greater Elixir of Phasing,高级移相药水
 item-names.json,21c,2,,"ÿc4(Studded Leather, Twitchthroe)\nAncient Coupon",ÿc4（镶钉皮甲，抽动挣扎）\n古代兑换券
 item-names.json,21d,2,,"ÿc4(Tigulated Mail, Crow Caw)\nAncient Coupon",ÿc4（锁鳞战甲，鸦啼）\n古代兑换券
@@ -374,6 +295,7 @@ item-names.json,21e,2,,"ÿc4(Myrmidon Greaves, Shadow Dancer)\nAncient Coupon",�
 item-names.json,21f,2,,"ÿc4(Trident, Razortine)\nAncient Coupon",ÿc4（三叉戟，剃刀叉）\n古代兑换券
 item-names.json,21g,2,,"ÿc4(Rondel, Heart Carver)\nAncient Coupon",ÿc4（圆柄匕首，刨心者）\n古代兑换券
 item-names.json,21h,2,,"ÿc4(Champion Axe, Messerschmidt's Reaver)\nAncient Coupon",ÿc4（豪杰斧，梅希斯密特之劫掠者）\n古代兑换券
+item-names.json,21l,2,,(Ho -> Pul)\nÿc4Ancient Decal,（Ho -> Pul）\nÿc4古老的贴花
 item-names.json,21p,1,,Greater Elixir of Shielding,高级护盾药水
 item-names.json,22c,2,,"ÿc4(Full Helm, Duskdeep)\nAncient Coupon",ÿc4（全罩盔，黄昏深处）\n古代兑换券
 item-names.json,22d,2,,"ÿc4(Mesh Belt, Gloom's Trap)\nAncient Coupon",ÿc4（铁网腰带，阴影陷阱）\n古代兑换券
@@ -381,6 +303,7 @@ item-names.json,22e,2,,"ÿc4(Succubus Skull, Boneflame)\nAncient Coupon",ÿc4（
 item-names.json,22f,2,,"ÿc4(Falchion, Gleamscythe)\nAncient Coupon",ÿc4（弯刃大刀，闪耀镰刀）\n古代兑换券
 item-names.json,22g,2,,"ÿc4(Hatchet, Coldkill)\nAncient Coupon",ÿc4（斧头，冷杀）\n古代兑换券
 item-names.json,22k,2,,"ÿc4(Feral Claws, Firelizard's Talons)\nAncient Coupon",ÿc4（蛮兽爪，火蜥蜴之爪）\n古代兑换券
+item-names.json,22l,2,,(Ru -> Um)\nÿc4Ancient Decal,（Ru -> Um）\nÿc4古老的贴花
 item-names.json,22p,1,,Greater Elixir of Slaughter,高级屠杀药水
 item-names.json,23c,2,,"ÿc4(Kite Shield, Steelclash)\nAncient Coupon",ÿc4（鸢盾，钢铁冲击）\n古代兑换券
 item-names.json,23d,2,,"ÿc4(Basinet, Darksight Helm)\nAncient Coupon",ÿc4（轻盔，暗视之盔）\n古代兑换券
@@ -388,6 +311,7 @@ item-names.json,23e,2,,"ÿc4(Sacred Armor I, Templar's Might)\nAncient Coupon",�
 item-names.json,23f,2,,"ÿc4(Hunter's Bow, Witherstring)\nAncient Coupon",ÿc4（猎弓，凋萎之弦）\n古代兑换券
 item-names.json,23g,2,,"ÿc4(Tomb Wand, Arm of King Leoric)\nAncient Coupon",ÿc4（古墓魔杖，李奥瑞克王的手骨）\n古代兑换券
 item-names.json,23h,2,,"ÿc4(Winged Axe, Lacerator)\nAncient Coupon",ÿc4（刃翼飞斧，撕裂者）\n古代兑换券
+item-names.json,23l,2,,(To -> Mal)\nÿc4Ancient Decal,（To -> Mal）\nÿc4古老的贴花
 item-names.json,23p,1,,Greater Elixir of Knowledge,高级知识药水
 item-names.json,24c,2,,"ÿc4(Chain Mail, Sparking Mail)\nAncient Coupon",ÿc4（锁链甲，电光之甲）\n古代兑换券
 item-names.json,24d,2,,"ÿc4(Mesh Armor, Shaftstop)\nAncient Coupon",ÿc4（铁网战甲，箭止）\n古代兑换券
@@ -395,6 +319,7 @@ item-names.json,24e,2,,"ÿc4(Vambraces, Soul Drainer)\nAncient Coupon",ÿc4（�
 item-names.json,24f,2,,"ÿc4(Crystal Sword, Azurewrath)\nAncient Coupon",ÿc4（水晶剑，湛蓝之怒）\n古代兑换券
 item-names.json,24g,2,,"ÿc4(Double Bow, Endlesshail)\nAncient Coupon",ÿc4（双曲弓，无尽冰雹）\n古代兑换券
 item-names.json,24h,2,,"ÿc4(Legendary Mallet I, Stone Crusher)\nAncient Coupon",ÿc4（传说战锤 I，碎石者）\n古代兑换券
+item-names.json,24l,2,,(Ha -> Ist)\nÿc4Ancient Decal,（Ha -> Ist）\nÿc4古老的贴花
 item-names.json,24p,1,,Greater Elixir of Speed,高级速度药水
 item-names.json,25c,2,,"ÿc4(Tower Shield, Bverrit Keep)\nAncient Coupon",ÿc4（塔盾，布雷维特要塞）\n古代兑换券
 item-names.json,25d,2,,"ÿc4(Dragon Shield, Tiamat's Rebuke)\nAncient Coupon",ÿc4（龙盾，魔龙的非难）\n古代兑换券
@@ -402,6 +327,7 @@ item-names.json,25e,2,,"ÿc4(Sky Spirit, Ravenlore)\nAncient Coupon",ÿc4（天�
 item-names.json,25f,2,,"ÿc4(Voulge, Steelgoad)\nAncient Coupon",ÿc4（枪斧，铁刺棒）\n古代兑换券
 item-names.json,25g,2,,"ÿc4(Yari, Hone Sundan)\nAncient Coupon",ÿc4（三尖枪，骨寸断）\n古代兑换券
 item-names.json,25h,2,,"ÿc4(Truncheon, Nord's Tenderizer)\nAncient Coupon",ÿc4（打击棍，北地肉锤）\n古代兑换券
+item-names.json,25l,2,,(Ni -> Gul)\nÿc4Ancient Decal,（Ni -> Gul）\nÿc4古老的贴花
 item-names.json,25p,1,,Greater Elixir of Luck,高级幸运药水
 item-names.json,26c,2,,"ÿc4(Mask, The Face of Horror)\nAncient Coupon",ÿc4（面具，恐惧之脸）\n古代兑换券
 item-names.json,26d,2,,"ÿc4(Death Mask I, Blackhorn's Face)\nAncient Coupon",ÿc4（死亡面具 I，黑荆角面具）\n古代兑换券
@@ -409,6 +335,7 @@ item-names.json,26e,2,,"ÿc4(Dusk Shroud, Ormus' Robes)\nAncient Coupon",ÿc4（
 item-names.json,26f,2,,"ÿc4(Broad Axe, Goreshovel)\nAncient Coupon",ÿc4（阔斧，血锹）\n古代兑换券
 item-names.json,26g,2,,"ÿc4(Dimensional Blade, Ginther's Rift)\nAncient Coupon",ÿc4（次元刃，金瑟的裂隙）\n古代兑换券
 item-names.json,26h,2,,"ÿc4(Fanged Knife, Fleshripper)\nAncient Coupon",ÿc4（尖齿小刀，裂肉者）\n古代兑换券
+item-names.json,26l,2,,(Fu -> Vex)\nÿc4Ancient Decal,（Fu -> Vex）\nÿc4古老的贴花
 item-names.json,26p,1,,Greater Elixir of Steal,高级偷窃药水
 item-names.json,27c,2,,"ÿc4(Breast Plate, Venom Ward)\nAncient Coupon",ÿc4（胸铠，毒之守御）\n古代兑换券
 item-names.json,27d,2,,"ÿc4(Cuirass, Duriel's Shell)\nAncient Coupon",ÿc4（护胸甲，都瑞尔之壳）\n古代兑换券
@@ -416,6 +343,7 @@ item-names.json,27e,2,,"ÿc4(Troll Nest, Head Hunter's Glory)\nAncient Coupon",�
 item-names.json,27f,2,,"ÿc4(Yew Wand, Maelstrom)\nAncient Coupon",ÿc4（紫杉杖，漩涡）\n古代兑换券
 item-names.json,27g,2,,"ÿc4(Rune Scepter, Zakarum's Hand)\nAncient Coupon",ÿc4（符文权杖，扎卡伦之手）\n古代优惠券
 item-names.json,27h,2,,"ÿc4(Ogre Maul, Windhammer)\nAncient Coupon",ÿc4（巨魔重锤，风之锤）\n古代兑换券
+item-names.json,27l,2,,(Hi -> Ohm)\nÿc4Ancient Decal,（Hi -> Ohm）\nÿc4古老的贴花
 item-names.json,27p,1,,Greater Elixir of Deadly Crits,高级致命一击药水
 item-names.json,28c,2,,"ÿc4(Bone Shield, Wall of the Eyeless)\nAncient Coupon",ÿc4（骨盾，无眼者之墙）\n古代兑换券
 item-names.json,28d,2,,"ÿc4(Grim Shield, Lidless Wall)\nAncient Coupon",ÿc4（阴森盾牌，警戒之墙）\n古代兑换券
@@ -423,6 +351,7 @@ item-names.json,28e,2,,"ÿc4(Vampirebone Gloves, Dracul's Grasp)\nAncient Coupon
 item-names.json,28f,2,,"ÿc4(Long Bow, Raven Claw)\nAncient Coupon",ÿc4（长弓，掠鸦之爪）\n古代兑换券
 item-names.json,28g,2,,"ÿc4(Cinquedeas, Blackbog's Sharp)\nAncient Coupon",ÿc4（阔身短剑，黑沼之锋）\n古代兑换券
 item-names.json,28h,2,,"ÿc4(Balrog Spear, Demon's Arch)\nAncient Coupon",ÿc4（炎魔长矛，恶魔之拱）\n古代兑换券
+item-names.json,28l,2,,(No -> Lo)\nÿc4Ancient Decal,（No -> Lo）\nÿc4古老的贴花
 item-names.json,28p,1,,Greater Elixir of Quickness,高级迅捷药水
 item-names.json,29c,2,,"ÿc4(Belt, Nightsmoke)\nAncient Coupon",ÿc4（腰带，夜烟）\n古代兑换券
 item-names.json,29d,2,,"ÿc4(Battle Belt, Snowclash)\nAncient Coupon",ÿc4（战斗腰带，冰雪交织）\n古代兑换券
@@ -430,15 +359,16 @@ item-names.json,29e,2,,"ÿc4(Aegis, Medusa's Gaze)\nAncient Coupon",ÿc4（之�
 item-names.json,29f,2,,"ÿc4(Morning Star, Bloodrise)\nAncient Coupon",ÿc4（钉头锤，血升）\n古代兑换券
 item-names.json,29g,2,,"ÿc4(Barbed Club, Fleshrender)\nAncient Coupon",ÿc4（倒刺棍棒，血肉撕裂者）\n古代兑换券
 item-names.json,29h,2,,"ÿc4(Thunder Maul I, Earth Shifter)\nAncient Coupon",ÿc4（雷霆重锤 I，撼地者）\n古代兑换券
+item-names.json,29l,2,,(Ro -> Sur)\nÿc4Ancient Decal,（Ro -> Sur）\nÿc4古老的贴花
 item-names.json,29p,1,,Greater Elixir of Absolution,高级赦免药水
 item-names.json,2ax,1,,Double Axe,双刃斧
-item-names.json,2hs,1,,Two-Handed Sword,双手剑
 item-names.json,30c,2,,"ÿc4(Bone Helm, Wormskull)\nAncient Coupon",ÿc4（骸骨头盔，蠕虫头骨）\n古代兑换券
 item-names.json,30d,2,,"ÿc4(Grim Helm, Vampire Gaze)\nAncient Coupon",ÿc4（阴森头盔，吸血鬼的凝视）\n古代兑换券
 item-names.json,30e,2,,"ÿc4(Diadem, Griffon's Eye)\nAncient Coupon",ÿc4（权冠，狮鹫之眼）\n古代兑换券
 item-names.json,30f,2,,"ÿc4(Double Axe, Bladebone)\nAncient Coupon",ÿc4（双刃斧，肩胛骨）\n古代兑换券
 item-names.json,30g,2,,"ÿc4(Holy Water Sprinkler, The Fetid Sprinkler)\nAncient Coupon",ÿc4（圣水喷洒器，腐臭洒水器）\n古代优惠券
 item-names.json,30h,2,,"ÿc4(Matriarchal Javelin, Thunderstroke)\nAncient Coupon",ÿc4（女杰标枪，雷霆之击）\n古代兑换券
+item-names.json,30l,2,,(Mu -> Ber)\nÿc4Ancient Decal,（Mu -> Ber）\nÿc4古老的贴花
 item-names.json,30p,1,,Greater Elixir of Potency,高级效能药水
 item-names.json,31c,2,,"ÿc4(Splint Mail, Iceblink)\nAncient Coupon",ÿc4（板甲，冰晶）\n古代兑换券
 item-names.json,31d,2,,"ÿc4(Russet Armor, Skullder's Ire)\nAncient Coupon",ÿc4（赤褐战甲，斯寇德的愤怒）\n古代兑换券
@@ -446,6 +376,7 @@ item-names.json,31e,2,,"ÿc4(Zakarum Shield, Dragonscale)\nAncient Coupon",ÿc4�
 item-names.json,31f,2,,"ÿc4(Broad Sword, Griswold's Edge)\nAncient Coupon",ÿc4（阔剑，格里斯瓦德之刃）\n古代兑换券
 item-names.json,31g,2,,"ÿc4(Lance, Spire of Honor)\nAncient Coupon",ÿc4（长枪，荣耀尖塔）\n古代兑换券
 item-names.json,31h,2,,"ÿc4(War Pike, Steel Pillar)\nAncient Coupon",ÿc4（征战长枪，钢铁之柱）\n古代兑换券
+item-names.json,31l,2,,(Re -> Jah)\nÿc4Ancient Decal,（Re -> Jah）\nÿc4古老的贴花
 item-names.json,31p,1,,Greater Elixir of the Giant,高级巨人药水
 item-names.json,32c,2,,"ÿc4(Light Gauntlets, Magefist)\nAncient Coupon",ÿc4（轻型护手，法师之拳）\n古代兑换券
 item-names.json,32d,2,,"ÿc4(Battle Gauntlets, Lava Gout)\nAncient Coupon",ÿc4（战斗护手，熔岩之痛）\n古代兑换券
@@ -453,6 +384,7 @@ item-names.json,32e,2,,"ÿc4(Demonhead, Andariel's Visage)\nAncient Coupon",ÿc4
 item-names.json,32f,2,,"ÿc4(Brandistock, Bloodthief)\nAncient Coupon",ÿc4（三叉枪，血贼）\n古代兑换券
 item-names.json,32g,2,,"ÿc4(Short Siege Bow, Witchwild String)\nAncient Coupon",ÿc4（攻城短弓，狂巫之弦）\n古代兑换券
 item-names.json,32k,2,,"ÿc4(Crusader Bow, Eaglehorn)\nAncient Coupon",ÿc4（圣教军长弓，鹰角弓）\n古代兑换券
+item-names.json,32l,2,,(He -> Cham)\nÿc4Ancient Decal,（He -> Cham）\nÿc4古老的贴花
 item-names.json,32p,1,,Greater Elixir of the Feline,高级灵猫药水
 item-names.json,33c,2,,"ÿc4(Light Plated Boots, Goblin Toe)\nAncient Coupon",ÿc4（轻铠靴，哥布林脚趾）\n古代兑换券
 item-names.json,33d,2,,"ÿc4(Battle Boots, War Traveler)\nAncient Coupon",ÿc4（战斗靴，战争旅者）\n古代兑换券
@@ -460,6 +392,7 @@ item-names.json,33e,2,,"ÿc4(Wire Fleece, The Gladiator's Bane)\nAncient Coupon"
 item-names.json,33f,2,,"ÿc4(Grand Scepter, Rusthandle)\nAncient Coupon",ÿc4（大权杖，锈柄）\n古代优惠券
 item-names.json,33g,2,,"ÿc4(Gothic Staff, Warpspear)\nAncient Coupon",ÿc4（哥德法杖，扭曲之矛）\n古代兑换券
 item-names.json,33h,2,,"ÿc4(Flying Axe, Gimmershred)\nAncient Coupon",ÿc4（高速飞斧，吉默削斧）\n古代兑换券
+item-names.json,33l,2,,(Wo -> Zod)\nÿc4Ancient Decal,（Wo -> Zod）\nÿc4古老的贴花
 item-names.json,33p,1,,Greater Elixir of the Gorilla,高级大猩猩药水
 item-names.json,34c,2,,"ÿc4(Heavy Belt, Goldwrap)\nAncient Coupon",ÿc4（厚腰带，黄金裹腰）\n古代兑换券
 item-names.json,34d,2,,"ÿc4(Slayer Guard, Arreat's Face)\nAncient Coupon",ÿc4（杀手护盔，亚瑞特的面容）\n古代兑换券
@@ -501,6 +434,7 @@ item-names.json,39g,2,,"ÿc4(Tabar, Stormrider)\nAncient Coupon",ÿc4（长战�
 item-names.json,39h,2,,"ÿc4(Matriarchal Bow, Blood Raven's Charge)\nAncient Coupon",ÿc4（女杰之弓，血鸦之击）\n古代兑换券
 item-names.json,40c,2,,"ÿc4(Crown, Undead Crown)\nAncient Coupon",ÿc4（王冠，不死皇冠）\n古代兑换券
 item-names.json,40d,2,,"ÿc4(Templar Coat, Guardian Angel)\nAncient Coupon",ÿc4（圣堂骑士战甲，守护天使）\n古代兑换券
+item-names.json,40e,2,,"ÿc4(Sacred Armor II, Tyrael's Might)\nAncient Coupon",ÿc4（神圣战甲 II，泰瑞尔之力）\n古代兑换券
 item-names.json,40f,2,,"ÿc4(Composite Bow, Rogue's Bow)\nAncient Coupon",ÿc4（复合弓，侠盗之弓）\n古代兑换券
 item-names.json,40g,2,,"ÿc4(Rune Sword, Plague Bearer)\nAncient Coupon",ÿc4（符文剑，疫病带原者）\n古代兑换券
 item-names.json,40h,2,,"ÿc4(Balrog Blade, Flamebellow)\nAncient Coupon",ÿc4（炎魔之刃，火嚎）\n古代兑换券
@@ -527,6 +461,7 @@ item-names.json,44d,2,,"ÿc4(Sharktooth Armor, Toothrow)\nAncient Coupon",ÿc4�
 item-names.json,44e,2,,"ÿc4(Burnt Text, Measured Wrath)\nAncient Coupon",ÿc4（焦黑文本，有度之怒）\n古代兑换券
 item-names.json,44f,2,,"ÿc4(Military Pick, Skull Splitter)\nAncient Coupon",ÿc4（军用镐，骷髅劈砍者）\n古代优惠券
 item-names.json,44g,2,,"ÿc4(Grave Wand, Blackhand Key)\nAncient Coupon",ÿc4（墓地魔杖，黑手之钥）\n古代兑换券
+item-names.json,44h,2,,"ÿc4(Mighty Scepter II, The Redeemer)\nAncient Coupon",ÿc4（强大的权杖 II，救赎者）\n古代优惠券
 item-names.json,45c,2,,"ÿc4(Full Plate Mail, Goldskin)\nAncient Coupon",ÿc4（全身铠甲，黄金之肤）\n古代兑换券
 item-names.json,45d,2,,"ÿc4(Grand Crown, Crown of Thieves)\nAncient Coupon",ÿc4（庄严王冠，盗贼皇冠）\n古代兑换券
 item-names.json,45e,2,,"ÿc4(Occult Tome, Ars Dul'Mephistos)\nAncient Coupon",ÿc4（神秘典籍，墨菲斯托斯之术）\n古代兑换券
@@ -547,6 +482,7 @@ item-names.json,47h,2,,"ÿc4(Silver-edged Axe, Ethereal Edge)\nAncient Coupon",�
 item-names.json,48d,2,,"ÿc4(Mage Plate, Que-Hegan's Wisdom)\nAncient Coupon",ÿc4（法师铠甲，教宗的智慧）\n古代兑换券
 item-names.json,48f,2,,"ÿc4(Giant Sword, Kinemil's Awl)\nAncient Coupon",ÿc4（大剑，金麦尔的钻锥）\n古代兑换券
 item-names.json,48g,2,,"ÿc4(Divine Scepter, Hand of Blessed Light)\nAncient Coupon",ÿc4（神圣权杖，祝福之光之手）\n古代优惠券
+item-names.json,48h,2,,"ÿc4(Legendary Mallet II, Schaefer's Hammer)\nAncient Coupon",ÿc4（传说战锤 II，史恰佛之锤）\n古代兑换券
 item-names.json,49d,2,,"ÿc4(Chaos Armor, Black Hades)\nAncient Coupon",ÿc4（混沌战甲，黑色黑帝斯）\n古代兑换券
 item-names.json,49f,2,,"ÿc4(Maul, Bonesnap)\nAncient Coupon",ÿc4（槌击，碎骨）\n古代兑换券
 item-names.json,49g,2,,"ÿc4(Ancient Sword, The Atlantean)\nAncient Coupon",ÿc4（上古剑，亚特兰提恩）\n古代兑换券
@@ -555,6 +491,7 @@ item-names.json,50d,2,,"ÿc4(Ornate Plate, Corpsemourn)\nAncient Coupon",ÿc4（
 item-names.json,50f,2,,"ÿc4(Short Battle Bow, Stormstrike)\nAncient Coupon",ÿc4（战斗短弓，暴风之击）\n古代兑换券
 item-names.json,50g,2,,"ÿc4(Bill, Blackleach Blade)\nAncient Coupon",ÿc4（长柄锲，黑蛭长刀）\n古代兑换券
 item-names.json,50h,2,,"ÿc4(Glorious Axe, Executioner's Justice)\nAncient Coupon",ÿc4（荣光斧，刽子手的裁决）\n古代兑换券
+item-names.json,51d,2,,"ÿc4(Death Mask II, Hellwarden's Will)\nAncient Coupon",ÿc4（死亡面具 II，地狱禁卫的意志）\n古代兑换券
 item-names.json,51f,2,,"ÿc4(Blade, Spectral Shard)\nAncient Coupon",ÿc4（利刃匕首，虹彩裂片）\n古代兑换券
 item-names.json,51g,2,,"ÿc4(Battle Scythe, Athena's Wrath)\nAncient Coupon",ÿc4（战斗镰刀，雅典娜的愤怒）\n古代优惠券
 item-names.json,51h,2,,"ÿc4(Thresher, The Reaper's Toll)\nAncient Coupon",ÿc4（斩镰，死神丧钟）\n古代兑换券
@@ -569,6 +506,7 @@ item-names.json,54g,2,,"ÿc4(Espandon, Crainte Vomir)\nAncient Coupon",ÿc4（�
 item-names.json,54h,2,,"ÿc4(Ghost Glaive, Wraith Flight)\nAncient Coupon",ÿc4（鬼魂刃枪，死灵夜翔）\n古代兑换券
 item-names.json,55f,2,,"ÿc4(Bastard Sword, Blacktongue)\nAncient Coupon",ÿc4（重剑，黑舌）\n古代兑换券
 item-names.json,55g,2,,"ÿc4(Gothic Axe, Boneslayer Blade)\nAncient Coupon",ÿc4（哥德斧，斩骨者之斧）\n古代兑换券
+item-names.json,55h,2,,"ÿc4(Thunder Maul II, The Cranium Basher)\nAncient Coupon",ÿc4（雷霆重锤 II，碎脑锤）\n古代兑换券
 item-names.json,56f,2,,"ÿc4(Long Battle Bow, Wizendraw)\nAncient Coupon",ÿc4（战斗长弓，凋谢弓弦）\n古代兑换券
 item-names.json,56g,2,,"ÿc4(Greater Talons, Bartuc's Cut-Throat)\nAncient Coupon",ÿc4（巨鹰爪，霸图克的割喉爪）\n古代兑换券
 item-names.json,56h,2,,"ÿc4(Battle Cestus, Shadow Killer)\nAncient Coupon",ÿc4（战斗刃拳，影杀者）\n古代兑换券
@@ -584,11 +522,13 @@ item-names.json,59h,2,,"ÿc4(Cryptic Axe, Tomb Reaver)\nAncient Coupon",ÿc4（�
 item-names.json,5sc,1,,Celestial Scepter,天界权杖
 item-names.json,60f,2,,"ÿc4(War Hammer, Ironstone)\nAncient Coupon",ÿc4（战锤，铁石）\n古代兑换券
 item-names.json,60g,2,,"ÿc4(Battle Hammer, Earthshaker)\nAncient Coupon",ÿc4（战斗铁锤，震地者）\n古代兑换券
+item-names.json,60h,2,,"ÿc4(Scourge II, Stormlash)\nAncient Coupon",ÿc4（罪罚连枷 II，暴风之鞭）\n古代兑换券
 item-names.json,61f,2,,"ÿc4(War Axe, Rakescar)\nAncient Coupon",ÿc4（征战斧，耙痕）\n古代兑换券
 item-names.json,61g,2,,"ÿc4(Twin Axe, Islestrike)\nAncient Coupon",ÿc4（双面斧，岛击）\n古代兑换券
 item-names.json,61h,2,,"ÿc4(Archon Staff, Mang Song's Lesson)\nAncient Coupon",ÿc4（统御者法杖，曼宋的教诲）\n古代兑换券
 item-names.json,62f,2,,"ÿc4(Long War Bow, Blastbark)\nAncient Coupon",ÿc4（征战长弓，爆裂咆哮）\n古代兑换券
 item-names.json,62g,2,,"ÿc4(Battle Dart, Deathbit)\nAncient Coupon",ÿc4（战斗飞镖，死亡尖钻）\n古代兑换券
+item-names.json,62k,2,,"ÿc4(Phase Blade II, Azurewrath)\nAncient Coupon",ÿc4（幻化之刃 II，湛蓝之怒）\n古代兑换券
 item-names.json,63f,2,,"ÿc4(Repeating Crossbow, Doomslinger)\nAncient Coupon",ÿc4（连弩，毁灭投索）\n古代兑换券
 item-names.json,63g,2,,"ÿc4(Grim Scythe, Grim's Burning Dead)\nAncient Coupon",ÿc4（恐怖镰刀，格里姆的燃烧亡灵）\n古代优惠券
 item-names.json,63k,2,,"ÿc4(Legend Sword, Dreadfang)\nAncient Coupon",ÿc4（传说剑，惧牙）\n古代兑换券
@@ -889,7 +829,6 @@ item-names.json,Armor of Gloom,1,,Armor of Gloom,幽暗铠甲
 item-names.json,Armor of the Deep,1,,Armor of the Deep,深渊之甲
 item-names.json,Armor of the Dragon Mage,1,,Armor of the Dragon Mage,龙法之甲
 item-names.json,Armor of the Wind,1,,Armor of the Wind,风之甲
-item-names.json,Army of One,1,,Army of One,独军
 item-names.json,Arreat's Face,1,,Arreat's Face,亚瑞特之貌
 item-names.json,Arreat's Face_lod,1,,Arreat's Face,亚瑞特的面容
 item-names.json,Arreat's Faceplate,1,,Arreat's Faceplate,亚瑞特之面
@@ -941,10 +880,13 @@ item-names.json,Bane's Oathmaker,1,,Bane's Oathmaker,祸殃立誓者
 item-names.json,Bane's Wraithskin,1,,Bane's Wraithskin,祸殃怨魂之肤
 item-names.json,Baranar's Star,1,,Baranar's Star,巴拉纳之星
 item-names.json,Barbarian's Point Hell,1,,Barbarian's Point-H (merc only),野蛮人尖刺-H（仅佣兵）
+item-names.json,Barbarian's Point Nightmare,1,,Barbarian's Point-NM (merc only),野蛮人尖刺-NM（仅佣兵）
 item-names.json,Barbarian's Point Normal,1,,Barbarian's Point-N (merc only),野蛮人尖刺-N（仅佣兵）
 item-names.json,Barbarian's Shelter Hell,1,,Barbarian's Shelter-H (merc only),野蛮人庇护-H（仅佣兵）
+item-names.json,Barbarian's Shelter Nightmare,1,,Barbarian's Shelter-NM (merc only),野蛮人庇护-NM（仅佣兵）
 item-names.json,Barbarian's Shelter Normal,1,,Barbarian's Shelter-N (merc only),野蛮人庇护-N（仅佣兵）
 item-names.json,Barbarian's Visage Hell,1,,Barbarian's Visage-H (merc only),野蛮人面甲-H（仅佣兵）
+item-names.json,Barbarian's Visage Nightmare,1,,Barbarian's Visage-NM (merc only),野蛮人面甲-NM（仅佣兵）
 item-names.json,Barbarian's Visage Normal,1,,Barbarian's Visage-N (merc only),野蛮人面甲-N（仅佣兵）
 item-names.json,Barbaric Devastator,1,,Barbaric Devastator,野蛮破坏者
 item-names.json,Bard's Graceful Hand,1,,Bard's Graceful Hand,吟游诗人的优雅之手
@@ -1337,7 +1279,6 @@ item-names.json,Firelizard's Talons,1,,Firelizard's Talons,火蜥蜴之爪
 item-names.json,Firespitter,1,,Firespitter,火焰喷射
 item-names.json,Flamebellow,1,,Flamebellow,怒焰咆哮
 item-names.json,Flashpoint Armor,1,,Flashpoint Armor,闪点护甲
-item-names.json,FlayedOne,1,,Flayed One,剥皮者
 item-names.json,Flayer Tunnel,1,,Flayer Tunnel,剥皮者隧道
 item-names.json,Fleet,1,,Fleet,迅捷
 item-names.json,Flesh of the Angel of Chaos,1,,Flesh of the Angel of Chaos,混乱天使之躯
@@ -1599,12 +1540,16 @@ item-names.json,Iris of End Times,1,,Iris of End Times,末日之虹
 item-names.json,Iron Fist,1,,Iron Fist,铁拳
 item-names.json,Iron Thimble,1,,Iron Thimble,铁指环
 item-names.json,Iron Wolf's Broad Sword Hell,1,,Iron Wolf's Broad Sword-H (merc only),铁狼的宽剑-H（仅佣兵）
+item-names.json,Iron Wolf's Broad Sword Night,1,,Iron Wolf's Broad Sword-NM (merc only),铁狼的宽剑-NM（仅佣兵）
 item-names.json,Iron Wolf's Broad Sword Normal,1,,Iron Wolf's Broad Sword-N (merc only),铁狼的宽剑-N（仅佣兵）
 item-names.json,Iron Wolf's Coif Hell,1,,Iron Wolf's Coif-H (merc only),铁狼之冠-H（仅佣兵）
+item-names.json,Iron Wolf's Coif Nightmare,1,,Iron Wolf's Coif-NM (merc only),铁狼之冠-NM（仅佣兵）
 item-names.json,Iron Wolf's Coif Normal,1,,Iron Wolf's Coif-N (merc only),铁狼之冠-N（仅佣兵）
 item-names.json,Iron Wolf's Guard Hell,1,,Iron Wolf's Guard-H (merc only),铁狼之卫-H（仅佣兵）
+item-names.json,Iron Wolf's Guard Nightmare,1,,Iron Wolf's Guard-NM (merc only),铁狼之卫-NM（仅佣兵）
 item-names.json,Iron Wolf's Guard Normal,1,,Iron Wolf's Guard-N (merc only),铁狼之卫-N（仅佣兵）
 item-names.json,Iron Wolf's Robes Hell,1,,Iron Wolf's Robes-H (merc only),铁狼长袍-H（仅佣兵）
+item-names.json,Iron Wolf's Robes Nightmare,1,,Iron Wolf's Robes-NM (merc only),铁狼长袍-NM（仅佣兵）
 item-names.json,Iron Wolf's Robes Normal,1,,Iron Wolf's Robes-N (merc only),铁狼长袍-N（仅佣兵）
 item-names.json,Ironbolt Ascendancy Stone,1,,ÿc@Ironbolt Ascendancy Stone,ÿc@铁弩升华石
 item-names.json,Ironlord's Plate,1,,Ironlord's Plate,铁领主之板
@@ -1808,10 +1753,13 @@ item-names.json,Mephisto's Will,1,,Mephisto's Will,墨菲斯托的意志
 item-names.json,Merc Forged,1,,ÿc1*** Merc Only Conversion ***,ÿc1* 限雇佣兵转换 *
 item-names.json,Mercenary's Brace,1,,Mercenary's Brace,佣兵之护
 item-names.json,Mercenary's Pike Hell,1,,Mercenary's Pike-H (merc only),佣兵长矛-H（仅佣兵）
+item-names.json,Mercenary's Pike Nightmare,1,,Mercenary's Pike-NM (merc only),佣兵长矛-NM（仅佣兵）
 item-names.json,Mercenary's Pike Normal,1,,Mercenary's Pike-N (merc only),佣兵长矛-N（仅佣兵）
 item-names.json,Mercenary's Shiek Hell,1,,Mercenary's Shiek-H (merc only),佣兵之盾-H（仅佣兵）
+item-names.json,Mercenary's Shiek Nightmare,1,,Mercenary's Shiek-NM (merc only),佣兵之盾-NM（仅佣兵）
 item-names.json,Mercenary's Shiek Normal,1,,Mercenary's Shiek-N (merc only),佣兵之盾-N（仅佣兵）
 item-names.json,Mercenary's Wraps Hell,1,,Mercenary's Wraps-H (merc only),佣兵裹布-H（仅佣兵）
+item-names.json,Mercenary's Wraps Nightmare,1,,Mercenary's Wraps-NM (merc only),佣兵裹布-NM（仅佣兵）
 item-names.json,Mercenary's Wraps Normal,1,,Mercenary's Wraps-N (merc only),佣兵裹布-N（仅佣兵）
 item-names.json,Merlin's Legacy,1,,Merlin's Legacy,梅林的遗产
 item-names.json,Mesh,1,,Mesh,札甲
@@ -1888,7 +1836,6 @@ item-names.json,NightClanLord,1,,Night Clan Lord,夜族领主
 item-names.json,Nightscape,1,,Nightscape,夜景
 item-names.json,Nightsmoke,1,,Nightsmoke,夜烟
 item-names.json,Nightwing's Veil,1,,Nightwing's Veil,夜翼面纱
-item-names.json,Nine Lives Stealer,1,,Nine Lives Stealer,九命窃魂
 item-names.json,Noir's Anticipation,1,,Noir's Anticipation,诺伊尔的预感
 item-names.json,Noir's Focus,1,,Noir's Focus,诺伊尔的专注
 item-names.json,Noir's Stride,1,,Noir's Stride,诺伊尔的步伐
@@ -2056,10 +2003,13 @@ item-names.json,Rod,1,,Rod,小杖
 item-names.json,Rod of Zerae,1,,Rod of Zerae,泽瑞之棒
 item-names.json,Rogerio's Lance,1,,Rogerio's Lance,罗杰里奥之矛
 item-names.json,Rogue's Bow Hell,1,,Rogue's Bow-H (merc only),盗贼之弓-H（仅佣兵）
+item-names.json,Rogue's Bow Nightmare,1,,Rogue's Bow-NM (merc only),盗贼之弓-NM（仅佣兵）
 item-names.json,Rogue's Bow Normal,1,,Rogue's Bow-N (merc only),盗贼之弓-N（仅佣兵）
 item-names.json,Rogue's Cap Hell,1,,Rogue's Cap-H (merc only),盗贼之帽-H（仅佣兵）
+item-names.json,Rogue's Cap Nightmare,1,,Rogue's Cap-NM (merc only),盗贼之帽-NM（仅佣兵）
 item-names.json,Rogue's Cap Normal,1,,Rogue's Cap-N (merc only),盗贼之帽-N（仅佣兵）
 item-names.json,Rogue's Suit Hell,1,,Rogue's Suit-H (merc only),盗贼套装-H（仅佣兵）
+item-names.json,Rogue's Suit Nightmare,1,,Rogue's Suit-NM (merc only),盗贼套装-NM（仅佣兵）
 item-names.json,Rogue's Suit Normal,1,,Rogue's Suit-N (merc only),盗贼套装-N（仅佣兵）
 item-names.json,Rohmshun,1,,Rohmshun,罗姆顺
 item-names.json,Romanary Pelt,1,,Romanary Pelt,罗马之皮
@@ -2135,7 +2085,6 @@ item-names.json,Silvasa's Dress,1,,Silvasa's Dress,希尔瓦萨之裙
 item-names.json,Silver Rule,1,,Silver Rule,银之律
 item-names.json,Sirian's Infinite Knives,1,,Sirian's Infinite Knives,西里安的无限飞刀
 item-names.json,Skillful,1,,Skillful,熟练
-item-names.json,Skin of the Flayerd One,1,,Skin of the Flayed One,剥离者之皮
 item-names.json,Skin of the Vipermagi,1,,Skin of the Vipermagi,蝮蛇法妖之皮
 item-names.json,Skull of Horazon,1,,Skull of Horazon,霍拉松之颅
 item-names.json,Skullbear's Soul,1,,Skullbear's Soul,颅熊之魂
@@ -2305,10 +2254,6 @@ item-names.json,The Chieftan,1,,The Chieftain,酋长
 item-names.json,The Cranium Basher,1,,The Cranium Basher,碎颅
 item-names.json,The Crimson Faceplate,1,,The Crimson Faceplate,深红面甲
 item-names.json,The Cursed Donut,1,,The Cursed Donut,被诅咒的甜甜圈
-item-names.json,The Dark One's Lie,1,,The Dark One's Lie,黑暗者的谎言
-item-names.json,The Dark One's Mind,1,,The Dark One's Mind,黑暗者的心智
-item-names.json,The Dark One's Shroud,1,,The Dark One's Shroud,黑暗者的裹尸布
-item-names.json,The Dark One's Slicer,1,,The Dark One's Slicer,黑暗者切肉刀
 item-names.json,The Darkened Veil,1,,The Darkened Veil,昏暗之纱
 item-names.json,The Dead End,1,,The Dead End,死胡同
 item-names.json,The Deflector,1,,The Deflector,反射者
@@ -2376,7 +2321,6 @@ item-names.json,The Mistress' Leather Collar,1,,The Mistress' Leather Collar,女
 item-names.json,The Needler,1,,The Needler,针刺者
 item-names.json,The Oculus,1,,The Oculus,海妖之瞳
 item-names.json,The Oculus_lod,1,,The Oculus,核瞳
-item-names.json,The One Ring,1,,The One Ring,至尊魔戒
 item-names.json,The Opilus Apprentice,1,,The Opilus Apprentice,奥皮卢斯学徒
 item-names.json,The Patriarch,1,,The Patriarch,大族长
 item-names.json,The Penitent,1,,The Penitent,苦修者
@@ -2516,7 +2460,6 @@ item-names.json,Viz-Jaq'taar's Invention,1,,Viz-Jaq'taar's Invention,维兹-贾�
 item-names.json,Vizjeris' Knowledge,1,,Vizjereis' Knowledge,维兹瑞斯的知识
 item-names.json,Vlad Tepe's Sustenance,1,,Vlad Tepe's Sustenance,弗拉德·特佩的滋养
 item-names.json,Voice of the Abyss,1,,Voice of the Abyss,深渊之声
-item-names.json,Void Crescent,1,,Void Crescent of a Thousand Cuts,千刃虚月
 item-names.json,VoidWhisper,1,,Void Whisper,虚空低语
 item-names.json,Voidforge,1,,Voidforge,虚空之锻
 item-names.json,Voidrend,1,,Voidrend,虚空撕裂
@@ -2652,7 +2595,6 @@ item-names.json,as2,1,,Knuckles,铁指套
 item-names.json,assas,1,,Assassin,刺客
 item-names.json,ast,1,,Ascendancy Stone,升华之石
 item-names.json,atb,1,,Military Belt,军用腰带
-item-names.json,athulualasthuntdesc,2,,"ÿc@twice as many javelins when below 33% Life\nPyre, Frost, Plague Javelin and Lightning Fury fire",ÿc@当生命低于 33% 时，发射两倍数量的标枪\n火焰、冰霜、瘟疫标枪和闪电之怒
 item-names.json,avb,1,,Rogue Belt,游侠腰带
 item-names.json,axe,1,,Axe,斧
 item-names.json,axeproc1,1,,Thrown Axe,投掷斧
@@ -2733,6 +2675,7 @@ item-names.json,cbblack,1,,Crushing Blow Chance on Hit,击中时致命一击几�
 item-names.json,cbw,1,,Composite Bow,复合弓
 item-names.json,ccmastery2,1,,passive - improves your general fighting skills,被动 - 提升近战战斗技能
 item-names.json,ceh,1,,Charged Essence of Hatred,充能的憎恨精华
+item-names.json,celestialempowermentdesc,3,,ÿc@This effect stacks up to 20 times and lasts 2 seconds\nthat grant 15% Total Physical Attack Damage and 15% Maximum Life when you pick them up\nYou have a small chance to summon Light's Fiery Beacons on the battlefield on hitting an enemy,ÿc@此效果最多堆叠 20 次，持续 2 秒\n拾取时获得 15% 总物理伤害与 15% 最大生命\n击中敌人时有小几率在战场上召唤光之烈焰信标
 item-names.json,ces,1,,Cestus,缠刃拳套
 item-names.json,chain,1,,Chain,腰链
 item-names.json,charm,1,,Charms,神符
@@ -2903,6 +2846,7 @@ item-names.json,hfh,1,,Hell Forge Hammer,地狱熔炉之锤
 item-names.json,hgl,1,,Gauntlets,护手
 item-names.json,hh2,1,,ÿc7Forging Hammer,ÿc7锻造锤
 item-names.json,hide,1,,Hide,兽皮
+item-names.json,hitsandtargetslevel,2,,target number every 20 levels\nGain one additional maximum hit and,每 20 级目标数值\n获得额外 1 点最大命中
 item-names.json,hla,1,,Hard Leather Armor,硬皮甲
 item-names.json,hlm,1,,Helm,头盔
 item-names.json,hly,1,,Holy Symbol,圣徽
@@ -2927,6 +2871,7 @@ item-names.json,iceexplosiondam,1,,Deals more damage near explosion center,爆�
 item-names.json,inariuseverburninghalo,2,,"copy of it. ÿc4Brandedÿc0 items cannot be modified in any way\nTransmute this with any equippable, non-runeword item to make a ÿc4brandedÿc0",复制它。ÿc4铭印ÿc0 物品无法以任何方式修改\n将此物品与任何可装备的非符文语言物品转换，以制造 ÿc4铭印ÿc0
 item-names.json,infernofuryfireballs,1,,Fireballs deal increased damage in a radius,火球在范围内造成更高伤害
 item-names.json,irg,1,,Iron Guards,铁卫
+item-names.json,isc,1,,ÿc1+ÿc0ID,ÿc1+ÿc0ID
 item-names.json,j34,1,,A Jade Figurine,玉石雕像
 item-names.json,jack,1,,Jack,夹克
 item-names.json,jav,1,,Javelin,标枪
@@ -3241,6 +3186,39 @@ item-names.json,r43L,1,,Su,苏
 item-names.json,r44L,1,,He,他
 item-names.json,r45L,1,,Nu,努
 item-names.json,r46L,1,,Wo,我
+item-names.json,r51l,1,,El,El
+item-names.json,r52l,1,,Eld,Eld
+item-names.json,r53l,1,,Tir,Tir
+item-names.json,r54l,1,,Nef,Nef
+item-names.json,r55l,1,,Eth,Eth
+item-names.json,r56l,1,,Ith,Ith
+item-names.json,r57l,1,,Tal,Tal
+item-names.json,r58l,1,,Ral,Ral
+item-names.json,r59l,1,,Ort,Ort
+item-names.json,r60l,1,,Thul,Thul
+item-names.json,r61l,1,,Amn,Amn
+item-names.json,r62l,1,,Sol,Sol
+item-names.json,r63l,1,,Shael,Shael
+item-names.json,r64l,1,,Dol,Dol
+item-names.json,r65l,1,,Hel,Hel
+item-names.json,r66l,1,,Io,Io
+item-names.json,r67l,1,,Lum,Lum
+item-names.json,r68l,1,,Ko,Ko
+item-names.json,r69l,1,,Fal,Fal
+item-names.json,r70l,1,,Lem,Lem
+item-names.json,r71l,1,,Pul,Pul
+item-names.json,r72l,1,,Um,Um
+item-names.json,r73l,1,,Mal,Mal
+item-names.json,r74l,1,,Ist,Ist
+item-names.json,r75l,1,,Gul,Gul
+item-names.json,r76l,1,,Vex,Vex
+item-names.json,r77l,1,,Ohm,Ohm
+item-names.json,r78l,1,,Lo,Lo
+item-names.json,r79l,1,,Sur,Sur
+item-names.json,r80l,1,,Ber,Ber
+item-names.json,r81l,1,,Jah,Jah
+item-names.json,r82l,1,,Cham,Cham
+item-names.json,r83l,1,,Zod,Zod
 item-names.json,r84l,1,,Moon,月亮
 item-names.json,r85l,1,,Fire,火
 item-names.json,r86l,1,,Water,水
@@ -3359,6 +3337,7 @@ item-names.json,trample,1,,Trample,登山鞋
 item-names.json,tread,1,,Tread,步行鞋
 item-names.json,tri,1,,Trident,三叉戟
 item-names.json,triumviratestaff,2,,ÿc@Increase the Triumvirate Orb's damage by 10% for every corruption\nThis item can be corrupted up to 10 times,ÿc@每次腐化增加三相宝珠伤害 10%\n此物品最多可腐化 10 次
+item-names.json,tsc,1,,ÿc3+ÿc0TP,ÿc3+ÿc0TP
 item-names.json,tsp,1,,Throwing Spear,投枪
 item-names.json,tstrike1,1,,Thunder Strike,雷霆打击
 item-names.json,ttt,1,,ÿc5Tyranium Ore,ÿc5泰拉金矿石
@@ -3564,6 +3543,7 @@ item-names.json,xui,1,,Ghost Armor,幽灵甲
 item-names.json,xul,1,,Chaos Armor,混沌护甲
 item-names.json,xvb,1,,Sharkskin Boots,鲨鱼皮靴
 item-names.json,xvg,1,,Sharkskin Gloves,鲨鱼皮手套
+item-names.json,xxx,1,,xxx,xxx
 item-names.json,yap,1,,Hood,兜帽
 item-names.json,yar,1,,Archaic Armor,古代盔甲
 item-names.json,ybt,1,,Phase Boots,相位靴
@@ -3618,6 +3598,26 @@ item-names.json,yvb,1,,Viper Boots,毒蛇靴
 item-names.json,yvg,1,,Viper Hands,毒蛇之手
 item-names.json,ywn,1,,Yew Wand,紫杉魔杖
 item-names.json,yyy,1,,ÿc9Cookbook,ÿc9食谱
+item-names.json,z01,1,,ÿc4Cellar of Pain (Tier 1),ÿc4痛苦地窖（第一阶）
+item-names.json,z02,1,,ÿc4Chasm of Horrors (Tier 1),ÿc4恐惧深渊（第一阶）
+item-names.json,z03,1,,ÿc4Crypt of Damnation (Tier 1),ÿc4诅咒墓穴（第一阶）
+item-names.json,z04,1,,ÿc4Necropolis (Tier 1),ÿc4死者之城（第一阶）
+item-names.json,z05,1,,ÿc4Ancient Tomb (Tier 2),ÿc4远古陵墓（第二阶）
+item-names.json,z06,1,,ÿc4Chaos Rift (Tier 2),ÿc4混乱裂隙（第二阶）
+item-names.json,z07,1,,ÿc4Infested Lair (Tier 2),ÿc4感染巢穴（第二阶）
+item-names.json,z08,1,,ÿc4Labyrinth of Suffering (Tier 2),ÿc4苦痛迷宫（第二阶）
+item-names.json,z09,1,,ÿc4Decaying Depths (Tier 3),ÿc4腐朽深渊（第三阶）
+item-names.json,z10,1,,ÿc4Endless Abyss (Tier 3),ÿc4无尽深渊（第三阶）
+item-names.json,z11,1,,ÿc4Frozen Wastes (Tier 3),ÿc4冰封荒原（第三阶）
+item-names.json,z12,1,,ÿc4Twisted Maze (Tier 3),ÿc4扭曲迷宫（第三阶）
+item-names.json,z13,1,,ÿc4Cursed Ossuary (Tier 4),ÿc4诅咒纳骨堂（第四阶）
+item-names.json,z14,1,,ÿc4Infernal Nexus (Tier 4),ÿc4炼狱连结（第四阶）
+item-names.json,z15,1,,ÿc4Reliquary of Souls (Tier 4),ÿc4灵魂圣骨堂（第四阶）
+item-names.json,z16,1,,ÿc4Shrine of Destruction (Tier 4),ÿc4毁灭神殿（第四阶）
+item-names.json,z17,1,,ÿc4The Eye of the Storm (Tier 5),ÿc4风暴之眼（第五阶）
+item-names.json,z18,1,,ÿc4The Icecrown Citadel (Tier 5),ÿc4寒冰皇冠城堡（第五阶）
+item-names.json,z19,1,,ÿc4The Sanctum of the Dead (Tier 5),ÿc4亡者圣所（第五阶）
+item-names.json,z20,1,,ÿc4The Reliquary of False Light (Tier 5),ÿc4虚光圣物库（第五阶）
 item-names.json,z99,1,,ÿc@The Hidden Vault,ÿc@隐藏宝库
 item-names.json,zam,1,,Amazonian Pin,亚马逊之针
 item-names.json,zhb,1,,War Belt,战争腰带

@@ -1,133 +1,38 @@
 ﻿file,key,lines,flags,enUS,zhCN
-skills.json,BladeWarpLongDesc,2,short,Hurl an astral weapon that teleports you to its impact\nThe projectile gains increased speed with levels,投掷一把星体武器，将你传送到其撞击位置\n投射物速度随等级提升
-skills.json,BladeWarpShortDesc,2,short,Hurl an astral weapon that teleports you to its impact\nThe projectile gains increased speed with levels,投掷一把星体武器，将你传送到其撞击位置\n投射物速度随等级提升
-skills.json,DeathMarkLongDesc,2,short,Forces your demon to teleport to and attack an enemy\nReduces all resists of the marked target for a brief duration,强制使你的恶魔传送至敌人位置并进行攻击\n短暂降低被标记目标的所有抗性
-skills.json,DeathMarkShortDesc,2,short,Forces your demon to teleport to and attack an enemy\nReduces all resists of the marked target for a brief duration,强制使你的恶魔传送至敌人位置并进行攻击\n短暂降低被标记目标的所有抗性
-skills.json,DeathSigilLongDesc,5,short,"Lay a sigil on the ground that hastens the death\n of injured enemies in a violent explosion\nThe sigil also increases the physical damage taken by a fixed amount\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，使受伤敌人爆炸并加速死亡\n敌人受到的物理伤害额外增加固定数值\n减益随时间增强\n叠放相同符徽会加快减益的增长
-skills.json,DeathSigilShortDesc,5,short,"Lay a sigil on the ground that hastens the death\n of injured enemies in a violent explosion\nThe sigil also increases the physical damage taken by a fixed amount\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，使受伤敌人爆炸并加速死亡\n敌人受到的物理伤害额外增加固定数值\n减益随时间增强\n叠放相同符徽会加快减益的增长
-skills.json,LethargySigilLongDesc,3,short,"Lay a sigil on the ground that slows and reduces enemies' physical resist\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，减缓敌人并降低其物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长
-skills.json,LethargySigilShortDesc,3,short,"Lay a sigil on the ground that slows and reduces enemies' physical resist\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，减缓敌人并降低其物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长
-skills.json,MiasmaChainLongDesc,2,short,Summon shadowy chains that emit a suffocating miasma \n between you and the target,召唤暗影锁链\n在你与目标间释放窒息瘴气
-skills.json,MiasmaChainShortDesc,2,short,Summon shadowy chains that emit a suffocating miasma \n between you and the target,召唤暗影锁链\n在你与目标间释放窒息瘴气
-skills.json,PsychicWardLongDesc,2,short,Creates a mental shield that boosts various defenses\nStuns melee attackers for a short period,创造一个精神护盾，提升各种防御\n并能短暂击晕近战攻击者
-skills.json,PsychicWardShortDesc,2,short,Creates a mental shield that boosts various defenses\nStuns melee attackers for a short period,创造一个精神护盾，提升各种防御\n并能短暂击晕近战攻击者
-skills.json,RancorSigilLongDesc,3,short,"Lay a sigil on the ground that lowers enemies' non-physical resists\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，降低敌人的非物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长
-skills.json,RancorSigilShortDesc,3,short,"Lay a sigil on the ground that lowers enemies' non-physical resists\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，降低敌人的非物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长
-skills.json,RingOfFireLongDesc,2,short,Releases a volley of expanding hellfire in all directions that pushes \n enemies away,向四面八方释放扩散地狱烈火\n将敌人击退
-skills.json,Skillld233,4,short,"when in werewolf form,\ngo into a frenzied rage to steal\nincreasing amounts of life from your enemies\nwith successive hits",在狼人形态下\n进入狂怒状态\n后续攻击从敌人身上\n偷取越来越多的生命
-skills.json,Skillld234,4,short,"when in werebear form,\nmaul your enemies\nfor increasing extra damage\nwith successive hits",在熊人形态下\n猛击敌人\n后续攻击造成\n越来越高的伤害
-skills.json,Skillld236,2,short,"Surround yourself with magical gusts of wind, shielding you against\nelemental and magic damage and providing you with health regeneration",以魔法之风环绕自身，抵御元素与魔法伤害，并提供生命恢复。
-skills.json,Skillld239,4,short,"when in werewolf form,\nbite your enemies\nto inflict them with disease\nthat spreads to other monsters",在狼人形态下\n撕咬敌人\n使其感染疾病\n并传染给其他怪物
 skills.json,Skillld243,3,short,"When in werewolf or werebear form, enrage for 3 seconds, increasing\ntotal physical attack damage done based on the amount of current\nnumber of Feral Rage or Maul charges",当处于狼人或熊形态时，狂怒持续 3 秒，根据当前的野性狂暴或猛槌充能数量增加总物理伤害。
-skills.json,Skillld277,2,short,Lay a trap that shoots lightning at your enemies\nor explodes nearby corpses laying waste to more enemies,设下陷阱，当敌人靠近时射出闪电\n或引爆周围的残骸，消灭更多敌人
-skills.json,Skillld362,3,short,sacrifices attack speed in order to improve\naim and greatly increase damage\nCan be toggled on and off,牺牲攻速，提升瞄准精度并大幅提高伤害\n可启用/关闭
-skills.json,Skillld364,3,short,Release a flurry of spears on striking that converge back on the target\nHas a chance to deal double damage that stacks with deadly strike sources\nRequires a javelin or spear,击中时释放一阵长矛，回旋集中于目标\n有几率造成双倍伤害，可与致命一击效果叠加\n需要标枪或长矛类武器
-skills.json,Skillld372,2,short,"Curses a group of monsters, lowering their resists\nagainst poison and magic damage",诅咒一群怪物，降低其毒素与魔法伤害抗性
-skills.json,Skillld380,2,short,Create a holy symbol made of sacred relics\nthat curse nearby enemies while active,创造由圣物组成的神圣符号，诅咒附近敌人
-skills.json,Skillld384,4,short,Changes a throwing weapon into a powerful\nmagical bolt that splits on impact into\na magical nova that explodes violently\nRequires a throwing weapon,将投掷武器转化为强力魔法箭，\n命中时分裂成剧烈爆炸的魔法新星\n需使用投掷武器
+skills.json,Skillld264,2,num,passive - provies a chance to block when\nwearing two claws or a two handed sword,被动：双持爪类武器或装备双手剑时，获得格挡几率
+skills.json,Skillld281,10,short,Charge-up Skill\n\nAdds special effects to finishing moves\nmust use a dragon finishing move or\nnormal attack to release charges\n\nMeteor Charge - Increasing fire damage\nChain Lightning Charge - Ricochet off walls to nearby enemies\nIce Nova Charge - Releases secondary explosions on hit\nAlways hits,充能技能\n为终结技添加特殊效果\n必须使用龙型终结技或\n普通攻击来释放充能\n陨石充能 - 持续增加火焰伤害\n连锁闪电充能 - 会从墙壁弹向附近敌人\n冰霜新星充能 - 命中时释放二次爆炸\n必定命中
+skills.json,Skillld367,5,short,"Channel the power from your very core, stopping time for\nall surrounding enemies, leaving them at your mercy\nDeals lightning damage increased by your total mana\n\nGain 1% synergy bonus damage for every 100 maximum mana",从你的核心引导力量，暂停周围所有敌人的时间，让他们任你摆布\n造成的闪电伤害会根据你的总法力增加\n每 100 点最大法力获得 1% 的协同增益伤害
 skills.json,Skillld386,3,short,Summon a deadly thunderstorm that strikes your enemies\nwith bolts of lightning in an area of effect\nHits main target multiple times,召唤致命雷暴，以闪电多次打击主要目标及范围内敌人
 skills.json,Skillld387,3,short,"Whirls up a magical sandstorm that covers\nnearby enemies in sand, temporarily weakening\ntheir resist to physical",掀起魔法沙暴，笼罩附近敌人，短暂削弱其物理抗性
 skills.json,Skillld394,5,short,Finishing Move\n\nAttack that is not interruptible that improves\ndefense capabilities\nAlways hits,终结技\n无法中断的攻击，提升防御能力\n必定命中
-skills.json,Skillld395,2,short,fires a barrage of summoned frozen fangs\nEach fang deals damage in a small area of effect,射出连串召唤的冰冻獠牙，每颗獠牙造成小范围伤害
-skills.json,ancientscall3,2,short,"Shout with the wrath of the ancients, lowering the\nelemental and magic resists of nearby enemies",以上古之怒吼叫，降低附近敌人的元素和魔法抗性
-skills.json,axeswarm3,3,short,Strike an enemy and release a swarm of axes\nthat hunt down your enemies\nRequires a one-handed weapon,击中敌人释放斧头群，追击你的敌人\n需要单手武器
-skills.json,bladenova3,3,short,Teleport to the target location and release\na nova of shurikens to decimate your enemies\nGain physical resist for a short period,传送至目标地点并释放手里剑新星摧毁敌人\n短时间内获得物理抗性
-skills.json,bladesofice23,8,short,Charge-up Skill\n\nConsecutive hits add special cold effects to finishing moves\ncan only be used with claw class weapons\nmust use a dragon finishing move or\nnormal attack to release charges\nLast charge Ice Bolts freeze enemies instead of slowing them\nAlways hits,充能技能\n连续命中为终结技增加特殊冰霜效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能\n最后充能冰箭冻结敌人而非减缓\n必定命中
-skills.json,blessedaim23,2,short,"When active, aura increases the crushing blow chance\nand total attack speed for you and and your party",激活时，光环提升你及队友的粉碎打击几率及总攻击速度
+skills.json,axeswarm3,3,num,Strike an enemy and release a swarm of axes\nthat hunt down your enemies\nRequires a one-handed weapon,击中敌人释放斧头群，追击你的敌人\n需要单手武器
+skills.json,bladenovacooldownsynergy,2,num,Blade Nova's total cooldown is reduced by one third\nIf both Blade Nova and Dragon Blade have 20 levels:,刀刃新星的总冷却时间减少三分之一\n当「刀刃新星」与「龙刃」皆投入 20 点时：
 skills.json,bloodgolem23,3,short,Create a golem using your blood that can\ncast a life leeching curse on enemies\nThis curse stacks with your curses,召唤血傀儡，施放生命吸取诅咒，可与其他诅咒叠加
-skills.json,bonemastery23,2,short,"Improves your capabilities with Bone Wave, Bone Prison and Bone Armor\nBone Wave now spawns a wandering soul for each enemy hit",提升你对骨浪、骨牢和骨甲的能力\n骨浪现为每个命中的敌人生成一个游魂
-skills.json,bonewave3,2,short,Summon a moving wall of bone to destroy your enemies\nEach bone deals splash damage and can collide with friendly units,召唤一道移动的骨墙摧毁敌人\n每块骨头造成范围伤害并可撞击友方单位
-skills.json,buckshot23,2,short,"Perform a brutal, short range attack that deals very high damage to close enemies\nEach fragment splits into two additional fragments that are flung towards nearby enemies",执行残暴的短程攻击，对近距离敌人造成极高伤害\n每个碎片分裂成两个额外碎片，射向附近的敌人
-skills.json,calamity23,4,short,"Draw the ultimate power from your very soul and\nunleash the most destructive spell imaginable. Skies rupture,\nearth shatters, and everything standing is utterly obliterated.\nGains synergy damage bonus from all damage dealing elemental spells",从你的灵魂深处汲取终极力量\n释放最具毁灭性的魔法，天崩地裂，彻底摧毁一切\n从所有造成元素伤害的魔法获得协同伤害加成
-skills.json,callofthewild3,2,short,Teleport to the target location and empower\nnearby allies for a short time period,瞬移至指定位置，并短暂赋能附近友军
-skills.json,clawsofthunder23,7,short,Charge-up Skill\n\nConsecutive hits add special lightning effects to finishing moves\ncan only be used with claw class weapons\nmust use a dragon finishing move or\nnormal attack to release charges\nAlways hits,充能技能\n连续命中为终结技增加特殊闪电效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能\n必定命中
-skills.json,claygolem23,2,short,Create a golem from the earth to fight by your side and slow enemies\nHas a 25% chance to shower rocks over enemies on melee attacks,以大地创造傀儡，为你作战并减缓敌人\n近战攻击有 25% 几率对敌人降下落石
-skills.json,coldarrow3,3,short,Magically enhances a bolt or arrow\nto split into several shards upon impact\nwhich seek nearby enemies,魔法强化弩箭或箭矢\n命中时分裂成数个追踪附近敌人的碎片
-skills.json,coldarrowchainsynergy,2,num,Secondary Projectiles Chain an Additional Time\nIf both Cold Arrow and Athulua's Power have 20 levels:,次级投射物额外连锁 1 次\n若「冷霜箭」与「阿苏鲁亚的力量」皆拥有 20 级：
-skills.json,coldblast3,2,short,"Throw a devastating ice orb that explodes\nand shatters on impact, releasing additional ice orbs",投掷一颗毁灭性冰球，爆炸并在撞击时分裂，释放额外冰球
-skills.json,concentrate3,2,short,Attack that improves defense and physical damage resist\nKnockbacks nearby enemies,攻击提升防御与物理伤害抗性\n击退附近敌人
+skills.json,buckshot23,2,num,"Perform a brutal, short range attack that deals very high damage to close enemies\nEach fragment splits into two additional fragments that are flung towards nearby enemies",执行残暴的短程攻击，对近距离敌人造成极高伤害\n每个碎片分裂成两个额外碎片，射向附近的敌人
 skills.json,conduit23,3,short,Channel a relentless surge of lightning that spreads\nthrough the hordes of enemies like wildfire\nNumber of bolts increase with cast rate,引导不断涌动的闪电洪流，如野火般蔓延穿透敌群。电击数量会随施法速度增加
-skills.json,confuse3,2,short,"Curses a group of monsters, forcing them to attack at random\nStacks with other curses",诅咒一群怪物，迫使它们随机攻击\n可与其他诅咒叠加
-skills.json,deathritual23,2,short,"Explodes the target corpse, reducing all resists\nof nearby enemies for a short period",引爆目标尸体，短时间内降低\n附近敌人的所有抗性
-skills.json,dimvision3,2,short,"Curses a group of monsters, reducing their vision radius\nDecreases enemy magic and poison resist by a small amount",诅咒一群怪物，缩减其视野范围\n略微降低敌人魔法及毒素抗性
-skills.json,dragonfury23,6,short,Charge-up Skill\n\nConsecutive hits add special shuriken effects to finishing moves\ncan only be used with claw class weapons\nmust use a dragon finishing move or\nnormal attack to release charges,充能技能\n连续命中为终结技增加特殊手里剑效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能
-skills.json,dragonfuryflurrysynergy,2,num,You have a 25% chance to release two flurries of shurikens\nIf both Dragon Fury and Dragon Talon have 20 levels:,你有 25% 的几率释放 2 次手里剑乱舞\n若「龙之狂怒」与「龙爪」皆拥有 20 级：
-skills.json,dragontail3,5,short,Finishing Move\n\nknock back your enemies with an explosive kick\nadds charged-up bonuses to the kick\nAlways hits,终结技\n以爆裂踢击击退敌人，\n踢击附加充能效果。\n必定命中。
-skills.json,dragontalon3,6,short,Finishing Move\n\nStrike your enemy with a devastating kick\nthat briefly increases overall damage\nAdds charged-up bonuses to the kick\nAlways hits,终结技\n以毁灭性的踢击打击敌人，\n短暂提升整体伤害。\n踢击附加充能效果。\n必定命中。
-skills.json,eldritchmastery23,3,short,You become empowered with the power of the void\nEvery fifth attack is a guaranteed hit and gains bonus deadly\nstrike damage and your eldritch skills become stronger,获得虚空力量的强化\n每第五次攻击必定命中，并获得额外致命打击伤害\n同时强化你的邪术技能
-skills.json,elementalfury3,3,short,Channel the primordial forces in order to gain spellcasting\ncapabilities and enhanced damage at the expense of your wellbeing\nCan be toggled on and off,引导原初之力，以获得法术施放能力与强化伤害\n但代价是牺牲自身生命\n可随时开启或关闭
-skills.json,emberquake23,2,short,Slam the ground with such force that you unleash\na torrent of fire trails that seek and consume your enemies,以巨大的力量猛击地面，释放出一股火焰路径，追踪并吞噬你的敌人。
-skills.json,explodingarrow3,3,short,Magically enhances a bolt or arrow\nto explode on impact and trigger\nan additional explosion for each enemy affected,魔法强化弩箭或箭矢\n命中时爆炸并为每个受影响敌人触发额外爆炸
-skills.json,fanaticswing3,2,short,"Strike enemies in front of you multiple times, providing\nlife and mana on striking and physical damage reduction for 3 seconds",在你面前多次攻击敌人，\n击中时提供生命和法力，并在 3 秒内减少物理伤害。
-skills.json,fanaticswingspecialsynergies,4,num,Life and mana on striking and damage reduction are tripled\nIf All Elemental Armors have 20 levels:\nFanatic Swing has a 30% chance to double the number of hits\nIf both Fanatic Swing and Meteor Shower have 20 levels:,生命、法力击中恢复与伤害减免增加 3 倍\n若「所有元素护甲」皆拥有 20 级：\n狂热挥击有 30% 几率命中数加倍\n若「狂热挥击」与「流星雨」皆拥有 20 级：
-skills.json,fireclaws23,2,short,"When in werewolf or werebear form,\nrelease devastating fires that search and consume nearby enemies",在狼人或熊人形态下，\n释放追踪并吞噬附近敌人的毁灭性火焰
-skills.json,firestrike3,4,short,"Throw a javelin that periodically releases\nfire bolts at enemies, then explodes in\nfireballs at the end of its path\nRequires a javelin",投掷一支标枪，定期对敌人释放\n火焰弹，路径结束时爆炸成火球\n需要标枪类武器
-skills.json,firewhirlwind23,4,short,A whirling dance of death that cuts a path through the legions of your enemies\nDeals splash damage equal to 75% of your weapon damage as fire damage\nPeriodically release devastating fire novas while whirlwinding\nWhirlwinding counts as channeling,一场死亡的旋舞，于敌军重围中杀出一条血路\n造成相当于武器伤害 75% 的火焰溅射伤害\n旋转时定期释放毁灭性的火焰新星\n旋转算作引导
-skills.json,fistsoffire23,7,short,Charge-up Skill\n\nConsecutive hits add special fire effects to finishing moves\ncan only be used with claw class weapons\nmust use a dragon finishing move or\nnormal attack to release charges\nAlways hits,充能技能\n连续命中为终结技增加特殊火焰效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能\n必定命中
-skills.json,freezingclaws3,2,short,"When in werewolf or werebear form,\nfreeze and shatter your enemies with a powerful strike",在狼人或熊人形态下，\n以强力攻击冻结并粉碎敌人
-skills.json,frozenspear3,2,short,Summon a deadly magic spear that pierces\nenemies and spawns additional spears on impact,召唤致命魔法长矛，穿透\n敌人并在撞击时生成额外长矛
-skills.json,glacialfocus23,2,short,"Become empowered with the essence of cold,\nincreasing skill cooldown reduction and cold resist",获得寒冰之力的灌注，提升技能冷却缩减与冰霜抗性
-skills.json,iceblink23,4,short,"Teleport to the target location, dealing devastating\ncold damage to the surrounding enemies and freezing them\nThis spell ignores cooldown reduction cap\nGains synergy damage bonus from all direct damage dealing cold spells",传送至目标位置，对周围敌人造成毁灭性冰霜伤害并冻结\n此法术忽略冷却缩减上限\n从所有直接冰霜伤害法术获取协同伤害加成
-skills.json,immolation3,6,short,Creates an elemental nova based on the element you are attuned to\nYou are attuned to the element in which you have invested the most base skill points\n\nFire - Projectiles deal splash damage\nCold - Projectiles pierce and freeze\nLightning - Generates an additional smaller nova,创造一轮基于共鸣元素的元素新星\n你共鸣的元素，为投入最多基础技能点的元素\n火焰 – 投射物造成溅射伤害\n冰霜 – 投射物穿透并冻结\n闪电 – 额外生成小型新星
-skills.json,lightningwarp23,4,short,"Teleport to the target location, dealing devastating\nlightning damage to the surrounding enemies\nThis spell ignores cooldown reduction cap\nGains synergy damage bonus from all direct damage dealing lightning spells",传送至目标位置，对周围敌人造成毁灭性闪电伤害\n此法术忽略冷却缩减上限\n从所有直接闪电伤害法术获取协同伤害加成
-skills.json,lotharwrath23,4,short,"Call the spirits of the loyal dead from the grave, stampeding unsuspecting enemies\nBoth the physical and magic damage scales with summon damage\ninstead of physical and magic spell damage\nGains synergy damage bonus from all damage dealing magic and physical spells",召唤忠诚亡灵之魂，冲击毫无防备的敌人。\n其物理与魔法伤害将依照召唤伤害加成，而非物理或魔法法术伤害。\n从所有造成伤害的魔法与物理法术获得协同伤害加成。
-skills.json,maelstromcascade23,4,short,"Channel a volley of lightning javelins that release charged bolts on hit\nBoth attack speed and levels increase the number of javelins released\nper second, up to a maximum of 12 javelins per second\nRequires a javelin",持续引导一连串闪电标枪，击中时释放电能弹\n攻击速度与技能等级会提高每秒释放的标枪数量\n每秒最多释放 12 支标枪\n需要标枪类武器
-skills.json,magicarrow3,4,short,Shoot a Magical Arrow that calls down\na Star upon impact which releases several\nCosmic Shards that seek nearby enemies\nDeals increased damage near the impact center,射出魔法箭，命中时召唤\n一颗释放数个追踪附近敌人的宇宙碎片的星星\n靠近撞击中心伤害更高
-skills.json,meteorshower3,3,short,Summon a deadly shower of meteors that deal\ndirect damage and further split on impact into\ndebris which get enchanted into fire bolts,召唤致命的流星雨，直接造成伤害\n并在撞击时分裂成碎片，碎片附魔成火焰弹
-skills.json,mindblast3,3,short,Using the power of your mind bombard an area with deadly\nshockwaves and release a devastating wave of pure energy\nThe shockwaves reduce the magic resist of affected enemies,利用心灵力量轰炸区域，释放致命\n冲击波及纯粹能量波\n冲击波降低受影响敌人的魔法抗性
-skills.json,mkb2,3,short,"Lunges forward infused with the power of the monkey king,\nlanding in a devastating shockwave at the target location\nThe cooldown cannot be reduced by any means",向前猛冲，蕴含齐天大圣之力，\n在目标地点落地造成毁灭性冲击波\n冷却时间无法以任何方式减少
-skills.json,moltenfocus23,2,short,"Become empowered with the essence of fire,\nincreasing maximum life and fire resist",获得火焰之力的灌注，提升最大生命与火焰抗性
-skills.json,monsoon3,3,short,Blast an area with a freezing ice nova\nthen release devastating winds that\ntrack down and shred your enemies,以冰霜新星轰炸区域\n然后释放追踪并撕裂敌人的毁灭性狂风
+skills.json,flurryofshurikensdoublesynergy,2,num,Flurry of Shurikens has 10% chance to release twice as many shurikens\nIf both Flurry of Shurikens and Weapon Mastery have 20 levels:,手里剑乱舞有 10% 几率释放两倍数量的手里剑。\n若「手里剑乱舞」与「武器专精」皆拥有 20 级：
+skills.json,hatchetflurry3,3,num,Throw a flurry of homing hatchets that bounce to two\nnearby enemies or once at the main target\nRequires a throwing weapon,投掷一阵追踪斧头，会弹跳至两名\n附近的敌人，或只击中主要目标一次\n需要投掷武器
+skills.json,hellpendulum23,3,num,"Release two icy orbs from hell, leaving trails of icy fires\nas it travels. The orb oscillates towards you periodically\nGains synergy damage bonus from all direct damage dealing cold spells",从地狱释放两个冰霜法球，移动时留下冰霜火焰轨迹。\n法球会定期向你摇摆\n从所有造成直接伤害的冰霜技能中获得协同伤害加成
+skills.json,holyfreezeenhancement,2,num,"ÿc@grant twice the amount of cold damage to attacksÿc6.ÿc@\nHalves the periodic damage of Holy Freeze, but makes it",ÿc@赋予攻击两倍的冰寒伤害ÿc6。ÿc@\n使神圣冰冻的持续伤害减半，但会使其效果变得…
+skills.json,lightningstrikedoublesynergy,2,num,You have a 10% chance to release two times more charged bolts\nIf both Maelstrom Cascade and Sharpened Focus have 20 levels:,你有 10% 的几率释放两倍数量的充能箭矢。\n若「漩涡瀑流」与「锐利专注」皆拥有 20 级：
+skills.json,mosaicrepeatchance,2,num,"ÿc@have a 25% chance to release twice on discharge.\nFists of Fire, Claws of Thunder and Blades of Ice",ÿc@烈火拳、闪电爪和寒冰刃，在释放时有 25% 几率触发两次
+skills.json,omnipotence23,3,num,Become one with nature in order to gain massive\ndamage bonus at the expense of your wellbeing\nCan be toggled on and off,与自然融为一体以获得巨大的伤害加成，但会以自身生命为代价。\n可切换开启或关闭
 skills.json,orbofwinter23,3,short,"Conjure a mystical ice orb at the target location\nthat unleashes a violent storm of frost, enveloping\nnearby enemies and lowering their cold resist.",在目标位置召唤一颗神秘冰球，释放猛烈的霜暴，吞噬附近敌人，并降低其冰霜抗性。
 skills.json,permafrost23,3,short,Creates an expanding ice ring that increasingly\nslows enemies and reduces their resists before\nerupting in a massive ice explosion,创造一个扩散的冰霜环，逐渐减缓敌人并降低其抗性，最后以巨大的冰爆终结
-skills.json,petrify3,2,short,"Apply a powerful enchantment on a group of enemies, slowing\ntheir movement greatly and lowering their magic resist",对一群敌人施加强力附魔，大幅减缓其移动速度并降低魔法抗性
-skills.json,plasmaswarm23,5,"num,short","Summon a devastating lightning tempest at the target location\nthat swarms nearby enemies with charged bolts\nThe bolts split up to 2 times on impact, searching nearby enemies\nPierce modifiers apply to charged bolts\nGains synergy damage bonus from all damage dealing lightning spells",在目标位置召唤毁灭性的闪电风暴\n对附近敌人释放电能弹\n电能弹命中时最多分裂两次，追踪附近敌人\n电能弹受穿透属性影响\n获得所有造成伤害的闪电法术的协同伤害加成
-skills.json,poweroverwhelming23,3,short,"Tap into the power of the universe, granting your spells a chance\nto critically strike at the expense of your wellbeing.\nCan be toggled on and off",汲取宇宙之力，使你的法术有机会造成致命一击，\n但会以自身生命为代价。\n可切换开启或关闭
-skills.json,psychichammer3,3,short,Use the power of your mind to turn your enemies' brains to mush\nThe effort is so intense that it leaves you vulnerable to the physical world\nAlways hits,利用心灵力量将敌人脑部化为浆糊\n此举极为耗神，使你在物理世界中易受攻击\n必定命中
-skills.json,pulverize23,3,short,"Pulverize the target enemy, damaging enemies in an\nincreasingly larger area for every consecutive attack\nCan only be used while shape shifted",粉碎目标敌人，每次连续攻击都会在\n越来越大的区域内伤害敌人\n只能在变身状态下使用
-skills.json,raiseskeletalmage3,2,short,Raise a skeletal mage from a corpse to fight for you\nEach skeletal mage has an unique spell,从尸体中复苏骷髅法师，每位法师拥有独特法术
-skills.json,ricochetjavelin23,2,short,"Throw a javelin that shatters when hitting a wall,\nreleasing a flurry of javelin shards that seek nearby enemies",掷出一支标枪，在撞击墙壁时粉碎，\n释放出一阵寻找附近敌人的标枪碎片
-skills.json,ruptureofstars23,3,short,Shoot a star at the target location that shatters\ninto multiple stars which seek nearby enemies\nSecondary stars only deal damage after traveling a short period,向目标位置射出一颗星辰，碎裂成多颗星辰并追击附近敌人\n次级星辰在飞行一段时间后才会造成伤害
-skills.json,sacrificialoffering3,2,short,Summon and sacrifice a number of devoted followers\nin order to use their corpses to your bidding,召唤并牺牲若干忠诚追随者，\n利用其尸体为你效力
-skills.json,sanctuary23,3,short,"When active, adds magic damage to attacks and\nlowers nearby enemies' magic resist and movement speed\nbased on your total damage to undead and demons amount",激活时，攻击附加魔法伤害\n并根据对亡灵与恶魔的总伤害，降低附近敌人魔抗与移动速度
-skills.json,scosglenresonancedesc,3,short,"ÿc@Elemental spells now synergize across all elements\nmaking Flameburst, Twister or Frozen Blast fire three times more projectiles, respectively\nEvery 5 attacks, you gain Resonance with a specific element, empowering the element and",ÿc@元素法术现在可跨元素产生协同效果\n使烈焰爆、旋风或冰爆分别发射三倍投射物\n每进行 5 次攻击，获得特定元素的共鸣，强化该元素并…
-skills.json,seekingflames23,2,short,"Release a flurry of violent fire balls that seek nearby\nenemies, leaving destructive flames in their wake",释放一阵猛烈的火球，追踪附近的\n敌人，并在其后留下毁灭性的火焰
-skills.json,shadowdescent23,3,short,"Jump into the air and land at the target location,\nreleasing a shuriken nova that lowers resists of impacted enemies\nCooldown cannot be reduced by any means",跳入空中并降落在目标位置，\n释放手里剑新星，降低命中敌人的抗性\n冷却时间无法以任何方式缩短
-skills.json,sharpenedfocus23,2,short,Improves Inner Sight by increasing the physical resist effect\nand adding elemental and poison resist reduction effect,提升心灵视野，增加物理抗性效果\n并新增元素和毒素抗性降低效果
-skills.json,shockarmor3,2,short,"increases your lightning pierce, defense\nrating and base attack and movement speed",增加你的闪电穿透、\n防御值和基础攻击与移动速度
-skills.json,shockingleapattack23,2,short,Jump at the target location and land in a nova of lightning\nthat reduces the lightning resist of all affected enemies,跳跃至目标位置，并落在闪电新星中，\n从而降低所有受影响敌人的闪电抗性
-skills.json,shockwave23,2,short,"When in werebear form, unleash a shockwave\nthat reverberates upon hitting enemies",在熊人形态下，释放撞击敌人时回响的冲击波
-skills.json,shurikentrap3,3,short,Place a shuriken trap on the ground which triggers a\nwave of shurikens the moment an enemy walks over it\nThrowing knives and shurikens only,在地面放置一个手里剑陷阱，当敌人踩上时，触发一阵手里剑攻击。\n仅限飞刀与手里剑
-skills.json,skillld107,4,short,"Charge towards the enemy target or location. Hitting an enemy\ntarget releases a damage shockwave, dealing damage to all nearby enemies\nAlso applies a smite hit to the main target, extra hits applied\nCharge is considered a channeling skill",向敌方目标或位置冲锋。击中敌方\n目标会释放伤害冲击波，对附近所有敌人造成伤害\n同时对主要目标施加盾击，并施加额外打击\n冲锋被视为引导技能
-skills.json,skillld113,2,short,"when active, aura increases the damage and decreases the chance\nthat the attack will be interrupted for you and your party",激活时，这个光环会提高你和\n小队成员的伤害\n并降低攻击被打断的几率
-skills.json,skillld137,2,short,"Let loose a series of violent shouts, knockbacking all nearby enemies,\nlowering their movement speed and making them take extra physical damage",发出猛烈怒吼，击退所有附近的敌人，\n降低他们的移动速度并使其承受额外物理伤害
-skills.json,skillld146,2,short,"Call out the fury of the ancients, summoning their\nspirits in battle, chasing down enemies to destroy them",唤起上古之怒，在战斗中召唤他们的\n灵魂，追击敌人以摧毁他们
-skills.json,skillld30,4,short,"Unleash alternating waves of spear novas, one smaller\nand one larger. The smaller nova deals 50% more damage\nThe bigger nova applies a physical resist debuff and slows enemies\nRequires a javelin or spear",释放交替的长矛新星，一小一大\n小新星伤害增加 50%\n大新星施加物理抗性减益并减缓敌人\n需要标枪或长矛类武器
-skills.json,skillld42,3,short,"Create an electrical field that deals damage to nearby\nenemies based on their current health or the\nlisted lightning damage, whichever is greater.",创造一个电场，对附近敌人造成伤害，\n基于其当前生命或指定的闪电伤害，以较高者为准。
-skills.json,skillld46,2,short,Creates fire novas in your wake to incinerate your enemies\nThe fire trails increasingly reduce affected enemies' fire resist,在你身后创造火焰新星来焚烧你的敌人\n火焰轨迹会逐渐降低受影响敌人的火焰抗性
-skills.json,skillld68,2,short,Surround yourself with a ring of bones that\nempowers your melee and spellcaster capabilities,召唤骸骨之环环绕身边，\n强化你的近战和施法能力
-skills.json,skillld93,2,short,Release a magical undead spirit that searches a target\nand splits upon multiple homing spirits upon impact,释放一个魔法不死灵魂，搜寻目标并在撞击时分裂成多个自导灵魂
-skills.json,skillld97,2,short,Temporarily stun your enemy by bashing it with your shield\nBonuses from synergies last for a short period of time,用盾牌猛击敌人，暂时让对手击晕\n协同作用的加成效果会持续一小段时间
-skills.json,soulreapermastery23,2,short,"Improves your capabilities with Poison Weapon, Reap Souls and Bone Armor\nReap Souls has a chance to release a devastating bone nova",提升毒性武器、收割灵魂与骨甲能力\n收割灵魂有几率释放毁灭性骸骨新星
-skills.json,spearstorm3,4,short,Unleash a flurry of spear shards upon striking an enemy\nwhich seek other enemies in close proximity\nApplies a short duration global physical damage buff\nRequires a javelin or spear,对敌人进行攻击时释放一阵长矛碎片\n追踪附近其他敌人\n施加短时间全局物理伤害增益\n需要标枪或长矛类武器
-skills.json,staticfocus23,2,short,"Become empowered with the essence of lightning,\nincreasing maximum mana and lightning resist",获得闪电之力的灌注，提升最大法力与闪电抗性
-skills.json,steamsentry3,2,short,Lay a trap that calls down meteors to incinerate your enemies\nLowers enemies' fire and lightning resists on hit,放置一个召唤流星焚烧敌人的陷阱\n命中时降低敌人的火焰和闪电抗性
+skills.json,plasmaswarm23,5,num,"Summon a devastating lightning tempest at the target location\nthat swarms nearby enemies with charged bolts\nThe bolts split up to 2 times on impact, searching nearby enemies\nPierce modifiers apply to charged bolts\nGains synergy damage bonus from all damage dealing lightning spells",在目标位置召唤毁灭性的闪电风暴\n对附近敌人释放电能弹\n电能弹命中时最多分裂两次，追踪附近敌人\n电能弹受穿透属性影响\n获得所有造成伤害的闪电法术的协同伤害加成
+skills.json,skillld106,7,short,"Attacks multiple enemies in front of you multiple times\nZeal puts you into a divine frenzy, increasing your damage and\nattack speed and empowering your other combat skills for 15 seconds\n\nCrucify - Chance to Double the Damage and Number of Targets\nVengeance - Chance to deal double damage\nJudgement - Chance to repeat itself once",多次攻击你面前的多个敌人\n热诚让你进入神圣狂热，在激活时提高你的伤害和攻击速度并强化你的其他战斗技能，持续 15 秒\n「十字惩戒」- 有几率使伤害和目标数量加倍\n「复仇」- 有几率造成两倍伤害\n「审判」- 有几率额外重复一次
+skills.json,skillld12,1,num,magically splits one arrow or bolt into many,将一枚箭矢或弩矢\n用魔法化作多支
+skills.json,skillld147,2,num,Swing your weapons and gain increasing bonuses for every attack\nRequires two weapons,挥动你的武器，每次攻击获得逐渐增加的加成\n需要两把武器
+skills.json,skillld26,2,num,Magically split one arrow into several\nthat target multiple nearby enemies,将一枚箭矢或弩矢化作多支\n攻击附近的多名敌人
+skills.json,skillld30,4,num,"Unleash alternating waves of spear novas, one smaller\nand one larger. The smaller nova deals 50% more damage\nThe bigger nova applies a physical resist debuff and slows enemies\nRequires a javelin or spear",释放交替的长矛新星，一小一大\n小新星伤害增加 50%\n大新星施加物理抗性减益并减缓敌人\n需要标枪或长矛类武器
+skills.json,splinteringjavelinbonusmissiles,2,num,Splintering Javelin has a 50% chance to release twice more splinters\nIf both Splintering Javelin and Eagle Eye have 20 levels:,碎裂标枪有 50% 几率额外释放两倍碎片\n若「碎裂标枪」与「鹰眼」皆拥有 20 级：
+skills.json,stampede3,4,num,Throws a flurry of axes that travel in a\nzigzag pattern. Each axe splits into two other axes\non impact that seeks nearby enemies\nRequires a throwing weapon,投掷一阵呈锯齿状路径的飞斧\n每把飞斧命中时分裂成另两把飞斧，\n并自动追踪附近敌人\n需使用投掷武器
+skills.json,starfall2,4,num,Calls down a rain of stars on all nearby enemies.\nEach star deals splash damage on hit and weakens\nthe affected enemies' magic resist\nOne additional wave every 35 levels,召唤星雨降临，攻击所有附近敌人。\n每颗星命中时造成范围伤害，并削弱敌人的魔法抗性。\n每提升 35 级可额外召唤一波星雨。
 skills.json,stormnexus23,4,short,Summon five ball lightning in a pentagonal\nformation that pulse with devastating lightning novas\nConduit can chain off ball lightning and Zap generates lightning\nnovas that reduce the lightning resist of affected enemies,召唤五颗以五角形排列的闪电球，脉动释放毁灭性的闪电新星。\n导能可从闪电球链接，而电击会产生降低敌人闪电抗性的闪电新星。
-skills.json,stormoldgodsdoublehitsynergy,2,num,Storm of the Old Gods has a 20% chance to strike twice in a row\nIf both Storm of the Old Gods and Thunder Strike have 20 levels:,远古神灵之风暴有 20% 几率连续打击 2 次\n若「远古神灵之风暴」与「雷霆打击」皆拥有 20 级：
-skills.json,stormseeker23,2,short,"Charges toward the target point, leaving pure lightning in your path\nAll physical damage is converted to lightning",朝目标点冲锋，在路径上留下纯粹的闪电\n所有物理伤害皆会转化为闪电伤害
-skills.json,superteleport23,2,short,"Shatter reality itself as you teleport to the target location,\nleaving nearby enemies exposed to the fury of all elements.",传送至目标地点，撕裂现实本身，\n让附近敌人暴露于全元素之怒
-skills.json,thorns23,3,short,"When active, aura reflects melee damage done to you\nand your party back to the attacker\nIncreases physical damage based on attacker takes damage stat",激活时，光环将你及队友受到的近战伤害反射给攻击者\n根据攻击者承受伤害属性提升物理伤害
-skills.json,tstrike3,2,short,Release a series of chaotic moving lightning trails to destroy your foes\nUsing Thunder Strike increases your lightning pierce for a short period of time,释放一系列混乱移动的闪电轨迹摧毁敌人\n使用雷霆一击短时间内提升你的闪电穿透
-skills.json,twave3,2,short,"Summon the fury of the ancients around you,\nstriking your foes down with bolts of lightning",召唤远古之怒环绕你，\n以闪电击倒你的敌人
-skills.json,undeadfrenzy3,2,short,"Teleport to the target location, putting\nyourself and nearby allies in a frenzied state",传送到目标位置，\n使自己和附近的盟友进入狂热状态
-skills.json,vigorlong3,3,short,"When active, aura increases stamina recovery rate, maximum stamina\nand movement speed for you and your party\nIncreases gold and magic find based on total stamina",激活时，光环提升你及队友的耐力恢复速度、最大耐力及移动速度\n根据总耐力提升金币及魔法物品掉落
-skills.json,viperforkcharge23,3,short,"Charge forward with incredible speed, dealing massive damage\nto the target and surrounding enemies\nCooldown cannot be reduced by any means",以惊人的速度向前冲锋，对目标\n和周围的敌人造成巨大伤害\n冷却时间无法以任何方式减少
-skills.json,warshrike23,4,short,Throw a dagger at the target location that teleports you\nafter scattering a flurry of daggers on the battlefield\nThe daggers fly towards you after a brief period\nCooldown cannot be reduced by any means,向目标位置投掷一把匕首，在战场上散落一阵匕首后将你传送过去\n短暂延迟后，匕首会飞向你\n冷却时间无法以任何方式缩短
-skills.json,weaken3,3,short,"Curses a group of monsters,\nreducing the amount of damage they inflict\nand increasing the elemental damage they receive",诅咒一群怪物，降低其造成的伤害\n并增加其受到的元素伤害
+skills.json,warpath23,5,short,"passive - grants you a chance to spawn 4 twisters while\nattacking in whirlwind. Passing through the twisters\nsends them spinning at nearby enemies\nAt level 20, 50 and 80 the delay between\nfrenzy attacks is lowered by 0.08 seconds",被动 - 使用旋风斩攻击时有概率产生 4 个小龙卷风。\n穿过小龙卷风会使其旋转飞向附近的敌人\n等级达到 20、50 与 80 时，狂乱攻击之间的间隔缩短 0.08 秒
 skills.json,whirlpool3,3,short,"Continuously channel a swirling vortex of ice,\nweakening your enemies' resist to cold\nbefore shattering them into frozen bits.",持续引导冰霜漩涡，削弱敌人的冰霜抗性，将其冻碎
-skills.json,windwalk23,4,short,Become one with nature and effortlessly teleport to the target location\ndealing devastating physical damage on appearance\nThis spell ignores cooldown reduction cap\nGains synergy damage bonus from all damage dealing physical spells,与自然合一，轻松传送到目标位置\n现身时造成毁灭性的物理伤害\n此法术无视冷却时间减少上限\n从所有造成伤害的物理技能中获得协同伤害加成
-skills.json,wingedembrace23,3,short,"Summon forth an ancient spirit of the dead, unleashing\nvengeful wraiths that devastate anything in their path\nGains synergy damage bonus from all damage dealing magic spells",召唤古老亡灵，释放复仇幽灵毁灭路径上一切\n从所有伤害魔法法术获取协同伤害加成
-skills.json,wisdomofathulua3,3,short,passive - harness the wisdom of the amazon goddess\nto gain various bonuses based on your attributes.\nAttribute requirements decrease with levels,被动 - 利用亚马逊女神智慧\n根据你的属性获得各种加成。\n属性需求随等级降低
+skills.json,windwalk23,4,num,Become one with nature and effortlessly teleport to the target location\ndealing devastating physical damage on appearance\nThis spell ignores cooldown reduction cap\nGains synergy damage bonus from all damage dealing physical spells,与自然合一，轻松传送到目标位置\n现身时造成毁灭性的物理伤害\n此法术无视冷却时间减少上限\n从所有造成伤害的物理技能中获得协同伤害加成
 skills.json,AMDImm,1,,%s: %+d%% Average Magic Damage per Second per Level,%s：每等级 %+d%% 平均每秒魔法伤害
 skills.json,AbyssAN,1,,Abyss,深渊
 skills.json,AbyssLongDesc,3,,Create a tear in the fabric of reality which pulls enemies\n close before violently collapsing and lowers\nenemy magic resist for 5 seconds,在现实结构间撕裂出一道裂口，\n将敌人拉近后猛烈坍塌，\n并降低敌人魔法抗性，持续 5 秒
@@ -151,7 +56,9 @@ skills.json,BindDemonLongDesc,1,,Force an injured demon to do your bidding,强�
 skills.json,BindDemonName,1,,Bind Monster,束缚怪物
 skills.json,Blade Creeper,1,,Blade Sentinel,刀刃守卫
 skills.json,BladeWarpAN,1,,Blade Warp,飞刃传形
+skills.json,BladeWarpLongDesc,2,,Hurl an astral weapon that teleports you to its impact\nThe projectile gains increased speed with levels,投掷一把星体武器，将你传送到其撞击位置\n投射物速度随等级提升
 skills.json,BladeWarpName,1,,Blade Warp,飞刃传形
+skills.json,BladeWarpShortDesc,2,,Hurl an astral weapon that teleports you to its impact\nThe projectile gains increased speed with levels,投掷一把星体武器，将你传送到其撞击位置\n投射物速度随等级提升
 skills.json,BloodBoilAN,1,,Blood Boil,红液沸腾
 skills.json,BloodBoilLongDesc,2,,Erupt your demon's blood to damage nearby enemies\nDamage scales with summon damage,引爆恶魔血液，对附近敌人造成伤害\n伤害随召唤物伤害加成
 skills.json,BloodBoilName,1,,Blood Boil,红液沸腾
@@ -177,9 +84,13 @@ skills.json,CurseResistplev,1,,%s: %+d%% Curse Duration Reduction per Level,%s�
 skills.json,Damplev,1,,%s: %+d%% Damage per Level,%s：每等级 %+d%% 伤害
 skills.json,Death Sentry,1,,Death Sentry,死亡守卫
 skills.json,DeathMarkAN,1,,Death Mark,死亡印记
+skills.json,DeathMarkLongDesc,2,,Forces your demon to teleport to and attack an enemy\nReduces all resists of the marked target for a brief duration,强制使你的恶魔传送至敌人位置并进行攻击\n短暂降低被标记目标的所有抗性
 skills.json,DeathMarkName,1,,Death Mark,死亡印记
+skills.json,DeathMarkShortDesc,2,,Forces your demon to teleport to and attack an enemy\nReduces all resists of the marked target for a brief duration,强制使你的恶魔传送至敌人位置并进行攻击\n短暂降低被标记目标的所有抗性
 skills.json,DeathSigilAN,1,,Sigil: Death,符徽：死亡
+skills.json,DeathSigilLongDesc,5,,"Lay a sigil on the ground that hastens the death\n of injured enemies in a violent explosion\nThe sigil also increases the physical damage taken by a fixed amount\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，使受伤敌人爆炸并加速死亡\n敌人受到的物理伤害额外增加固定数值\n减益随时间增强\n叠放相同符徽会加快减益的增长
 skills.json,DeathSigilName,1,,Sigil: Death,符徽：死亡
+skills.json,DeathSigilShortDesc,5,,"Lay a sigil on the ground that hastens the death\n of injured enemies in a violent explosion\nThe sigil also increases the physical damage taken by a fixed amount\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，使受伤敌人爆炸并加速死亡\n敌人受到的物理伤害额外增加固定数值\n减益随时间增强\n叠放相同符徽会加快减益的增长
 skills.json,Defplev,1,,%s: %+d%% Defense per Level,%s：每等级 %+d%% 防御值
 skills.json,DemonicMasteryAN,1,,Demonic Mastery,恶魔精通
 skills.json,DemonicMasteryLongDesc,1,,Passive - Enhances your summoned and bound demons,被动 - 强化你召唤和束缚的恶魔
@@ -227,7 +138,9 @@ skills.json,Hpplev,1,,%s: %+d%% Life per Level,%s：每等级 %+d%% 生命
 skills.json,Hydra,1,,Hydra,多头蛇
 skills.json,IronGolem,1,,Iron Golem,钢铁傀儡
 skills.json,LethargySigilAN,1,,Sigil: Lethargy,符徽：迟缓
+skills.json,LethargySigilLongDesc,3,,"Lay a sigil on the ground that slows and reduces enemies' physical resist\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，减缓敌人并降低其物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长
 skills.json,LethargySigilName,1,,Sigil: Lethargy,符徽：迟缓
+skills.json,LethargySigilShortDesc,3,,"Lay a sigil on the ground that slows and reduces enemies' physical resist\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，减缓敌人并降低其物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长
 skills.json,LevitateAN,1,,Levitation Mastery,悬浮精通
 skills.json,LevitateLongDesc,2,,Passive - Improve your ability to levitate your equipped\n weapon with your mind,被动 - 提升你用意念悬浮\n装备武器的能力
 skills.json,LevitateName,1,,Levitation Mastery,悬浮精通
@@ -244,7 +157,9 @@ skills.json,MiasmaBoltLongDesc,1,,Fires a bolt of darkness that releases a cloud
 skills.json,MiasmaBoltName,1,,Miasma Bolt,瘴气弹
 skills.json,MiasmaBoltShortDesc,1,,Fires a bolt of darkness that releases a cloud of entropy,发射一枚黑暗弹丸，释放一片熵之云雾
 skills.json,MiasmaChainAN,1,,Miasma Chain,瘴气锁链
+skills.json,MiasmaChainLongDesc,2,,Summon shadowy chains that emit a suffocating miasma \n between you and the target,召唤暗影锁链\n在你与目标间释放窒息瘴气
 skills.json,MiasmaChainName,1,,Miasma Chain,瘴气锁链
+skills.json,MiasmaChainShortDesc,2,,Summon shadowy chains that emit a suffocating miasma \n between you and the target,召唤暗影锁链\n在你与目标间释放窒息瘴气
 skills.json,MindBarrierRangedThornsDamage,1,,[PH]%d%% damage returned to ranged attackers,向远程攻击者反弹 %d%% 伤害
 skills.json,MirroredBladesAN,1,,Mirrored Blades,镜影锋刃
 skills.json,MirroredBladesLongDesc,1,,Attack with mirror duplicates of your weapon,用武器的镜像复制品发动攻击
@@ -261,14 +176,19 @@ skills.json,PoisLenplev,1,,%s: %+d%% Poison Length per Level,%s：每等级 %+d%
 skills.json,Poisdplev,1,,%s: %+d%% Poison Damage per Level,%s：每等级 %+d%% 毒素伤害
 skills.json,PoisonLengthplev,1,,%s: %+d%% Poison Length Reduction per Level,%s：每级 %+d%% 毒素持续时间缩减
 skills.json,PsychicWardAN,1,,Psychic Ward,会心守御
+skills.json,PsychicWardLongDesc,2,,Creates a mental shield that boosts various defenses\nStuns melee attackers for a short period,创造一个精神护盾，提升各种防御\n并能短暂击晕近战攻击者
 skills.json,PsychicWardName,1,,Psychic Ward,会心守御
+skills.json,PsychicWardShortDesc,2,,Creates a mental shield that boosts various defenses\nStuns melee attackers for a short period,创造一个精神护盾，提升各种防御\n并能短暂击晕近战攻击者
 skills.json,PurgeHexAN,1,,Hex: Purge,咒术：净化
 skills.json,PurgeHexLongDesc,2,,Hexes your weapon to warp enemies creating a chance\n they will erupt when hit,对武器施加咒术，扭曲敌人并有几率\n让其被击中时爆炸
 skills.json,PurgeHexName,1,,Hex: Purge,咒术：净化
 skills.json,PurgeHexShortDesc,2,,Hexes your weapon to warp enemies creating a chance\n they will erupt when hit,对武器施加咒术，扭曲敌人并有几率\n让其被击中时爆炸
 skills.json,RancorSigilAN,1,,Sigil: Rancor,符徽：怨恨
+skills.json,RancorSigilLongDesc,3,,"Lay a sigil on the ground that lowers enemies' non-physical resists\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，降低敌人的非物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长
 skills.json,RancorSigilName,1,,Sigil: Rancor,符徽：怨恨
+skills.json,RancorSigilShortDesc,3,,"Lay a sigil on the ground that lowers enemies' non-physical resists\nThe penalty increases over time, additional identical sigils\ncausing it to ramp up faster",在地面布下符徽，降低敌人的非物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长
 skills.json,RingOfFireAN,1,,Ring of Fire,火焰之环
+skills.json,RingOfFireLongDesc,2,,Releases a volley of expanding hellfire in all directions that pushes \n enemies away,向四面八方释放扩散地狱烈火\n将敌人击退
 skills.json,SacrificialOffering,1,,Sacrificial Offering,献祭
 skills.json,SecDurplev,1,,%s: +0.%d Seconds Duration per Level,%s：每级+0.%d 秒持续时间
 skills.json,Secplev1,1,,Second per Level,每等级秒
@@ -319,30 +239,38 @@ skills.json,Skillld222,2,,summon ravens to peck out\nthe eyes of your enemies,�
 skills.json,Skillld224,1,,transform into a werewolf,变身成为一头狼人
 skills.json,Skillld226,2,,"Unleash fiery chaos to burn your enemies,\ntemporarily weakening their resist to fire",释放炽热的混乱火焰燃烧你的敌人，\n暂时削弱他们的火焰抗性。
 skills.json,Skillld229,2,,transform into a werebear\nwith unstoppable attacks,变形成熊人\n可以发起不可阻挡的攻击
+skills.json,Skillld233,4,,"when in werewolf form,\ngo into a frenzied rage to steal\nincreasing amounts of life from your enemies\nwith successive hits",在狼人形态下\n进入狂怒状态\n后续攻击从敌人身上\n偷取越来越多的生命
+skills.json,Skillld234,4,,"when in werebear form,\nmaul your enemies\nfor increasing extra damage\nwith successive hits",在熊人形态下\n猛击敌人\n后续攻击造成\n越来越高的伤害
+skills.json,Skillld236,2,,"Surround yourself with magical gusts of wind, shielding you against\nelemental and magic damage and providing you with health regeneration",以魔法之风环绕自身，抵御元素与魔法伤害，并提供生命恢复。
+skills.json,Skillld239,4,,"when in werewolf form,\nbite your enemies\nto inflict them with disease\nthat spreads to other monsters",在狼人形态下\n撕咬敌人\n使其感染疾病\n并传染给其他怪物
 skills.json,Skillld245,2,,summon forth a volcano to rain death\nand destruction over your enemies,召唤一座火山\n向敌人倾泄火焰与毁灭
 skills.json,Skillld251,2,,create a massive storm of wind and\ndebris to pound your enemies to bits,创造出剧烈的风暴\n将敌人撕成碎片
 skills.json,Skillld255,6,,Charge-up Skill\n\nconsecutive hits add damage bonuses\nto finishing moves\nmust use a dragon finishing move or\nnormal attack to release charges,充能技\n\n连续命中目标可以\n提高终结技的伤害加成\n必须使用龙系终结技\n或普通攻击来释放充能
 skills.json,Skillld257,2,,throw a web of lightning\nto shock your enemies,投出闪电捕网\n震击敌人
 skills.json,Skillld259,2,,increases attack and movement speed\nfor a period of time,在一段时间内\n提高攻击与移动速度
-skills.json,Skillld264,2,,passive - provies a chance to block when\nwearing two claws or a two handed sword,被动：双持爪类武器或装备双手剑时，获得格挡几率
 skills.json,Skillld265,2,,cast a shadow to blind nearby enemies lowering their\ndefenses and physical resist for a period of time,创造出一片阴影，遮蔽附近的敌人\n暂时降低他们的防御值与物理抗性
 skills.json,Skillld268,2,,raise all resists and resist curses\nfor a period of time,在一段时间内提高\n所有抗性及对诅咒的抵抗力
 skills.json,Skillld269,2,,summon a shadow of yourself that mimics\nyour skills and fights by your side,召唤你自己的影子\n模仿你的技能，与你并肩作战
 skills.json,Skillld272,2,,Lay a trap that shoots devastating lightning\nbolts that stun enemies that are hit,设置一个陷阱，发射毁灭性的闪电箭，击中敌人会使其昏迷
+skills.json,Skillld277,2,,Lay a trap that shoots lightning at your enemies\nor explodes nearby corpses laying waste to more enemies,设下陷阱，当敌人靠近时射出闪电\n或引爆周围的残骸，消灭更多敌人
 skills.json,Skillld279,2,,Add almost instantaneous poison damage to weapons\nOther poison damage to attacks sources no longer work,将几乎瞬间的毒素伤害添加到武器\n其他毒素伤害的攻击来源不再有效
 skills.json,Skillld280,2,,summon a powerful shadow of yourself\nto fight by your side,召唤自身强大的影子\n与你并肩作战
-skills.json,Skillld281,10,,Charge-up Skill\n\nAdds special effects to finishing moves\nmust use a dragon finishing move or\nnormal attack to release charges\n\nMeteor Charge - Increasing fire damage\nChain Lightning Charge - Ricochet off walls to nearby enemies\nIce Nova Charge - Releases secondary explosions on hit\nAlways hits,充能技能\n为终结技添加特殊效果\n必须使用龙型终结技或\n普通攻击来释放充能\n陨石充能 - 持续增加火焰伤害\n连锁闪电充能 - 会从墙壁弹向附近敌人\n冰霜新星充能 - 命中时释放二次爆炸\n必定命中
+skills.json,Skillld362,3,,sacrifices attack speed in order to improve\naim and greatly increase damage\nCan be toggled on and off,牺牲攻速，提升瞄准精度并大幅提高伤害\n可启用/关闭
 skills.json,Skillld363,2,,Fire a legendary guided arrow that hits\na single target multiple times,发射一支传奇的引导箭，命中\n单一目标多次
-skills.json,Skillld367,5,,"Channel the power from your very core, stopping time for\nall surrounding enemies, leaving them at your mercy\nDeals lightning damage increased by your total mana\n\nGain 1% synergy bonus damage for every 100 maximum mana",从你的核心引导力量，暂停周围所有敌人的时间，让他们任你摆布\n造成的闪电伤害会根据你的总法力增加\n每 100 点最大法力获得 1% 的协同增益伤害
+skills.json,Skillld364,3,,Release a flurry of spears on striking that converge back on the target\nHas a chance to deal double damage that stacks with deadly strike sources\nRequires a javelin or spear,击中时释放一阵长矛，回旋集中于目标\n有几率造成双倍伤害，可与致命一击效果叠加\n需要标枪或长矛类武器
+skills.json,Skillld372,2,,"Curses a group of monsters, lowering their resists\nagainst poison and magic damage",诅咒一群怪物，降低其毒素与魔法伤害抗性
 skills.json,Skillld373,2,,"Reap the souls of nearby enemies, increasing your physical\ndamage with each swing and healing you on striking enemies",收割附近敌人的灵魂，随着每次挥击增加你\n的物理伤害，并在击中敌人时为你治疗。
 skills.json,Skillld374,1,,calls restless souls from hell to injure enemies,召唤地狱不息亡魂，伤害敌人
 skills.json,Skillld377,2,,adds a bonus to all skill levels\nand experience gained,为所有技能等级与经验获取提供加成
 skills.json,Skillld378,3,,Turn your arrows or bolts into radiant\nholy orbs that cascade from above and\nseek nearby enemies on impact,将你的箭矢或弹丸转化为\n从天而降的光辉圣球，\n撞击时会寻找附近的敌人。
 skills.json,Skillld379,2,,Fires three sacred arrows or bolts that seek\nenemies and split upon impact into holy shards,射出三支神圣箭矢或弩矢，能自动追踪敌人\n命中后分裂为圣光碎片，对周围敌人造成伤害
+skills.json,Skillld380,2,,Create a holy symbol made of sacred relics\nthat curse nearby enemies while active,创造由圣物组成的神圣符号，诅咒附近敌人
 skills.json,Skillld381,1,,summon a faithful holy defender,召唤忠实的神圣守护者
+skills.json,Skillld384,4,,Changes a throwing weapon into a powerful\nmagical bolt that splits on impact into\na magical nova that explodes violently\nRequires a throwing weapon,将投掷武器转化为强力魔法箭，\n命中时分裂成剧烈爆炸的魔法新星\n需使用投掷武器
 skills.json,Skillld385,2,,creates an expanding ring of lightning\nto shock nearby enemies,创造一道扩张的闪电环，震击附近敌人
 skills.json,Skillld392,2,,"when cast, increases defense and\nresist against physical attacks",施放时，增强防御及物理攻击抗性
 skills.json,Skillld393,5,,"Throw a shuriken that chains to multiple enemies\nShurikens can chain and pierce at the same time\nUsing a shuriken weapon makes the shurikens split several times\nand home in on nearby enemies, but can no longer chain\nThrowing knives and shurikens only",仅限飞刀与手里剑\n装备手里剑类武器时，手里剑会多次分裂并自动追踪附近的敌人，但不再具备连锁效果。\n手里剑可同时触发连锁与穿透效果。\n投掷一枚可在多个敌人之间连锁弹射的手里剑。
+skills.json,Skillld395,2,,fires a barrage of summoned frozen fangs\nEach fang deals damage in a small area of effect,射出连串召唤的冰冻獠牙，每颗獠牙造成小范围伤害
 skills.json,Skillld396,2,,creates a moving wall of ice\nthat chills and knockbacks your enemies,创造一道移动的冰墙\n使敌人冰霜减速并击退敌人
 skills.json,Skillname222,1,,Raven,渡鸦
 skills.json,Skillname224,1,,Werewolf,狼人变化
@@ -670,6 +598,7 @@ skills.json,allskillsperlevel,1,,+1 to All Skills per %d Levels,每 %d 等级 +1
 skills.json,allskillssynergy,1,,%s: %+d to All Skills per 20 Levels,%s：每 20 级增加 %+d 到所有技能
 skills.json,amplifydamageaura1,1,,Amplify Damage Aura,伤害加深光环
 skills.json,ancientscall1,1,,Shout of the Ancients,先祖之吼
+skills.json,ancientscall3,2,,"Shout with the wrath of the ancients, lowering the\nelemental and magic resists of nearby enemies",以上古之怒吼叫，降低附近敌人的元素和魔法抗性
 skills.json,ancientwrathextratargets,1,,%s: %+d Additional Target per 10 Levels,%s：每 10 级额外目标 %+d
 skills.json,annihilation1,1,,Annihilation,湮灭
 skills.json,anyothercurse,1,,Any Other Curse,任意诅咒
@@ -702,9 +631,10 @@ skills.json,blackmagic23,3,,"Casting or channeling drains your life and mana but
 skills.json,blackmagicattackdamage,1,,Total Attack Damage Bonus: %d%%-%d%%,总攻击伤害加成：%d%%-%d%%
 skills.json,blackmagicspelldamage,1,,Total Spell Damage Bonus: %d%%-%d%%,总法术伤害加成：%d%%-%d%%
 skills.json,bladenova1,1,,Blade Nova,刀刃新星
-skills.json,bladenovacooldownsynergy,2,,Blade Nova's total cooldown is reduced by one third\nIf both Blade Nova and Dragon Blade have 20 levels:,刀刃新星的总冷却时间减少三分之一\n当「刀刃新星」与「龙刃」皆投入 20 点时：
+skills.json,bladenova3,3,,Teleport to the target location and release\na nova of shurikens to decimate your enemies\nGain physical resist for a short period,传送至目标地点并释放手里剑新星摧毁敌人\n短时间内获得物理抗性
 skills.json,bladenovadoublesynergy,2,,"Blade Nova duration is reduced to 1 second, but bonuses are doubled\nIf both Blade Nova and Any Finishing Move have 20 levels:",刀刃新星持续时间缩减至 1 秒，但加成加倍\n若「刀刃新星」与「任意终结技」皆拥有 20 级：
 skills.json,bladenovaphysicalresistsynergy,1,,%s: %d%% Physical Resist per 2 Levels,%s：每 2 级 %d%% 物理抗性
+skills.json,bladesofice23,8,,Charge-up Skill\n\nConsecutive hits add special cold effects to finishing moves\ncan only be used with claw class weapons\nmust use a dragon finishing move or\nnormal attack to release charges\nLast charge Ice Bolts freeze enemies instead of slowing them\nAlways hits,充能技能\n连续命中为终结技增加特殊冰霜效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能\n最后充能冰箭冻结敌人而非减缓\n必定命中
 skills.json,bladesoficecharge1,1,,Charge 1 - Cold Nova: %d-%d Cold Damage,充能 1 - 冰霜新星：%d-%d 冰霜伤害
 skills.json,bladesoficecharge2,1,,Charge 2 - Falling Cold Shards: %d-%d Cold Damage,充能 2 - 坠落冰霜碎片：%d-%d 冰霜伤害
 skills.json,bladesoficecharge3,1,,Charge 3 - Homing Ice Bolts: %d-%d Cold Damage,充能 3 - 追踪冰箭：%d-%d 冰霜伤害
@@ -712,8 +642,9 @@ skills.json,bladesoficedischarge1,1,,Blades of Ice Discharge,寒冰刃释放
 skills.json,bladewarpspecialsynergy,2,,Radius is doubled\nIf both Blade Warp and Psychic Ward have 20 levels:,范围翻倍\n若飞刃传形与心灵护盾皆达到 20 级：
 skills.json,blazesynergyenhancement,1,,ÿc@Blaze now receives synergy bonuses from all direct damage fire spells,ÿc@炽烈之径现在会从所有直接伤害火焰法术中获得协同加成
 skills.json,bleeddamagerange,1,,%d%%-%d%% Bleed Damage,%d%%-%d%% 流血伤害
+skills.json,blessedaim23,2,,"When active, aura increases the crushing blow chance\nand total attack speed for you and and your party",激活时，光环提升你及队友的粉碎打击几率及总攻击速度
 skills.json,blinkstrike1,1,,Blink Strike,闪击
-skills.json,blinkstrike2,2,,"Blink at a target enemy, striking it and four other nearby enemies\nExtra hit every 10 levels, up to level 40",瞬移至目标敌人身旁，并攻击其本人及另外三名附近敌人。\n每 10 级增加一次额外攻击，最高至 40 级
+skills.json,blinkstrike2,2,,"Blink at a target enemy, striking it and four other nearby enemies\nExtra hit every 10 levels, up to level 40",瞬移至目标敌人身旁，并攻击其本人及另外四名附近敌人。\n每 10 级增加一次额外攻击，最高至 40 级
 skills.json,blizzardcannon1,1,,Blizzard Cannon,暴风雪大炮
 skills.json,bloodempowerment1,1,,Blood Empowerment,血之赋能
 skills.json,bloodyspear1,1,,Bloody Spear,血腥长矛
@@ -721,11 +652,13 @@ skills.json,boltspersecond,1,,%d bolts per second,每秒 %d 道电击
 skills.json,bonearmorbonusduration,1,,Bone Armor Duration: %+d seconds,骨甲持续时间：%+d 秒
 skills.json,bonearmorlifekill,1,,Bone Armor Life After each Kill: %+d,每次击杀后的骨甲生命：%+d
 skills.json,bonemastery1,1,,Bone Mastery,骨头精通
+skills.json,bonemastery23,2,,"Improves your capabilities with Bone Wave, Bone Prison and Bone Armor\nBone Wave now spawns a wandering soul for each enemy hit",提升你对骨浪、骨牢和骨甲的能力\n骨浪现为每个命中的敌人生成一个游魂
 skills.json,bonemasterymagicdamage,1,,Bone Armor Magic Spell Damage: %+d%%,骨甲魔法法术伤害：%+d%%
 skills.json,bonemasterysoul,1,,Wandering Soul Magic Damage: %d-%d,游魂魔法伤害：%d-%d
 skills.json,bonenovachance,1,,Bone Nova Chance: %d%%,骸骨新星几率：%d%%
 skills.json,bonenovaweapondamage,1,,Bone Nova Weapon Damage: %d%%,骸骨新星武器伤害：%d%%
 skills.json,boneprisontotallife,1,,Bone Prison Total Life: %+d%%,骨牢总生命：%+d%%
+skills.json,bonewave3,2,,Summon a moving wall of bone to destroy your enemies\nEach bone deals splash damage and can collide with friendly units,召唤一道移动的骨墙摧毁敌人\n每块骨头造成范围伤害并可撞击友方单位
 skills.json,bonuseffectivenesssynergy,1,,%s: %+d%% Effectiveness to All Bonuses per Level,%s：%+d%% 对所有奖励的效果提升每级
 skills.json,bonusphysicalresist,1,,Physical Resist: %+d%%,物理抗性：%+d%%
 skills.json,broadhead1,1,,Broadhead,宽箭头
@@ -741,7 +674,9 @@ skills.json,buffphysicaldamage,1,,Buff Physical Damage: %+d%%,增益物理伤害
 skills.json,buffphysicaldamagesynergy,1,,%s: %+d%% Buff Physical Damage per Level,%s：每级 %+d%% 增加物理伤害
 skills.json,buffphysicalresist,1,,Buff Physical Resist: %+d%%,增益物理抗性：%+d%%
 skills.json,calamity1,1,,Calamity,灾厄
+skills.json,calamity23,4,,"Draw the ultimate power from your very soul and\nunleash the most destructive spell imaginable. Skies rupture,\nearth shatters, and everything standing is utterly obliterated.\nGains synergy damage bonus from all damage dealing elemental spells",从你的灵魂深处汲取终极力量\n释放最具毁灭性的魔法，天崩地裂，彻底摧毁一切\n从所有造成元素伤害的魔法获得协同伤害加成
 skills.json,callofthewild1,1,,Call of the Wild,野性召唤
+skills.json,callofthewild3,2,,Teleport to the target location and empower\nnearby allies for a short time period,瞬移至指定位置，并短暂赋能附近友军
 skills.json,cataclysm1,1,,Cataclysm,灾变
 skills.json,cataclysm3,2,,Unleash the fury of the\nnature's sky to decimate the battlefield,释放自然天空之怒\n席卷战场
 skills.json,cataclysmenhancement,1,,ÿc@Increase Cataclysm's total damage and cooldown by 50%,ÿc@将灾变的岩石掉落率和冷却时间提高 50%
@@ -757,14 +692,19 @@ skills.json,chargedclawsboltssynergy,2,,Increase the number of minimum and maxim
 skills.json,chargedclawsnumberofbolts,1,,Release Between %d and %d Charged Bolts,释放 %d 至 %d 个充能闪电
 skills.json,chargespeed,1,,Speed Bonus: %+d%%,充能速度加成：%+d%%
 skills.json,chargespeedsynergy,1,,%s: +%d%% Charge Speed per Level,%s：每级 %d%% 充能速度
+skills.json,clawsofthunder23,7,,Charge-up Skill\n\nConsecutive hits add special lightning effects to finishing moves\ncan only be used with claw class weapons\nmust use a dragon finishing move or\nnormal attack to release charges\nAlways hits,充能技能\n连续命中为终结技增加特殊闪电效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能\n必定命中
 skills.json,clawsofthundercharge1,1,,Charge 1 - Lightning Nova: %d-%d Lightning Damage,充能 1 - 闪电新星：%d-%d 闪电伤害
 skills.json,clawsofthundercharge2,1,,Charge 2 - Homing Lightning: %d-%d Lightning Damage,充能 2 - 追踪闪电：%d-%d 闪电伤害
 skills.json,clawsofthundercharge3,1,,Charge 3 - Converging Lightning Bolts: %d-%d Lightning Damage,充能 3 - 聚合闪电箭：%d-%d 闪电伤害
 skills.json,clawsofthunderdischarge1,1,,Claws of Thunder Discharge,闪电爪释放
+skills.json,claygolem23,2,,Create a golem from the earth to fight by your side and slow enemies\nHas a 25% chance to shower rocks over enemies on melee attacks,以大地创造傀儡，为你作战并减缓敌人\n近战攻击有 25% 几率对敌人降下落石
 skills.json,cleavespecialsynergy,2,,You have a 50% chance to double the radius and the attack rating bonus\nIf both Cleave and Eldritch Blast have 20 levels:,有 50% 几率使作用范围和命中值加成翻倍\n当劈斩与邪术冲击均达到 20 级时：
 skills.json,coldandfreezelength,1,,Cold and Freeze Length: %d seconds,冰冻与冻结持续时间：%d 秒
 skills.json,coldandfreezelengthplev,1,,%s: %+d%% Cold and Freeze Length per Level,%s：每级 %+d%% 冷却和冻结持续时间
+skills.json,coldarrow3,3,,Magically enhances a bolt or arrow\nto split into several shards upon impact\nwhich seek nearby enemies,魔法强化弩箭或箭矢\n命中时分裂成数个追踪附近敌人的碎片
+skills.json,coldarrowchainsynergy,2,,Secondary Projectiles Chain an Additional Time\nIf both Cold Arrow and Athulua's Power have 20 levels:,次级投射物额外连锁 1 次\n若「冷霜箭」与「阿苏鲁亚的力量」皆拥有 20 级：
 skills.json,coldblast1,1,,Cold Blast,冰霜冲击
+skills.json,coldblast3,2,,"Throw a devastating ice orb that explodes\nand shatters on impact, releasing additional ice orbs",投掷一颗毁灭性冰球，爆炸并在撞击时分裂，释放额外冰球
 skills.json,coldblastsecondary,1,,%d Secondary Blasts,%d 次次级爆炸
 skills.json,coldbrand1,1,,Cold Brand,寒冷烙印
 skills.json,colddamageaura1,1,,Cold Damage Aura,寒冷伤害光环
@@ -783,10 +723,12 @@ skills.json,commandmasterymasterbonus,1,,+%d Maximum Shadow Masters every 30 Lev
 skills.json,commandmasterymasters,1,,Additional shadow masters: +%d,额外暗影大师：%+d
 skills.json,commandmasterywarriorbonus,1,,+%d Maximum Shadow Warriors every 20 Levels,每 20 级增加 %+d 最大暗影战士
 skills.json,commandmasterywarriors,1,,Additional shadow warriors: +%d,额外暗影战士：%+d
+skills.json,concentrate3,2,,Attack that improves defense and physical damage resist\nKnockbacks nearby enemies,攻击提升防御与物理伤害抗性\n击退附近敌人
 skills.json,concentratecurseimmunity,2,,Provides Curse Immunity while Active (Does not clear active curses)\nIf both Concentrate and Iron Skin have 20 levels:,启动时提供诅咒免疫（不清除现有诅咒）\n若「专注」与「铁肤」皆拥有 20 级：
 skills.json,concentrationuninterruptablesynergy,1,,%s: %+d%% Chance Uninterruptable per Level,%s：每级 %+d%% 不可中断的机会
 skills.json,conduit1,1,,Conduit,导能
 skills.json,conflagratestacks,1,,Release random fires that engulf nearby enemies at 6 Firestarter stacks,在 6 层引燃者时释放随机火焰吞噬附近敌人
+skills.json,confuse3,2,,"Curses a group of monsters, forcing them to attack at random\nStacks with other curses",诅咒一群怪物，迫使它们随机攻击\n可与其他诅咒叠加
 skills.json,contagion1,1,,Contagion,瘟疫传染
 skills.json,contagion3,2,,"minion skill - your spirit wolves can now bite with\npoison, spreading it to nearby enemies",小兵技能 - 你的灵魂狼现在可以用毒咬敌人，\n将其传播给附近的敌人
 skills.json,corpseexplosionmagicsynergy,1,,%s: %+d%% Maximum Damage per Level,%s：%+d%% 每级最大伤害
@@ -811,6 +753,7 @@ skills.json,dblade3,3,,Attack so fast that you strike\nmultiple nearby enemies\n
 skills.json,deadlystrikedamageskill,1,,Deadly Strike Damage: %+d%%,致命一击伤害：%+d%%
 skills.json,deadlystrikescaling,1,,"One additional split per %d%% deadly strike, up to 390%%",每 %d%% 致命打击额外增加一次分裂，最多可达 390%%
 skills.json,deathritual1,1,,Death Ritual,死亡仪式
+skills.json,deathritual23,2,,"Explodes the target corpse, reducing all resists\nof nearby enemies for a short period",引爆目标尸体，短时间内降低\n附近敌人的所有抗性
 skills.json,debuffduration,1,,Debuff Duration: %d seconds,减益持续时间：%d 秒
 skills.json,defenderpets,1,,Gain 1 Defender per %d Levels,每 %d 级获得 1 名防卫者
 skills.json,demonbaseattackspeedskill,1,,Demon Base Attack Speed: %+d%%,恶魔基础攻击速度：%+d%%
@@ -818,6 +761,7 @@ skills.json,demonbasemovementspeedskill,1,,Demon Base Movement Speed: %+d%%,恶�
 skills.json,devastatingoverwhelm1,1,,Devastating Overwhelm,毁灭性的压制
 skills.json,devastatingoverwhelm23,2,,Unleash the fury of the earth to obliterate your enemies\nCooldown goes down with strength instead of cooldown reduction stat,释放大地的怒火，消灭你的敌人。\n冷却时间会随力量降低，而不是冷却时间缩减属性。
 skills.json,devastatingshockwave1,1,,Devastating Shock Wave,毁灭冲击波
+skills.json,dimvision3,2,,"Curses a group of monsters, reducing their vision radius\nDecreases enemy magic and poison resist by a small amount",诅咒一群怪物，缩减其视野范围\n略微降低敌人魔法及毒素抗性
 skills.json,divinitylightradiusbonus,1,,Bonus from light radius: +%d,照亮范围加成：%+d
 skills.json,djinnattunement1,1,,Dual Attunement,双重调和
 skills.json,djinnattunement23,5,,"Alternate attuning from one element to another, granting different\nbonuses based on the element. Procs from the djinn slayer\nonly work when attuned to their specific element\nFire Swarm damage: 25% weapon damage as fire\nChain Lightning damage: 100% weapon damage as lightning",交替从一种元素调和至另一种，根据元素获得不同的\n加成。神灯杀手的触发效果仅在调和至其特定元素时生效\n火焰虫群伤害：25% 武器伤害作为火焰\n连锁闪电伤害：100% 武器伤害作为闪电
@@ -827,12 +771,16 @@ skills.json,doubledamagechance,1,,%d%% Chance to Deal Double Damage,%d%% 几率�
 skills.json,dragonbladeseekrangesynergy,2,,You have 10% chance to double the number of targets and seek range\nIf both Dragon Blade and Weapon Mastery have 20 levels:,你有 10% 的几率使目标数量和寻敌范围翻倍\n若「龙刃」与「武器精通」皆拥有 20 级：
 skills.json,dragonbreath1,1,,Dragon's Breath,巨龙吐息
 skills.json,dragonfury1,1,,Dragon Fury,龙之怒
+skills.json,dragonfury23,6,,Charge-up Skill\n\nConsecutive hits add special shuriken effects to finishing moves\ncan only be used with claw class weapons\nmust use a dragon finishing move or\nnormal attack to release charges,充能技能\n连续命中为终结技增加特殊手里剑效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能
 skills.json,dragonfurycharge1,2,,Stun Length: %d seconds\nCharge 1 - Stunning Nova: 100%% Weapon Damage,震晕持续时间：%d 秒\n充能 1 - 震晕新星：100%% 武器伤害
 skills.json,dragonfurycharge2,3,,Up to %d Shurikens\nNumber of Novas: %d\nCharge 2 - Periodic Homing Shuriken Novas: 75%% Weapon Damage,最多 %d 个手里剑\n新星数量：%d\n充能 2 - 定期追踪手里剑新星：75%% 武器伤害
 skills.json,dragonfurycharge3,2,,Up to %d Shurikens\nCharge 3 - Flurry of Shurikens: %d%% Weapon Damage,最多 %d 个手里剑\n充能 3 - 手里剑乱舞：%d%% 武器伤害
 skills.json,dragonfurydischarge1,1,,Dragon Fury Discharge,龙之怒释放
+skills.json,dragonfuryflurrysynergy,2,,You have a 25% chance to release two flurries of shurikens\nIf both Dragon Fury and Dragon Talon have 20 levels:,你有 25% 的几率释放 2 次手里剑乱舞\n若「龙之狂怒」与「龙爪」皆拥有 20 级：
 skills.json,dragonfurystunsynergy,2,,Stunning nova stun duration is doubled\nIf both Dragon Fury and Iaigiri have 20 levels:,震晕新星震晕时间加倍\n若「龙之狂怒」与「居合斩」皆拥有 20 级：
+skills.json,dragontail3,5,,Finishing Move\n\nknock back your enemies with an explosive kick\nadds charged-up bonuses to the kick\nAlways hits,终结技\n以爆裂踢击击退敌人，\n踢击附加充能效果。\n必定命中。
 skills.json,dragontailaoesynergy,2,,You have a 50% chance to double the area of effect\nIf both Dragon Tail and Weapon Mastery have 20 levels:,有 50% 几率效果范围加倍\n若「龙尾」与「武器精通」皆拥有 20 级：
+skills.json,dragontalon3,6,,Finishing Move\n\nStrike your enemy with a devastating kick\nthat briefly increases overall damage\nAdds charged-up bonuses to the kick\nAlways hits,终结技\n以毁灭性的踢击打击敌人，\n短暂提升整体伤害。\n踢击附加充能效果。\n必定命中。
 skills.json,dragontalonelementalbonus,1,,Buff Spell Elemental Damage: %+d%%,增益魔法元素伤害：%+d%%
 skills.json,drainsoul1,1,,Drain Soul,吸取灵魂
 skills.json,drainsoul23,3,,"Drains the soul of surrounding enemies, dealing high magic damage and gaining\nincreasing bonus damage for every soul drained, up to 200% more total damage\nGains synergy damage bonus from all damage dealing magic spells",吸取周围敌人的灵魂，造成高额魔法伤害，且每吸取一个灵魂\n都会获得增加的加成伤害，最多可增加 200% 的总伤害\n从所有造成伤害的魔法技能中获得协同伤害加成
@@ -844,6 +792,7 @@ skills.json,echoingstrikespecialsynergy,2,,You have a 15% chance to double the n
 skills.json,eldritchattackskillsconversion,2,,to Magic Conversion: %d%%\nEldritch Attack Skills Physical,异界攻击技能物理伤害\n转化为魔法伤害：%d%%
 skills.json,eldritchblastradiussynergy,1,,Eldritch Blast Bonus Radius: %+d,邪术冲击额外范围：%+d
 skills.json,eldritchmastery1,1,,Eldritch Mastery,邪术精通
+skills.json,eldritchmastery23,3,,You become empowered with the power of the void\nEvery fifth attack is a guaranteed hit and gains bonus deadly\nstrike damage and your eldritch skills become stronger,获得虚空力量的强化\n每第五次攻击必定命中，并获得额外致命打击伤害\n同时强化你的邪术技能
 skills.json,eldruinblessingdesc,2,,ÿc@Gain 25% Enhanced Damage for every point of Light Radius\nHoly skills triggered by El'Druin deal Weapon Damage as Magic Damage,ÿc@每点照明范围获得 25% 增强伤害\n由艾尔杜因触发的神圣技能将武器伤害转化为魔法伤害
 skills.json,elementalandmagicabsorb,1,,Elemental and Magic Absorb: %d,元素与魔法吸收：%d
 skills.json,elementalandmagicspelldamage,1,,Elemental and Magic Spell Damage: %+d%%,元素与魔法技能伤害：%+d%%
@@ -852,11 +801,13 @@ skills.json,elementalform1,1,,Elemental Form,元素形态
 skills.json,elementalform3,1,,Transform into a mighty warden of the forests,变身为森林的强大守护者
 skills.json,elementalformcyclonesynergy,1,,Cyclone Armor Bonus Duration: %+d seconds,旋风护甲加成持续时间：%+d 秒
 skills.json,elementalfury1,1,,Elemental Fury,元素狂怒
+skills.json,elementalfury3,3,,Channel the primordial forces in order to gain spellcasting\ncapabilities and enhanced damage at the expense of your wellbeing\nCan be toggled on and off,引导原初之力，以获得法术施放能力与强化伤害\n但代价是牺牲自身生命\n可随时开启或关闭
 skills.json,elementalfurypierce,1,,-%d%% to Enemy Elemental Resists,敌方元素抗性：-%d%%
 skills.json,elementalresistsskill,1,,Elemental Resists: %+d%%,元素抗性：%+d%%
 skills.json,elementalresistsynergy,1,,%s: %+d%% All Elemental Resists per Level,%s：每级 %+d%% 所有元素抗性
 skills.json,elementalsurge1,1,,Elemental Surge,元素涌动
 skills.json,emberquake1,1,,Emberquake,余烬震击
+skills.json,emberquake23,2,,Slam the ground with such force that you unleash\na torrent of fire trails that seek and consume your enemies,以巨大的力量猛击地面，释放出一股火焰路径，追踪并吞噬你的敌人。
 skills.json,empenchantcold2,2,,Enchant your equipped weapon and those of all nearby allies.\nAdds cold damage to all weapons.,附魔你装备的武器以及附近所有盟友的武器。\n为所有武器附加冰霜伤害。
 skills.json,empenchantfire2,2,,Enchant your equipped weapon and those of all nearby allies.\nAdds fire damage to all weapons.,附魔你装备的武器以及附近所有盟友的武器。\n为所有武器附加火焰伤害。
 skills.json,empenchantlightning2,2,,Enchant your equipped weapon and those of all nearby allies.\nAdds lightning damage to all weapons.,附魔你装备的武器以及附近所有盟友的武器。\n为所有武器附加闪电伤害。
@@ -898,6 +849,7 @@ skills.json,executedischarge1,1,,Execute Discharge,处决释放
 skills.json,executehealsynergy,2,,Self heal from first charge is doubled\nIf both Execute and Iaigiri have 20 levels:,首次充能自我恢复加倍\n若「处决」与「居合斩」皆拥有 20 级：
 skills.json,executenovasynergy,2,,You have a 25% chance to release another converging shuriken nova\nIf both Execute and Dragon Talon have 20 levels:,你有 25% 的几率释放另一个汇聚手里剑新星\n若「处决」与「龙爪」皆拥有 20 级：
 skills.json,experiencegainsynergy,1,,+%d%% Experience Gained for Every 4 Cumulated Skill Levels in Warcries Skills,%+d%% 经验值获得，每 4 累计技能等级于战吼技能中
+skills.json,explodingarrow3,3,,Magically enhances a bolt or arrow\nto explode on impact and trigger\nan additional explosion for each enemy affected,魔法强化弩箭或箭矢\n命中时爆炸并为每个受影响敌人触发额外爆炸
 skills.json,explodingarrowmeteorsynergy,2,,Main Projectile Calls Down a Fiery Arrow on the Main Target\nIf both Exploding Arrow and Athulua's Wisdom have 20 levels:,主投射物对主要目标召唤火焰箭\n若「爆炸箭」与「阿苏鲁亚的智慧」皆拥有 20 级：
 skills.json,extrademonheal,1,,Extra Demon Heal: %+d%%,额外恶魔治疗：%+d%%
 skills.json,extrahammersperlevels,1,,One extra hammer per %d levels,每 %d 级额外增加一个槌子
@@ -909,7 +861,9 @@ skills.json,extraprojectilesynergy,1,,%s: +1 Additional Missile per %d Levels,%s
 skills.json,extrarocks,2,,Maximum Number of Rocks is Achieved at Level 50\nAdditional rocks every %d levels,岩石数量于 50 级达到上限\n每 %d 级增加额外岩石
 skills.json,extrashardsdesc,1,,"Gains additional spear shards every %d levels, up to a maximum of %d",每 %d 级获得额外的长矛碎片，最多可达 %d 个
 skills.json,extraspirits,1,,"Gains extra spirits every 10 levels, up to a maximum of 25 spirits",每 10 级增加额外灵魂，最多 25 个灵魂
+skills.json,fanaticswing3,2,,"Strike enemies in front of you multiple times, providing\nlife and mana on striking and physical damage reduction for 3 seconds",在你面前多次攻击敌人，\n击中时提供生命和法力，并在 3 秒内减少物理伤害。
 skills.json,fanaticswingdamage,1,,"Deals %d%% Weapon Damage as Fire, Lightning, and Cold in Equal Parts",造成 %d%% 武器伤害，平均分配为火焰、闪电与冰霜伤害
+skills.json,fanaticswingspecialsynergies,4,,Life and mana on striking and damage reduction are tripled\nIf All Elemental Armors have 20 levels:\nFanatic Swing has a 30% chance to double the number of hits\nIf both Fanatic Swing and Meteor Shower have 20 levels:,生命、法力击中恢复与伤害减免增加 3 倍\n若「所有元素护甲」皆拥有 20 级：\n狂热挥击有 30% 几率命中数加倍\n若「狂热挥击」与「流星雨」皆拥有 20 级：
 skills.json,fcrskill,1,,Faster Cast Rate: %+d%%,更快施法速度：%+d%%
 skills.json,fenddurationsynergy,2,,The physical resist debuff lasts 10 seconds\nIf both Fend and Critical Strike have 20 levels:,物理抗性减益持续 10 秒\n若「疾刺」与「致命打击」皆拥有 20 级：
 skills.json,feralmastery1,1,,Feral Mastery,野性精通
@@ -941,6 +895,7 @@ skills.json,firecascade1,1,,Fire Cascade,火焰瀑布
 skills.json,firecascade23,2,,Summon a cascade of fire that rains fiery arrows upon nearby enemies\nEach subsequent cascade can extend the duration of existing ones to up to 1.2 seconds,召唤一道火焰瀑布，向附近的敌人降下火焰箭。\n后续的每个瀑布都可以将现有瀑布的持续时间延长至最多 1.2 秒。
 skills.json,firecascadearrows,1,,Fires 1 arrow per 0.12 seconds,每 0.12 秒发射 1 支箭
 skills.json,firecascadenumberofbolts,1,,Seeks up to %d enemies,追寻最多 %d 敌人
+skills.json,fireclaws23,2,,"When in werewolf or werebear form,\nrelease devastating fires that search and consume nearby enemies",在狼人或熊人形态下，\n释放追踪并吞噬附近敌人的毁灭性火焰
 skills.json,fireclawsdebuffsynergy,2,,"Fire Claws debuffs enemies for 3 seconds, lowering their elemental resists\nIf both Fire Claws and Charged Claws have 20 levels:",火焰之爪减益敌人 3 秒，降低其元素抗性\n若「火焰之爪」与「带电利爪」皆拥有 20 级：
 skills.json,fireclawsfiretrails,1,,%d Fire Trails,%d 条火焰轨迹
 skills.json,fireclawstrailsynergy,1,,%s: +1 Fire Trail per %d Levels,%s：每 %d 级+1 火焰轨迹
@@ -955,12 +910,15 @@ skills.json,firepierceaura1,1,,Fire Pierce Aura,火焰穿透光环
 skills.json,firepiercesynergy,1,,%s: -%d%% Enemy Fire Resist per Level,%s：每级 -%d%% 敌火焰抗性
 skills.json,fireresistskill,1,,Fire resist: %+d%%,火焰抗性：%+d%%
 skills.json,firestrike1,1,,Inferno Fury,地狱之怒
+skills.json,firestrike3,4,,"Throw a javelin that periodically releases\nfire bolts at enemies, then explodes in\nfireballs at the end of its path\nRequires a javelin",投掷一支标枪，定期对敌人释放\n火焰弹，路径结束时爆炸成火球\n需要标枪类武器
 skills.json,firesurge1,1,,Fire Surge,火焰涌动
 skills.json,fireswarm1,1,,Fire Swarm,火焰虫群
 skills.json,firewhirlwind1,1,,Fire Whirlwind,烈焰旋风
+skills.json,firewhirlwind23,4,,A whirling dance of death that cuts a path through the legions of your enemies\nDeals splash damage equal to 75% of your weapon damage as fire damage\nPeriodically release devastating fire novas while whirlwinding\nWhirlwinding counts as channeling,一场死亡的旋舞，于敌军重围中杀出一条血路\n造成相当于武器伤害 75% 的火焰溅射伤害\n旋转时定期释放毁灭性的火焰新星\n旋转算作引导
 skills.json,fissure23,1,,"Release a cataclysmic wave of fire, incinerating all enemies hit",释放一股灾难性的火焰波，焚烧所有受到波及的敌人
 skills.json,fistoftheheavensboltdamage,1,,Holy Bolt Magic Damage: %d-%d,圣光弹魔法伤害：%d-%d
 skills.json,fistoftheheavensenhancement,2,,ÿc@speed and 30% more seek range\nFist of the Heavens bolts have 100% more travel,ÿc@速度与 30% 额外索敌范围\n天堂之拳的弹道拥有 100% 额外飞行
+skills.json,fistsoffire23,7,,Charge-up Skill\n\nConsecutive hits add special fire effects to finishing moves\ncan only be used with claw class weapons\nmust use a dragon finishing move or\nnormal attack to release charges\nAlways hits,充能技能\n连续命中为终结技增加特殊火焰效果\n仅限爪类武器\n需使用龙系终结技或\n普通攻击释放充能\n必定命中
 skills.json,fistsoffirecharge1,1,,Charge 1 - Fire Nova: %d-%d Fire Damage,充能 1 - 火焰新星：%d-%d 火焰伤害
 skills.json,fistsoffirecharge2,1,,Charge 2 - Homing Fire Bolts: %d-%d Fire Damage,充能 2 - 追踪火焰箭：%d-%d 火焰伤害
 skills.json,fistsoffirecharge3,1,,Charge 3 - Converging Fire Nova: %d-%d Fire Damage,充能 3 - 汇聚火焰新星：%d-%d 火焰伤害
@@ -978,8 +936,8 @@ skills.json,flatmagicdamagereduction,1,,Magic Damage Reduced by: %d,魔法伤害
 skills.json,flatmanarecoveryrate,1,,Flat Mana Recovery Rate: %+d,平坦法力恢复率：%+d
 skills.json,flatphysicaldamagebonus,1,,%+d Physical Damage per Hit,每次攻击 %+d 物理伤害
 skills.json,flatphysicaldamagereduction,1,,Physical Damage Reduced by: %d,物理伤害减免：%d
-skills.json,flurryofshurikensdoublesynergy,2,,Flurry of Shurikens has 10% chance to release twice as many shurikens\nIf both Flurry of Shurikens and Weapon Mastery have 20 levels:,手里剑乱舞有 10% 几率释放两倍数量的手里剑。\n若「手里剑乱舞」与「武器专精」皆拥有 20 级：
 skills.json,freezingclaws1,1,,Freezing Claws,冰冻之爪
+skills.json,freezingclaws3,2,,"When in werewolf or werebear form,\nfreeze and shatter your enemies with a powerful strike",在狼人或熊人形态下，\n以强力攻击冻结并粉碎敌人
 skills.json,freezingclawsdoublehitssynergy,2,,You have a 10% chance to double the number of hits\nIf both Freezing Claws and Fire Claws have 20 levels:,有 10% 几率命中数加倍\n若「冰冻之爪」与「火焰之爪」皆拥有 20 级：
 skills.json,frenzyCrit,1,,Deadly Strike: %+d-%d%%,致命打击：%+d-%d%%
 skills.json,frenzyDamage,1,,Buff Physical Damage: %+d-%d%%,增益物理伤害：%+d-%d%%
@@ -991,11 +949,13 @@ skills.json,frozenblast1,1,,Frozen Blast,冰霜冲击
 skills.json,frozenblast3,2,,Summon forth a pulsating orb of ice\nto lay waste on your enemies,召唤脉动冰球\n摧毁你的敌人
 skills.json,frozenblastlightningenhancement,2,,ÿc@equal to 25% of the cold damage and stuns for 0.6 secondsÿc6.ÿc@\nFrozen Blast now also deals lightning damage,ÿc@等同于冰霜伤害的 25% 并晕眩 0.6 秒ÿc6。ÿc@\n冰霜冲击现在也会造成闪电伤害
 skills.json,frozenspear1,1,,Bone Spear,骨矛
+skills.json,frozenspear3,2,,Summon a deadly magic spear that pierces\nenemies and spawns additional spears on impact,召唤致命魔法长矛，穿透\n敌人并在撞击时生成额外长矛
 skills.json,fury23,2,,"When in werewolf form, strike enemies\nin front of you multiple times",在狼人形态下，多次攻击前方的敌人
 skills.json,furydebuffsynergy,3,,physical resist of affected enemies for 1 second\nYou have a 15% chance to reduce the\nIf both Fury and Werewolf have 20 levels:,受影响敌人的物理抗性，持续 1 秒\n你有 15% 的几率大幅降低\n若狂怒与狼人变化皆达 20 级：
 skills.json,furyenemieshit,1,,Hits up to %d enemies,最多命中 %d 个敌人
 skills.json,furyofcreation1,1,,Fury of Creation,造化之怒
 skills.json,glacialfocus1,1,,Glacial Focus,冰霜专注
+skills.json,glacialfocus23,2,,"Become empowered with the essence of cold,\nincreasing skill cooldown reduction and cold resist",获得寒冰之力的灌注，提升技能冷却缩减与冰霜抗性
 skills.json,glacialinferno1,1,,Glacial Inferno,冰川地狱
 skills.json,gluttony1,1,,Gluttony,暴食
 skills.json,gluttony23,2,,passive - improves engorge by making your summons have a 25%\nchance to crit for bonus damage based on your max life,被动：强化饕餮吞食，使召唤物有 25% 几率\n造成暴击，额外伤害取决于你的生命最大值
@@ -1014,7 +974,6 @@ skills.json,hailstormaoesynergy,2,,You have 50% chance to double projectiles and
 skills.json,harpoonballista1,1,,Harpoon Ballista,鱼叉弩砲
 skills.json,harpoonballista23,4,,Summon a static construct that fires powerful stunning attacks at a single enemy. The construct inherits\nyour physical attack damage and all your attack modifiers except procs\nCan summon an extra ballista for every 50000 defense\nDoes not scale with trap limit modifier,召唤一个静态构造体，向单个敌人发射强大的眩晕攻击。该构造体继承\n你的物理攻击伤害和除触发效果外的所有攻击修饰符\n每 50000 点防御可以额外召唤一台弩砲\n不受陷阱数量上限修饰符影响
 skills.json,hatchetflurry1,1,,Hatchet Flurry,飞斧乱舞
-skills.json,hatchetflurry3,3,,Throw a flurry of homing hatchets that bounce to two\nnearby enemies or once at the main target\nRequires a throwing weapon,投掷一阵追踪斧头，会弹跳至两名\n附近的敌人，或只击中主要目标一次\n需要投掷武器
 skills.json,hatchetflurryarsynergy,2,,Double the Total Amount of Attack Rating from Skill\nIf both Hatchet Flurry and Precision Mastery have 20 levels:,将技能获得的攻击命中值总量翻倍\n若「飞斧乱舞」与「精准专精」皆拥有 20 级：
 skills.json,heatdeath1,1,,Heat Death,热寂
 skills.json,heavengate1,1,,Heaven's Gate,天堂之门
@@ -1022,7 +981,6 @@ skills.json,heavengate23,4,,"Summon a portal to the heavens at the target locati
 skills.json,hellfirelance1,1,,Hellfire Lance,地狱火矛
 skills.json,hellfirelance23,2,,"Conjure a devastating lance of hellfire that pierces all enemies,\nleaving a short lived fire in its wake",召唤一把毁灭性的地狱火矛穿透所有敌人，\n并在其轨迹上留下短暂的火焰
 skills.json,hellpendulum1,1,,Hell's Pendulum,地狱摆钟
-skills.json,hellpendulum23,3,,"Release two icy orbs from hell, leaving trails of icy fires\nas it travels. The orb oscillates towards you periodically\nGains synergy damage bonus from all direct damage dealing cold spells",从地狱释放两个冰霜法球，移动时留下冰霜火焰轨迹。\n法球会定期向你摇摆\n从所有造成直接伤害的冰霜技能中获得协同伤害加成
 skills.json,hexattackratingbonus,1,,Hexes Bonus Attack Rating: %+d%%,诅咒额外攻击命中：%+d%%
 skills.json,hexpurgeeleexp,1,,Tri-elemental Damage Explosion: %d-%d,三元素伤害爆炸：%d-%d
 skills.json,hexsiphonardefpenalty,1,,Enemy Attack Rating and Defense up to: %+d,敌人的攻击命中与防御最高：%+d
@@ -1045,7 +1003,6 @@ skills.json,holyFreezeSynergy,1,,%s: %-d%% Cold resist per level,%s：每级-%-d
 skills.json,holyShockSynergy,1,,%s: %-d%% Lightning resist per level,%s：每级-%-d%% 闪电抗性
 skills.json,holyaurascaling,2,,cast rate to a minimum of 0.2 seconds\nTick rate goes down by 0.04 seconds for every 25% faster,施法速度，触发间隔最低为 0.2 秒\n每增加 25% 快速施法速度，触发间隔减少 0.04 秒
 skills.json,holyaurasenhancement,1,,ÿc@Your holy auras now have 5% chance to gain 5 times more damage,ÿc@你的神圣光环现在有 5% 的几率以 5 倍伤害脉冲
-skills.json,holyfreezeenhancement,2,,"ÿc@grant twice the amount of cold damage to attacksÿc6.ÿc@\nHalves the periodic damage of Holy Freeze, but makes it",ÿc@赋予攻击两倍的冰寒伤害ÿc6。ÿc@\n使神圣冰冻的持续伤害减半，但会使其效果变得…
 skills.json,holyraindoublesynergy,2,,Holy Rain has a 15% chance to double the number of orbs and targets\nIf both Holy Rain and Holy Armor have 20 levels:,圣雨有 15% 几率使光球与目标数量加倍\n若「圣雨」与「神圣护甲」皆拥有 20 级：
 skills.json,holyrainorbsynergy,1,,%s: +1 Holy Orb per %d Levels,%s：每 %d 级+1 神圣光球
 skills.json,hominglightningnumber,1,,Homing Lightning Bolts: %d,追踪闪电数量：%d
@@ -1059,10 +1016,12 @@ skills.json,hungerlifestealsynergy,1,,%s: %+d%% Life Steal per Charge per 2 Leve
 skills.json,hypothermia1,1,,Hypothermia,体温过低
 skills.json,hypothermia23,3,,"When active, aura deals cold damage to nearby enemies\nand drains 150% of maximum mana per second as cold damage\nGain 1% bonus damage per 100 maximum mana",启用时，光环对附近的敌人造成冰霜伤害\n并且每秒消耗最大法力值的 150% 转化为冰霜伤害\n每 100 点最大法力值获得 1% 伤害加成
 skills.json,iceblink1,1,,Ice Blink,冰霜瞬移
+skills.json,iceblink23,4,,"Teleport to the target location, dealing devastating\ncold damage to the surrounding enemies and freezing them\nThis spell ignores cooldown reduction cap\nGains synergy damage bonus from all direct damage dealing cold spells",传送至目标位置，对周围敌人造成毁灭性冰霜伤害并冻结\n此法术忽略冷却缩减上限\n从所有直接冰霜伤害法术获取协同伤害加成
 skills.json,iceexplosion1,1,,Ice Explosion,冰爆
 skills.json,iceshardsperlevel,1,,%s: 1 Ice Shard per %d Levels,%s：每 %d 级 +1 发冰碎片
 skills.json,iconofsinpassive,1,,ÿc@Meditation also provides 1% Elemental and Poison Pierce per 2 Levels,ÿc@冥想每 2 级额外提供 1% 元素和毒素穿透
 skills.json,immolation1,1,,Elemental Nova,元素新星
+skills.json,immolation3,6,,Creates an elemental nova based on the element you are attuned to\nYou are attuned to the element in which you have invested the most base skill points\n\nFire - Projectiles deal splash damage\nCold - Projectiles pierce and freeze\nLightning - Generates an additional smaller nova,创造一轮基于共鸣元素的元素新星\n你共鸣的元素，为投入最多基础技能点的元素\n火焰 – 投射物造成溅射伤害\n冰霜 – 投射物穿透并冻结\n闪电 – 额外生成小型新星
 skills.json,incinerate1,1,,Incinerate,焚烧
 skills.json,incinerate23,2,,"Channel the fiery anger within, unleashing\nflames that engulf all nearby enemies",引导内在火焰愤怒，吞没附近所有敌人
 skills.json,infernofuryfirebolts,1,,Release up to %d fire bolts per volley,每轮释放最多 %d 个火焰箭
@@ -1122,18 +1081,21 @@ skills.json,lightningpiercesynergy,1,,%s: -%d%% Enemy Lightning Resist per Level
 skills.json,lightningresistskill,1,,Lightning resist: %+d%%,闪电抗性：%+d%%
 skills.json,lightningstrafe1,1,,Lightning Strafe,闪电直射
 skills.json,lightningstrafe23,3,,Magically split one arrow into several\nthat target multiple nearby enemies\nBenefits from all the synergies of regular strafe,神奇地将一支箭矢分裂为数支，\n并以附近的数个敌人为目标。\n享有一般扫射的所有协同技能加成。
-skills.json,lightningstrikedoublesynergy,2,,You have a 10% chance to release two times more charged bolts\nIf both Maelstrom Cascade and Sharpened Focus have 20 levels:,你有 10% 的几率释放两倍数量的充能箭矢。\n若「漩涡瀑流」与「锐利专注」皆拥有 20 级：
 skills.json,lightningsurge1,1,,Lightning Surge,闪电涌动
 skills.json,lightningtrails,1,,Lightning Trails: %d,闪电轨迹：%d
 skills.json,lightningwarp1,1,,Lightning Warp,闪电传送
+skills.json,lightningwarp23,4,,"Teleport to the target location, dealing devastating\nlightning damage to the surrounding enemies\nThis spell ignores cooldown reduction cap\nGains synergy damage bonus from all direct damage dealing lightning spells",传送至目标位置，对周围敌人造成毁灭性闪电伤害\n此法术忽略冷却缩减上限\n从所有直接闪电伤害法术获取协同伤害加成
 skills.json,longshot1,1,,Long Shot,远程射击
 skills.json,lotharwrath1,1,,Lothar's Wrath,洛萨的愤怒
+skills.json,lotharwrath23,4,,"Call the spirits of the loyal dead from the grave, stampeding unsuspecting enemies\nBoth the physical and magic damage scales with summon damage\ninstead of physical and magic spell damage\nGains synergy damage bonus from all damage dealing magic and physical spells",召唤忠诚亡灵之魂，冲击毫无防备的敌人。\n其物理与魔法伤害将依照召唤伤害加成，而非物理或魔法法术伤害。\n从所有造成伤害的魔法与物理法术获得协同伤害加成。
 skills.json,lowerresist3,2,,"Curses a group of monsters,\nlowering their resists against elemental damage",诅咒一群怪物，降低其对元素伤害的抗性
 skills.json,luck3,2,,passive - increases the chance of finding\nbetter items and the amount of gold found,被动 - 提升寻找更好物品的几率\n以及找到的金币数量
 skills.json,lycantrophymorphfcr,2,,Faster Cast Rate: %+d%%\nBonuses in Elemental Form:,更快施法速度：%+d%%\n元素形态加成：
 skills.json,lycantrophymorphlife,2,,Max Life: %+d%%\nBonuses in Wolf and Bear Form:,最大生命：%+d%%\n狼与熊形态加成：
 skills.json,maelstromcascade1,1,,Maelstrom Cascade,漩涡瀑流
+skills.json,maelstromcascade23,4,,"Channel a volley of lightning javelins that release charged bolts on hit\nBoth attack speed and levels increase the number of javelins released\nper second, up to a maximum of 12 javelins per second\nRequires a javelin",持续引导一连串闪电标枪，击中时释放电能弹\n攻击速度与技能等级会提高每秒释放的标枪数量\n每秒最多释放 12 支标枪\n需要标枪类武器
 skills.json,magicalbolts,1,,Magical Bolts: %d,魔法箭数量：%d
+skills.json,magicarrow3,4,,Shoot a Magical Arrow that calls down\na Star upon impact which releases several\nCosmic Shards that seek nearby enemies\nDeals increased damage near the impact center,射出魔法箭，命中时召唤\n一颗释放数个追踪附近敌人的宇宙碎片的星星\n靠近撞击中心伤害更高
 skills.json,magicarrowmissilesynergy,2,,"Release a delayed star nova on impact, but Lose All Cosmic Shards\nIf both Magic Arrow and Petrify have 20 levels:",击中时释放延迟的星辰新星，但失去所有宇宙碎片\n若「魔法箭」与「石化」皆拥有 20 级：
 skills.json,magicbrand1,1,,Magic Brand,魔法烙印
 skills.json,magicdamagemin,1,,Magic Damage: %d,魔法伤害：%d
@@ -1170,24 +1132,28 @@ skills.json,maxsigils,1,,Max Sigils: %d,最大印记：%d
 skills.json,meleemastery1,1,,Weapon Mastery,武器精通
 skills.json,meleemastery3,1,,passive - improves your skill with all weapon types,被动 - 提高你使用所有武器类型的技能
 skills.json,meteorshower1,1,,Meteor Shower,流星雨
+skills.json,meteorshower3,3,,Summon a deadly shower of meteors that deal\ndirect damage and further split on impact into\ndebris which get enchanted into fire bolts,召唤致命的流星雨，直接造成伤害\n并在撞击时分裂成碎片，碎片附魔成火焰弹
 skills.json,meteorshowerdelaysynergy,2,,Reduce the minimum delay between meteors by 0.2 seconds\nIf both Meteor Shower and Fanatic Swing have 20 levels:,流星间最小延迟减少 0.2 秒\n若「流星雨」与「狂热挥击」皆拥有 20 级：
 skills.json,meteorshowerfireboltdamage,1,,Fire Bolts Weapon Damage: %d%%,火焰箭武器伤害：%d%%
 skills.json,meteorshowermeteordamage,1,,Meteor Weapon Damage: %d%%,流星武器伤害：%d%%
 skills.json,meteorshowerpentahitssynergy,2,,Each meteor has a 50% chance to spawn 5 times more secondary bolts\nIf both Meteor Shower and Enchant have 20 levels:,每颗流星有 50% 几率生成 5 倍次级箭矢\n若「流星雨」与「附魔」皆拥有 20 级：
+skills.json,mindblast3,3,,Using the power of your mind bombard an area with deadly\nshockwaves and release a devastating wave of pure energy\nThe shockwaves reduce the magic resist of affected enemies,利用心灵力量轰炸区域，释放致命\n冲击波及纯粹能量波\n冲击波降低受影响敌人的魔法抗性
 skills.json,mindblastcooldownsynergy,2,,You have a 10% chance to refresh the cooldown instantly\nIf both Mind Blast and Psychic Hammer have 20 levels:,有 10% 几率立即重置冷却\n若「精神冲击」与「心灵之锤」皆拥有 20 级：
 skills.json,mirroredbladesspecialsynergy,2,,"Increase weapon damage by 50%, but reduce number of blades by 25%\nIf both Mirrored Blades and Eldritch Mastery have 20 levels:",武器伤害增加 50%，但刀刃数量减少 25%\n如果镜影锋刃与邪术精通皆达到 20 级：
 skills.json,mjolnirchaoslightning1,1,,Mythical Chaos Lightning,神话混沌闪电
 skills.json,mkb1,1,,Monkey King's Leap,齐天大圣之跃
+skills.json,mkb2,3,,"Lunges forward infused with the power of the monkey king,\nlanding in a devastating shockwave at the target location\nThe cooldown cannot be reduced by any means",向前猛冲，蕴含齐天大圣之力，\n在目标地点落地造成毁灭性冲击波\n冷却时间无法以任何方式减少
 skills.json,mkslam1,1,,Monkey King's Wrath,齐天大圣之怒
 skills.json,moditemreqflat,1,,%+d Level Required,%+d 等级需求
 skills.json,moltenfocus1,1,,Molten Focus,熔火专注
+skills.json,moltenfocus23,2,,"Become empowered with the essence of fire,\nincreasing maximum life and fire resist",获得火焰之力的灌注，提升最大生命与火焰抗性
 skills.json,monsoon1,1,,Monsoon,季风
+skills.json,monsoon3,3,,Blast an area with a freezing ice nova\nthen release devastating winds that\ntrack down and shred your enemies,以冰霜新星轰炸区域\n然后释放追踪并撕裂敌人的毁灭性狂风
 skills.json,monsoonenhancement,1,,ÿc@Monsoon now releases 10 icy novas over 3 seconds instead of icy winds,ÿc@季风现在释放 10 个冰冻新星，持续 3 秒，而非冰霜之风
 skills.json,monsteruniqueprop5,1,,Teleportation,传送术
 skills.json,moonlightdesc,2,,"This effect resets when you take damage\nGain 10% total physical damage to attacks per second, up to 50%",当你受到伤害时此效果重置\n每秒获得 10% 物理总伤害加成至攻击，最多 50%
 skills.json,moonstorm1,1,,Moonstorm,月暴
 skills.json,moonstorm23,2,,"Spin toward the target destination, firing arrows\nat nearby enemies every 0.08 seconds",旋转旋风般朝目标地点移动，每 0.08 秒\n对附近的敌人发射箭矢
-skills.json,mosaicrepeatchance,2,,"ÿc@have a 25% chance to release twice on discharge.\nFists of Fire, Claws of Thunder and Blades of Ice",ÿc@烈火拳、闪电爪和寒冰刃，在释放时有 25% 几率触发两次
 skills.json,movementspeed,1,,Movement Speed: %d%%,移动速度：%d%%
 skills.json,moveonly1,1,,Move Only,仅移动
 skills.json,moveonly23,1,,Moves your character to the target location,将你的角色移动至目标位置\n忽略任何可互动的对象
@@ -1206,7 +1172,6 @@ skills.json,numberofspirits,1,,%d spirits,%d 个灵魂
 skills.json,numberofsplinters,1,,%d splinters,%d 碎片
 skills.json,numberoftargets,1,,Bolts seek up to %d targets,闪电追踪最多 %d 个目标
 skills.json,omnipotence1,1,,Omnipotence,全能化身
-skills.json,omnipotence23,3,,Become one with nature in order to gain massive\ndamage bonus at the expense of your wellbeing\nCan be toggled on and off,与自然融为一体以获得巨大的伤害加成，但会以自身状态为代价。\n可切换开启或关闭
 skills.json,orbofthemist1,1,,Orb of the Mist,迷雾之球
 skills.json,orbofthemist23,1,,Launch an icy orb that releases freezing winds that seek nearby enemies,发射一颗冰冻之球，释放冰霜之风追寻附近的敌人
 skills.json,orbofwinter1,1,,Orb of Winter,寒冬之球
@@ -1227,6 +1192,7 @@ skills.json,permafrost1,1,,Permafrost,永霜
 skills.json,permafrostbranch,1,,Ice branches: %d,冰霜分支：%d
 skills.json,permafroststorm1,1,,Permafrost Storm,永霜风暴
 skills.json,permafroststorm2,5,,Attack an enemy and summon a devastating\nstorm of ice that seeks onto nearby enemies\nEach storm branch bounces three times\nOne additional branch every 25 levels\n100% Physical Damage Converted to Cold Damage,攻击敌人并召唤一场毁灭性的冰暴，\n冰暴会追寻附近的敌人\n每个冰暴分支反弹三次\n每 25 级增加一个额外的分支\n100% 物理伤害转化为冰霜伤害
+skills.json,petrify3,2,,"Apply a powerful enchantment on a group of enemies, slowing\ntheir movement greatly and lowering their magic resist",对一群敌人施加强力附魔，大幅减缓其移动速度并降低魔法抗性
 skills.json,phantomhatchetsnovasynergy,2,,"Every 3 Attacks, Unleash a Nova of Hatchets\nIf both Phantom Hatchets and Leap have 20 levels:",每 3 次攻击释放飞斧新星\n若「幻影飞斧」与「跳跃」皆拥有 20 级：
 skills.json,phatchets3,3,,Split your throwing weapon into multiple piercing\nhatchets that return to you at the end of their path\nRequires a throwing weapon,将你的投掷武器分裂成多把具穿透性的\n手斧，并在路径终点返回你的手中\n需要投掷武器
 skills.json,physdamagemin,1,,Damage: %d,伤害：%d
@@ -1276,14 +1242,17 @@ skills.json,pounce23,2,,"Pounce at the target unit, releasing a devastating shoc
 skills.json,powerofathulua1,1,,Athulua's Power,阿苏鲁亚的力量
 skills.json,powerofathulua3,2,,passive - harness the power of the amazon goddess\nto increase all attributes,被动 - 利用亚马逊女神之力\n提升所有属性
 skills.json,poweroverwhelming1,1,,Power Overwhelming,压倒性的力量
+skills.json,poweroverwhelming23,3,,"Tap into the power of the universe, granting your spells a chance\nto critically strike at the expense of your wellbeing.\nCan be toggled on and off",汲取宇宙之力，使你的法术有机会造成致命一击，\n但会以自身生命为代价。\n可切换开启或关闭
 skills.json,prismaticshot1,1,,Prismatic Shot,棱彩射击
 skills.json,prismaticshot23,6,,"Fires prismatic arrows that cycle through\neach element after hitting an enemy\n100% Physical Damage Converted to Elemental Damage\nGains 1 additional arrow every 15 levels up to a maximum of 4\nArrows cannot pierce, but you gain total flat elemental\ndamage bonus equal to your pierce chance on attack",发射棱彩箭，在击中敌人\n后循环每种元素\n100% 物理伤害转化为元素伤害\n每提升 15 级获得 1 支额外箭矢，最多可达 4 支\n箭矢无法穿透，但你在攻击时获得的总固定元素\n伤害加成等于你的穿透几率
 skills.json,pstream3,5,,"Throw a flurry of shurikens that home in on a target, shredding it to pieces\nUsing a shuriken weapon doubles the amount of shurikens and\nmakes each shuriken seek multiple enemies, but shurikens\ncan no longer home in on enemies multiple times\nThrowing knives and shurikens only",仅限飞刀与手里剑\n但手里剑不再能对同一目标重复进行追踪。\n装备手里剑类武器时，手里剑的数量翻倍，且每枚手里剑会寻找多个目标，\n投掷大量具有追踪能力的手里剑，将目标撕成碎片。
-skills.json,psychichammerhitssynergy,2,,You have a 10% chance to triple the number of hits\nIf both Psychic Hammer and Mind Blast have 20 levels:,有 10% 几率立即重置冷却\n若「心灵之锤」与「精神冲击」皆拥有 20 级：
+skills.json,psychichammer3,3,,Use the power of your mind to turn your enemies' brains to mush\nThe effort is so intense that it leaves you vulnerable to the physical world\nAlways hits,利用心灵力量将敌人脑部化为浆糊\n此举极为耗神，使你在物理世界中易受攻击\n必定命中
+skills.json,psychichammerhitssynergy,2,,You have a 10% chance to triple the number of hits\nIf both Psychic Hammer and Mind Blast have 20 levels:,有 10% 几率使命中次数变为三倍\n若「心灵之锤」与「精神冲击」皆拥有 20 级：
 skills.json,psychicwarddurationsynergy,1,,Psychic Ward Bonus Duration: %+d seconds,心灵护盾额外持续时间：%+d 秒
 skills.json,pulsesperiodically,1,,Pulses %d times per second,每秒脉动 %d 次
 skills.json,pulsesperiodicallycap,1,,Spirit gains 1% Total Damage Multiplier for every 5% Cold Resist,每有 5% 冰霜抗性，灵体获得 1% 总伤害乘数
 skills.json,pulverize1,1,,Pulverize,粉碎
+skills.json,pulverize23,3,,"Pulverize the target enemy, damaging enemies in an\nincreasingly larger area for every consecutive attack\nCan only be used while shape shifted",粉碎目标敌人，每次连续攻击都会在\n越来越大的区域内伤害敌人\n只能在变身状态下使用
 skills.json,pyrejavelin1,1,,Pyre Javelin,烈焰标枪
 skills.json,pyrejavelin3,5,,"Lobs an incendiary javelin that explodes\non impact, releasing a nova of fire\nDeals more damage near the center\nRequires a javelin\nAlways hits",投掷一根燃烧标枪，在撞击时爆炸\n释放出火焰新星\n在中心附近造成更多伤害\n需要标枪类武器\n总是命中
 skills.json,quicknesssynergy,1,,%s: %+d%% Base Attack and Run/Walk Speed per Level,%s：每级 %+d%% 基础攻击与跑步/行走速度
@@ -1297,6 +1266,7 @@ skills.json,rainofstars23,1,,Call down a rain of stars upon the target location,
 skills.json,rainstarnumber,1,,Rains %d stars,降下 %d 颗星辰
 skills.json,raisekornac1,1,,Raise Kor'nac,召唤柯尔纳克
 skills.json,raisekornac23,3,,Raise Rathma's most loyal follower to do your bidding\nKor'nac's power grows with every hit\nThis summon ignores any limit modifier,复活拉斯玛最忠诚的追随者来听候差遣\n科尔纳克的力量会随着每一次攻击而增强\n此召唤物不受任何数量限制效果影响
+skills.json,raiseskeletalmage3,2,,Raise a skeletal mage from a corpse to fight for you\nEach skeletal mage has an unique spell,从尸体中复苏骷髅法师，每位法师拥有独特法术
 skills.json,raiseskeletalmagelevelbonus,1,,ÿc@Increase the Raise Skeletal Mage's Spell Level by 5,ÿc@将骷髅法师召唤的法术等级提高 5
 skills.json,raiseskeleton3,2,,Raise a skeleton warrior from a corpse to fight for you\nHas a 50% chance to deal area of effect damage,从尸体中复苏一个骷髅战士为你战斗\n有 50% 的几率造成范围伤害
 skills.json,ravage1,1,,Ravage,蹂躏
@@ -1317,18 +1287,24 @@ skills.json,resistlightningshrine1,1,,Resist Lightning Shrine,抗电魔坛
 skills.json,resistpoisonshrine1,1,,Resist Poison Shrine,抗毒魔坛
 skills.json,ricochetdoublerangesynergy,3,,Shurikens have a 20% chance to split an additional time (Shurikens)\nYou have a 20% chance to double the number of targets and seek range (Throwing Knives)\nIf both Ricochet and Flurry of Shurikens have 20 levels:,手里剑有 20% 几率再分裂一次（手里剑）\n你有 20% 几率使投掷匕首的目标数量与追踪范围加倍（投掷匕首）\n当「弹射」与「手里剑乱舞」皆拥有 20 级：
 skills.json,ricochetjavelin1,1,,Rebounding Javelin,反弹标枪
+skills.json,ricochetjavelin23,2,,"Throw a javelin that shatters when hitting a wall,\nreleasing a flurry of javelin shards that seek nearby enemies",掷出一支标枪，在撞击墙壁时粉碎，\n释放出一阵寻找附近敌人的标枪碎片
 skills.json,riftshot1,1,,Rift Shot,裂隙射击
 skills.json,riftshot23,3,,Teleport to the target location and unleash a devastating\nflurry of arrows that seek nearby enemies\nGain extra arrows at 50%/100% cooldown reduction,传送至目标位置并释放毁灭性的\n箭雨，自动寻找附近的敌人\n在 50%/100% 冷却时间减少时获得额外箭矢
 skills.json,righteousfire1,1,,Righteous Fire,正义之火
 skills.json,righteousfire23,3,,"When active, aura deals fire damage to nearby enemies\nand drains 90% of maximum life per second as fire damage\nGain 1% bonus damage per 100 maximum life",激活时，光环对附近的敌人造成火焰伤害\n并每秒消耗 90% 的生命最大值作为火焰伤害\n每 100 点生命最大值获得 1% 的伤害加成
 skills.json,ruptureofstars1,1,,Star Rupture,星裂爆
+skills.json,ruptureofstars23,3,,Shoot a star at the target location that shatters\ninto multiple stars which seek nearby enemies\nSecondary stars only deal damage after traveling a short period,向目标位置射出一颗星辰，碎裂成多颗星辰并追击附近敌人\n次级星辰在飞行一段时间后才会造成伤害
 skills.json,sacredpiercerholybolts,1,,%d holy bolts,%d 圣光弹
+skills.json,sacrificialoffering3,2,,Summon and sacrifice a number of devoted followers\nin order to use their corpses to your bidding,召唤并牺牲若干忠诚追随者，\n利用其尸体为你效力
 skills.json,sacrificialofferingcorpses,1,,Number of sacrifices: %d,献祭数量：%d
+skills.json,sanctuary23,3,,"When active, adds magic damage to attacks and\nlowers nearby enemies' magic resist and movement speed\nbased on your total damage to undead and demons amount",激活时，攻击附加魔法伤害\n并根据对亡灵与恶魔的总伤害，降低附近敌人魔抗与移动速度
 skills.json,scorchstacks,2,,Firestarter duration: 6 seconds\nScorch can use up to %d firestarter stacks,引燃者持续时间：6 秒\n灼烧可消耗最多 %d 层引燃者」
 skills.json,scosglenresonance1,1,,Scosglen Resonance,索斯格兰共鸣
+skills.json,scosglenresonancedesc,3,,"ÿc@Elemental spells now synergize across all elements\nmaking Flameburst, Twister or Frozen Blast fire three times more projectiles, respectively\nEvery 5 attacks, you gain Resonance with a specific element, empowering the element and",ÿc@元素法术现在可跨元素产生协同效果\n使烈焰爆、旋风或冰爆分别发射三倍投射物\n每进行 5 次攻击，获得特定元素的共鸣，强化该元素并…
 skills.json,scurry1,1,,Scurry,疾行
 skills.json,secondsplevhalf,1,,%s: %+d Second per 2 Levels,%s：每 2 级 %+d 秒
 skills.json,seekingflames1,1,,Seeking Flames,追踪烈焰
+skills.json,seekingflames23,2,,"Release a flurry of violent fire balls that seek nearby\nenemies, leaving destructive flames in their wake",释放一阵猛烈的火球，追踪附近的\n敌人，并在其后留下毁灭性的火焰
 skills.json,seekrange,1,,Seek Range: %d yards,追踪范围：%d 码
 skills.json,seekrangesynergy,1,,%s: +4 Yards to Seek Range per %d Levels,%s：每 %d 级+4 码追踪范围
 skills.json,selfsynergybuff,1,,Gains %d%% more damage per character level,每角色等级获得 %d%% 额外伤害
@@ -1337,6 +1313,7 @@ skills.json,shackles1,1,,Shackles,枷锁
 skills.json,shadowdance1,1,,Shadow Dance,暗影之舞
 skills.json,shadowdance23,4,,"Sneak up on the target enemy, stunning all nearby enemies\nConjure a flurry of daggers that seek nearby enemies at the destination\nGain extra daggers every 15% dodge you have\nCooldown cannot be reduced by any means",潜行至目标敌人身后，使附近所有敌人昏迷\n在目的地召唤一阵寻找附近敌人的匕首雨\n每拥有 15% 的闪避率即可获得额外匕首\n冷却时间无法以任何方式减少
 skills.json,shadowdescent1,1,,Shadow Descent,暗影降临
+skills.json,shadowdescent23,3,,"Jump into the air and land at the target location,\nreleasing a shuriken nova that lowers resists of impacted enemies\nCooldown cannot be reduced by any means",跳入空中并降落在目标位置，\n释放手里剑新星，降低命中敌人的抗性\n冷却时间无法以任何方式缩短
 skills.json,shadowstrike1,1,,Hailstorm,冰雹风暴
 skills.json,shadowstrike3,2,,Call down a rain of ice shards upon your enemies\nRequires a javelin,召唤冰雨碎片攻击敌人\n需要标枪类武器
 skills.json,shapeshifting3,2,,passive - improves various stats\nwhile in any shapeshifting form,被动 - 在任何变形形态下\n提升各项属性
@@ -1345,16 +1322,21 @@ skills.json,shardsperlevel,1,,Gains more shards every %d levels,每 %d 级增加
 skills.json,shardspersecond,1,,%d shards per second,每秒 %d 个碎片
 skills.json,sharedsavagery,1,,ÿc@Feral Rage and Maul each inherit 50% of the other’s effects.,ÿc@野性狂暴和猛槌各自继承对方 50% 的效果
 skills.json,sharpenedfocus1,1,,Sharpened Focus,锐利专注
+skills.json,sharpenedfocus23,2,,Improves Inner Sight by increasing the physical resist effect\nand adding elemental and poison resist reduction effect,提升心灵视野，增加物理抗性效果\n并新增元素和毒素抗性降低效果
 skills.json,shiverarmor1,1,,Shiver Armor,寒冰护甲
 skills.json,shiverarmor3,1,,"Increases your cold pierce, defense rating and physical damage",增加你的冰霜穿透、防御评级和物理伤害
 skills.json,shockWebYards,1,,%s: %+d yards every 4 levels,%s：每 4 级 %+d 码
 skills.json,shockarmor1,1,,Shock Armor,闪电护甲
+skills.json,shockarmor3,2,,"increases your lightning pierce, defense\nrating and base attack and movement speed",增加你的闪电穿透、\n防御值和基础攻击与移动速度
 skills.json,shockingleapattack1,1,,Shocking Leap Attack,震慑跳跃攻击
+skills.json,shockingleapattack23,2,,Jump at the target location and land in a nova of lightning\nthat reduces the lightning resist of all affected enemies,跳跃至目标位置，并落在闪电新星中，\n从而降低所有受影响敌人的闪电抗性
+skills.json,shockwave23,2,,"When in werebear form, unleash a shockwave\nthat reverberates upon hitting enemies",在熊人形态下，释放撞击敌人时回响的冲击波
 skills.json,shockwavequaddamagesynergy,2,,You have a 20% chance to deal 4 times more damage against the main target\nIf both Shock Wave and Werebear have 20 levels:,有 20% 几率对主要目标造成 4 倍伤害\n若「震波」与「熊人形态」皆拥有 20 级：
 skills.json,shockwavereverberate,1,,Reverberating Shock Waves Deal %d%% Weapon Damage,回响冲击波造成 %d%% 武器伤害
 skills.json,shoutsynergy,1,,%+d%% Defense per Level per any Skill in Combat Skills,每级 %+d%% 防御（战斗技能任意技能）
 skills.json,shurikenperlevels,1,,+1 shuriken every %d levels,每 %d 级 +1 手里剑
 skills.json,shurikentrap1,1,,Shuriken Trap,手里剑陷阱
+skills.json,shurikentrap3,3,,Place a shuriken trap on the ground which triggers a\nwave of shurikens the moment an enemy walks over it\nThrowing knives and shurikens only,在地面放置一个手里剑陷阱，当敌人踩上时，触发一阵手里剑攻击。\n仅限飞刀与手里剑
 skills.json,shurikentrapshurikens,2,,Max shurikens: %d\nShuriken waves: %d,手里剑上限：%d\n手里剑波波次：%d
 skills.json,shurikentraptriplesynergy,2,,The trap releases an additional wave of shurikens\nIf both Shuriken Trap and Ricochet have 20 levels:,陷阱会额外释放一波手里剑\n若「手里剑陷阱」与「跳弹」皆拥有 20 级：
 skills.json,singularity1,1,,Singularity,奇点
@@ -1376,12 +1358,12 @@ skills.json,skillld101,2,,Conjure a piercing bolt of divine energy that splits\n
 skills.json,skillld102,2,,"when active, aura damages nearby enemies\nwith heavenly flames",激活时，光环会以天堂之火伤害附近的敌人
 skills.json,skillld104,2,,"when active, aura increases the defense\nof you and your party",激活时，这个光环会提高你和\n小队成员的防御值
 skills.json,skillld105,2,,"when active, aura decreases cold damage\ndone to you and your party",激活时，这个光环会降低你和\n小队成员受到的冰霜伤害
-skills.json,skillld106,7,,"Attacks multiple enemies in front of you multiple times\nZeal puts you into a divine frenzy, increasing your damage and\nattack speed and empowering your other combat skills for 15 seconds\n\nCrucify - Chance to Double the Damage and Number of Targets\nVengeance - Chance to deal double damage\nJudgement - Chance to repeat itself once",多次攻击你面前的多个敌人\n热诚让你进入神圣狂热，在激活时提高你的伤害和攻击速度并强化你的其他战斗技能，持续 15 秒\n「十字惩戒」- 有几率使伤害和目标数量加倍\n「复仇」- 有几率造成两倍伤害\n「审判」- 有几率额外重复一次
+skills.json,skillld107,4,,"Charge towards the enemy target or location. Hitting an enemy\ntarget releases a damage shockwave, dealing damage to all nearby enemies\nAlso applies a smite hit to the main target, extra hits applied\nCharge is considered a channeling skill",向敌方目标或位置冲锋。击中敌方\n目标会释放伤害冲击波，对附近所有敌人造成伤害\n同时对主要目标施加盾击，并施加额外打击\n冲锋被视为引导技能
 skills.json,skillld109,3,,"when active, aura reduces the length\nof time you and your party\nwill remain poisoned or cursed",激活时，这个光环降低你和\n小队成员受到的毒素和诅咒\n效果的持续时间
 skills.json,skillld110,2,,"when active, aura decreases lightning damage\ndone to you and your party",激活时，这个光环会降低你和\n小队成员受到的闪电伤害
 skills.json,skillld112,1,,Summon an ethereal hammer that seeks out nearby enemies,召唤一把虚灵之锤，追寻附近的敌人
+skills.json,skillld113,2,,"when active, aura increases the damage and decreases the chance\nthat the attack will be interrupted for you and your party",激活时，这个光环会提高你和\n小队成员的伤害\n并降低攻击被打断的几率
 skills.json,skillld114,1,,"when active, aura freezes nearby monsters",激活时，光环会冻住附近的怪物
-skills.json,skillld12,1,,magically splits one arrow or bolt into many,将一枚箭矢或弩矢\n用魔法化作多支
 skills.json,skillld120,2,,"when active, aura increases mana recovery\nand cast rate for you and your party",激活时，这个光环会提高你和\n小队成员的法力回复速度
 skills.json,skillld121,2,,lightning strikes your target as holy bolts\nseek out nearby enemies,召唤闪电击中你的目标\n并发射圣光弹追寻敌人
 skills.json,skillld123,2,,"when active, aura reduces the defenses\nand resists of nearby enemies",激活时，这个光环会降低附近\n敌人的防御值和抗性
@@ -1389,10 +1371,11 @@ skills.json,skillld125,2,,"when active, aura decreases fire, cold and lightning 
 skills.json,skillld130,2,,"Unleash a bone-chilling shout that paralyzes nearby enemies,\nfreezing them into place and reducing their magic resist and total defense",发出令人骨寒的怒吼，使附近的敌人瘫痪，\n将他们冻结在原地并降低他们的魔法抗性和总防御
 skills.json,skillld132,2,,"Jump into the air and knock back nearby enemies\nwhen you land, reducing their physical resist",猛跃到空中，并在着地时击退附近的敌人，同时降低他们的物理抗性
 skills.json,skillld135,1,,passive - improves your accuracy,被动 - 提升你的命中值
+skills.json,skillld137,2,,"Let loose a series of violent shouts, knockbacking all nearby enemies,\nlowering their movement speed and making them take extra physical damage",发出猛烈怒吼，击退所有附近的敌人，\n降低他们的移动速度并使其承受额外物理伤害
 skills.json,skillld138,2,,warns of impending danger and improves the defense\nrating of you and your party,大声警示队友危险即将到来\n提高你和小队成员的防御值
 skills.json,skillld143,2,,Leaps to the target location and\ndamage all nearby enemies on landing,跳跃至目标位置，并在\n落地时对附近所有敌人造成伤害
 skills.json,skillld145,1,,passive - improves defense and physical resist,被动 - 提高防御和物理抗性
-skills.json,skillld147,2,,Swing your weapons and gain increasing bonuses for every attack\nRequires two weapons,挥动你的武器，每次攻击获得逐渐增加的加成\n需要两把武器
+skills.json,skillld146,2,,"Call out the fury of the ancients, summoning their\nspirits in battle, chasing down enemies to destroy them",唤起上古之怒，在战斗中召唤他们的\n灵魂，追击敌人以摧毁他们
 skills.json,skillld149,2,,"improves the maximum mana, life and\nstamina of you and your party",提高你和小队成员的\n最大生命，法力和耐力
 skills.json,skillld153,1,,passive - increases all non-physical resists,被动 - 提高所有非物理抗性
 skills.json,skillld154,1,,injures and stuns all nearby enemies,击昏附近的敌人并造成伤害
@@ -1403,7 +1386,6 @@ skills.json,skillld218,1,,identify a magic item's properties,鉴定一个魔法�
 skills.json,skillld219,1,,create a magic portal to the nearest town,制造通往最近城镇的魔法传送门
 skills.json,skillld220,1,,create a magic portal to the nearest town,制造通往最近城镇的魔法传送门
 skills.json,skillld23,1,,passive - increases your chance to hit,被动 - 提高你的命中值
-skills.json,skillld26,2,,Magically split one arrow into several\nthat target multiple nearby enemies,将一枚箭矢或弩矢化作多支\n攻击附近的多名敌人
 skills.json,skillld3,2,,relinquishes control\nof one of your creatures,放弃对你的一个\n召唤物的控制
 skills.json,skillld32,1,,summon a powerful Valkyrie ally,召唤一位强大的女武神盟友
 skills.json,skillld33,2,,passive - your missiles have a chance to\npass through enemies that they hit,被动 - 你的投射物有几率\n在击中时穿过敌人
@@ -1411,7 +1393,9 @@ skills.json,skillld36,3,,Create a magical flaming missile to scorch your target\
 skills.json,skillld37,1,,passive - increases the rate at which you recover mana,被动 - 提高法力回复的速度
 skills.json,skillld39,2,,Cast a bolt of ice at the target location which\nexplodes in multiple shards that seek nearby enemies,在目标位置施放一个冰霜箭，该箭会爆炸并产生多个碎片，寻找附近的敌人。
 skills.json,skillld4,1,,throw left hand item,投掷左手中的物品
+skills.json,skillld42,3,,"Create an electrical field that deals damage to nearby\nenemies based on their current health or the\nlisted lightning damage, whichever is greater.",创造一个电场，对附近敌人造成伤害，\n基于其当前生命或指定的闪电伤害，以较高者为准。
 skills.json,skillld43,2,,"Use the power of your mind to blast a target enemy and those\naround it, progressively weakening their lightning resist for 2 seconds",利用你的心灵力量攻击目标敌人及其\n周围的敌人，逐渐削弱他们的闪电抗性，持续 2 秒
+skills.json,skillld46,2,,Creates fire novas in your wake to incinerate your enemies\nThe fire trails increasingly reduce affected enemies' fire resist,在你身后创造火焰新星来焚烧你的敌人\n火焰轨迹会逐渐降低受影响敌人的火焰抗性
 skills.json,skillld47,1,,creates an explosive sphere of fiery death to engulf your enemies,创造出猛烈爆炸的死亡之球\n吞噬你的敌人
 skills.json,skillld5,1,,swing left hand weapon,挥舞左手中的武器
 skills.json,skillld52,1,,"Enchant the weapons of all nearby allies, adding fire damage to attacks",为所有附近盟友的武器施加附魔，为攻击附加火焰伤害
@@ -1420,6 +1404,7 @@ skills.json,skillld55,2,,Create a magical ice comet that shatters\ninto multiple
 skills.json,skillld58,3,,creates a magical shield that consumes mana\ninstead of health when you take damage\nPoison still damages life,创造出魔法护盾，当你受到伤害时\n将消耗法力而非生命\n毒素仍会伤害生命
 skills.json,skillld59,2,,Summon a massive ice storm to destroy your enemies\nEach shard has a chance to freeze enemies,召唤一场巨大的冰暴来摧毁你的敌人\n每个碎片都有机会冻结敌人
 skills.json,skillld66,2,,"curses a group of enemies, increasing\nthe non-magic damage they receive",诅咒一群敌人\n提高它们受到的非魔法伤害
+skills.json,skillld68,2,,Surround yourself with a ring of bones that\nempowers your melee and spellcaster capabilities,召唤骸骨之环环绕身边，\n强化你的近战和施法能力
 skills.json,skillld69,1,,passive - provides various stats to your skeletons,被动：提高骷髅召唤物的各项属性
 skills.json,skillld74,3,,"Cast on the corpse of a slain monster, exploding it and damaging\nnearby enemies. If 50% or more of the damage is converted to magic, then\nthe damage scales with magic instead of physical spell damage",对被击杀的怪物尸体施放，使其爆炸并伤害周围敌人。\n若有 50% 以上的伤害转换为魔法，则伤害将依照魔法而非物理法术伤害进行加成。
 skills.json,skillld76,3,,"curses a group of enemies, causing them\nto damage themselves when damaging others\nReduces physical resist of affected enemies",诅咒一群敌人，使他们对其他人造成伤害时，也会对自己造成伤害\n降低受影响敌人的物理抗性
@@ -1432,6 +1417,8 @@ skills.json,skillld88,1,,creates a barrier of fossilized bone around your target
 skills.json,skillld89,2,,passive - increases the resists\nof all summoned creatures,被动 - 提高所有召唤\n生物的抗性
 skills.json,skillld9,1,,passive - your attacks have a chance to do double damage,被动 - 你的攻击有几率造成双倍伤害
 skills.json,skillld92,1,,Emit an expanding ring of concentrated poison,喷出一道不断扩大的浓缩毒素之环
+skills.json,skillld93,2,,Release a magical undead spirit that searches a target\nand splits upon multiple homing spirits upon impact,释放一个魔法不死灵魂，搜寻目标并在撞击时分裂成多个自导灵魂
+skills.json,skillld97,2,,Temporarily stun your enemy by bashing it with your shield\nBonuses from synergies last for a short period of time,用盾牌猛击敌人，暂时让对手击晕\n协同作用的加成效果会持续一小段时间
 skills.json,skillld98,2,,"when active, aura increases the damage\ndone by you and your party",激活时，这个光环会提高你和\n小队成员的伤害
 skills.json,skillld99,2,,"when active, aura slowly regenerates\nthe life of you and your party",激活时，这个光环会为你和\n小队成员缓慢恢复生命
 skills.json,skilllevel,1,,Bonus Skill Level: %+d,技能等级加成：%+d
@@ -1570,10 +1557,12 @@ skills.json,smiteregensynergydesc,1,,Life Regen while Smiting: %+d%%,惩击时�
 skills.json,smitethornssynergy,1,,%s: %+d Attacker Takes Damage per Level per Smite Level while Smiting,%s：每级每次惩击时，攻击者每级承受 %+d 伤害
 skills.json,smitethornssynergydesc,1,,ATD while Smiting: %+d,重击时攻击者受到伤害加成：%+d
 skills.json,soulreapermastery1,1,,Soul Reaper Mastery,灵魂收割精通
+skills.json,soulreapermastery23,2,,"Improves your capabilities with Poison Weapon, Reap Souls and Bone Armor\nReap Souls has a chance to release a devastating bone nova",提升毒性武器、收割灵魂与骨甲能力\n收割灵魂有几率释放毁灭性骸骨新星
 skills.json,soulshiver1,1,,Soul Shiver,灵魂寒颤
 skills.json,soultide1,1,,Soul Tide,灵魂潮汐
 skills.json,soultide23,3,,"Summon a tempest of souls to lay waste to the battle field\nThe soul tide leaves the spirit weakened, draining 100 mana per level over 1 second on use\nGain 1% total damage per 100 maximum mana and summon an additional spirit per 20% missing mana",召唤灵魂风暴重创战场\n灵魂潮汐会削弱精神，使用时在 1 秒内每级消耗 100 点法力\n每 100 点最大法力获得 1% 总伤害，每缺少 20% 法力额外召唤一个灵魂
 skills.json,spearstorm1,1,,Spearstorm,长矛风暴
+skills.json,spearstorm3,4,,Unleash a flurry of spear shards upon striking an enemy\nwhich seek other enemies in close proximity\nApplies a short duration global physical damage buff\nRequires a javelin or spear,对敌人进行攻击时释放一阵长矛碎片\n追踪附近其他敌人\n施加短时间全局物理伤害增益\n需要标枪或长矛类武器
 skills.json,spearstormdurationsynergy,2,,The global physical damage lasts 10 seconds\nIf both Spearstorm and Sharpened Focus have 20 levels:,全局物理伤害持续 10 秒\n若「长矛风暴」与「锐利专注」皆拥有 20 级：
 skills.json,spearstormshards,1,,Release %d homing spear shards,释放 %d 根追踪长矛碎片
 skills.json,spelldamage,1,,Spell Damage: %+d%%,法术伤害：%+d%%
@@ -1592,17 +1581,18 @@ skills.json,spiritsdesc,1,,Spirits: %d,灵魂数量：%d
 skills.json,spiritstorm1,1,,Spiritstorm,灵魂风暴
 skills.json,splinteringjavelin1,1,,Splintering Javelin,分裂标枪
 skills.json,splinteringjavelin3,3,,Throw a javelin that splinters on impact and explodes\ninto a nova of splinters after a short delay\nRequires a javelin,投掷一支标枪，命中时碎裂并在短暂延迟后爆炸，形成碎裂新星\n需要标枪类武器
-skills.json,splinteringjavelinbonusmissiles,2,,Splintering Javelin has a 50% chance to release twice more splinters\nIf both Splintering Javelin and Eagle Eye have 20 levels:,碎裂标枪有 50% 几率额外释放两倍碎片\n若「碎裂标枪」与「鹰眼」皆拥有 20 级：
-skills.json,stampede3,4,,Throws a flurry of axes that travel in a\nzigzag pattern. Each axe splits into two other axes\non impact that seeks nearby enemies\nRequires a throwing weapon,投掷一阵呈锯齿状路径的飞斧\n每把飞斧命中时分裂成另两把飞斧，\n并自动追踪附近敌人\n需使用投掷武器
 skills.json,starfall1,1,,Starfall,星陨
-skills.json,starfall2,4,,Calls down a rain of stars on all nearby enemies.\nEach star deals splash damage on hit and weakens\nthe affected enemies' magic resist\nOne additional wave every 35 levels,召唤星雨降临，攻击所有附近敌人。\n每颗星命中时造成范围伤害，并削弱敌人的魔法抗性。\n每提升 35 级可额外召唤一波星雨。
 skills.json,starfallwaves,1,,Waves: %d,波次：%d
 skills.json,starnumber,1,,Splits into %d stars,分裂为 %d 颗星辰
 skills.json,staticfocus1,1,,Static Focus,静电专注
+skills.json,staticfocus23,2,,"Become empowered with the essence of lightning,\nincreasing maximum mana and lightning resist",获得闪电之力的灌注，提升最大法力与闪电抗性
 skills.json,steamsentry1,1,,Meteor Sentry,流星守卫
+skills.json,steamsentry3,2,,Lay a trap that calls down meteors to incinerate your enemies\nLowers enemies' fire and lightning resists on hit,放置一个召唤流星焚烧敌人的陷阱\n命中时降低敌人的火焰和闪电抗性
 skills.json,stormnexus1,1,,Storm Nexus,风暴连结
 skills.json,stormoldgodsdoubledamagesynergy,2,,Storm of the Old Gods has a 10% chance deal double damage\nIf both Storm of the Old Gods and Strength of the Ancients have 20 levels:,远古神灵之风暴有 10% 几率造成双倍伤害\n若「远古神灵之风暴」与「远古之力」皆拥有 20 级：
+skills.json,stormoldgodsdoublehitsynergy,2,,Storm of the Old Gods has a 20% chance to strike twice in a row\nIf both Storm of the Old Gods and Thunder Strike have 20 levels:,远古神灵之风暴有 20% 几率连续打击 2 次\n若「远古神灵之风暴」与「雷霆打击」皆拥有 20 级：
 skills.json,stormseeker1,1,,Stormseeker,寻雷者
+skills.json,stormseeker23,2,,"Charges toward the target point, leaving pure lightning in your path\nAll physical damage is converted to lightning",朝目标点冲锋，在路径上留下纯粹的闪电\n所有物理伤害皆会转化为闪电伤害
 skills.json,strEskilllighttoattack,1,,Lightning Damage: %d-%d to your attack,在你的攻击中附加闪电伤害：%d-%d
 skills.json,strModAbsorbElemental,1,,Elemental Absorb %d%%,元素吸收：%d%%
 skills.json,strModAbsorbElementalFlat,1,,%+d Elemental Absorb,%+d 元素吸收
@@ -1634,11 +1624,13 @@ skills.json,summonskeletonking3,3,,"Summon the ruler of the undead, commanding y
 skills.json,summonspiritwolf3,1,,Summon a wolf from the spiritual realm to fight by your side,召唤来自灵界的狼与你并肩作战
 skills.json,supernova1,1,,Supernova,超新星
 skills.json,superteleport1,1,,Super Teleport,超级传送
+skills.json,superteleport23,2,,"Shatter reality itself as you teleport to the target location,\nleaving nearby enemies exposed to the fury of all elements.",传送至目标地点，撕裂现实本身，\n让附近敌人暴露于全元素之怒
 skills.json,sway3,1,,passive - improves your defense,被动 - 提升你的防御力
 skills.json,taintedfireballdamage,1,,Fire Ball Damage: %d-%d,火球伤害：%d-%d
 skills.json,taintedlightningcascadedamage,1,,Lightning Cascade Damage: %d-%d,闪电瀑布伤害：%d-%d
 skills.json,targetsdesc,1,,Targets: %d,目标数量：%d
 skills.json,terror3,1,,"Curses a group of monsters, causing them to flee in terror",诅咒一群怪物，使其惊恐逃散
+skills.json,thorns23,3,,"When active, aura reflects melee damage done to you\nand your party back to the attacker\nIncreases physical damage based on attacker takes damage stat",激活时，光环将你及队友受到的近战伤害反射给攻击者\n根据攻击者承受伤害属性提升物理伤害
 skills.json,thornsdamage,1,,Physical Damage from Attacker Takes Damage Stat: +%d%%,攻击者承受伤害属性提供物理伤害：%+d%%
 skills.json,thornsdamagedesc,1,,%+d%% Physical Damage Bonus per 100 ATD Stat,每 100 攻击者承受伤害属性 %+d%% 物理伤害加成
 skills.json,thornsdamagereturnsynergy,1,,%s: +%d%% Damage Returned per Level,%s：每级 %+d%% 伤害反射
@@ -1681,6 +1673,8 @@ skills.json,trinityadditionalarrow,1,,%s: +1 Main Missile per %d Levels,%s：每
 skills.json,trinitypentamissiles,2,,Trinity has a 10% chance to release double the amount of holy bolts\nIf both Trinity and Holy Armor have 20 levels:,三位一体有 10% 几率释放双倍神圣箭\n若「三位一体」与「神圣护甲」皆拥有 20 级：
 skills.json,triumvirateorb1,1,,Triumvirate Orb,三元法球
 skills.json,triumvirateorb23,2,,Sends out a destructive orb that deals\ntri-elemental damage to all nearby enemies,释放一颗毁灭性的法球，对周围所有敌人造成三元素伤害。
+skills.json,tstrike3,2,,Release a series of chaotic moving lightning trails to destroy your foes\nUsing Thunder Strike increases your lightning pierce for a short period of time,释放一系列混乱移动的闪电轨迹摧毁敌人\n使用雷霆一击短时间内提升你的闪电穿透
+skills.json,twave3,2,,"Summon the fury of the ancients around you,\nstriking your foes down with bolts of lightning",召唤远古之怒环绕你，\n以闪电击倒你的敌人
 skills.json,twinfangs1,1,,Twin Fangs,双牙
 skills.json,twinfangs3,2,,minion skill - your spirit wolves will now infuse their\nfangs with fire and cold to sear your enemies,小兵技能 - 你的灵魂狼现在将用火焰和\n寒冷注入它们的牙齿，以灼烧你的敌人
 skills.json,twinkle1,1,,Twinkle,闪烁
@@ -1692,6 +1686,7 @@ skills.json,typhoon23,3,,"Spawn several tornadoes that seek nearby enemies, deal
 skills.json,umbralflight1,1,,Umbral Flight,幽影飞行
 skills.json,umbralflight23,4,,Vanish and appear at the target location\ndealing devastating magic damage on unveiling\nThis spell ignores cooldown reduction cap\nGains synergy damage bonus from all damage dealing magic spells,消失并出现在目标位置，在现身时造成毁灭性的魔法伤害\n此法术无视冷却时间减少上限\n从所有造成伤害的魔法技能中获得协同伤害加成
 skills.json,undeadfrenzy1,1,,Undead Frenzy,不死狂热
+skills.json,undeadfrenzy3,2,,"Teleport to the target location, putting\nyourself and nearby allies in a frenzied state",传送到目标位置，\n使自己和附近的盟友进入狂热状态
 skills.json,underworldempowerment1,1,,Underworld Empowerment,冥界赋能
 skills.json,uptoarrows,1,,Up to %d arrows,最多 %d 支箭矢
 skills.json,uptocoldresistreduction,1,,Enemy Cold Resist up to: -%d%%,敌人冰霜抗性最多降低：-%d%%
@@ -1723,16 +1718,19 @@ skills.json,venomveil23,4,,Dissolve into a deadly veil and coalesce at the targe
 skills.json,vigor3,2,,"passive - increases vitality, run/walk speed\nProvides additional replenish life equal to 0.15% of total life per base level",被动 - 增加生命、跑步/行走速度\n每基础等级提供额外的生命回复，等于总生命的 0.15%
 skills.json,vigorlife,1,,Maximum Life from Stamina: +%d%%,耐力提供最大生命：%+d%%
 skills.json,vigorlifedesc,1,,+%d%% Max Life per 9600 Stamina,每 9600 耐力增加 %+d%% 最大生命
+skills.json,vigorlong3,3,,"When active, aura increases stamina recovery rate, maximum stamina\nand movement speed for you and your party\nIncreases gold and magic find based on total stamina",激活时，光环提升你及队友的耐力恢复速度、最大耐力及移动速度\n根据总耐力提升金币及魔法物品掉落
 skills.json,vigormf,1,,Gold and Magic Find from Stamina: +%d%%,耐力提供金币与魔法物品掉落：%+d%%
 skills.json,vigormfdesc,1,,+%d%% Gold and Magic Find per 2400 Stamina,每 2400 耐力增加 %+d%% 金币与魔法物品掉落
 skills.json,viperforkcharge1,1,,Lunge,突刺
+skills.json,viperforkcharge23,3,,"Charge forward with incredible speed, dealing massive damage\nto the target and surrounding enemies\nCooldown cannot be reduced by any means",以惊人的速度向前冲锋，对目标\n和周围的敌人造成巨大伤害\n冷却时间无法以任何方式减少
 skills.json,vulnerabilityduration,1,,Vulnerability Duration: %d seconds,易伤持续时间：%d 秒
 skills.json,warcrybonusnovasynergy,1,,%s: %+d Additional War Cry Nova per 20 Levels,%s：每 20 级增加 %+d 额外的战争呐喊新星
 skills.json,warmup1,1,,Warm Up,热身
 skills.json,warpath1,1,,Warpath,战行
-skills.json,warpath23,5,,"passive - grants you a chance to spawn 4 twisters while\nattacking in whirlwind. Passing through the twisters\nsends them spinning at nearby enemies\nAt level 20, 50 and 80 the delay between\nfrenzy attacks is lowered by 0.08 seconds",被动 - 使用旋风斩攻击时有概率产生 4 个小龙卷风。\n穿过小龙卷风会使其旋转飞向附近的敌人\n等级达到 20、50 与 80 时，狂乱攻击之间的间隔缩短 0.08 秒
 skills.json,warpathtwisterchance,1,,Twister spawn chance: %d%%,龙卷风触发概率：%d%%
 skills.json,warshrike1,1,,Warshrike,战伯劳
+skills.json,warshrike23,4,,Throw a dagger at the target location that teleports you\nafter scattering a flurry of daggers on the battlefield\nThe daggers fly towards you after a brief period\nCooldown cannot be reduced by any means,向目标位置投掷一把匕首，在战场上散落一阵匕首后将你传送过去\n短暂延迟后，匕首会飞向你\n冷却时间无法以任何方式缩短
+skills.json,weaken3,3,,"Curses a group of monsters,\nreducing the amount of damage they inflict\nand increasing the elemental damage they receive",诅咒一群怪物，降低其造成的伤害\n并增加其受到的元素伤害
 skills.json,whirlpool1,1,,Whirlpool,漩涡
 skills.json,whirlwind3,4,,A whirling dance of death that cuts a path\nthrough the legions of your enemies. Deals splash\ndamage equal to 75% of your weapon damage\nWhirlwind is considered a channeling skill,旋转舞动的死亡之舞，在敌人的\n大军中斩开一条血路。造成的践踏伤害\n相当于你武器伤害的 75%\n旋风斩被视为引导技能
 skills.json,whirlwindaoesynergy,2,,Increase the area of effect of Whirlwind's splash damage by 50%\nIf both Whirlwind and Vigor of the Ancients have 20 levels:,将旋风斩溅射伤害的作用范围增加 50%\n如果旋风斩和先祖活力都有 20 级：
@@ -1747,6 +1745,7 @@ skills.json,windmastery1,1,,Physical Mastery,物理精通
 skills.json,windsurge1,1,,Wind Surge,风力涌动
 skills.json,windwalk1,1,,Wind Walk,疾风步
 skills.json,wingedembrace1,1,,Winged Embrace,飞翼拥抱
+skills.json,wingedembrace23,3,,"Summon forth an ancient spirit of the dead, unleashing\nvengeful wraiths that devastate anything in their path\nGains synergy damage bonus from all damage dealing magic spells",召唤古老亡灵，释放复仇幽灵毁灭路径上一切\n从所有伤害魔法法术获取协同伤害加成
 skills.json,wisdomattackspeedcurrent,1,,%+d%% Attack Speed,%+d%% 攻击速度
 skills.json,wisdomattackspeedtotal,1,,%+d%% Faster Attack Speed per %d Strength,%+d%% 攻击速度（每 %d 点力量）
 skills.json,wisdomcastspeedcurrent,1,,%+d%% Faster Cast Rate,%+d%% 施法速度
@@ -1754,6 +1753,7 @@ skills.json,wisdomcastspeedtotal,1,,%+d%% Faster Cast Rate per %d Energy,%+d%% �
 skills.json,wisdomhitspeedcurrent,1,,%+d%% Faster Hit Recovery and Block Rate,%+d%% 击中恢复与格挡速度
 skills.json,wisdomhitspeedtotal,1,,%+d%% Faster Hit Recovery and Block Rate per %d Vitality,%+d%% 快速打击恢复与快速格挡（每 %d 点体能）
 skills.json,wisdomofathulua1,1,,Athulua's Wisdom,阿苏鲁阿的智慧
+skills.json,wisdomofathulua3,3,,passive - harness the wisdom of the amazon goddess\nto gain various bonuses based on your attributes.\nAttribute requirements decrease with levels,被动 - 利用亚马逊女神智慧\n根据你的属性获得各种加成。\n属性需求随等级降低
 skills.json,wisdomrunspeedcurrent,1,,%+d%% Faster Run Walk,%+d%% 跑步/行走速度
 skills.json,wisdomrunspeedtotal,1,,%+d%% Faster Run Walk per %d Dexterity,%+d%% 快速跑步/行走速度（每 %d 点敏捷）
 skills.json,wisodmofathuluaequip,1,,"ÿc@This bonus works through the Kill Ledger, re-equip it to apply bonuses",ÿc@此加成透过击杀记录运作，请重新装备以套用加成
