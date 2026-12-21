@@ -1,0 +1,137 @@
+{
+  "build": "95041",
+  "productVersion": "3.4.95041",
+  "source": "E:\\SteamLibrary\\steamapps\\common\\Diablo II Resurrected",
+  "path": "data/local/lng/strings",
+  "extractedWith": "D2RTextExtractor (patched: std::filesystem, extra files) + CascLib master",
+  "extractedAt": "2026-12-21",
+  "fileCount": 21,
+  "files": [
+    {
+      "name": "bnet.json",
+      "sha256": "3c1bbce80b0c3845e2520303eb272d48256cfe1d0d2dd9c857a61070577ea06b",
+      "size": 271975,
+      "entries": 185
+    },
+    {
+      "name": "chinese-overlay.json",
+      "sha256": "892bfbbdf26f0e750ba467cc091ad28cb6b4f93236edb8df75fabf9c3255e932",
+      "size": 70100,
+      "entries": 119
+    },
+    {
+      "name": "commands.json",
+      "sha256": "e1fd8a9538f7c180d93e118fa4cf58320e80a42b06a8dfad52df806758490a73",
+      "size": 172082,
+      "entries": 216
+    },
+    {
+      "name": "item-gems.json",
+      "sha256": "258f13fa44f3d14889b2eba62bf98e6538fb4fa7717e0b529ea1fcaba8796ba0",
+      "size": 28650,
+      "entries": 33
+    },
+    {
+      "name": "item-modifiers.json",
+      "sha256": "398ae0d5cb65b149d21c95aad8b41c7d36955fc6b30264ef6e964ab31f689375",
+      "size": 236450,
+      "entries": 371
+    },
+    {
+      "name": "item-nameaffixes.json",
+      "sha256": "eaa6851f96f5b29825b2026386ca2547c7346121fa05e07b2060ee27a53d411f",
+      "size": 571234,
+      "entries": 1031
+    },
+    {
+      "name": "item-names.json",
+      "sha256": "e170dbef74dd3608b19532c4397253b65c094599f756b9b1684f377de1d1c4c2",
+      "size": 804930,
+      "entries": 1660
+    },
+    {
+      "name": "item-runes.json",
+      "sha256": "7e068732010940c1d8402b34abfcb1410da34cbcf90fba4c96038103df5dd69f",
+      "size": 94258,
+      "entries": 248
+    },
+    {
+      "name": "keybinds.json",
+      "sha256": "c454b8a3fd1d3f75360b5a9f3a6b2a3141f1d98fac30b7f6412d834cc7e9882b",
+      "size": 95381,
+      "entries": 245
+    },
+    {
+      "name": "levels.json",
+      "sha256": "d85ee949fb727d309478509b9c7126609286d13202ed02a20848dadbb35f2ab5",
+      "size": 248710,
+      "entries": 422
+    },
+    {
+      "name": "mercenaries.json",
+      "sha256": "bfe42d0f9ab5c11eb4043f6776d68c6e222d26499747f1c7291348be61753d79",
+      "size": 54867,
+      "entries": 149
+    },
+    {
+      "name": "monsters.json",
+      "sha256": "3fd96284b1e874bee9ce16ea6377c729bf5d09b2220ce3f431485463bf7e80d1",
+      "size": 256676,
+      "entries": 534
+    },
+    {
+      "name": "npcs.json",
+      "sha256": "00ce9b685a05e33a876c84e93d3bbe29160a27fde3b78ee651f0b9b374389cfd",
+      "size": 14595,
+      "entries": 39
+    },
+    {
+      "name": "objects.json",
+      "sha256": "748693f3d7f54f7a57ef6e421130c39df709f54173a81052a6cd1766eadf3984",
+      "size": 79460,
+      "entries": 191
+    },
+    {
+      "name": "presence-states.json",
+      "sha256": "f35f56bcb46695b60289b82cb7965e6126d32fb28066dcbd05e7dcf2cc63068b",
+      "size": 8250,
+      "entries": 16
+    },
+    {
+      "name": "quests.json",
+      "sha256": "dd862f7a930224821916b962f94ba43c81e92d50c815282b5bc28b05b8c6ec50",
+      "size": 130170,
+      "entries": 159
+    },
+    {
+      "name": "shrines.json",
+      "sha256": "8905d2048b8f74ca5c5c6b15b35481c7805355358c6a4bc93a3e7402f35b5640",
+      "size": 29641,
+      "entries": 50
+    },
+    {
+      "name": "skills.json",
+      "sha256": "912f9743f109e5db0bc08ef1124fbda04b23d1ac50abb50f410c075a66aac6c8",
+      "size": 1333991,
+      "entries": 2328
+    },
+    {
+      "name": "ui-controller.json",
+      "sha256": "475be959bc156f5bc749117e6e4735eb80ecc2e7a7f84c9e2b2624aadede28b9",
+      "size": 260283,
+      "entries": 331
+    },
+    {
+      "name": "ui.json",
+      "sha256": "267233fb2c28785d8626bd3162072fdf8eafe8081d2d12604db6bb4e0f690694",
+      "size": 1593411,
+      "entries": 2131
+    },
+    {
+      "name": "vo.json",
+      "sha256": "3c717240e9758ec869149c57bdf40dc073cf635a3343f337f2fff9f7d343f57c",
+      "size": 3244233,
+      "entries": 1802
+    }
+  ]
+}
