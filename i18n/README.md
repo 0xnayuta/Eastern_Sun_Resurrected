@@ -280,9 +280,33 @@ python tools/i18n_todo.py
 
 `python tools/i18n_percent_audit.py` 复检结果为 0 条目。
 
+### 已处理：N1–N4 规范化
+
+```bash
+python tools/i18n_normalize.py --rule punctuation --apply
+python tools/i18n_normalize.py --rule spacing --apply
+python tools/i18n_normalize.py --rule terms --apply
+python tools/i18n_normalize.py --rule terms4 --apply
+```
+
+| 批次 | 内容 | 变更条目 |
+|---|---|---|
+| N1 | 标点全角：`：` `，` `？` `。` `（）` `……` | 721 |
+| N2 | 数字/英文/占位符与中文之间加空格 | 698 |
+| N3 | 术语批量：机率、生命值、冰冷、集气、魔像、雷电、灵气、圣坛、准确率、魔法值、著 | 307 |
+| N4 | 新创词：符徽、猛槌、野性狂暴、怪异法珠、软性体能、生命最大值 | 11 |
+
+排除项：
+
+- 颜色码 `ÿcX`、URL、D2 标记 `<...>`、`%0`/`%1` 位置引用、`R.I.P.`、小数
+- `keybinds.json` 整文件跳过
+- 官方固定说法保留：`冰冷之原`、`冰冷乌鸦`、`冰冷时间`、`显著`
+- 含 `%0`/`%1` 的格式串跳过标点处理，仅补空格
+
+四条规则复查均为 0 变更，可重复执行。
+
 ## 10. 待办
 
-- 润色 `permafroststorm2` 与 `leddesc` 的“寒冷/冰冷”→“冰霜”、“每25级”→“每 25 级”。
 - 扩充 `glossary.csv`，覆盖技能、UI、状态名。
 - 核对 `official_only` 中技能 1661 条的存留意图。
 - 处理官方与 ESR 的重复 Key，确认游戏实际生效条目。
