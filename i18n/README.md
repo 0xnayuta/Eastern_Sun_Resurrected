@@ -189,6 +189,7 @@ python tools/i18n_check.py
 | `official_placeholder_divergence` | warning | 官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式 |
 | `official_mismatch` | warning | 与官方简中不同，待评审 |
 | `banned_term` | error | 命中禁用词 |
+| `color_mismatch` | error | enUS 与 zhCN 的 `ÿc` 颜色码多重集不同 |
 | `glossary_lock_violation` | error | 违反锁定术语 |
 | `override_target_missing` | error | override 指向不存在条目 |
 | `override_unused` | warning | override 已无必要 |
@@ -368,6 +369,10 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | P2 格式统一 | 184 条：`+%d`→`%+d`、`：` 后去空格；校验将 `%+d` 视同 `%d` |
 | P3 行尾空格 | 73 条，保留列表前缀 `• ` 与空值占位 |
 | P4 抽样 | 20 条：OK 8、MINOR 7、ISSUE 4、NOTE 1，见 `p4-sample-review.csv` |
+| 颜色码修复 | 36 条：符文前缀 20、PUA 转 ÿc 8、错位条目 8 |
+| 错位重译 | 13 条：`圣化（饰品）` 6、`巫妖王加成` 6、`eternalreigndesc` 1 |
+| 外部引用 | 79 条：`s01`–`s30` 输出符文名 77、底材英文 2 |
+| 审阅表 | 6899 行：`review-item-modifiers` 1504、`review-skills` 1767、`review-item-names` 3628 |
 
 ### 剩余
 
@@ -375,4 +380,5 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 - 可选：`official_only` 的 1197 条改名条目做人工抽查，确认译文随新 Key 迁移。
 - 可选：`D2CommandFriendsRevokeDescription` 已在单机确认取首条，如需可在战网聊天再复核。
 - P4 全量语义审阅（约 1700 条长描述），当前仅抽样。
-- 新增“外部引用未译”类别：物品描述引用的符文名（`s83` Zod、`s25` Ta）不在 `item-runes.json` 内，需单独扫描。
+- 外部引用扫描已覆盖 `s01`–`s96`；`item-names` 中仍有底材英文（如 `NM`、`II`、`TP`）属缩写，保留。
+- 审阅表 6899 行待人工过一遍，优先看 `latin`、`num`、`banned` 标记。
