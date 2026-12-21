@@ -13988,7 +13988,7 @@
     "jaJP": "猛々しいグリズリーベアを召喚し、\n壊滅的な衝撃波攻撃を行う",
     "ptBR": "Invoca um feroz urso pardo com um ataque\ndevastador de onda de choque.",
     "ruRU": "Призывает свирепого гризли с сокрушительной\nатакой ударной волной",
-    "zhCN": "召唤凶猛灰熊，以震撼波攻击敌人"
+    "zhCN": "召唤凶猛灰熊，以震波攻击敌人"
   },
   {
     "id": 46946,
@@ -21279,7 +21279,7 @@
     "plPL": "Masz 50% szansy na podwojenie obszaru działania  \nJeśli zarówno Dragon Tail, jak i Weapon Mastery mają 20 poziomów:",
     "ptBR": "Você tem 50% de chance de dobrar a área de efeito  \nSe tanto Cauda de Dragão quanto Maestria em Armas tiverem 20 níveis:",
     "ruRU": "С вероятностью 50% удваивает область поражения\nЕсли 'Хвост дракона' и 'Мастерство оружия' развиты до 20-го уровня:",
-    "zhCN": "有 50% 几率效果范围加倍\n若「龙尾」与「武器精通」皆拥有 20 级：",
+    "zhCN": "有 50% 几率效果范围加倍\n若「神龙摆尾」与「武器精通」皆拥有 20 级：",
     "jaJP": "効果範囲を倍にする確率は50%です  \nドラゴンテイルと武器マスタリーの両方が20レベルの場合：",
     "esMX": "Tienes un 50% de probabilidad de duplicar el área de efecto  \nSi tanto Cola de Dragón como Maestría en Armas tienen 20 niveles:"
   },
@@ -21534,7 +21534,7 @@
     "plPL": "Masz 10% szansy na potrojenie liczby trafień  \nJeśli zarówno Psychiczny Młot, jak i Eksplozja Umysłu mają 20 poziomów:",
     "ptBR": "Você tem 10% de chance de triplicar o número de acertos  \nSe tanto o Martelo Psíquico quanto a Explosão Mental tiverem 20 níveis:",
     "ruRU": "С вероятностью 10% утраивает число ударов\nЕсли 'Психический молот' и 'Взрыв разума' развиты до 20-го уровня:",
-    "zhCN": "有 10% 几率使命中次数变为三倍\n若「心灵之锤」与「精神冲击」皆拥有 20 级：",
+    "zhCN": "有 10% 几率使命中次数变为三倍\n若「心灵重锤」与「心灵爆震」皆拥有 20 级：",
     "jaJP": "ヒット数を3倍にする確率は10%です  \nサイキックハンマーとマインドブラストの両方が20レベルの場合：",
     "esMX": "Tienes un 10% de probabilidad de triplicar el número de golpes  \nSi tanto Martillo Psíquico como Explosión Mental tienen 20 niveles:"
   },
@@ -21551,7 +21551,7 @@
     "plPL": "Masz 10% szansy na natychmiastowe odnowienie czasu odnowienia  \nJeśli zarówno Mind Blast, jak i Psychic Hammer mają 20 poziomów:",
     "ptBR": "Você tem 10% de chance de recarregar o tempo de recarga instantaneamente  \nSe tanto Explosão Mental quanto Martelo Psíquico tiverem 20 níveis:",
     "ruRU": "С вероятностью 10% мгновенно завершает время восстановления\nЕсли 'Взрыв разума' и 'Психический молот' развиты до 20-го уровня:",
-    "zhCN": "有 10% 几率立即重置冷却\n若「精神冲击」与「心灵之锤」皆拥有 20 级：",
+    "zhCN": "有 10% 几率立即重置冷却\n若「心灵爆震」与「心灵重锤」皆拥有 20 级：",
     "jaJP": "クールダウンを即座にリフレッシュする確率は10%です  \nマインドブラストとサイキックハンマーの両方が20レベルの場合：",
     "esMX": "Tienes un 10% de probabilidad de refrescar el tiempo de reutilización instantáneamente  \nSi tanto Explosión Mental como Martillo Psíquico tienen 20 niveles:"
   },
@@ -21636,7 +21636,7 @@
     "plPL": "Masz 10% szansy na podwojenie liczby trafień  \nJeśli zarówno Freezing Claws, jak i Fire Claws mają 20 poziomów:",
     "ptBR": "Você tem 10% de chance de dobrar o número de acertos  \nSe tanto Garras Congelantes quanto Garras de Fogo tiverem 20 níveis:",
     "ruRU": "С вероятностью 10% удваивает число ударов\nЕсли 'Ледяные когти' и 'Огненные когти' развиты до 20-го уровня:",
-    "zhCN": "有 10% 几率命中数加倍\n若「冰冻之爪」与「火焰之爪」皆拥有 20 级：",
+    "zhCN": "有 10% 几率命中数加倍\n若「冰冻之爪」与「焰爪」皆拥有 20 级：",
     "jaJP": "ヒット数が2倍になる確率は10%です  \nフリージングクローとファイアクローの両方が20レベルの場合：",
     "esMX": "Tienes un 10% de probabilidad de duplicar el número de golpes  \nSi tanto Garras Congelantes como Garras de Fuego tienen 20 niveles:"
   },
@@ -21653,7 +21653,7 @@
     "plPL": "Fire Claws osłabia wrogów na 3 sekundy, obniżając ich odporności na żywioły  \nJeśli zarówno Fire Claws, jak i Charged Claws mają 20 poziomów:",
     "ptBR": "Garras de Fogo debilita os inimigos por 3 segundos, reduzindo suas resistências elementares  \nSe tanto Garras de Fogo quanto Garras Carregadas tiverem 20 níveis:",
     "ruRU": "'Огненные когти' ослабляют врагов на 3 сек., снижая их сопротивления стихиям\nЕсли 'Огненные когти' и 'Заряженные когти' развиты до 20-го уровня:",
-    "zhCN": "火焰之爪减益敌人 3 秒，降低其元素抗性\n若「火焰之爪」与「带电利爪」皆拥有 20 级：",
+    "zhCN": "焰爪减益敌人 3 秒，降低其元素抗性\n若「焰爪」与「带电利爪」皆拥有 20 级：",
     "jaJP": "ファイアークローは敵の元素耐性を下げ、3秒間デバフをかけます  \nファイアークローとチャージドクローの両方が20レベルの場合：",
     "esMX": "Fire Claws debilita a los enemigos durante 3 segundos, reduciendo sus resistencias elementales  \nSi tanto Fire Claws como Charged Claws tienen 20 niveles:"
   },
@@ -21672,7 +21672,7 @@
     "jaJP": "クールダウンが3秒短縮されます  \nプライマル・サヴァージャリーとライカンソロピーの両方が20レベルの場合：",
     "ptBR": "O tempo de recarga é reduzido em 3 segundos  \nSe tanto a Fúria Primal quanto a Licantropia tiverem 20 níveis:",
     "ruRU": "Время восстановления сокращается на 3 сек.\nЕсли 'Первобытная дикость' и 'Ликантропия' развиты до 20-го уровня:",
-    "zhCN": "冷却时间缩短 3 秒。\n若「原始狂暴」与「狼人形态」皆拥有 20 级："
+    "zhCN": "冷却时间缩短 3 秒。\n若「原始狂暴」与「变形术」皆拥有 20 级："
   },
   {
     "id": 50136,
@@ -23610,7 +23610,7 @@
     "plPL": "ÿc@mają 25% szansy na uwolnienie się podwójnie przy wyładowaniu.  \nPięści Ognia, Pazury Thunder i Ostrza Lodu",
     "ptBR": "ÿc@tem 25% de chance de liberar duas vezes ao descarregar.  \nPunhos de Fogo, Garras de Trovão e Lâminas de Gelo",
     "ruRU": "ÿc@с вероятностью 25% срабатывают дважды при разрядке.\nОгненные кулаки, Когти грома и Ледяные клинки",
-    "zhCN": "ÿc@烈火拳、雷电爪和寒冰刃，在释放时有 25% 几率触发两次"
+    "zhCN": "ÿc@烈焰拳、雷电爪和寒冰刃，在释放时有 25% 几率触发两次"
   },
   {
     "id": 50264,
@@ -23728,7 +23728,7 @@
     "plPL": "Wybuch Pięści Ognia",
     "ptBR": "Punhos de Fogo Descarregar",
     "ruRU": "Разрядка огненных кулаков",
-    "zhCN": "烈火拳释放",
+    "zhCN": "烈焰拳释放",
     "zhTW": "火焰之拳釋放"
   },
   {
@@ -24256,7 +24256,7 @@
     "jaJP": "ÿc@この効果は累積する\n火の拳、氷の刃、または雷の爪のレベルごとに、それぞれ\n45%の確率で5%の火、冷気、または雷の呪文ダメージを得る",
     "ptBR": "ÿc@Este efeito pode acumular\npor cada nível de Punhos de Fogo, Lâminas de Gelo ou Garras de Trovão, respectivamente\nVocê tem 45% de chance de ganhar 5% de dano de feitiço de fogo, frio ou relâmpago",
     "ruRU": "ÿc@Этот эффект может суммироваться\nза каждый уровень 'Огненных кулаков', 'Ледяных клинков' или 'Когтей грома' соответственно\nС вероятностью 45% вы получаете 5% урона заклинаний огня, холода или молнии",
-    "zhCN": "ÿc@此效果可以叠加\n分别依火焰之拳、冰之刃或雷电之爪的每个等级\n你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害"
+    "zhCN": "ÿc@此效果可以叠加\n分别依烈焰拳、寒冰刃或雷电爪的每个等级\n你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害"
   },
   {
     "id": 50315,
@@ -25089,7 +25089,7 @@
     "jaJP": "サイクロンアーマー ボーナス持続時間: %+d 秒",
     "ptBR": "Duração do Bônus da Armadura Ciclone: %+d segundos",
     "ruRU": "Доп. длительность 'Ураганного доспеха': %+d сек.",
-    "zhCN": "旋风护甲加成持续时间：%+d 秒"
+    "zhCN": "气旋护甲加成持续时间：%+d 秒"
   },
   {
     "id": 50377,

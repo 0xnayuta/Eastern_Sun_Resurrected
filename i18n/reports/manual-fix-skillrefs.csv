@@ -1,0 +1,20 @@
+﻿file,key,field,value,note
+skills.json,chaosaura,zhCN,"ÿc@此效果可以叠加
+分别依烈焰拳、寒冰刃或雷电爪的每个等级
+你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害",技能名引用统一
+skills.json,elementalformcyclonesynergy,zhCN,气旋护甲加成持续时间：%+d 秒,技能名引用统一
+skills.json,dragontailaoesynergy,zhCN,"有 50% 几率效果范围加倍
+若「神龙摆尾」与「武器精通」皆拥有 20 级：",技能名引用统一
+skills.json,freezingclawsdoublehitssynergy,zhCN,"有 10% 几率命中数加倍
+若「冰冻之爪」与「焰爪」皆拥有 20 级：",技能名引用统一
+skills.json,fireclawsdebuffsynergy,zhCN,"焰爪减益敌人 3 秒，降低其元素抗性
+若「焰爪」与「带电利爪」皆拥有 20 级：",技能名引用统一
+skills.json,mosaicrepeatchance,zhCN,ÿc@烈焰拳、雷电爪和寒冰刃，在释放时有 25% 几率触发两次,技能名引用统一
+skills.json,fistsoffiredischarge1,zhCN,烈焰拳释放,技能名引用统一
+skills.json,hungercooldownsynergy,zhCN,"冷却时间缩短 3 秒。
+若「原始狂暴」与「变形术」皆拥有 20 级：",技能名引用统一
+skills.json,psychichammerhitssynergy,zhCN,"有 10% 几率使命中次数变为三倍
+若「心灵重锤」与「心灵爆震」皆拥有 20 级：",技能名引用统一
+skills.json,mindblastcooldownsynergy,zhCN,"有 10% 几率立即重置冷却
+若「心灵爆震」与「心灵重锤」皆拥有 20 级：",技能名引用统一
+skills.json,summongrizzly3,zhCN,召唤凶猛灰熊，以震波攻击敌人,技能名引用统一
