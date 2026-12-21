@@ -27,6 +27,7 @@ REPO = Path(__file__).resolve().parent.parent
 STRINGS = REPO / "Eastern_Sun_Resurrected.mpq" / "data" / "local" / "lng" / "strings"
 BOM = b"\xef\xbb\xbf"
 CJK = "\u4e00-\u9fff"
+PUA = "\ue000-\uf8ff"
 PH = r"%(?:\d+\$)?[-+0#]*\d*(?:\.\d+)?[dsifxX]"
 KEY_RE = re.compile(r'^(\s*)"Key":\s*"((?:[^"\\]|\\.)*)"')
 ZH_RE = re.compile(r'^(\s*)"zhCN":\s*"((?:[^"\\]|\\.)*)"(,?)(\r?\n)?$')
@@ -95,16 +96,18 @@ def fix_punctuation(text):
     text = re.sub(r"[ \t]*\(", "（", text)
     text = re.sub(r"\)[ \t]*", "）", text)
     text = re.sub(r"\.{2,}", "……", text)
-    text = re.sub(r"\.(?=\s*(?:\n|$)|\s*[" + CJK + r"])", "。", text)
+    text = re.sub(r"\.(?=(?:[" + PUA + r"])*\s*(?:\n|$|[" + CJK + r"]))", "。", text)
     return text
 
 
 def fix_spacing(text):
     text = re.sub(r"(\d)([" + CJK + r"])", r"\1 \2", text)
-    text = re.sub(r"([" + CJK + r"])(\d)", r"\1 \2", text)
+    text = re.sub(r"([" + CJK + r"])((?:(?:[" + PUA + r"])+)?\d)", r"\1 \2", text)
     text = re.sub(r"%([" + CJK + r"])", r"% \1", text)
     text = re.sub(r"(" + PH + r")([" + CJK + r"])", r"\1 \2", text)
     text = re.sub(r"([" + CJK + r"])(" + PH + r")", r"\1 \2", text)
+    text = re.sub(r"(%\d)([" + CJK + r"])", r"\1 \2", text)
+    text = re.sub(r"([" + CJK + r"])(%\d)", r"\1 \2", text)
     text = re.sub(r"([A-Za-z])([" + CJK + r"])", r"\1 \2", text)
     text = re.sub(r"([" + CJK + r"])([A-Za-z])", r"\1 \2", text)
     return text
@@ -142,9 +145,14 @@ def normalize(text, rules, file_name):
         text = apply_terms(text, TERM_N3, file_name)
     if "terms4" in rules:
         text = apply_terms(text, TERM_N4, file_name)
+    if "spacing" in rules:
+        # 位置占位符 %0/%1 会被 PROTECT 保护，需在保护前处理
+        text = re.sub(r"(%\d)([" + CJK + r"])", r"\1 \2", text)
+        text = re.sub(r"([" + CJK + r"])(%\d)", r"\1 \2", text)
     if "punctuation" in rules or "spacing" in rules:
         protected, store = protect(text)
-        if "punctuation" in rules:
+        # 含 %0/%1 位置引用的文本是格式化串，不按句子处理标点
+        if "punctuation" in rules and not re.search(r"%\d", text):
             protected = fix_punctuation(protected)
         if "spacing" in rules:
             protected = fix_spacing(protected)

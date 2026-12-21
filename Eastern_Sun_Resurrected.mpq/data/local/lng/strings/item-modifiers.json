@@ -4501,7 +4501,7 @@
         "plPL": "ÿc@ta broń może przywołać do pięciu razy więcej Hydrÿc6.ÿc@    \nZ co najmniej 1000% odporności na Ogień, Lód i Pioruny łącznie",
         "ptBR": "ÿc@esta arma pode invocar até cinco vezes mais Hidrasÿc6.ÿc@    \nCom pelo menos 1000% de Resistências Combinadas a Fogo, Frio e Raio",
         "ruRU": "ÿc@это оружие может призывать до пяти раз больше Гидрÿc6.ÿc@\nПри суммарном сопротивлении огню, холоду и молнии не менее 1000%",
-        "zhCN": "ÿc@此武器最多可召唤五倍数量的九头蛇ÿc6.ÿc@\n当火焰、冰霜与闪电抗性总和达到至少 1000% 时生效",
+        "zhCN": "ÿc@此武器最多可召唤五倍数量的九头蛇ÿc6。ÿc@\n当火焰、冰霜与闪电抗性总和达到至少 1000% 时生效",
         "zhTW": "ÿc@這件武器可以召喚最多五倍的水蛇ÿc6。ÿc@    \n擁有至少 1000% 的火焰、冰冷和閃電抗性總和"
     },
     {
@@ -9006,7 +9006,7 @@
         "plPL": "ÿc@wyzwalasz w pełni naładowaną Pożogę poziomu 60, a stosy się resetująÿc6.ÿc@\nKażde zabójstwo zapewnia 1% obrażeń od czarów ognia. Po osiągnięciu 50 stosów",
         "ptBR": "ÿc@você libera uma Conflagração de nível 60 totalmente carregada e os acúmulos são reiniciadosÿc6.ÿc@\nCada morte concede 1% de dano de feitiço de fogo. Ao atingir 50 acúmulos,",
         "ruRU": "ÿc@вы выпускаете полностью заряженное 'Возгорание' 60-го ур., и эффекты сбрасываютсяÿc6.ÿc@\nКаждое убийство дает +1% к урону заклинаний огня. Набрав 50 эффектов,",
-        "zhCN": "ÿc@释放 60 级满蓄力烈焰焚身，并重置叠加层数ÿc6.ÿc@\n每次击杀为你提供 1% 火焰法术伤害。达到 50 层时，",
+        "zhCN": "ÿc@释放 60 级满蓄力烈焰焚身，并重置叠加层数ÿc6。ÿc@\n每次击杀为你提供 1% 火焰法术伤害。达到 50 层时，",
         "zhTW": "ÿc@釋放 60 級滿蓄力烈焰焚身，並重置疊加層數ÿc6.ÿc@\n每次擊殺為你提供 1% 火焰法術傷害。達到 50 層時，"
     },
     {
@@ -9074,7 +9074,7 @@
         "plPL": "ÿc@Przy 50 stosach wyzwalana jest druzgocąca fala uderzeniowa zadająca 150% obrażeń od broni, a stosy się resetują\nZyskujesz 5% wzmocnionych obrażeń oraz 2% druzgocącego uderzenia i śmiertelnego ciosu za każde niedawne zabójstwoÿc611ÿc@",
         "ptBR": "ÿc@Com 50 acúmulos, uma onda de choque devastadora com 150% de dano da arma é liberada e os acúmulos são reiniciados\nGanha 5% de dano aprimorado e 2% de golpe esmagador e golpe mortal para cada morte recenteÿc611ÿc@",
         "ruRU": "ÿc@На 50 эффектах выпускается разрушительная ударная волна на 150% урона оружия, и эффекты сбрасываются\nÿc611ÿc@Дает +5% к урону, +2% к сокрушительному и смертельному удару за каждое недавнее убийство",
-        "zhCN": "ÿc@达到 50 层时，释放一道造成 150% 武器伤害的毁灭性冲击波，并重置叠加层数\n近期每次击杀获得 5% 强化伤害、2% 压碎性打击与 2% 致命打击ÿc611ÿc@",
+        "zhCN": "ÿc@达到 50 层时，释放一道造成 150% 武器伤害的毁灭性冲击波，并重置叠加层数\n近期每次击杀获得 5% 强化伤害、2% 压碎性打击与 2% 致命打击 ÿc611ÿc@",
         "zhTW": "ÿc@達到 50 層時，釋放一道造成 150% 武器傷害的毀滅性衝擊波，並重置疊加層數\n近期每次擊殺獲得 5% 強化傷害、2% 壓碎性打擊與 2% 致命打擊ÿc611ÿc@"
     },
     {
@@ -9091,7 +9091,7 @@
         "plPL": "ÿc@30% odporności na obrażenia fizyczne oraz regenerujesz 2% maksymalnego życia na sekundęÿc611ÿc@\nMając poniżej 20% życia, zyskujesz 300% wzmocnionych obrażeń, 60% obrażeń od czarów zimna,",
         "ptBR": "ÿc@30% de resistência física e você regenera 2% da vida máxima por segundoÿc611ÿc@\nCom menos de 20% de vida, ganha 300% de dano aprimorado, 60% de dano de feitiço de frio,",
         "ruRU": "ÿc@+30% к физ. сопротивлению и восполняете 2% от макс. здоровья в секундуÿc611ÿc@\nПри здоровье ниже 20% дает +300% к урону, +60% к урону заклинаний холода,",
-        "zhCN": "ÿc@30% 物理抗性，且每秒恢复 2% 生命最大值ÿc611ÿc@\n当生命低于 20% 时，获得 300% 强化伤害、60% 冰霜法术伤害、",
+        "zhCN": "ÿc@30% 物理抗性，且每秒恢复 2% 生命最大值 ÿc611ÿc@\n当生命低于 20% 时，获得 300% 强化伤害、60% 冰霜法术伤害、",
         "zhTW": "ÿc@30% 物理抗性，且每秒恢復 2% 最大生命值ÿc611ÿc@\n當生命值低於 20% 時，獲得 300% 強化傷害、60% 冰霜法術傷害、"
     },
     {
@@ -9159,7 +9159,7 @@
         "plPL": "ÿc@obrażeń od broni jako obrażenia od zimna i zamrażającą na 3 sekundyÿc61ÿc@\nCo 2 sekundy wyzwalasz lodową nową zadającą 50%",
         "ptBR": "ÿc@do dano da arma como frio e congelando por 3 segundosÿc61ÿc@\nA cada 2 segundos, libera uma nova gélida causando 50%",
         "ruRU": "ÿc@урона оружия в виде холода и замораживающее на 3 сек.\nÿc61ÿc@Каждые 2 сек. выпускает ледяное кольцо, наносящее 50%",
-        "zhCN": "ÿc@武器伤害的冰霜伤害并冰冻 3 秒ÿc61ÿc@\n每 2 秒释放一道冰霜新星，造成 50%",
+        "zhCN": "ÿc@武器伤害的冰霜伤害并冰冻 3 秒 ÿc61ÿc@\n每 2 秒释放一道冰霜新星，造成 50%",
         "zhTW": "ÿc@武器傷害的冰霜傷害並冰凍 3 秒ÿc61ÿc@\n每 2 秒釋放一道冰霜新星，造成 50%"
     },
     {
