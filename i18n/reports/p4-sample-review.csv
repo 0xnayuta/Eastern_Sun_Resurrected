@@ -1,0 +1,129 @@
+﻿file,key,enUS,zhCN,verdict,note
+skills.json,thorns23,"When active, aura reflects melee damage done to you
+and your party back to the attacker
+Increases physical damage based on attacker takes damage stat","启动时，光环将您及队友受到的近战伤害反射给攻击者
+根据攻击者承受伤害属性提升物理伤害",MINOR,aura 语境应统一为“激活时”
+skills.json,splinteringjavelinbonusmissiles,"Splintering Javelin has a 50% chance to release twice more splinters
+If both Splintering Javelin and Eagle Eye have 20 levels:","碎裂标枪有 50% 几率额外释放两倍碎片
+若「碎裂标枪」与「鹰眼」皆拥有 20 级：",MINOR,“皆拥有 20 级”建议改为“均达到 20 级”
+item-modifiers.json,t11,"(needs 3 pts)
+output: ÿc9Rareÿc0 -> ÿc9Rareÿc0 Jewel
+Cube to select output
+an amazon ring and so on
+Cube with a spider's silk for
+Cube with a key to reroll
+ring/amulet/jewel/charm
+Cube with a magic/rare","（需要 3 点）
+产出：ÿc9稀有ÿc0 -> ÿc9稀有ÿc0 珠宝
+放入赫拉迪克方块合成以选择产出
+亚马逊戒指等职业专属物品
+与蜘蛛丝合成可制作
+与钥匙合成以重掷
+戒指／项链／珠宝／护身符
+与魔法或稀有品质的以下物品合成",OK,
+item-modifiers.json,eternalreigndesc,"on kill for 2 seconds. Maximum stacks: 50
+Gain 20% enhanced damage, 2% maximum life and 1% magic pierce",巫妖王加成：在地狱难度、/players 8 下击杀巫妖王，使你第 3 和第 4 阶级的属性成长效果提高 10%,ISSUE,译文与 enUS 完全不对应，疑似错位；enUS 为击杀叠加 20% 强化伤害、2% 最大生命、1% 魔法穿透，最多 50 层
+skills.json,danceofdeathquaddamage,"Dance of Death has a 15% chance to deal 4 times more damage instead
+If both Dance of Death and Spearstorm have 20 levels:","死亡之舞有 15% 几率造成 4 倍伤害
+若「死亡之舞」与「长矛风暴」皆拥有 20 级：",OK,
+item-modifiers.json,spellcasteraidedesc,"life per second and gain 250% mana recovery bonus
+and physical damage are reduced by 100% and you regenerate 2% of maximum
+While casting or channeling, nearby enemies' base run/walk speed","生命/秒，并获得 250% 法力回复加成
+和物理伤害降低 100%，且你每秒回复 2% 的最大
+在施法或吟唱时，附近敌人的基础跑步/步行速度",NOTE,enUS 原文行序错乱，译文逐行对应，非译文问题
+item-modifiers.json,goldstrikearchdesc,"ÿc@Gain 200% attack speed if you have no gold in your inventory
+Enemies have a 10% chance to drop gold on striking them which is unaffected by gold find","ÿc@如果你的物品栏中没有金币，则获得 200% 攻击速度
+击中敌人时有 10% 的几率掉落金币，不受金币获取率影响",ISSUE,主语错误：是敌人掉落金币，非玩家；应改为“被击中的敌人有 10% 几率掉落金币”
+skills.json,blackmagic23,"Casting or channeling drains your life and mana but steadily empowers
+your spells, reaching three times the base amount of total spell damage
+bonus after 5 seconds. Kills restore life and mana at all times","施法或引导会消耗你的生命与法力，但会持续增强
+你的法术，并在 5 秒后达到基础总法术伤害加成的三倍。
+击杀随时会恢复生命与法力",MINOR,Kills restore life and mana at all times 译“随时”弱于“始终”
+skills.json,Skillld364,"Release a flurry of spears on striking that converge back on the target
+Has a chance to deal double damage that stacks with deadly strike sources
+Requires a javelin or spear","攻击时释放枪雨，回旋集中于目标
+有几率造成双倍伤害，可与致命一击效果叠加
+需要标枪或长矛类武器",MINOR,on striking 应为“击中时”；“枪雨”与“长矛”用词不一致
+item-modifiers.json,robinhoodprecisiondesc,"ÿc@Increased attack speed no longer applies
+Element attunement cycles with every attack
+You gain 3% fire, cold or lightning spell damage per level","ÿc@提高攻击速度不再生效
+元素调和随每次攻击循环切换
+每级获得 3% 火焰、冰霜或闪电法术伤害",OK,
+item-modifiers.json,executionerjusticeloddesc,"ÿc@Enemies you hit that are below 15% life die instantly
+dealing 150% weapon damage and applying a 100% physical resist debuff
+You have a 33% chance on kill to stun all nearby enemies,","ÿc@击中的生命低于 15% 的敌人会立即死亡
+造成 150% 武器伤害并施加 100% 物理抗性削弱效果
+击杀时有 33% 的几率眩晕附近的所有敌人，",MINOR,stun 应统一为“击晕”
+item-modifiers.json,xuy,"Cube with a crystal to store
+Cube with an opener to extract
+Cube to select output crystal
+output: ÿc;Tainted Tourmalineÿc0","与水晶合成以存入
+与提取器合成以取出
+放入方块合成以选择产出的水晶
+产出：ÿc;污染碧玺ÿc0",OK,
+item-modifiers.json,24adesc,"ÿc2Setÿc0 Weapon/Armor
+->
+(this scroll)
+ÿc7Forging Hammerÿc0
+ÿc;Anvil Stoneÿc0
+Elixir
+ÿc@Craftedÿc0 Weapon/Armor (exc)","ÿc2套装ÿc0 武器/防具
+->
+（此卷轴）
+ÿc7锻造锤ÿc0
+ÿc;铁砧石ÿc0
+灵药
+ÿc@手工ÿc0 武器/防具（卓越）",OK,
+item-modifiers.json,thehandsofatlasdesc,"ÿc@and 10% movement speed debuff and stun for 2 seconds. Maximum stacks: 10
+Increased attack speed no longer applies. Your hits apply a 5% physical resist","ÿc@以及 10% 移动速度降低减益，并使其昏迷 2 秒。最大堆叠：10
+攻击速度增加不再生效。你的击中会施加 5% 物理抗性降低",MINOR,stun 应统一为“击晕”
+skills.json,poweroverwhelming23,"Tap into the power of the universe, granting your spells a chance
+to critically strike at the expense of your wellbeing.
+Can be toggled on and off","汲取宇宙之力，使你的法术有机会造成致命一击，
+但会以自身状态为代价。
+可切换开启或关闭",MINOR,wellbeing 指自身生命，译“自身状态”偏弱，建议“以自身生命为代价”
+item-modifiers.json,teleportimmo,"ÿc@but the level is based off Teleport's level
+Elemental Novas cast this way count as being attuned to all elements,
+Your Teleport now automatically casts Elemental Nova on use","ÿc@但等级取决于传送的等级
+以此方式施放的元素新星视为与所有元素共鸣，
+你的传送现在于使用时会自动施放元素新星",OK,
+item-modifiers.json,10adesc,"Curse Duration Reduced by 5-10%
+ÿc9Rareÿc0 Ring with
+->
+(this scroll)
+2 ÿc7Jawbonesÿc0, 2 ÿc;Spleensÿc0, 2 ÿc:Scalpsÿc0
+
++5-10% to Experience Gained
+ÿc9Rareÿc0 Amulet with
+->
+(this scroll)
+3 ÿc1Brainsÿc0, 2 ÿc8Tailsÿc0, 5 ÿcQSoulsÿc0","诅咒持续时间缩短 5-10%
+ÿc9稀有ÿc0戒指与
+->
+（此卷轴）
+2 ÿc7颚骨ÿc0，2 ÿc;脾脏ÿc0，2 ÿc:头皮ÿc0
+
++5-10% 获得的经验值
+ÿc9稀有ÿc0项链与
+->
+（此卷轴）
+3 ÿc1大脑ÿc0，2 ÿc8尾巴ÿc0，5 ÿcQ灵魂ÿc0",OK,
+item-modifiers.json,s83,"output: ÿc;Zodÿc0
+Cube to select output
+Cube with a key to extract
+Cube with a rune to store","输出：ÿc;Zodÿc0
+放入方块以选择输出
+与钥匙一同放入方块以提取
+与符文一同放入方块以存储",ISSUE,output 中的 Zod 未译，应为“佐德”
+skills.json,AbyssShortDesc,"Create a tear in the fabric of reality which pulls enemies
+ close before violently collapsing and lowers
+enemy magic resist for 5 seconds","在现实结构间撕裂出一道裂口，
+将敌人拉近后猛烈坍塌，
+并降低敌人魔法抗性，持续 5 秒",OK,
+item-modifiers.json,s25,"output: ÿc@Taÿc0
+Cube to select output
+Cube with a key to extract
+Cube with a rune to store","输出：ÿc@Taÿc0
+放入方块以选择输出
+与钥匙一同放入方块以提取
+与符文一同放入方块以存储",ISSUE,output 中的 Ta 未译，应为“多”

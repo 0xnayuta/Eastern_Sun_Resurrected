@@ -364,9 +364,15 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | `official_only` 2877 | 全部为 mod 内容调整（改名 1197、删除 1680），不恢复 |
 | `esr_only` 5937 | 全部为 mod 新增，翻译由批次流程覆盖 |
 | 缺译核查 | `enUS` 非空而 `zhCN` 空：0 条 |
+| P1 明确错误 | 53 条：符文名 43、繁体 7、引号/误译/英文残留 3 |
+| P2 格式统一 | 184 条：`+%d`→`%+d`、`：` 后去空格；校验将 `%+d` 视同 `%d` |
+| P3 行尾空格 | 73 条，保留列表前缀 `• ` 与空值占位 |
+| P4 抽样 | 20 条：OK 8、MINOR 7、ISSUE 4、NOTE 1，见 `p4-sample-review.csv` |
 
 ### 剩余
 
 - 可选：`glossary.csv` 继续扩充怪物名、关卡名、词缀名。
 - 可选：`official_only` 的 1197 条改名条目做人工抽查，确认译文随新 Key 迁移。
 - 可选：`D2CommandFriendsRevokeDescription` 已在单机确认取首条，如需可在战网聊天再复核。
+- P4 全量语义审阅（约 1700 条长描述），当前仅抽样。
+- 新增“外部引用未译”类别：物品描述引用的符文名（`s83` Zod、`s25` Ta）不在 `item-runes.json` 内，需单独扫描。
