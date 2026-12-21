@@ -1,5 +1,4 @@
 ﻿file,key,code,severity,detail,official_zhCN,esr_zhCN
-commands.json,D2CommandFriendsRevokeDescription,duplicate_key,warning,重复 1 次，游戏取哪条未验证,,
 commands.json,UnknownLeaderboardName,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
 item-modifiers.json,ItemStatsrejuv1,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,治愈 %d%% 生命和法力,治愈 %+d%% 生命和法力
 item-modifiers.json,ModStr2g,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,+%d%% 生命最大值,%+d%% 生命最大值

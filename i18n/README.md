@@ -305,8 +305,26 @@ python tools/i18n_normalize.py --rule terms4 --apply
 
 四条规则复查均为 0 变更，可重复执行。
 
+### 重复 Key 解析规则
+
+实验（离线，`Skillname224` 德鲁伊“狼人变化”）：
+
+| 数组顺序 | 显示 |
+|---|---|
+| 首条 A、末尾 B | A |
+| 首条 B、末尾 A | B |
+
+结论：**D2R 取数组首条，与 `id` 大小无关**。同一 Key 多次出现时，只有最先出现的条目生效。
+
+据此删除 `commands.json` 的 `D2CommandFriendsRevokeDescription` id 25183，保留首条 id 25123：
+
+```bash
+python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
+```
+
+`i18n_check.py` 的 `duplicate_key` 已归零。
+
 ## 10. 待办
 
 - 扩充 `glossary.csv`，覆盖技能、UI、状态名。
-- 核对 `official_only` 中技能 1661 条的存留意图。
-- 处理官方与 ESR 的重复 Key，确认游戏实际生效条目。
+- 核对 `official_only` 与 `esr_only` 的存留意图，按文件评审。

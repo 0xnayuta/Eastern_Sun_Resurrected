@@ -3026,23 +3026,6 @@
     "zhCN": "无法撤回好友请求。"
   },
   {
-    "id": 25183,
-    "Key": "D2CommandFriendsRevokeDescription",
-    "enUS": "Revokes a pending friend request.",
-    "zhTW": "撤回未回覆的好友邀請。",
-    "deDE": "Zieht eine Freundschaftsanfrage zurück.",
-    "esES": "Retira una solicitud de amistad pendiente.",
-    "frFR": "Révoque une demande de contact en attente.",
-    "itIT": "Revoca una richiesta di amicizia in sospeso.",
-    "koKR": "대기 중인 친구 요청을 취소합니다.",
-    "plPL": "Cofa prośbę o dodanie do znajomych.",
-    "esMX": "Anula una solicitud de amistad pendiente.",
-    "jaJP": "保留中のフレンドリクエストを取り消します。",
-    "ptBR": "Cancela uma solicitação de amizade pendente.",
-    "ruRU": "Отзывает запрос на добавление в друзья.",
-    "zhCN": "撤退一条尚未处理的好友请求。"
-  },
-  {
     "id": 25184,
     "Key": "D2CommandsTimeDisplay",
     "enUS": "Local Time: %s\nServer Time: %s",
