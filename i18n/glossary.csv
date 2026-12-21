@@ -1,160 +1,160 @@
-﻿key,enUS,official_zhCN,esr_zhCN,match,decision,status,note
-ModStr1a,%+d to Strength,%+d 力量,%+d 力量,SAME,official,locked,
-ModStr1b,%+d to Dexterity,%+d 敏捷,%+d 敏捷,SAME,official,locked,
-ModStr1c,%+d to Vitality,%+d 活力,%+d 活力,SAME,official,locked,
-ModStr1d,%+d to Energy,%+d 能量,%+d 能量,SAME,official,locked,
-ModStr1e,%+d to Mana,%+d 法力,%+d 法力,SAME,official,locked,
-ModStr1u,%+d to Life,%+d 生命,%+d 生命,SAME,official,locked,
-ModStr1h,%+d to Attack Rating,%+d 命中值,%+d 命中值,SAME,official,locked,
-ModStr3f,%+d to Light Radius,%+d 照亮范围,%+d 照亮范围,SAME,official,locked,
-ModStr2h,Increase Maximum Mana %d%%,+%d%% 法力最大值,%+d%% 法力最大值,SAME,official,provisional,待评审: 官方“+%d%% 法力最大值”
-ModStr1j,Fire Resist %+d%%,火焰抗性 %+d%%,火焰抗性 %+d%%,SAME,official,locked,
-ModStr1k,Cold Resist %+d%%,冰霜抗性 %+d%%,冰霜抗性 %+d%%,SAME,official,provisional,待评审: 官方“冰霜抗性” vs ESR“冰冷抗性”
-ModStr1l,Lightning Resist %+d%%,闪电抗性 %+d%%,闪电抗性 %+d%%,SAME,official,locked,
-ModStr1m,Magic Resist %+d%%,魔法抗性 %+d%%,魔法抗性 %+d%%,SAME,official,locked,
-ModStr1n,Poison Resist %+d%%,毒素抗性 %+d%%,毒素抗性 %+d%%,SAME,official,locked,
-ModStr2j,%+d%% Enhanced Maximum Damage,%+d%% 强化最大伤害,%+d%% 强化最大伤害,SAME,official,provisional,
-ModStr2k,%+d%% Enhanced Minimum Damage,%+d%% 强化最小伤害,%+d%% 强化最小伤害,SAME,official,provisional,
-ModStr4m,%+d%% Increased Attack Speed,%+d%% 提高攻击速度,%+d%% 提高攻击速度,SAME,official,provisional,
-ModStr4p,%+d%% Faster Hit Recovery,%+d%% 更快速打击回复,%+d%% 更快速打击回复,SAME,official,provisional,
-ModStr4s,%+d%% Faster Run/Walk,%+d%% 更快速跑步/步行,%+d%% 更快速跑步/步行,SAME,official,provisional,
-ModStr4v,%+d%% Faster Cast Rate,%+d%% 更快速施法,%+d%% 更快速施法,SAME,official,provisional,
-ModStr4y,%+d%% Faster Block Rate,%+d%% 更快速格挡,%+d%% 更快速格挡,SAME,official,provisional,
-ModStr5c,%+d%% Chance of Crushing Blow,%+d%% 几率粉碎打击,%+d%% 几率粉碎打击,SAME,official,provisional,
-ModStr5q,%+d%% Deadly Strike,%+d%% 致死打击,%+d%% 致死打击,SAME,official,provisional,
-ModStr3m,%+d%% Chance of Open Wounds,%+d%% 几率造成开创性伤口,%+d%% 几率造成开创性伤口,SAME,official,provisional,official-issue: 官方“开创性伤口”措辞可疑
-ModStr6g,%+d%% Piercing Attack,%+d%% 穿刺攻击,%+d%% 穿刺攻击,SAME,official,provisional,
-ModStr5z,Cannot Be Frozen,无法被冻结,无法被冻结,SAME,official,provisional,
-ModStre9s,Indestructible,不可摧毁,不可摧毁,SAME,official,provisional,
-ItemStats1a,Requirements not met,未满足条件,未满足条件,SAME,official,provisional,
-ItemStats1b,Unidentified,未辨识,未辨识,SAME,official,provisional,
-ItemStats1c,Charges:,充能:,充能：,SAME,official,provisional,
-ItemStats1d,Durability: %i of %i,耐久度: %i / %i,耐久度：%i / %i,SAME,official,locked,
-ItemStats1e,Required Strength: %d,需要力量: %d,需要力量：%d,SAME,official,provisional,
-ItemStats1f,Required Dexterity: %d,需要敏捷: %d,需要敏捷：%d,SAME,official,provisional,
-ItemStats1i,Quantity: %d of %d,数量: %d/%d,数量：%d/%d,SAME,official,provisional,
-ItemStats1p,Required Level: %d,需要等级: %d,需要等级：%d,SAME,official,provisional,
-Socketable,Socketed (%i),镶孔 (%i),镶孔（%i）,SAME,official,provisional,
-Skillname275,Blades of Ice,寒冰刃,寒冰刃,SAME,official,locked,技能名
-Skillname259,Burst of Speed,速度爆发,速度爆发,SAME,official,locked,技能名
-Skillname232,Carrion Vine,食腐藤,食腐藤,SAME,official,locked,技能名
-Skillname270,Claws of Thunder,雷电爪,雷电爪,SAME,official,locked,技能名
-Skillname265,Cloak of Shadows,暗影斗篷,暗影斗篷,SAME,official,locked,技能名
-Skillname236,Cyclone Armor,气旋护甲,气旋护甲,SAME,official,locked,技能名
-Skillname277,Death Sentry,死亡守卫,死亡守卫,SAME,official,locked,技能名
-Skillname271,Dragon Tail,神龙摆尾,神龙摆尾,SAME,official,locked,技能名
-Skillname256,Dragon Talon,龙爪,龙爪,SAME,official,locked,技能名
-Skillname268,Fade,消隐,消隐,SAME,official,locked,技能名
-Skillname233,Feral Rage,野性狂暴,野性狂暴,SAME,official,locked,技能名
-Skillname240,Fire Claws,焰爪,焰爪,SAME,official,locked,技能名
-Skillname226,Firestorm,火焰风暴,火焰风暴,SAME,official,locked,技能名
-Skillname260,Fists of Fire,烈焰拳,烈焰拳,SAME,official,locked,技能名
-Skillname249,Fury,狼怒,狼怒,SAME,esr,locked,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
-Skillname243,Hunger,饥饿,原始狂暴,DIFF,retranslate,provisional,mod 改名，官方译名不适用
-Skillname251,Hurricane,飓风,飓风,SAME,official,locked,技能名
-Skillname272,Lightning Sentry,雷光守卫,雷光守卫,SAME,official,locked,技能名
-Skillname225,Lycanthropy,变形术,变形术,SAME,official,locked,技能名
-Skillname234,Maul,猛槌,猛槌,SAME,official,locked,技能名
-Skillname274,Mind Blast,心灵爆震,心灵爆震,SAME,official,locked,技能名
-Skillname281,Phoenix Strike,凤凰攻击,凤凰攻击,SAME,official,locked,技能名
-Skillname254,Psychic Hammer,心灵重锤,心灵重锤,SAME,official,locked,技能名
-Skillname239,Rabies,狂犬,狂犬,SAME,official,locked,技能名
-Skillname222,Raven,渡鸦,渡鸦,SAME,esr,locked,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
-Skillname280,Shadow Master,影身大师,影身大师,SAME,official,locked,技能名
-Skillname269,Shadow Warrior,影身战士,影身战士,SAME,official,locked,技能名
-Skillname244,Shock Wave,震波,震波,SAME,official,locked,技能名
-Skillname257,Shock Web,雷电网,雷电网,SAME,official,locked,技能名
-Skillname238,Summon Dire Wolf,召唤狂狼,召唤狂狼,SAME,official,locked,技能名
-Skillname248,Summon Grizzly,召唤灰熊,召唤灰熊,SAME,official,locked,技能名
-Skillname228,Summon Spirit Wolf,召唤灵狼,召唤灵狼,SAME,official,locked,技能名
-Skillname255,Tiger Strike,猛虎攻击,猛虎攻击,SAME,official,locked,技能名
-Skillname241,Twister,小旋风,小旋风,SAME,official,locked,技能名
-Skillname279,Venom,涂毒,涂毒,SAME,official,locked,技能名
-Skillname245,Volcano,火山爆,火山爆,SAME,official,locked,技能名
-Skillname264,Weapon Block,武器格挡,武器格挡,SAME,official,locked,技能名
-Skillname229,Werebear,熊人变化,熊人变化,SAME,esr,locked,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
-Skillname224,Werewolf,狼人变化,狼人变化,SAME,esr,locked,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
-Skillname362,Eagle Eye,,鹰眼,DIFF,retranslate,provisional,mod 新增技能
-Skillname363,Legendary Arrow,,传奇之箭,DIFF,retranslate,provisional,mod 新增技能
-Skillname364,Dance of Death,,死亡之舞  ,DIFF,retranslate,provisional,mod 新增技能
-Skillname367,Time Stop,,时间静止,DIFF,retranslate,provisional,mod 新增技能
-Skillname368,Fanatic Swing,,狂热挥击,DIFF,retranslate,provisional,mod 新增技能
-Skillname370,Conflagrate,,焚爆,DIFF,retranslate,provisional,mod 新增技能
-Skillname371,Raging Gale,,狂风,DIFF,retranslate,provisional,mod 新增技能
-Skillname372,Pierce Flesh & Bone,,刺骨穿肉,DIFF,retranslate,provisional,mod 新增技能
-Skillname373,Reap Souls,,收割灵魂,DIFF,retranslate,provisional,mod 新增技能
-Skillname374,Hell's Gate,,地狱之门,DIFF,retranslate,provisional,mod 新增技能
-Skillname377,Divinity,,神圣,DIFF,retranslate,provisional,mod 新增技能
-Skillname378,Holy Rain,,圣雨,DIFF,retranslate,provisional,mod 新增技能
-Skillname379,Trinity,,三位一体  ,DIFF,retranslate,provisional,mod 新增技能
-Skillname380,Holy Ward,,圣光守护,DIFF,retranslate,provisional,mod 新增技能
-Skillname381,Summon Holy Defender,,召唤神圣守护者,DIFF,retranslate,provisional,mod 新增技能
-Skillname383,Phantom Hatchets,,幻影飞斧,DIFF,retranslate,provisional,mod 新增技能
-Skillname384,Berserk Fury,,狂暴之怒,DIFF,retranslate,provisional,mod 新增技能
-Skillname385,Nova,,新星,DIFF,retranslate,provisional,mod 新增技能
-Skillname386,Storm of the Old Gods,,远古神灵之风暴,DIFF,retranslate,provisional,mod 新增技能
-Skillname387,Sandstorm,,沙暴,DIFF,retranslate,provisional,mod 新增技能
-Skillname389,Cow Balloon,,牛气球,DIFF,retranslate,provisional,mod 新增技能
-Skillname390,Charged Claws,,带电利爪,DIFF,retranslate,provisional,mod 新增技能
-Skillname392,Shade Armor,,暗影护甲,DIFF,retranslate,provisional,mod 新增技能
-Skillname393,Ricochet,,跳弹,DIFF,retranslate,provisional,mod 新增技能
-Skillname394,Iaigiri,,居合斩,DIFF,retranslate,provisional,mod 新增技能
-Skillname395,Ice Fangs,,冰牙,DIFF,retranslate,provisional,mod 新增技能
-Skillname396,Cold Wave,,寒流,DIFF,retranslate,provisional,mod 新增技能
-xyz,Potion of Life,生命药水,生命药水,SAME,official,locked,UI 标签
-TransactionMenu1a,Your Gold:,你的金币:,     你的金币：,SAME,official,locked,UI 标签
-VerifyTransaction3,Gold:,金币:,金币：,SAME,official,locked,UI 标签
-HP,Life,生命,生命,SAME,official,locked,UI 标签
-Damage,Damage,伤害,伤害,SAME,official,locked,UI 标签
-strhirespecial4,Poison Resistant,毒素抵抗,毒素抵抗,SAME,official,locked,UI 标签
-strDropGoldInfo,Drop Gold,掉落金币,掉落金币,SAME,official,locked,UI 标签
-strchrlvl,Level,等级,等级,SAME,official,locked,UI 标签
-strchrexp,Experience,经验值,经验值,SAME,official,locked,UI 标签
-strchrnxtlvl,Next Level,下一级,下一级,SAME,official,locked,UI 标签
-strchrstr,Strength,力量,力量,SAME,official,locked,UI 标签
-strchrdex,Dexterity,敏捷,敏捷,SAME,official,locked,UI 标签
-strchrdef,Defense,防御,防御,SAME,official,locked,UI 标签
-strchrvit,Vitality,活力,活力,SAME,official,locked,UI 标签
-strchrstm,Stamina,耐力,耐力,SAME,official,locked,UI 标签
-strchreng,Energy,能量,能量,SAME,official,locked,UI 标签
-strchrman,Mana,法力,法力,SAME,official,locked,UI 标签
-strMaceSpecialDamage,Damage to Undead,对亡灵的伤害,对亡灵的伤害,SAME,official,locked,UI 标签
-strGoldLabel,Gold,金币,金币,SAME,official,locked,UI 标签
-strGoldInStash,Gold in Stash:,储藏箱中的金币:,储藏箱中的金币：,SAME,official,locked,UI 标签
-strGoldTradepup,Trade Gold,交易金币,交易金币,SAME,official,locked,UI 标签
-StrHelp9,Life Orb,生命球,生命球,SAME,official,locked,UI 标签
-StrHelp15,Stamina Bar,耐力条,耐力条,SAME,official,locked,UI 标签
-StrHelp22,Mana Orb,法力球,法力球,SAME,official,locked,UI 标签
-Deathmessnight,You have lost experience,你损失了经验值,你损失了经验值,SAME,official,locked,UI 标签
-strLevelLoadFailed,No Level Name,无等级名称,无等级名称,SAME,official,locked,UI 标签
-strAutoGoldLabel,Pickup Gold,拾取金币,拾取金币,SAME,official,locked,UI 标签
-Addsocketsui,Add sockets,添加镶孔,添加镶孔,SAME,official,locked,UI 标签
-LevelRestriction,Level Restrictions,等级限制,等级限制,SAME,official,locked,UI 标签
-strLevelDifferenceEnabledSD,ENABLE LEVEL RESTRICTION,启用等级限制,启用等级限制,SAME,official,locked,UI 标签
-HireMenuPanelYourGoldIconTooltip,Your current gold,当前金币,当前金币,SAME,official,locked,UI 标签
-HireMenuPanelMercenaryGoldCostTooltip,Gold Cost,金币费用,金币费用,SAME,official,locked,UI 标签
-StrHDHelpExperienceBar,Experience Bar,经验条,经验条,SAME,official,locked,UI 标签
-StrHDHelpDurabilityStatus,Durability,耐久度,耐久度,SAME,official,locked,UI 标签
-strCowLevelTitle,There is no Cow Level,没有奶牛关,没有奶牛关,SAME,official,locked,UI 标签
-OptionsMenuShowLifeOrbText,Show Life Orb Text,显示生命球文本,显示生命球文本,SAME,official,locked,UI 标签
-OptionsMenuShowManaOrbText,Show Mana Orb Text,显示法力球文本,显示法力球文本,SAME,official,locked,UI 标签
-ColorBlindStrength,Color Blind Strength,色盲程度,色盲程度,SAME,official,locked,UI 标签
-LobbyCreateGamePanelCharacterLevelDifference,Level Difference,等级差异,等级差异,SAME,official,locked,UI 标签
-UnlockPVPDescription,Reach level 9,达到9级,达到 9 级,SAME,official,locked,UI 标签
-Blocked,Blocked,已阻止,已阻止,SAME,official,locked,UI 标签
-Block,Block,阻止,阻止,SAME,official,locked,UI 标签（屏蔽玩家）；格挡另见 ItemStats1r
-Unblock,Unblock,解除阻止,解除阻止,SAME,official,locked,UI 标签
-ShowBatteryLevel,Show Battery Level,显示电量,显示电量,SAME,official,locked,UI 标签
-LootFilterShowGoldDesc,Gold piles greater than,大于此数量的金币堆,大于此数量的金币堆,SAME,official,locked,UI 标签
-LootFilterEtherealSocketed,Ethereal / Socketed,无形/镶孔,无形/镶孔,SAME,official,locked,UI 标签
-LootFilterHideGoldDesc,Gold piles less than,小于此数量的金币堆,小于此数量的金币堆,SAME,official,locked,UI 标签
-uniquecursed,Cursed,诅咒,诅咒,SAME,official,locked,状态名
-StrSkill13,Cold Length: %d seconds,冰冷时间: %d秒,冰冷时间：%d 秒,SAME,official,locked,状态名
-StrSkill29,Freeze Length: %d seconds,冻结时间: %d秒,冻结时间：%d 秒,SAME,official,locked,状态名
-StrSkill48,Stun Length: %d seconds,击晕时间: %d秒,击晕时间：%d 秒,SAME,official,locked,状态名
-StrSkill8,Poison Damage: %d-%d,毒素伤害: %d-%d,毒素伤害：%d-%d,SAME,official,locked,状态名
-StrSkill77,Enemies slowed %d%%,敌人速度降低 %d%%,敌人速度降低 %d%%,SAME,official,locked,状态名
-StrSkill54,Resist All: %+d%%,所有抗性: %+d%%,所有抗性：%+d%%,SAME,official,locked,状态名
-StrSkill85,Reduces curse duration by %d%%,诅咒持续时间缩短%d%%,诅咒持续时间缩短 %d%%,SAME,official,locked,状态名
-item-names/mau,Maul,大锤,大锤,SAME,official,locked,底材名；与技能猛槌同形异义
-ItemStats1r,Chance to Block,格挡几率,格挡几率,SAME,official,locked,格挡概念
+﻿key,enUS,official_zhCN,esr_zhCN,match,decision,status,scope,note
+ModStr1a,%+d to Strength,%+d 力量,%+d 力量,SAME,official,locked,stat,
+ModStr1b,%+d to Dexterity,%+d 敏捷,%+d 敏捷,SAME,official,locked,stat,
+ModStr1c,%+d to Vitality,%+d 活力,%+d 活力,SAME,official,locked,stat,
+ModStr1d,%+d to Energy,%+d 能量,%+d 能量,SAME,official,locked,stat,
+ModStr1e,%+d to Mana,%+d 法力,%+d 法力,SAME,official,locked,stat,
+ModStr1u,%+d to Life,%+d 生命,%+d 生命,SAME,official,locked,stat,
+ModStr1h,%+d to Attack Rating,%+d 命中值,%+d 命中值,SAME,official,locked,stat,
+ModStr3f,%+d to Light Radius,%+d 照亮范围,%+d 照亮范围,SAME,official,locked,stat,
+ModStr2h,Increase Maximum Mana %d%%,+%d%% 法力最大值,%+d%% 法力最大值,SAME,official,provisional,stat,待评审: 官方“+%d%% 法力最大值”
+ModStr1j,Fire Resist %+d%%,火焰抗性 %+d%%,火焰抗性 %+d%%,SAME,official,locked,stat,
+ModStr1k,Cold Resist %+d%%,冰霜抗性 %+d%%,冰霜抗性 %+d%%,SAME,official,provisional,stat,待评审: 官方“冰霜抗性” vs ESR“冰冷抗性”
+ModStr1l,Lightning Resist %+d%%,闪电抗性 %+d%%,闪电抗性 %+d%%,SAME,official,locked,stat,
+ModStr1m,Magic Resist %+d%%,魔法抗性 %+d%%,魔法抗性 %+d%%,SAME,official,locked,stat,
+ModStr1n,Poison Resist %+d%%,毒素抗性 %+d%%,毒素抗性 %+d%%,SAME,official,locked,stat,
+ModStr2j,%+d%% Enhanced Maximum Damage,%+d%% 强化最大伤害,%+d%% 强化最大伤害,SAME,official,provisional,stat,
+ModStr2k,%+d%% Enhanced Minimum Damage,%+d%% 强化最小伤害,%+d%% 强化最小伤害,SAME,official,provisional,stat,
+ModStr4m,%+d%% Increased Attack Speed,%+d%% 提高攻击速度,%+d%% 提高攻击速度,SAME,official,provisional,stat,
+ModStr4p,%+d%% Faster Hit Recovery,%+d%% 更快速打击回复,%+d%% 更快速打击回复,SAME,official,provisional,stat,
+ModStr4s,%+d%% Faster Run/Walk,%+d%% 更快速跑步/步行,%+d%% 更快速跑步/步行,SAME,official,provisional,stat,
+ModStr4v,%+d%% Faster Cast Rate,%+d%% 更快速施法,%+d%% 更快速施法,SAME,official,provisional,stat,
+ModStr4y,%+d%% Faster Block Rate,%+d%% 更快速格挡,%+d%% 更快速格挡,SAME,official,provisional,stat,
+ModStr5c,%+d%% Chance of Crushing Blow,%+d%% 几率粉碎打击,%+d%% 几率粉碎打击,SAME,official,provisional,stat,
+ModStr5q,%+d%% Deadly Strike,%+d%% 致死打击,%+d%% 致死打击,SAME,official,provisional,stat,
+ModStr3m,%+d%% Chance of Open Wounds,%+d%% 几率造成开创性伤口,%+d%% 几率造成开创性伤口,SAME,official,provisional,stat,official-issue: 官方“开创性伤口”措辞可疑
+ModStr6g,%+d%% Piercing Attack,%+d%% 穿刺攻击,%+d%% 穿刺攻击,SAME,official,provisional,stat,
+ModStr5z,Cannot Be Frozen,无法被冻结,无法被冻结,SAME,official,provisional,stat,
+ModStre9s,Indestructible,不可摧毁,不可摧毁,SAME,official,provisional,stat,
+ItemStats1a,Requirements not met,未满足条件,未满足条件,SAME,official,provisional,stat,
+ItemStats1b,Unidentified,未辨识,未辨识,SAME,official,provisional,stat,
+ItemStats1c,Charges:,充能:,充能：,SAME,official,provisional,stat,
+ItemStats1d,Durability: %i of %i,耐久度: %i / %i,耐久度：%i / %i,SAME,official,locked,stat,
+ItemStats1e,Required Strength: %d,需要力量: %d,需要力量：%d,SAME,official,provisional,stat,
+ItemStats1f,Required Dexterity: %d,需要敏捷: %d,需要敏捷：%d,SAME,official,provisional,stat,
+ItemStats1i,Quantity: %d of %d,数量: %d/%d,数量：%d/%d,SAME,official,provisional,stat,
+ItemStats1p,Required Level: %d,需要等级: %d,需要等级：%d,SAME,official,provisional,stat,
+Socketable,Socketed (%i),镶孔 (%i),镶孔（%i）,SAME,official,provisional,key,
+Skillname275,Blades of Ice,寒冰刃,寒冰刃,SAME,official,locked,skill,技能名
+Skillname259,Burst of Speed,速度爆发,速度爆发,SAME,official,locked,skill,技能名
+Skillname232,Carrion Vine,食腐藤,食腐藤,SAME,official,locked,skill,技能名
+Skillname270,Claws of Thunder,雷电爪,雷电爪,SAME,official,locked,skill,技能名
+Skillname265,Cloak of Shadows,暗影斗篷,暗影斗篷,SAME,official,locked,skill,技能名
+Skillname236,Cyclone Armor,气旋护甲,气旋护甲,SAME,official,locked,skill,技能名
+Skillname277,Death Sentry,死亡守卫,死亡守卫,SAME,official,locked,skill,技能名
+Skillname271,Dragon Tail,神龙摆尾,神龙摆尾,SAME,official,locked,skill,技能名
+Skillname256,Dragon Talon,龙爪,龙爪,SAME,official,locked,skill,技能名
+Skillname268,Fade,消隐,消隐,SAME,official,locked,skill,技能名
+Skillname233,Feral Rage,野性狂暴,野性狂暴,SAME,official,locked,skill,技能名
+Skillname240,Fire Claws,焰爪,焰爪,SAME,official,locked,skill,技能名
+Skillname226,Firestorm,火焰风暴,火焰风暴,SAME,official,locked,skill,技能名
+Skillname260,Fists of Fire,烈焰拳,烈焰拳,SAME,official,locked,skill,技能名
+Skillname249,Fury,狼怒,狼怒,SAME,esr,locked,skill,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
+Skillname243,Hunger,饥饿,原始狂暴,DIFF,retranslate,provisional,skill,mod 改名，官方译名不适用
+Skillname251,Hurricane,飓风,飓风,SAME,official,locked,skill,技能名
+Skillname272,Lightning Sentry,雷光守卫,雷光守卫,SAME,official,locked,skill,技能名
+Skillname225,Lycanthropy,变形术,变形术,SAME,official,locked,skill,技能名
+Skillname234,Maul,猛槌,猛槌,SAME,official,locked,skill,技能名
+Skillname274,Mind Blast,心灵爆震,心灵爆震,SAME,official,locked,skill,技能名
+Skillname281,Phoenix Strike,凤凰攻击,凤凰攻击,SAME,official,locked,skill,技能名
+Skillname254,Psychic Hammer,心灵重锤,心灵重锤,SAME,official,locked,skill,技能名
+Skillname239,Rabies,狂犬,狂犬,SAME,official,locked,skill,技能名
+Skillname222,Raven,渡鸦,渡鸦,SAME,esr,locked,skill,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
+Skillname280,Shadow Master,影身大师,影身大师,SAME,official,locked,skill,技能名
+Skillname269,Shadow Warrior,影身战士,影身战士,SAME,official,locked,skill,技能名
+Skillname244,Shock Wave,震波,震波,SAME,official,locked,skill,技能名
+Skillname257,Shock Web,雷电网,雷电网,SAME,official,locked,skill,技能名
+Skillname238,Summon Dire Wolf,召唤狂狼,召唤狂狼,SAME,official,locked,skill,技能名
+Skillname248,Summon Grizzly,召唤灰熊,召唤灰熊,SAME,official,locked,skill,技能名
+Skillname228,Summon Spirit Wolf,召唤灵狼,召唤灵狼,SAME,official,locked,skill,技能名
+Skillname255,Tiger Strike,猛虎攻击,猛虎攻击,SAME,official,locked,skill,技能名
+Skillname241,Twister,小旋风,小旋风,SAME,official,locked,skill,技能名
+Skillname279,Venom,涂毒,涂毒,SAME,official,locked,skill,技能名
+Skillname245,Volcano,火山爆,火山爆,SAME,official,locked,skill,技能名
+Skillname264,Weapon Block,武器格挡,武器格挡,SAME,official,locked,skill,技能名
+Skillname229,Werebear,熊人变化,熊人变化,SAME,esr,locked,skill,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
+Skillname224,Werewolf,狼人变化,狼人变化,SAME,esr,locked,skill,技能名；描述中用短称（乌鸦/狂怒/狼人/熊人），不改
+Skillname362,Eagle Eye,,鹰眼,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname363,Legendary Arrow,,传奇之箭,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname364,Dance of Death,,死亡之舞  ,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname367,Time Stop,,时间静止,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname368,Fanatic Swing,,狂热挥击,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname370,Conflagrate,,焚爆,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname371,Raging Gale,,狂风,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname372,Pierce Flesh & Bone,,刺骨穿肉,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname373,Reap Souls,,收割灵魂,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname374,Hell's Gate,,地狱之门,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname377,Divinity,,神圣,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname378,Holy Rain,,圣雨,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname379,Trinity,,三位一体  ,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname380,Holy Ward,,圣光守护,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname381,Summon Holy Defender,,召唤神圣守护者,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname383,Phantom Hatchets,,幻影飞斧,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname384,Berserk Fury,,狂暴之怒,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname385,Nova,,新星,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname386,Storm of the Old Gods,,远古神灵之风暴,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname387,Sandstorm,,沙暴,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname389,Cow Balloon,,牛气球,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname390,Charged Claws,,带电利爪,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname392,Shade Armor,,暗影护甲,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname393,Ricochet,,跳弹,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname394,Iaigiri,,居合斩,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname395,Ice Fangs,,冰牙,DIFF,retranslate,provisional,skill,mod 新增技能
+Skillname396,Cold Wave,,寒流,DIFF,retranslate,provisional,skill,mod 新增技能
+xyz,Potion of Life,生命药水,生命药水,SAME,official,locked,stat,UI 标签
+TransactionMenu1a,Your Gold:,你的金币:,     你的金币：,SAME,official,locked,key,UI 标签
+VerifyTransaction3,Gold:,金币:,金币：,SAME,official,locked,key,UI 标签
+HP,Life,生命,生命,SAME,official,locked,stat,UI 标签
+Damage,Damage,伤害,伤害,SAME,official,locked,stat,UI 标签
+strhirespecial4,Poison Resistant,毒素抵抗,毒素抵抗,SAME,official,locked,key,UI 标签
+strDropGoldInfo,Drop Gold,掉落金币,掉落金币,SAME,official,locked,key,UI 标签
+strchrlvl,Level,等级,等级,SAME,official,locked,key,UI 标签
+strchrexp,Experience,经验值,经验值,SAME,official,locked,key,UI 标签
+strchrnxtlvl,Next Level,下一级,下一级,SAME,official,locked,key,UI 标签
+strchrstr,Strength,力量,力量,SAME,official,locked,key,UI 标签
+strchrdex,Dexterity,敏捷,敏捷,SAME,official,locked,key,UI 标签
+strchrdef,Defense,防御,防御,SAME,official,locked,key,UI 标签
+strchrvit,Vitality,活力,活力,SAME,official,locked,key,UI 标签
+strchrstm,Stamina,耐力,耐力,SAME,official,locked,key,UI 标签
+strchreng,Energy,能量,能量,SAME,official,locked,key,UI 标签
+strchrman,Mana,法力,法力,SAME,official,locked,key,UI 标签
+strMaceSpecialDamage,Damage to Undead,对亡灵的伤害,对亡灵的伤害,SAME,official,locked,key,UI 标签
+strGoldLabel,Gold,金币,金币,SAME,official,locked,key,UI 标签
+strGoldInStash,Gold in Stash:,储藏箱中的金币:,储藏箱中的金币：,SAME,official,locked,key,UI 标签
+strGoldTradepup,Trade Gold,交易金币,交易金币,SAME,official,locked,key,UI 标签
+StrHelp9,Life Orb,生命球,生命球,SAME,official,locked,stat,UI 标签
+StrHelp15,Stamina Bar,耐力条,耐力条,SAME,official,locked,key,UI 标签
+StrHelp22,Mana Orb,法力球,法力球,SAME,official,locked,key,UI 标签
+Deathmessnight,You have lost experience,你损失了经验值,你损失了经验值,SAME,official,locked,key,UI 标签
+strLevelLoadFailed,No Level Name,无等级名称,无等级名称,SAME,official,locked,key,UI 标签
+strAutoGoldLabel,Pickup Gold,拾取金币,拾取金币,SAME,official,locked,key,UI 标签
+Addsocketsui,Add sockets,添加镶孔,添加镶孔,SAME,official,locked,key,UI 标签
+LevelRestriction,Level Restrictions,等级限制,等级限制,SAME,official,locked,key,UI 标签
+strLevelDifferenceEnabledSD,ENABLE LEVEL RESTRICTION,启用等级限制,启用等级限制,SAME,official,locked,key,UI 标签
+HireMenuPanelYourGoldIconTooltip,Your current gold,当前金币,当前金币,SAME,official,locked,key,UI 标签
+HireMenuPanelMercenaryGoldCostTooltip,Gold Cost,金币费用,金币费用,SAME,official,locked,key,UI 标签
+StrHDHelpExperienceBar,Experience Bar,经验条,经验条,SAME,official,locked,key,UI 标签
+StrHDHelpDurabilityStatus,Durability,耐久度,耐久度,SAME,official,locked,key,UI 标签
+strCowLevelTitle,There is no Cow Level,没有奶牛关,没有奶牛关,SAME,official,locked,key,UI 标签
+OptionsMenuShowLifeOrbText,Show Life Orb Text,显示生命球文本,显示生命球文本,SAME,official,locked,key,UI 标签
+OptionsMenuShowManaOrbText,Show Mana Orb Text,显示法力球文本,显示法力球文本,SAME,official,locked,key,UI 标签
+ColorBlindStrength,Color Blind Strength,色盲程度,色盲程度,SAME,official,locked,key,UI 标签
+LobbyCreateGamePanelCharacterLevelDifference,Level Difference,等级差异,等级差异,SAME,official,locked,key,UI 标签
+UnlockPVPDescription,Reach level 9,达到9级,达到 9 级,SAME,official,locked,key,UI 标签
+Blocked,Blocked,已阻止,已阻止,SAME,official,locked,key,UI 标签
+Block,Block,阻止,阻止,SAME,official,locked,key,UI 标签（屏蔽玩家）；格挡另见 ItemStats1r
+Unblock,Unblock,解除阻止,解除阻止,SAME,official,locked,key,UI 标签
+ShowBatteryLevel,Show Battery Level,显示电量,显示电量,SAME,official,locked,key,UI 标签
+LootFilterShowGoldDesc,Gold piles greater than,大于此数量的金币堆,大于此数量的金币堆,SAME,official,locked,key,UI 标签
+LootFilterEtherealSocketed,Ethereal / Socketed,无形/镶孔,无形/镶孔,SAME,official,locked,key,UI 标签
+LootFilterHideGoldDesc,Gold piles less than,小于此数量的金币堆,小于此数量的金币堆,SAME,official,locked,key,UI 标签
+uniquecursed,Cursed,诅咒,诅咒,SAME,official,locked,stat,状态名
+StrSkill13,Cold Length: %d seconds,冰冷时间: %d秒,冰冷时间：%d 秒,SAME,official,locked,stat,状态名
+StrSkill29,Freeze Length: %d seconds,冻结时间: %d秒,冻结时间：%d 秒,SAME,official,locked,stat,状态名
+StrSkill48,Stun Length: %d seconds,击晕时间: %d秒,击晕时间：%d 秒,SAME,official,locked,stat,状态名
+StrSkill8,Poison Damage: %d-%d,毒素伤害: %d-%d,毒素伤害：%d-%d,SAME,official,locked,stat,状态名
+StrSkill77,Enemies slowed %d%%,敌人速度降低 %d%%,敌人速度降低 %d%%,SAME,official,locked,stat,状态名
+StrSkill54,Resist All: %+d%%,所有抗性: %+d%%,所有抗性：%+d%%,SAME,official,locked,stat,状态名
+StrSkill85,Reduces curse duration by %d%%,诅咒持续时间缩短%d%%,诅咒持续时间缩短 %d%%,SAME,official,locked,stat,状态名
+item-names/mau,Maul,大锤,大锤,SAME,official,locked,key,底材名；与技能猛槌同形异义
+ItemStats1r,Chance to Block,格挡几率,格挡几率,SAME,official,locked,stat,格挡概念
