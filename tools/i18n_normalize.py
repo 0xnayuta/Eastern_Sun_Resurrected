@@ -61,10 +61,12 @@ TERM_N3 = [
 # N4：ESR 新创词统一
 TERM_N4 = [
     ("符印", "符徽"),
-    ("槌击", "猛槌", {"skills.json"}, None),
+    ("槌击敌人", "猛击敌人", {"skills.json"}, None),
+    ("和槌击各自", "和猛槌各自", {"skills.json"}, None),
     ("野性怒火", "野性狂暴"),
     ("异能法珠", "怪异法珠"),
     ("体能与能量", "软性体能与软性能量", {"item-modifiers.json"}, None),
+    ("提高最大生命与法力", "提高生命最大值与法力最大值", {"item-modifiers.json"}, None),
 ]
 
 

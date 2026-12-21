@@ -5845,7 +5845,7 @@
     "jaJP": "クマの形態の時に、  \n敵を襲撃して、  \n連続ヒットで  \n追加ダメージを増加させます。",
     "ptBR": "quando em forma de urso,\nesmague seus inimigos\npara aumentar o dano extra\ncom golpes sucessivos",
     "ruRU": "в облике медведя терзает врагов,\nнанося все больше дополнительного урона\nс каждым последующим ударом",
-    "zhCN": "在熊人形态下\n槌击敌人\n后续攻击造成\n越来越高的伤害"
+    "zhCN": "在熊人形态下\n猛击敌人\n后续攻击造成\n越来越高的伤害"
   },
   {
     "id": 22094,
@@ -5998,7 +5998,7 @@
     "jaJP": "ウルフまたはクマの形態のとき、3秒間怒り、\n現在のフェラルレイジまたはモールのチャージ数に基づいて、\n合計物理ダメージを増加させます。",
     "ptBR": "Quando em forma de lobisomem ou urso-lobisomem, enfureça-se por 3 segundos,\naumentando o dano físico total causado com base na quantidade\natual de cargas de Feral Rage ou Maul.",
     "ruRU": "В облике волка или медведя впадает в ярость на 3 сек., увеличивая\nобщий физический урон от атак в зависимости от текущего числа\nзарядов 'Дикого бешенства' или 'Терзания'",
-    "zhCN": "当处于狼人或熊形态时，狂怒持续 3 秒，根据当前的野性怒火或猛击充能数量增加总物理伤害。"
+    "zhCN": "当处于狼人或熊形态时，狂怒持续 3 秒，根据当前的野性狂暴或猛击充能数量增加总物理伤害。"
   },
   {
     "id": 22126,
@@ -7613,7 +7613,7 @@
     "jaJP": "地面に印を描き、敵を移動低下させ物理耐性を低下させる\nこのペナルティは時間経過とともに増加し、追加の同じ印により\n上昇速度が加速する",
     "ptBR": "Coloca um sigilo no chão que desacelera e reduz a resistência física dos inimigos\nA penalidade aumenta com o tempo, e sigilos idênticos adicionais\nfazem com que ela aumente mais rápido",
     "ruRU": "Размещает на земле печать, которая замедляет врагов и снижает их физическое сопротивление\nШтраф увеличивается со временем, а дополнительные такие же печати\nускоряют его рост",
-    "zhCN": "在地面布下符印，减缓敌人并降低其物理抗性\n减益随时间增强\n叠放相同符印会加快减益的增长"
+    "zhCN": "在地面布下符徽，减缓敌人并降低其物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长"
   },
   {
     "id": 27406,
@@ -7630,7 +7630,7 @@
     "jaJP": "地面に印を描き、敵を移動低下させ物理耐性を低下させる\nこのペナルティは時間経過とともに増加し、追加の同じ印により\n上昇速度が加速する",
     "ptBR": "Coloca um sigilo no chão que desacelera e reduz a resistência física dos inimigos\nA penalidade aumenta com o tempo, e sigilos idênticos adicionais\nfazem com que ela aumente mais rápido",
     "ruRU": "Размещает на земле печать, которая замедляет врагов и снижает их физическое сопротивление\nШтраф увеличивается со временем, а дополнительные такие же печати\nускоряют его рост",
-    "zhCN": "在地面布下符印，减缓敌人并降低其物理抗性\n减益随时间增强\n叠放相同符印会加快减益的增长"
+    "zhCN": "在地面布下符徽，减缓敌人并降低其物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长"
   },
   {
     "id": 27407,
@@ -7749,7 +7749,7 @@
     "jaJP": "地面に印を描き、敵の非物理耐性を低下させる\nこのペナルティは時間経過とともに増加し、追加の同じ印により\n上昇速度が加速する",
     "ptBR": "Coloca um sigilo no chão que reduz as resistências não físicas dos inimigos\nA penalidade aumenta com o tempo, e sigilos idênticos adicionais\nfazem com que ela aumente mais rápido",
     "ruRU": "Размещает на земле печать, которая снижает нефизические сопротивления врагов\nШтраф увеличивается со временем, а дополнительные такие же печати\nускоряют его рост",
-    "zhCN": "在地面布下符印，降低敌人的非物理抗性\n减益随时间增强\n叠放相同符印会加快减益的增长"
+    "zhCN": "在地面布下符徽，降低敌人的非物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长"
   },
   {
     "id": 27414,
@@ -7766,7 +7766,7 @@
     "jaJP": "地面に印を描き、敵の非物理耐性を低下させる\nこのペナルティは時間経過とともに増加し、追加の同じ印により\n上昇速度が加速する",
     "ptBR": "Coloca um sigilo no chão que reduz as resistências não físicas dos inimigos\nA penalidade aumenta com o tempo, e sigilos idênticos adicionais\nfazem com que ela aumente mais rápido",
     "ruRU": "Размещает на земле печать, которая снижает нефизические сопротивления врагов\nШтраф увеличивается со временем, а дополнительные такие же печати\nускоряют его рост",
-    "zhCN": "在地面布下符印，降低敌人的非物理抗性\n减益随时间增强\n叠放相同符印会加快减益的增长"
+    "zhCN": "在地面布下符徽，降低敌人的非物理抗性\n减益随时间增强\n叠放相同符徽会加快减益的增长"
   },
   {
     "id": 27415,
@@ -8021,7 +8021,7 @@
     "jaJP": "地面に印を描き、激しい爆発で\n負傷した敵の死を早める\nこの印は受ける物理ダメージを一定量増加させる\nこのペナルティは時間経過とともに増加し、追加の同じ印により\n上昇速度が加速する",
     "ptBR": "Coloca um sigilo no chão que acelera a morte\nde inimigos feridos em uma explosão violenta\nO sigilo também aumenta o dano físico recebido em uma quantidade fixa\nA penalidade aumenta com o tempo, e sigilos idênticos adicionais\nfazem com que ela aumente mais rápido",
     "ruRU": "Размещает на земле печать, ускоряющую смерть\nраненых врагов в мощном взрыве\nПечать также увеличивает получаемый физический урон на фиксированную величину\nШтраф увеличивается со временем, а дополнительные такие же печати\nускоряют его рост",
-    "zhCN": "在地面布下符印，使受伤敌人爆炸并加速死亡\n敌人受到的物理伤害额外增加固定数值\n减益随时间增强\n叠放相同符印会加快减益的增长"
+    "zhCN": "在地面布下符徽，使受伤敌人爆炸并加速死亡\n敌人受到的物理伤害额外增加固定数值\n减益随时间增强\n叠放相同符徽会加快减益的增长"
   },
   {
     "id": 27430,
@@ -8038,7 +8038,7 @@
     "jaJP": "地面に印を描き、激しい爆発で\n負傷した敵の死を早める\nこの印は受ける物理ダメージを一定量増加させる\nこのペナルティは時間経過とともに増加し、追加の同じ印により\n上昇速度が加速する",
     "ptBR": "Coloca um sigilo no chão que acelera a morte\nde inimigos feridos em uma explosão violenta\nO sigilo também aumenta o dano físico recebido em uma quantidade fixa\nA penalidade aumenta com o tempo, e sigilos idênticos adicionais\nfazem com que ela aumente mais rápido",
     "ruRU": "Размещает на земле печать, ускоряющую смерть\nраненых врагов в мощном взрыве\nПечать также увеличивает получаемый физический урон на фиксированную величину\nШтраф увеличивается со временем, а дополнительные такие же печати\nускоряют его рост",
-    "zhCN": "在地面布下符印，使受伤敌人爆炸并加速死亡\n敌人受到的物理伤害额外增加固定数值\n减益随时间增强\n叠放相同符印会加快减益的增长"
+    "zhCN": "在地面布下符徽，使受伤敌人爆炸并加速死亡\n敌人受到的物理伤害额外增加固定数值\n减益随时间增强\n叠放相同符徽会加快减益的增长"
   },
   {
     "id": 27431,
@@ -11523,7 +11523,7 @@
     "jaJP": "敵を攻撃し、近くの敵を狙う\n壊滅的な氷の嵐を召喚します  \n各嵐の枝は3回バウンドします  \n25レベルごとに1つの追加の枝  \n物理ダメージの100%%が冷気ダメージに変換されます",
     "ptBR": "Ataque um inimigo e convoque uma devastadora\ntempestade de gelo que busca inimigos próximos\nCada ramo da tempestade quica três vezes\nUm ramo adicional a cada 25 níveis\n100%% Dano Físico Convertido em Dano Frio",
     "ruRU": "Поражает врага и вызывает сокрушительную ледяную бурю,\nустремляющуюся к ближайшим противникам\nКаждая ветвь бури отскакивает трижды\nОдна дополнительная ветвь каждые 25 уровней\n100%% физического урона преобразуется в урон от холода",
-    "zhCN": "攻击敌人并召唤一场毁灭性的冰暴，\n攻击附近的敌人  \n每个暴风雪分支反弹三次  \n每 25 级增加一个额外的分支  \n100% 物理伤害转化为寒冷伤害"
+    "zhCN": "攻击敌人并召唤一场毁灭性的冰暴，\n冰暴会追寻附近的敌人  \n每个冰暴分支反弹三次  \n每 25 级增加一个额外的分支  \n100% 物理伤害转化为冰霜伤害"
   },
   {
     "id": 47636,
@@ -23626,7 +23626,7 @@
     "plPL": "ÿc@Feral Rage i Maul dziedziczą po 50% efektów drugiego.",
     "ptBR": "ÿc@Feral Rage e Maul herdam 50% dos efeitos um do outro.",
     "ruRU": "ÿc@'Дикое бешенство' и 'Терзание' наследуют по 50% эффектов друг друга.",
-    "zhCN": "ÿc@野性狂暴和槌击各自继承对方 50% 的效果",
+    "zhCN": "ÿc@野性狂暴和猛槌各自继承对方 50% 的效果",
     "zhTW": "ÿc@野性怒火和猛擊各自繼承對方50%的效果。"
   },
   {

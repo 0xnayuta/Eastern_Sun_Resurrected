@@ -28,7 +28,7 @@ skills.json,StrSkill0,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
 skills.json,StrSkill10,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,至命中值:,固定命中值：%+d
 skills.json,StrSkill33,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,敌人削弱%d%%,"造成 %d 点闪电伤害
 或
-造成目标当前生命值 %d%% 的闪电伤害"
+造成目标当前生命 %d%% 的闪电伤害"
 skills.json,AttSpeedplev,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,每等级攻击速度,%s：每等级 %+d%% 攻击速度
 skills.json,PoisLenplev,official_placeholder_divergence,warning,官方 zhCN 与 enUS 占位符不同，ESR 采用 enUS 格式,每等级毒素时间,%s：每等级 %+d%% 毒素时间
 skills.json,strSkillOver_2,missing_zhCN,warning,缺少 zhCN，将回退 enUS,,
