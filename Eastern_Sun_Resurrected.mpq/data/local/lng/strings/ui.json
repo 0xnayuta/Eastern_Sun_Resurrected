@@ -3023,7 +3023,7 @@
     "jaJP": "%sがこの世界に降り立ちました。ディアブロのしもべたちが強化されます。",
     "ptBR": "%s entrou em nosso mundo. Os lacaios de Diablo estão mais fortes.",
     "ruRU": "%s приходит в наш мир. Прислужники Диабло стали сильнее.",
-    "zhCN": "%s进入了我们的世界。迪亚波罗的爪牙变得更强了。"
+    "zhCN": "%s 进入了我们的世界。迪亚波罗的爪牙变得更强了。"
   },
   {
     "id": 3642,
@@ -3040,7 +3040,7 @@
     "jaJP": "%sがこの世界から立ち去りました。ディアブロのしもべたちが弱体化されます。",
     "ptBR": "%s saiu de nosso mundo. Os lacaios de Diablo estão mais fracos.",
     "ruRU": "%s покидает наш мир. Прислужники Диабло стали слабее.",
-    "zhCN": "%s离开了我们的世界。迪亚波罗的爪牙变得更弱了。"
+    "zhCN": "%s 离开了我们的世界。迪亚波罗的爪牙变得更弱了。"
   },
   {
     "id": 3643,
@@ -3193,7 +3193,7 @@
     "jaJP": "このゲームサーバーは、メンテナンスのため%d分後にダウンします。",
     "ptBR": "O servidor do jogo será desativado para manutenção em %d minutos.",
     "ruRU": "Сервер игры будет отключен для проведения профилактических работ через %d мин.",
-    "zhCN": "该服务器即将在%d分钟后关闭，以进行维护。"
+    "zhCN": "该服务器即将在 %d 分钟后关闭，以进行维护。"
   },
   {
     "id": 3652,
@@ -3618,7 +3618,7 @@
     "jaJP": "レベル8未満ではこのクエストを完了できません。レベル8以上で新しいゲームを作成するか、別のゲームに参加する必要があります。",
     "ptBR": "Você precisa estar no nível 8 para concluir esta missão. Você pode concluí-la entrando em outro jogo ou criando um novo quando estiver pelo menos no nível 8.",
     "ruRU": "Это задание могут выполнить только игроки не ниже 8-го уровня. Вы можете выполнить его, если создадите новую игру или присоединитесь к другой игре после достижения 8-го уровня.",
-    "zhCN": "你必须达到8级才能完成该任务。你可以在升至8级后创建一个新游戏，或者加入另一个游戏来完成它。"
+    "zhCN": "你必须达到 8 级才能完成该任务。你可以在升至 8 级后创建一个新游戏，或者加入另一个游戏来完成它。"
   },
   {
     "id": 3733,
@@ -5607,7 +5607,7 @@
     "jaJP": "両方のプレイヤーがレベル9以上でなければ",
     "ptBR": "Os jogadores precisam estar pelo menos no nível 9",
     "ruRU": "Оба игрока должны быть не ниже 9-го уровня,",
-    "zhCN": "两名玩家都必须至少达到9级"
+    "zhCN": "两名玩家都必须至少达到 9 级"
   },
   {
     "id": 4123,
@@ -6168,7 +6168,7 @@
     "jaJP": "レベル%dモンスターに対する: %d%%",
     "ptBR": "monstro de nível %d: %d%%",
     "ruRU": "по монстру %d-го уровня: %d%%",
-    "zhCN": "%d级怪物：%d%%"
+    "zhCN": "%d 级怪物：%d%%"
   },
   {
     "id": 4161,
@@ -6185,7 +6185,7 @@
     "jaJP": "レベル%dモンスターからの",
     "ptBR": "Chance média de que um monstro de nível %d",
     "ruRU": "Средняя вероятность, с которой монстр %d-го уровня",
-    "zhCN": "%d级怪物击中"
+    "zhCN": "%d 级怪物击中"
   },
   {
     "id": 4162,
@@ -6746,7 +6746,7 @@
     "jaJP": "Diablo II ヘルプ",
     "ptBR": "Ajuda de Diablo II",
     "ruRU": "Справка по Diablo II",
-    "zhCN": "《暗黑破坏神2》帮助"
+    "zhCN": "《暗黑破坏神 2》帮助"
   },
   {
     "id": 4199,
@@ -6865,7 +6865,7 @@
     "jaJP": "F1 - F8でマウスの右または左ボタンのスキルをキーに割り当てられます。",
     "ptBR": "Use F1-F8 para definir as habilidades do botão direito ou esquerdo do mouse",
     "ruRU": "Используйте F1-F8, чтобы назначить умения на кнопки мыши.",
-    "zhCN": "使用F1-F8来设置你的鼠标左右键技能"
+    "zhCN": "使用 F1-F8 来设置你的鼠标左右键技能"
   },
   {
     "id": 4206,
@@ -7188,7 +7188,7 @@
     "jaJP": "スキルタブ 1",
     "ptBR": "Aba de habilidades 1",
     "ruRU": "Вкладка умений 1",
-    "zhCN": "技能标签1"
+    "zhCN": "技能标签 1"
   },
   {
     "id": 4225,
@@ -7205,7 +7205,7 @@
     "jaJP": "スキルタブ 2",
     "ptBR": "Aba de habilidades 2",
     "ruRU": "Вкладка умений 2",
-    "zhCN": "技能标签2"
+    "zhCN": "技能标签 2"
   },
   {
     "id": 4226,
@@ -7222,7 +7222,7 @@
     "jaJP": "スキルタブ 3",
     "ptBR": "Aba de habilidades 3",
     "ruRU": "Вкладка умений 3",
-    "zhCN": "技能标签3"
+    "zhCN": "技能标签 3"
   },
   {
     "id": 4227,
@@ -7681,7 +7681,7 @@
     "jaJP": "レディー・%s",
     "ptBR": "Lady %s",
     "ruRU": "Леди %s",
-    "zhCN": "%s女爵"
+    "zhCN": "%s 女爵"
   },
   {
     "id": 5015,
@@ -7698,7 +7698,7 @@
     "jaJP": "ロード・%s",
     "ptBR": "Lorde %s",
     "ruRU": "Лорд %s",
-    "zhCN": "%s勋爵"
+    "zhCN": "%s 勋爵"
   },
   {
     "id": 5016,
@@ -7749,7 +7749,7 @@
     "jaJP": "死によって%dゴールドが失われた",
     "ptBR": "A morte cobra seu preço de %d de ouro",
     "ruRU": "Смерть забирает %d золота.",
-    "zhCN": "死神夺去了%d金币"
+    "zhCN": "死神夺去了 %d 金币"
   },
   {
     "id": 5095,
@@ -7800,7 +7800,7 @@
     "jaJP": "ゲーム終了まで残り%d秒",
     "ptBR": "%d segundos até o final do jogo",
     "ruRU": "%d сек. до конца игры.",
-    "zhCN": "%d秒后游戏结束"
+    "zhCN": "%d 秒后游戏结束"
   },
   {
     "id": 5098,
@@ -8004,7 +8004,7 @@
     "jaJP": "Diablo IIの終了",
     "ptBR": "Sair de Diablo II",
     "ruRU": "Выйти из игры",
-    "zhCN": "退出暗黑破坏神2"
+    "zhCN": "退出暗黑破坏神 2"
   },
   {
     "id": 5110,
@@ -8123,7 +8123,7 @@
     "jaJP": "TCP/IPゲーム",
     "ptBR": "Jogo TCP/IP",
     "ruRU": "Играть по TCP/IP",
-    "zhCN": "TCP/IP游戏"
+    "zhCN": "TCP/IP 游戏"
   },
   {
     "id": 5117,
@@ -8140,7 +8140,7 @@
     "jaJP": "TCP/IPオプション",
     "ptBR": "Opções TCP/IP",
     "ruRU": "Настройки TCP/IP",
-    "zhCN": "TCP/IP选项"
+    "zhCN": "TCP/IP 选项"
   },
   {
     "id": 5118,
@@ -8191,7 +8191,7 @@
     "jaJP": "参加するゲームのホストのIPアドレスを入力してください",
     "ptBR": "Insira o endereço IP do host para entrar no jogo",
     "ruRU": "Введите IP-адрес хоста, чтобы присоединиться к игре.",
-    "zhCN": "输入主机IP地址以加入游戏"
+    "zhCN": "输入主机 IP 地址以加入游戏"
   },
   {
     "id": 5121,
@@ -8208,7 +8208,7 @@
     "jaJP": "あなたのIPアドレス: ",
     "ptBR": "Seu endereço IP é: ",
     "ruRU": "Ваш IP-адрес: ",
-    "zhCN": "你的IP地址为："
+    "zhCN": "你的 IP 地址为："
   },
   {
     "id": 5122,
@@ -8225,7 +8225,7 @@
     "jaJP": "「ゲームをホストする」をクリックすると、あなたのPCがホストとなってゲームを作成します。他のプレイヤーがあなたのPCに接続するには、あなたのIPアドレスを入力する必要があります。ホスト形式のゲームではローカルに保存されたキャラクターのみを使用できます。",
     "ptBR": "Clique em \"Hospedar jogo\" para tornar seu computador o host de um jogo. Outros jogadores precisarão digitar seu endereço de IP para se conectar ao seu computador. Somente personagens armazenados localmente podem ser usados em um jogo hospedado.",
     "ruRU": "Нажмите «Создать игру», чтобы сделать ваш компьютер хостом игры. Другие игроки должны ввести ваш IP-адрес, чтобы подключиться к вашему компьютеру. В игре по локальной сети доступны только локально сохраненные персонажи.",
-    "zhCN": "点击“主机游戏”使你的计算机成为游戏的主机。其他玩家必须输入你的IP地址才能连接到你的电脑。只有本地存储的游戏角色才能在有主机的游戏中玩。"
+    "zhCN": "点击“主机游戏”使你的计算机成为游戏的主机。其他玩家必须输入你的 IP 地址才能连接到你的电脑。只有本地存储的游戏角色才能在有主机的游戏中玩。"
   },
   {
     "id": 5123,
@@ -8242,7 +8242,7 @@
     "jaJP": "「ゲームに参加する」をクリックすると、ホストPCのIPアドレスを入力する画面が表示されます。ホスト形式のゲームではローカルに保存されたキャラクターのみを使用できます。",
     "ptBR": "Clique em \"Entrar em um jogo\" e insira o endereço IP do computador host. Somente personagens armazenados localmente podem ser usados em um jogo hospedado.",
     "ruRU": "Нажмите «Присоединиться» и введите IP-адрес хоста. В игре по локальной сети доступны только локально сохраненные персонажи.",
-    "zhCN": "点击“加入游戏”，输入主机的IP地址。只有本地存储的游戏角色才能在有主机的游戏中玩。"
+    "zhCN": "点击“加入游戏”，输入主机的 IP 地址。只有本地存储的游戏角色才能在有主机的游戏中玩。"
   },
   {
     "id": 5124,
@@ -8259,7 +8259,7 @@
     "jaJP": "正しいTCP/IPアドレスを検出できません。",
     "ptBR": "Não é possível detectar um endereço TCP/IP válido.",
     "ruRU": "Неправильный адрес TCP/IP.",
-    "zhCN": "检测不到有效的TCP/IP地址"
+    "zhCN": "检测不到有效的 TCP/IP 地址"
   },
   {
     "id": 5125,
@@ -9007,7 +9007,7 @@
     "jaJP": "以下のディスクを挿入してください:",
     "ptBR": "Insira o disco de Diablo II",
     "ruRU": "Пожалуйста, вставьте CD-диск",
-    "zhCN": "请插入《暗黑破坏神2》"
+    "zhCN": "请插入《暗黑破坏神 2》"
   },
   {
     "id": 5169,
@@ -9211,7 +9211,7 @@
     "jaJP": "このアカウントは存在していません。90日間このアカウントでBattle.netにログインしていなかった場合は、「新規アカウントの作成」を選択して新しいアカウント名とパスワードを入力してください。",
     "ptBR": "Essa conta não existe. Caso não tenha acessado o Battle.net com essa conta por 90 dias, selecione \"Criar nova conta\" para escolher um novo nome e senha.",
     "ruRU": "Этой учетной записи не существует. Если вы не заходили в Battle.net в течение 90 дней, нажмите «Создать учетную запись», чтобы выбрать новые название и пароль.",
-    "zhCN": "该账号不存在。如果你在90天内未使用该账号登录过战网，请使用“创建新账号”选择一个新的名称和密码。"
+    "zhCN": "该账号不存在。如果你在 90 天内未使用该账号登录过战网，请使用“创建新账号”选择一个新的名称和密码。"
   },
   {
     "id": 5209,
@@ -9347,7 +9347,7 @@
     "jaJP": "アカウント名は2文字以上である必要があります。",
     "ptBR": "O nome da conta precisa ter no mínimo 2 caracteres.",
     "ruRU": "Название учетной записи должно состоять не менее чем из двух символов.",
-    "zhCN": "账号名称不能少于2个字符。"
+    "zhCN": "账号名称不能少于 2 个字符。"
   },
   {
     "id": 5217,
@@ -9364,7 +9364,7 @@
     "jaJP": "アカウント名は15文字以内に収めてください。",
     "ptBR": "O nome da conta não pode exceder 15 caracteres.",
     "ruRU": "Название учетной записи должно состоять не более чем из 15 символов.",
-    "zhCN": "账号名称不能超过15个字符。"
+    "zhCN": "账号名称不能超过 15 个字符。"
   },
   {
     "id": 5218,
@@ -9398,7 +9398,7 @@
     "jaJP": "パスワードは1文字以上である必要があります。",
     "ptBR": "A senha precisa ter no mínimo 1 caractere.",
     "ruRU": "Пароль должен состоять минимум из 1 знака.",
-    "zhCN": "密码必须至少1个字符。"
+    "zhCN": "密码必须至少 1 个字符。"
   },
   {
     "id": 5220,
@@ -9415,7 +9415,7 @@
     "jaJP": "パスワードは15文字以内に収めてください。",
     "ptBR": "A senha não pode exceder 15 caracteres.",
     "ruRU": "Пароль не может содержать больше 15 знаков.",
-    "zhCN": "密码不能超过15个字符。"
+    "zhCN": "密码不能超过 15 个字符。"
   },
   {
     "id": 5221,
@@ -9551,7 +9551,7 @@
     "jaJP": "注意: 一定期間ログインを行わなかったアカウントは削除されます。新規アカウントを作成した際は、作成から48時間の間に合計2時間以上Battle.netにログインする必要があります。",
     "ptBR": "Contas inativas são excluídas regularmente. Se criar uma nova conta, você precisará manter a conexão com o Battle.net por tempo suficiente, seja em uma sessão ou em várias, para acumular 2 horas nas primeiras 48 horas.",
     "ruRU": "Обратите внимание на то, что неактивные учетные записи регулярно удаляются. Если вы создаете новую учетную запись, то в первые 48 часов вы должны оставаться в Battle.net суммарно не менее двух часов в течение одной либо нескольких игровых сессий.",
-    "zhCN": "请注意，不活跃的账号会被定期删除。如果你创建了一个新账号，你必须在首个48小时内登录战网累计2小时（单次登录2小时或多次登录时段相加总共达到2小时）。"
+    "zhCN": "请注意，不活跃的账号会被定期删除。如果你创建了一个新账号，你必须在首个 48 小时内登录战网累计 2 小时（单次登录 2 小时或多次登录时段相加总共达到 2 小时）。"
   },
   {
     "id": 5229,
@@ -9568,7 +9568,7 @@
     "jaJP": "以降は90日間ごとに一度でもこのアカウントでログインを行う限り、永続してこのアカウントをお使いいただけます。",
     "ptBR": "Depois disso, a conta se tornará permanente desde que você continue a se conectar uma vez a cada 90 dias.",
     "ruRU": "После этого ваша учетная запись станет постоянной при условии, что вы заходите в нее не реже одного раза в 90 дней.",
-    "zhCN": "在这之后，你的账号就会成为永久账号，只要你保持每90天内登录一次。"
+    "zhCN": "在这之后，你的账号就会成为永久账号，只要你保持每 90 天内登录一次。"
   },
   {
     "id": 5230,
@@ -9959,7 +9959,7 @@
     "jaJP": "注意: 一定期間プレイされなかったキャラクターは削除されます。新キャラクターを作成した際は、作成から48時間の間に合計2時間以上プレイする必要があります。",
     "ptBR": "Personagens inativos são excluídos regularmente. Você precisa jogar com um novo personagem por pelo menos 2 horas nas primeiras 48 horas.",
     "ruRU": "Обратите внимание: неактивные персонажи регулярно удаляются. В течение 48 часов после создания нового персонажа вы должны играть им не менее 2 часов.",
-    "zhCN": "请注意，不活跃的角色会被定期删除。你必须在首个48小时内玩一个新角色至少2小时。"
+    "zhCN": "请注意，不活跃的角色会被定期删除。你必须在首个 48 小时内玩一个新角色至少 2 小时。"
   },
   {
     "id": 5277,
@@ -9976,7 +9976,7 @@
     "jaJP": "以降は、90日間ごとに一度プレイを行わないとキャラクターが削除されるためご注意ください。",
     "ptBR": "Depois disso, seu personagem poderá ser excluído se você não utilizá-lo pelo menos uma vez a cada 90 dias.",
     "ruRU": "После этого персонаж может быть удален, если вы будете играть им реже, чем раз в 90 суток.",
-    "zhCN": "在这之后，如果你每隔90天未能玩该角色至少一次，你的角色会被删除。"
+    "zhCN": "在这之后，如果你每隔 90 天未能玩该角色至少一次，你的角色会被删除。"
   },
   {
     "id": 5278,
@@ -9993,7 +9993,7 @@
     "jaJP": "最終プレイ: %d日前",
     "ptBR": "Utilizado %d dias atrás",
     "ruRU": "В последний вы играли этим персонажем %d дн. назад",
-    "zhCN": "%d天前玩过"
+    "zhCN": "%d 天前玩过"
   },
   {
     "id": 5279,
@@ -10044,7 +10044,7 @@
     "jaJP": "%d日以内にプレイしないと",
     "ptBR": "Utilize em até %d dias",
     "ruRU": "Поиграйте этим персонажем в ближайшие %d дн.,",
-    "zhCN": "%d天内玩一次"
+    "zhCN": "%d 天内玩一次"
   },
   {
     "id": 5282,
@@ -11421,7 +11421,7 @@
     "jaJP": "ベータ版にはありません。",
     "ptBR": "Não está no beta.",
     "ruRU": "Недоступно в бета-версии.",
-    "zhCN": "不在BETA中"
+    "zhCN": "不在 BETA 中"
   },
   {
     "id": 5389,
@@ -11489,7 +11489,7 @@
     "jaJP": "現在のラダー・シーズンは%d分%秒後に終わります。シーズンが終わると現在の共有保管箱内のアイテムが削除されますのでご注意下さい。",
     "ptBR": "A temporada de competição atual termina em %d minutos e %d segundos.  Todos os itens remanescentes das abas de baú compartilhado da temporada de competição anterior serão excluídos.",
     "ruRU": "Текущий рейтинговый сезон завершится через %d мин. и %d сек. Все предметы, оставшиеся на вкладках общего тайника предыдущего сезона, будут удалены.",
-    "zhCN": "当前天梯赛季将于%d分%d秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
+    "zhCN": "当前天梯赛季将于 %d 分 %d 秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
   },
   {
     "id": 5393,
@@ -11506,7 +11506,7 @@
     "jaJP": "%d分%d秒後、現在のラダー・シーズンが終わり、このサーバーは自動的にシャットダウンされます。",
     "ptBR": "Este reino será desativado quando a temporada de competição atual terminar em %d minutos e %d segundos.",
     "ruRU": "Данный игровой мир прекратит работу, после того как текущий рейтинговый сезон завершится через %d мин. и %d сек.",
-    "zhCN": "当前天梯赛季将于%d分%d秒后结束，届时该服务器将被关闭。"
+    "zhCN": "当前天梯赛季将于 %d 分 %d 秒后结束，届时该服务器将被关闭。"
   },
   {
     "id": 5394,
@@ -11778,7 +11778,7 @@
     "jaJP": "%sの",
     "ptBR": "de %s",
     "ruRU": "<%s>",
-    "zhCN": "%s的"
+    "zhCN": "%s 的"
   },
   {
     "id": 10088,
@@ -11795,7 +11795,7 @@
     "jaJP": "%sの",
     "ptBR": "de %s",
     "ruRU": "<%s>",
-    "zhCN": "%s的"
+    "zhCN": "%s 的"
   },
   {
     "id": 10089,
@@ -12033,7 +12033,7 @@
     "jaJP": "%0からの攻撃命中率（平均）: %1%%",
     "ptBR": "Chance média de que %s acertará você: %d%%",
     "ruRU": "Средняя вероятность того, что %s попадет по вам: %d%%",
-    "zhCN": "%s会击中你的平均几率：%d%%"
+    "zhCN": "%s 会击中你的平均几率：%d%%"
   },
   {
     "id": 10105,
@@ -12050,7 +12050,7 @@
     "jaJP": "ブロック確率: %0%%\n%1からの攻撃命中率（平均）: %2%%",
     "ptBR": "Chance de bloqueio: %d%%\nChance média de que %s acertará você: %d%%",
     "ruRU": "Вероятность блока: %d%%\nСредняя вероятность того, что %s попадет по вам: %d%%",
-    "zhCN": "格挡几率：%d%%\n%s会击中你的平均几率：%d%%"
+    "zhCN": "格挡几率：%d%%\n%s 会击中你的平均几率：%d%%"
   },
   {
     "id": 10106,
@@ -12067,7 +12067,7 @@
     "jaJP": "%sがあなたに自分の遺体を漁ることを許可しました。",
     "ptBR": "%s permite o saque do próprio cadáver por você.",
     "ruRU": "%s разрешает вам обыскивать свой труп.",
-    "zhCN": "%s允许你拾取他们的残骸。"
+    "zhCN": "%s 允许你拾取他们的残骸。"
   },
   {
     "id": 10107,
@@ -12084,7 +12084,7 @@
     "jaJP": "%sがあなたに自分の遺体を漁ることを許可しました。",
     "ptBR": "%s permite o saque do próprio cadáver por você.",
     "ruRU": "%s разрешает вам обыскивать свой труп.",
-    "zhCN": "%s允许你拾取他们的残骸。"
+    "zhCN": "%s 允许你拾取他们的残骸。"
   },
   {
     "id": 10108,
@@ -12101,7 +12101,7 @@
     "jaJP": "%sがあなたが自分の遺体を漁ることを禁止しました。",
     "ptBR": "%s não permite mais que o próprio cadáver seja acessado por você.",
     "ruRU": "%s запрещает вам обыскивать свой труп.",
-    "zhCN": "%s不再允许你拾取他们的残骸。"
+    "zhCN": "%s 不再允许你拾取他们的残骸。"
   },
   {
     "id": 10109,
@@ -12118,7 +12118,7 @@
     "jaJP": "%sがあなたが自分の遺体を漁ることを禁止しました。",
     "ptBR": "%s não permite mais que o próprio cadáver seja acessado por você.",
     "ruRU": "%s запрещает вам обыскивать свой труп.",
-    "zhCN": "%s不再允许你拾取他们的残骸。"
+    "zhCN": "%s 不再允许你拾取他们的残骸。"
   },
   {
     "id": 10110,
@@ -12152,7 +12152,7 @@
     "jaJP": "%sはあなたに敵対の構えを取っていますが、あなたは友好的です。",
     "ptBR": "%s está hostil com você, mas você está amigável.",
     "ruRU": "%s враждебно относится к вам, но вы, наоборот, дружелюбны.",
-    "zhCN": "%s对你处于敌对状态，但你对他们还是友好状态。"
+    "zhCN": "%s 对你处于敌对状态，但你对他们还是友好状态。"
   },
   {
     "id": 10112,
@@ -12169,7 +12169,7 @@
     "jaJP": "%sはあなたに敵対の構えを取っていますが、あなたは友好的です。",
     "ptBR": "%s está hostil com você, mas você está amigável.",
     "ruRU": "%s враждебно относится к вам, но вы, наоборот, дружелюбны.",
-    "zhCN": "%s对你处于敌对状态，但你对他们还是友好状态。"
+    "zhCN": "%s 对你处于敌对状态，但你对他们还是友好状态。"
   },
   {
     "id": 10113,
@@ -12186,7 +12186,7 @@
     "jaJP": "%sはあなたに友好的ですが、あなたは敵対の構えを取っています。",
     "ptBR": "%s está amigável com você, mas você está hostil.",
     "ruRU": "%s дружелюбно относится к вам, а вы, наоборот, враждебны.",
-    "zhCN": "%s对你处于友好状态，但你对他们还是敌对状态。"
+    "zhCN": "%s 对你处于友好状态，但你对他们还是敌对状态。"
   },
   {
     "id": 10114,
@@ -12203,7 +12203,7 @@
     "jaJP": "%sはあなたに友好的ですが、あなたは敵対の構えを取っています。",
     "ptBR": "%s está amigável com você, mas você está hostil.",
     "ruRU": "%s дружелюбно относится к вам, а вы, наоборот, враждебны.",
-    "zhCN": "%s对你处于友好状态，但你对他们还是敌对状态。"
+    "zhCN": "%s 对你处于友好状态，但你对他们还是敌对状态。"
   },
   {
     "id": 10115,
@@ -12254,7 +12254,7 @@
     "jaJP": "%sはあなたの遺体を漁れますが、あなたは相手の遺体を漁れません。",
     "ptBR": "%s pode saquear o seu cadáver, mas não permite que você faça o mesmo.",
     "ruRU": "%s может обыскивать ваш труп, но не позволяет обыскивать свой.",
-    "zhCN": "%s可以拾取你的残骸，但你无法拾取他们的。"
+    "zhCN": "%s 可以拾取你的残骸，但你无法拾取他们的。"
   },
   {
     "id": 10118,
@@ -12271,7 +12271,7 @@
     "jaJP": "%sはあなたの遺体を漁れますが、あなたは相手の遺体を漁れません。",
     "ptBR": "%s pode saquear o seu cadáver, mas não permite que você faça o mesmo.",
     "ruRU": "%s может обыскивать ваш труп, но не позволяет обыскивать свой.",
-    "zhCN": "%s可以拾取你的残骸，但你无法拾取他们的。"
+    "zhCN": "%s 可以拾取你的残骸，但你无法拾取他们的。"
   },
   {
     "id": 10119,
@@ -12288,7 +12288,7 @@
     "jaJP": "%sはあなたの遺体を漁れませんが、あなたは相手の遺体を漁れます。",
     "ptBR": "%s não pode saquear o seu cadáver, mas permite o saque do próprio.",
     "ruRU": "%s не может обыскивать ваш труп, но позволяет обыскивать свой.",
-    "zhCN": "%s无法拾取你的残骸，但你可以拾取他们的。"
+    "zhCN": "%s 无法拾取你的残骸，但你可以拾取他们的。"
   },
   {
     "id": 10120,
@@ -12305,7 +12305,7 @@
     "jaJP": "%sはあなたの遺体を漁れませんが、あなたは相手の遺体を漁れます。",
     "ptBR": "%s não pode saquear o seu cadáver, mas permite o saque do próprio.",
     "ruRU": "%s не может обыскивать ваш труп, но позволяет обыскивать свой.",
-    "zhCN": "%s无法拾取你的残骸，但你可以拾取他们的。"
+    "zhCN": "%s 无法拾取你的残骸，但你可以拾取他们的。"
   },
   {
     "id": 10121,
@@ -12509,7 +12509,7 @@
     "jaJP": "ヨルダンの石が%d個商人に売却されました",
     "ptBR": "%d Pedras de Jordan vendidas a comerciantes",
     "ruRU": "Продано Иордановых камней торговцам: %d",
-    "zhCN": "%d枚乔丹之石已出售给商人"
+    "zhCN": "%d 枚乔丹之石已出售给商人"
   },
   {
     "id": 11005,
@@ -12662,7 +12662,7 @@
     "jaJP": "参加するゲームのホストのIPアドレスを入力してください",
     "ptBR": "Insira o endereço IP do host para entrar no jogo",
     "ruRU": "Введите IP-адрес хоста, чтобы присоединиться к игре.",
-    "zhCN": "输入主机IP地址以加入游戏"
+    "zhCN": "输入主机 IP 地址以加入游戏"
   },
   {
     "id": 11049,
@@ -12934,7 +12934,7 @@
     "jaJP": "レルムサーバーに接続できませんでした。選択されたレルムが利用不可能であるか、お客様のインターネット接続に問題が発生している可能性があります。インターネット接続の状態および、お使いのファイアウォールでポート6112が開放されているかをご確認ください。",
     "ptBR": "Não é possível conectar Diablo II ao servidor do reino. O reino selecionado pode estar indisponível ou você pode estar com problemas de conectividade. Verifique se sua conexão com a Internet está funcionando e/ou se o firewall tem a porta 6112 aberta.",
     "ruRU": "Diablo II не удалось подключиться к серверу игрового мира. Возможно, этот игровой мир недоступен или у вас проблемы с интернет-соединением. Проверьте, что ваше соединение стабильно и в вашем брандмауэре разрешен порт 6112.",
-    "zhCN": "《暗黑破坏神2》无法连接到该服务器。你选择的服务器不可用，或者你遇到了连接问题。请确认你的网络连接正常，以及（或者）你的防火墙已打开6112端口。"
+    "zhCN": "《暗黑破坏神 2》无法连接到该服务器。你选择的服务器不可用，或者你遇到了连接问题。请确认你的网络连接正常，以及（或者）你的防火墙已打开 6112 端口。"
   },
   {
     "id": 11067,
@@ -12968,7 +12968,7 @@
     "jaJP": "所有できるキャラクターは24体までです。",
     "ptBR": "Você só pode ter 24 personagens.",
     "ruRU": "Можно создать не больше 24 персонажей.",
-    "zhCN": "你最多只能拥有24个游戏角色。"
+    "zhCN": "你最多只能拥有 24 个游戏角色。"
   },
   {
     "id": 11069,
@@ -13172,7 +13172,7 @@
     "jaJP": "メールアドレスを入力して登録すると、パスワードを紛失したアカウントの復元などの追加機能が利用可能になります。詳しくはwww.battle.net/email-addressをご確認ください。",
     "ptBR": "Inserir seu e-mail ativará recursos adicionais, como a capacidade de recuperar sua conta caso você esqueça a senha. Acesse www.battle.net/email-address para obter mais informações.",
     "ruRU": "Электронный адрес откроет доступ к новым функциям, таким как возможность восстановления учетной записи, если вы забудете пароль. Подробнее на www.battle.net/email-address.",
-    "zhCN": "输入你的电子邮箱地址将会开启额外功能，例如忘记密码时可以利用邮箱找回账号。访问www.battle.net/email-address了解更多信息。"
+    "zhCN": "输入你的电子邮箱地址将会开启额外功能，例如忘记密码时可以利用邮箱找回账号。访问 www.battle.net/email-address 了解更多信息。"
   },
   {
     "id": 11095,
@@ -13801,7 +13801,7 @@
     "jaJP": "有効期限の失効: %d日後",
     "ptBR": "Expira em %d dias",
     "ruRU": "Срок действия истекает через %d дн.",
-    "zhCN": "%d天后过期"
+    "zhCN": "%d 天后过期"
   },
   {
     "id": 11134,
@@ -13835,7 +13835,7 @@
     "jaJP": "「Diablo II」のキャラクターは、一定期間プレイしないでいると有効期限が失われて使用できなくなります。新たに作成されたキャラクターの有効期限は最後のプレイから10日間です。その後、合計2時間以上プレイすることで、有効期限が最後のプレイから3ヶ月間に延長されます。",
     "ptBR": "É necessário jogar com um personagem de Diablo II para evitar que ele expire. Quando você cria um personagem, ele expira 10 dias depois da última utilização. Depois de jogar com esse personagem por 2 horas ou mais, ele não expirará até 3 meses após a última utilização no jogo.",
     "ruRU": "Если за персонажа Diablo II не играть, его срок действия истечет. Когда вы впервые создаете персонажа, срок его действия истекает через 10 дней после последнего входа в игру. После того как вы поиграли не менее двух часов, срок действия увеличивается до трех месяцев с последнего входа в игру.",
-    "zhCN": "《暗黑破坏神2》角色必须在游戏中使用，否则它将最终失效。当你首次创建角色时，该角色会在上一次游戏结束10天后失效。如果该角色被玩了两个小时或更长时间后，它的有效期会延长至上一次游戏结束后的三个月。"
+    "zhCN": "《暗黑破坏神 2》角色必须在游戏中使用，否则它将最终失效。当你首次创建角色时，该角色会在上一次游戏结束 10 天后失效。如果该角色被玩了两个小时或更长时间后，它的有效期会延长至上一次游戏结束后的三个月。"
   },
   {
     "id": 11144,
@@ -13954,7 +13954,7 @@
     "jaJP": "%sがミュートされました。",
     "ptBR": "%s foi ignorado.",
     "ruRU": "Вы игнорируете сообщения от игрока %s.",
-    "zhCN": "%s已被屏蔽。"
+    "zhCN": "%s 已被屏蔽。"
   },
   {
     "id": 11172,
@@ -13971,7 +13971,7 @@
     "jaJP": "%sをミュートできませんでした",
     "ptBR": "Não é possível ignorar %s",
     "ruRU": "Вы не можете игнорировать сообщения от игрока %s.",
-    "zhCN": "无法屏蔽%s。"
+    "zhCN": "无法屏蔽 %s。"
   },
   {
     "id": 11173,
@@ -13988,7 +13988,7 @@
     "jaJP": "%sがミュート解除されました。",
     "ptBR": "%s não é mais ignorado.",
     "ruRU": "Вы перестали игнорировать сообщения от игрока %s.",
-    "zhCN": "%s已被解除屏蔽。"
+    "zhCN": "%s 已被解除屏蔽。"
   },
   {
     "id": 11174,
@@ -14005,7 +14005,7 @@
     "jaJP": "%sは現在ミュートされていません。",
     "ptBR": "%s não é ignorado no momento.",
     "ruRU": "Вы не игнорируете сообщения от игрока %s.",
-    "zhCN": "%s当前不再被屏蔽。"
+    "zhCN": "%s 当前不再被屏蔽。"
   },
   {
     "id": 11175,
@@ -15025,7 +15025,7 @@
     "jaJP": "%sを蘇生: %d",
     "ptBR": "Ressuscitar %s: %d",
     "ruRU": "Воскресить наемника (%s): %d",
-    "zhCN": "复活%s：%d"
+    "zhCN": "复活 %s：%d"
   },
   {
     "id": 22728,
@@ -15127,7 +15127,7 @@
     "jaJP": "OKをクリックすると「Diablo II」オリジナル版のキャラクターを「Diablo II」拡張版で使用できるキャラクターに変換します。",
     "ptBR": "CLIQUE EM OK PARA CONVERTER SEU PERSONAGEM ORIGINAL DE DIABLO II PARA A EXPANSÃO.",
     "ruRU": "НАЖМИТЕ «OK», ЧТОБЫ ПЕРЕНЕСТИ СВОЕГО ПЕРСОНАЖА ИЗ ОРИГИНАЛЬНОЙ ВЕРСИИ DIABLO II ДЛЯ ИГРЫ В ДОПОЛНЕНИЕ.",
-    "zhCN": "点击将你的《暗黑破坏神2》原版角色转换到扩展包游戏里使用。"
+    "zhCN": "点击将你的《暗黑破坏神 2》原版角色转换到扩展包游戏里使用。"
   },
   {
     "id": 22734,
@@ -15144,7 +15144,7 @@
     "jaJP": "注意:\n拡張版キャラクターに変換するとオリジナル版のゲームでは使用できなくなります。",
     "ptBR": "Aviso:  Depois de converter um personagem para a expansão, você não poderá usá-lo em jogos originais de Diablo II.",
     "ruRU": "Внимание: перенеся персонажа в дополнение, вы не сможете играть им в оригинальной Diablo II.",
-    "zhCN": "警告：将角色转换到扩展包后，就无法在暗黑破坏神2原版游戏里游戏。"
+    "zhCN": "警告：将角色转换到扩展包后，就无法在暗黑破坏神 2 原版游戏里游戏。"
   },
   {
     "id": 22735,
@@ -15399,7 +15399,7 @@
     "jaJP": "力尽きてしまった\nEscで復活。",
     "ptBR": "Você morreu\nPressione ESC para continuar.",
     "ruRU": "Вы умерли.\nНажмите ESC, чтобы продолжить.",
-    "zhCN": "你挂了\n按ESC继续"
+    "zhCN": "你挂了\n按 ESC 继续"
   },
   {
     "id": 22903,
@@ -15535,7 +15535,7 @@
     "jaJP": "NPCの会話",
     "ptBR": "FALA DE PNJ",
     "ruRU": "РЕЧЬ NPC",
-    "zhCN": "NPC语音"
+    "zhCN": "NPC 语音"
   },
   {
     "id": 22914,
@@ -15586,7 +15586,7 @@
     "jaJP": "NPCの会話",
     "ptBR": "Fala de PNJ",
     "ruRU": "Речь NPC",
-    "zhCN": "NPC语音"
+    "zhCN": "NPC 语音"
   },
   {
     "id": 22917,
@@ -16385,7 +16385,7 @@
     "jaJP": "Shift長押しで比較",
     "ptBR": "Segure Shift para comparar",
     "ruRU": "Зажмите Shift, чтобы сравнить.",
-    "zhCN": "按住SHIFT进行对比"
+    "zhCN": "按住 SHIFT 进行对比"
   },
   {
     "id": 22964,
@@ -17405,7 +17405,7 @@
     "jaJP": "右クリックでライフの基本値が20増加",
     "ptBR": "Clique com o botão direito para adicionar 20 pontos de vida permanentemente",
     "ruRU": "Щелкните ПКМ, чтобы добавить 20 ед. здоровья.",
-    "zhCN": "右键点击永久添加20点到生命值"
+    "zhCN": "右键点击永久添加 20 点到生命值"
   },
   {
     "id": 23999,
@@ -18051,7 +18051,7 @@
     "jaJP": "HDR設定",
     "ptBR": "Calibração HDR",
     "ruRU": "Калибровка HDR",
-    "zhCN": "HDR校准"
+    "zhCN": "HDR 校准"
   },
   {
     "id": 24040,
@@ -18408,7 +18408,7 @@
     "jaJP": "現在のラダーでプレイして、レベル99を目指した競争に参加します。",
     "ptBR": "Jogue na competição atual e entre na corrida para chegar ao nível 99.",
     "ruRU": "Играйте в рейтинговом режиме и соревнуйтесь с другими в достижении 99-го уровня.",
-    "zhCN": "在当前天梯中游戏，加入速升99级竞速赛。"
+    "zhCN": "在当前天梯中游戏，加入速升 99 级竞速赛。"
   },
   {
     "id": 24066,
@@ -18544,7 +18544,7 @@
     "jaJP": "「Lord of Destruction」以前の「Diablo II」\nオリジナル版をプレイします。\n初めてのプレイヤーにはお勧めしません。",
     "ptBR": "Curta a experiência original de Diablo II antes de Lord of Destruction. Não recomendado para novos jogadores.",
     "ruRU": "Играйте в Diablo II без дополнения Lord of Destruction. Не рекомендуется для начинающих игроков.",
-    "zhCN": "体验《毁灭之王》之前的《暗黑破坏神2》原版游戏。不推荐给新玩家。"
+    "zhCN": "体验《毁灭之王》之前的《暗黑破坏神 2》原版游戏。不推荐给新玩家。"
   },
   {
     "id": 24074,
@@ -18646,7 +18646,7 @@
     "jaJP": "NPC会話の字幕",
     "ptBR": "Legendas de saudações de PNJ",
     "ruRU": "Субтитры приветствий NPC",
-    "zhCN": "NPC打招呼字幕"
+    "zhCN": "NPC 打招呼字幕"
   },
   {
     "id": 26012,
@@ -18663,7 +18663,7 @@
     "jaJP": "%sが発言: %s",
     "ptBR": "%s diz: %s",
     "ruRU": "%s говорит: %s",
-    "zhCN": "%s说：%s"
+    "zhCN": "%s 说：%s"
   },
   {
     "id": 26065,
@@ -18765,7 +18765,7 @@
     "jaJP": "%sがチャンネル「%s」に参加しました",
     "ptBR": "%s entrou no canal: %s",
     "ruRU": "%s подключается к каналу: %s",
-    "zhCN": "%s加入了频道：%s"
+    "zhCN": "%s 加入了频道：%s"
   },
   {
     "id": 26072,
@@ -18782,7 +18782,7 @@
     "jaJP": "%sがチャンネル「%s」を退出しました",
     "ptBR": "%s saiu do canal: %s",
     "ruRU": "%s покидает канал: %s",
-    "zhCN": "%s离开了频道：%s"
+    "zhCN": "%s 离开了频道：%s"
   },
   {
     "id": 26073,
@@ -19632,7 +19632,7 @@
     "jaJP": "オリジナル版\n\n拡張版「Lord of Destruction」が\n収録されていないDiablo IIをプレイします。",
     "ptBR": "Pré-expansão\n\nJogue a versão padrão de Diablo II sem\na expansão Lord of Destruction.",
     "ruRU": "Режим без дополнения\n\nИграйте в стандартную версию Diablo II\nбез дополнения Lord of Destruction.",
-    "zhCN": "无扩展包\n\n体验无《毁灭之王》扩展包\n的标准版《暗黑破坏神2》"
+    "zhCN": "无扩展包\n\n体验无《毁灭之王》扩展包\n的标准版《暗黑破坏神 2》"
   },
   {
     "id": 26148,
@@ -20091,7 +20091,7 @@
     "jaJP": "Shiftを押し続けて比較",
     "ptBR": "Segure Shift para comparar",
     "ruRU": "Зажмите Shift, чтобы сравнить.",
-    "zhCN": "按住Shift进行比较"
+    "zhCN": "按住 Shift 进行比较"
   },
   {
     "id": 26176,
@@ -20397,7 +20397,7 @@
     "jaJP": "%d/%dを表示中",
     "ptBR": "Exibindo %d/%d",
     "ruRU": "Просмотр %d/%d",
-    "zhCN": "正在查看%d/%d"
+    "zhCN": "正在查看 %d/%d"
   },
   {
     "id": 26314,
@@ -20414,7 +20414,7 @@
     "jaJP": "名前は2文字以上である必要があります。",
     "ptBR": "O nome precisa ter no mínimo 2 caracteres.",
     "ruRU": "Название должно состоять не менее чем из 2 символов.",
-    "zhCN": "名称不能少于2个字符。"
+    "zhCN": "名称不能少于 2 个字符。"
   },
   {
     "id": 26315,
@@ -20635,7 +20635,7 @@
     "jaJP": "IPアドレス",
     "ptBR": "Endereço IP",
     "ruRU": "IP-адрес",
-    "zhCN": "IP地址"
+    "zhCN": "IP 地址"
   },
   {
     "id": 26329,
@@ -20958,7 +20958,7 @@
     "jaJP": "過去30日間、オンライン状態になっていません。オンライン状態でゲームを起動してログイン規約をご確認ください。",
     "ptBR": "Você não ficou online nenhuma vez nos últimos 30 dias. Abra o jogo enquanto estiver online para verificar se há acordos de login.",
     "ruRU": "Вы не заходили в сеть в течение 30 дней. Запустите игру, подключившись к сети, чтобы проверить соглашения о входе в систему.",
-    "zhCN": "你已经30天没有在线了。请在线开始游戏以验证产品许可。"
+    "zhCN": "你已经 30 天没有在线了。请在线开始游戏以验证产品许可。"
   },
   {
     "id": 26353,
@@ -21077,7 +21077,7 @@
     "jaJP": "キー1",
     "ptBR": "Tecla 1",
     "ruRU": "Клавиша 1",
-    "zhCN": "按键1"
+    "zhCN": "按键 1"
   },
   {
     "id": 26365,
@@ -21094,7 +21094,7 @@
     "jaJP": "キー2",
     "ptBR": "Tecla 2",
     "ruRU": "Клавиша 2",
-    "zhCN": "按键2"
+    "zhCN": "按键 2"
   },
   {
     "id": 26366,
@@ -21451,7 +21451,7 @@
     "jaJP": "VFXライティング品質",
     "ptBR": "Qualidade da iluminação VFX",
     "ruRU": "Качество освещения от визуальных эффектов",
-    "zhCN": "VFX光照质量"
+    "zhCN": "VFX 光照质量"
   },
   {
     "id": 26398,
@@ -21978,7 +21978,7 @@
     "jaJP": "オリジナル版の解像度を調整します。\n3D拡大率は、リザレクテッド版で\n調整できます。",
     "ptBR": "Ajusta a resolução no modo Legacy.\nO nível de zoom 3D será ajustado no\nmodo Resurrected.",
     "ruRU": "Настройка разрешения в классическом режиме и\nстепени 3D-приближения в\nрежиме Resurrected.",
-    "zhCN": "调整“经典版”模式的分辨率。\n3D缩放等级会在“重制版”模式中调整。"
+    "zhCN": "调整“经典版”模式的分辨率。\n3D 缩放等级会在“重制版”模式中调整。"
   },
   {
     "id": 26435,
@@ -22437,7 +22437,7 @@
     "jaJP": "Diablo® II: Resurrected © 2021 Blizzard Entertainment. Inc. All Rights Reserved.",
     "ptBR": "Diablo® II: Resurrected © 2021 Blizzard Entertainment, Inc. Todos os direitos reservados.",
     "ruRU": "Diablo® II: Resurrected © Blizzard Entertainment, Inc., 2021. All Rights Reserved.",
-    "zhCN": "©2025暴雪娱乐有限公司"
+    "zhCN": "©2025 暴雪娱乐有限公司"
   },
   {
     "id": 26463,
@@ -23236,7 +23236,7 @@
     "jaJP": "お問い合わせ/通報は%d秒後に送信することができます",
     "ptBR": "Você precisa esperar mais %d segundo(s) antes de enviar outra denúncia.",
     "ruRU": "Перед отправкой следующего сообщения надо подождать еще %d сек.",
-    "zhCN": "您必须再等待%d秒才能提交下一份报告。"
+    "zhCN": "您必须再等待 %d 秒才能提交下一份报告。"
   },
   {
     "id": 26514,
@@ -24137,7 +24137,7 @@
     "jaJP": "レベル%d %s",
     "ptBR": "Nv. %d %s",
     "ruRU": "Ур. %d (%s)",
-    "zhCN": "%d级%s"
+    "zhCN": "%d 级 %s"
   },
   {
     "id": 26601,
@@ -24222,7 +24222,7 @@
     "jaJP": "Diablo II: Resurrectedを終了しますか？",
     "ptBR": "Tem certeza de que deseja sair de Diablo II: Resurrected?",
     "ruRU": "Вы действительно хотите выйти из Diablo II: Resurrected?",
-    "zhCN": "你确定要退出《暗黑破坏神2》：重制版？"
+    "zhCN": "你确定要退出《暗黑破坏神 2》：重制版？"
   },
   {
     "id": 26606,
@@ -24511,7 +24511,7 @@
     "jaJP": "ラダー・シーズン%dの保管箱です\nこのタブではアイテムの削除のみ行えます",
     "ptBR": "Baú da temporada de competição %d\nSó é possível remover itens desta aba",
     "ruRU": "Тайник %d-го рейтингового сезона\nВы можете только забирать предметы из этой вкладки.",
-    "zhCN": "天梯第%d赛季的储藏箱\n你只能移除该页空间栏里的物品"
+    "zhCN": "天梯第 %d 赛季的储藏箱\n你只能移除该页空间栏里的物品"
   },
   {
     "id": 26624,
@@ -25820,7 +25820,7 @@
     "jaJP": "オンライン・キャラクターを作成し、Battle.netサーバーに保存します。クロスプログレッション機能の利用、シーズンのラダーモードへの参加が可能です。インターネット接続とBattle.netに関連付けされたアカウントが必要です。他プレイヤーと遊ぶには、%sが必要になります。",
     "ptBR": "Isso criará um personagem online. Personagens online são armazenados nos servidores do Battle.net e são necessários para a progressão multiplataforma e o modo competitivo de temporada. É necessário ter uma conexão de Internet e uma conta do Battle.net vinculada para jogar com um personagem online. Para jogar com outras pessoas, é necessário ter %s.",
     "ruRU": "Вы создадите сетевого персонажа, который будет храниться на серверах Battle.net. Вы сможете играть с другими игроками, пользоваться системой общего прогресса и занимать места в сезонных рейтинговых таблицах. Для этого вам потребуется интернет-соединение и привязанная учетная запись Battle.net. Для игры с другими игроками понадобится %s.",
-    "zhCN": "这会创建一个线上角色。线上角色保存在战网服务器上，只有线上角色才能使用跨平台进度与赛季天梯模式。线上角色需要有网络连接和关联的战网账号才能游戏。你需要%s才能与其他玩家游戏。"
+    "zhCN": "这会创建一个线上角色。线上角色保存在战网服务器上，只有线上角色才能使用跨平台进度与赛季天梯模式。线上角色需要有网络连接和关联的战网账号才能游戏。你需要 %s 才能与其他玩家游戏。"
   },
   {
     "id": 26749,
@@ -26075,7 +26075,7 @@
     "jaJP": "この設定を有効にすると3Dサウンドの\nパンニングが行われなくなります。",
     "ptBR": "Ative esta opção para impedir que a saída de sons 3D\nseja distribuída entre alto-falantes.",
     "ruRU": "Включите, чтобы не позволять трехмерным звукам\nпереходить между динамиками.",
-    "zhCN": "启用后，该选项会阻止\n3D音效在扬声器之间平移。"
+    "zhCN": "启用后，该选项会阻止\n3D 音效在扬声器之间平移。"
   },
   {
     "id": 26764,
@@ -26228,7 +26228,7 @@
     "jaJP": "プレイヤー、NPC、モンスターの\nセリフの音量を調整できます。",
     "ptBR": "Ajusta o volume de diálogos de jogadores, PNJs\ne monstros.",
     "ruRU": "Громкость речи\nперсонажей игроков, NPC и монстров.",
-    "zhCN": "调整玩家、NPC和怪物对话的音量。"
+    "zhCN": "调整玩家、NPC 和怪物对话的音量。"
   },
   {
     "id": 26773,
@@ -26245,7 +26245,7 @@
     "jaJP": "作成した音声設定を3つまで\n保存/呼び出しすることができます。",
     "ptBR": "Armazena e recupera três conjuntos\nde opções de áudio definidas pelo usuário.",
     "ruRU": "Сохраняет и загружает 3 созданных пользователем\nшаблона настроек звука.",
-    "zhCN": "储存和回调3组用户创建的音频选项。"
+    "zhCN": "储存和回调 3 组用户创建的音频选项。"
   },
   {
     "id": 26774,
@@ -26636,7 +26636,7 @@
     "jaJP": "パスワードは空欄または1～15文字に設定する必要があります。",
     "ptBR": "A senha precisa estar vazia ou ter entre 1 e 15 caracteres.",
     "ruRU": "Требуется ввести пароль от 1 до 15 символов или отключить его.",
-    "zhCN": "密码必须是空或1到15个字符。"
+    "zhCN": "密码必须是空或 1 到 15 个字符。"
   },
   {
     "id": 26800,
@@ -26738,7 +26738,7 @@
     "jaJP": "PlayStation®Plus メンバーシップ",
     "ptBR": "uma assinatura PlayStation®Plus",
     "ruRU": "подписка PlayStation®Plus",
-    "zhCN": "PlayStation®Plus会员"
+    "zhCN": "PlayStation®Plus 会员"
   },
   {
     "id": 26809,
@@ -26755,7 +26755,7 @@
     "jaJP": "Xbox Live ゴールドメンバーシップ",
     "ptBR": "uma assinatura Xbox Live Gold",
     "ruRU": "подписка Xbox Live Gold",
-    "zhCN": "Xbox Live Gold付费用户"
+    "zhCN": "Xbox Live Gold 付费用户"
   },
   {
     "id": 26810,
@@ -26772,7 +26772,7 @@
     "jaJP": "Nintendo Switch Online利用券",
     "ptBR": "uma assinatura Nintendo Switch Online",
     "ruRU": "сервис Nintendo Switch Online",
-    "zhCN": "Nintendo Switch Online会员"
+    "zhCN": "Nintendo Switch Online 会员"
   },
   {
     "id": 26811,
@@ -26908,7 +26908,7 @@
     "jaJP": "%d～%dのレベルでないと参加できません。",
     "ptBR": "Você precisa estar entre os níveis %d e %d.",
     "ruRU": "Нужен уровень от %d до %d.",
-    "zhCN": "你的角色等级必须在%d级到%d级之间。"
+    "zhCN": "你的角色等级必须在 %d 级到 %d 级之间。"
   },
   {
     "id": 26830,
@@ -26925,7 +26925,7 @@
     "jaJP": "難易度%sに到達していないと参加できません。",
     "ptBR": "Você precisa ter alcançado a dificuldade %s.",
     "ruRU": "Нужно достичь уровня сложности \"%s\".",
-    "zhCN": "你必须要已经解锁%s难度。"
+    "zhCN": "你必须要已经解锁 %s 难度。"
   },
   {
     "id": 26831,
@@ -27061,7 +27061,7 @@
     "jaJP": "PlayStation™Networkのアカウントにサインインしていません。サインイン後にもう一度お試しください",
     "ptBR": "Você não iniciou sessão na sua conta para a PlayStation™Network. Inicie a sessão e tente novamente",
     "ruRU": "Вы не вошли в учетную запись для PlayStation™Network. Войдите и попробуйте снова",
-    "zhCN": "你当前尚未登录你的PlayStation™Network账号。请登录后重试"
+    "zhCN": "你当前尚未登录你的 PlayStation™Network 账号。请登录后重试"
   },
   {
     "id": 26839,
@@ -27078,7 +27078,7 @@
     "jaJP": "Xbox Liveのアカウントにサインインしていません。サインイン後にもう一度お試しください",
     "ptBR": "Você não iniciou sessão na sua conta do Xbox Live. Inicie a sessão e tente novamente.",
     "ruRU": "Вы не вошли в учетную запись Xbox Live. Войдите и попробуйте снова",
-    "zhCN": "你当前尚未登录你的Xbox Live账号。请登录后重试"
+    "zhCN": "你当前尚未登录你的 Xbox Live 账号。请登录后重试"
   },
   {
     "id": 26840,
@@ -27095,7 +27095,7 @@
     "jaJP": "Nintendo Switch Onlineのアカウントにサインインしていません。サインイン後にもう一度お試しください",
     "ptBR": "Você não iniciou sessão na sua conta do Nintendo Switch™ Online. Inicie a sessão e tente novamente.",
     "ruRU": "Вы не вошли в учетную запись Nintendo Switch™ Online. Войдите и попробуйте снова",
-    "zhCN": "你当前尚未登录你的Nintendo Switch™ Online账号。请登录后重试"
+    "zhCN": "你当前尚未登录你的 Nintendo Switch™ Online 账号。请登录后重试"
   },
   {
     "id": 26841,
@@ -27112,7 +27112,7 @@
     "jaJP": "%d秒",
     "ptBR": "%d segundos",
     "ruRU": "%d сек.",
-    "zhCN": "%d秒"
+    "zhCN": "%d 秒"
   },
   {
     "id": 26842,
@@ -27129,7 +27129,7 @@
     "jaJP": "%d分",
     "ptBR": "%d minutos",
     "ruRU": "%d мин.",
-    "zhCN": "%d分钟"
+    "zhCN": "%d 分钟"
   },
   {
     "id": 26843,
@@ -27656,7 +27656,7 @@
     "jaJP": "ラダー・シーズン1は、まだ始まっていません",
     "ptBR": "A temporada 1 da competição ainda não começou",
     "ruRU": "1-й рейтинговый сезон еще не начался",
-    "zhCN": "天梯第1赛季尚未开始"
+    "zhCN": "天梯第 1 赛季尚未开始"
   },
   {
     "id": 26955,
@@ -27792,7 +27792,7 @@
     "jaJP": "「ディアブロ II リザレクテッド」ベータにようこそ！",
     "ptBR": "Boas-vindas ao Beta de Diablo II: Resurrected!",
     "ruRU": "Приветствуем вас в бета-тестировании Diablo II: Resurrected!",
-    "zhCN": "欢迎参与《暗黑破坏神2》：重制版游戏内测！"
+    "zhCN": "欢迎参与《暗黑破坏神 2》：重制版游戏内测！"
   },
   {
     "id": 26964,
@@ -27860,7 +27860,7 @@
     "jaJP": "「ディアブロ II リザレクテッド」チーム",
     "ptBR": "Equipe de Diablo II: Resurrected",
     "ruRU": "Команда разработчиков Diablo II: Resurrected",
-    "zhCN": "《暗黑破坏神2》：重制版制作团队"
+    "zhCN": "《暗黑破坏神 2》：重制版制作团队"
   },
   {
     "id": 26968,
@@ -27894,7 +27894,7 @@
     "jaJP": "「ディアブロ II リザレクテッド」ベータを楽しんでいただけましたら幸いです。",
     "ptBR": "Esperamos que esteja gostando da experiência do Beta de Diablo II: Resurrected!",
     "ruRU": "Надеемся, вам нравится бета-тестирование Diablo II: Resurrected.",
-    "zhCN": "我们希望你能喜欢《暗黑破坏神2》：重制版的内测游戏体验！"
+    "zhCN": "我们希望你能喜欢《暗黑破坏神 2》：重制版的内测游戏体验！"
   },
   {
     "id": 26970,
@@ -27928,7 +27928,7 @@
     "jaJP": "本作「ディアブロ II リザレクテッド」は9月リリースを予定しています。まだ予約がお済みでなければ、以下のボタンでご予約いただき、発売とともにいち早く地獄へと足を踏み入れてください。また、予約特典として「ディアブロ III」のバーバリアン用外見変更アイテム「アリートの遺産」を今すぐ受け取れます。",
     "ptBR": "Se você ainda não comprou o jogo na pré-venda mas gostaria de fazê-lo, use o botão de pré-venda abaixo para ser um dos primeiros a entrar no Inferno quando Diablo II: Resurrected for lançado em setembro. Você também receberá imediatamente a transmogrificação Legado de Arreat para o Bárbaro em Diablo III!",
     "ruRU": "Если вы еще не оформили предзаказ игры, но хотели бы это сделать, воспользуйтесь кнопкой ниже, чтобы отправиться в Преисподнюю с выходом Diablo II: Resurrected в сентябре в числе первых. Вы также сразу же получите комплект для трансмогрификации «Наследие Арреата» для варвара в Diablo III.",
-    "zhCN": "如果你还没有预购，但想要这样做，请点击下方的预购按钮，以便在《暗黑破坏神2》：重制版于9月发售时成为第一批勇闯地狱的玩家。同时，你还会收到《暗黑破坏神2I》的“亚瑞特的遗产”的野蛮人幻化装备！"
+    "zhCN": "如果你还没有预购，但想要这样做，请点击下方的预购按钮，以便在《暗黑破坏神 2》：重制版于 9 月发售时成为第一批勇闯地狱的玩家。同时，你还会收到《暗黑破坏神 2I》的“亚瑞特的遗产”的野蛮人幻化装备！"
   },
   {
     "id": 26972,
@@ -27945,7 +27945,7 @@
     "jaJP": "「ディアブロ II リザレクテッド」チーム",
     "ptBR": "Equipe de Diablo II: Resurrected",
     "ruRU": "Команда разработчиков Diablo II: Resurrected",
-    "zhCN": "《暗黑破坏神2》：重制版制作团队"
+    "zhCN": "《暗黑破坏神 2》：重制版制作团队"
   },
   {
     "id": 26973,
@@ -28013,7 +28013,7 @@
     "jaJP": "パフォーマンス優先モード（毎秒60フレーム）または\nグラフィック優先モード（毎秒30フレーム）のどちらかを選んでください。",
     "ptBR": "Escolha entre o modo de desempenho a 60 frames por segundo ou\no modo de melhor qualidade gráfica a 30 frames por segundo.",
     "ruRU": "Выберите режим высокой производительности с 60 кадрами в сек.\nили высокого качества графики с 30 кадрами в сек.",
-    "zhCN": "在每秒60帧的性能模式和每秒30帧的高画质模式之间选择。"
+    "zhCN": "在每秒 60 帧的性能模式和每秒 30 帧的高画质模式之间选择。"
   },
   {
     "id": 27002,
@@ -28251,7 +28251,7 @@
     "jaJP": "参加している公開チャンネルが多すぎるため、%sに参加できません。",
     "ptBR": "Não é possível entrar em %s. Você está em muitos canais públicos.",
     "ruRU": "Подключение к %s невозможно. Вы подключены к слишком большому числу общих каналов.",
-    "zhCN": "无法加入%s。你已经加入了太多的公共频道。"
+    "zhCN": "无法加入 %s。你已经加入了太多的公共频道。"
   },
   {
     "id": 27026,
@@ -28268,7 +28268,7 @@
     "jaJP": "参加している非公開チャンネルが多すぎるため、%sに参加できません。",
     "ptBR": "Não é possível entrar em %s. Você está em muitos canais privados.",
     "ruRU": "Подключение к %s невозможно. Вы подключены к слишком большому числу частных каналов.",
-    "zhCN": "无法加入%s。你已经加入了太多的私人频道。"
+    "zhCN": "无法加入 %s。你已经加入了太多的私人频道。"
   },
   {
     "id": 27027,
@@ -28285,7 +28285,7 @@
     "jaJP": "同名のチャンネルに参加しているため、%sに参加できません。",
     "ptBR": "Não é possível entrar em %s. Tem o mesmo nome que outro canal em que você está.",
     "ruRU": "Подключение к %s невозможно. Вы уже подключены к каналу с таким же названием.",
-    "zhCN": "无法加入%s。你已经加入了一个名称相同的频道。"
+    "zhCN": "无法加入 %s。你已经加入了一个名称相同的频道。"
   },
   {
     "id": 27028,
@@ -28370,7 +28370,7 @@
     "jaJP": "レベル９に到達してください。",
     "ptBR": "Alcance o nível 9",
     "ruRU": "Достигните 9-го уровня",
-    "zhCN": "达到9级"
+    "zhCN": "达到 9 级"
   },
   {
     "id": 27033,
@@ -28914,7 +28914,7 @@
     "jaJP": "%sからゲームへの招待が届きました。",
     "ptBR": "%s enviou um convite de jogo para você.",
     "ruRU": "%s приглашает вас в игру.",
-    "zhCN": "%s向你发送了一个游戏邀请。"
+    "zhCN": "%s 向你发送了一个游戏邀请。"
   },
   {
     "id": 27066,
@@ -28931,7 +28931,7 @@
     "jaJP": "%sからフレンド・リクエストが届きました。",
     "ptBR": "%s enviou uma solicitação de amizade.",
     "ruRU": "%s предлагает стать друзьями.",
-    "zhCN": "%s请求成为你的好友。"
+    "zhCN": "%s 请求成为你的好友。"
   },
   {
     "id": 27067,
@@ -28982,7 +28982,7 @@
     "jaJP": "%sがささやきを送りましたが現在のチャンネル数が多すぎます。チャンネルから抜けると返信できます。",
     "ptBR": "%s tentou sussurrar para você, mas você está em muitos canais. Saia de um canal de sussurro para responder.",
     "ruRU": "%s пытается отправить вам личное сообщение, но вы подключены к слишком большому числу каналов. Покиньте частный канал, чтобы ответить.",
-    "zhCN": "%s试图向你发送密语，但你已经加入了太多的频道。离开一个密语频道后才能回复。"
+    "zhCN": "%s 试图向你发送密语，但你已经加入了太多的频道。离开一个密语频道后才能回复。"
   },
   {
     "id": 27070,
@@ -28999,7 +28999,7 @@
     "jaJP": "現在のチャンネル数が多すぎる為、%sにささやくことができません。",
     "ptBR": "Não é possível sussurrar para %s. Você está em muitos canais de sussurro.",
     "ruRU": "Невозможно отправить личное сообщение игроку (%s). Вы подключены к слишком большому числу частных каналов.",
-    "zhCN": "无法向%s发送密语。你已经加入了太多的密语频道。"
+    "zhCN": "无法向 %s 发送密语。你已经加入了太多的密语频道。"
   },
   {
     "id": 27071,
@@ -29628,7 +29628,7 @@
     "jaJP": "ISBN：7-900614-79-6；审批文号：新出音管（1997）518号；著作权人：Blizzard Entertainment Inc.",
     "ptBR": "ISBN：7-900614-79-6；审批文号：新出音管（1997）518号；著作权人：Blizzard Entertainment Inc.",
     "ruRU": "ISBN：7-900614-79-6；审批文号：新出音管（1997）518号；著作权人：Blizzard Entertainment Inc.",
-    "zhCN": "ISBN：7-900614-79-6；审批文号：新出音管（1997）518号；著作权人：Blizzard Entertainment Inc。"
+    "zhCN": "ISBN：7-900614-79-6；审批文号：新出音管（1997）518 号；著作权人：Blizzard Entertainment Inc。"
   },
   {
     "id": 27114,
@@ -29645,7 +29645,7 @@
     "jaJP": "ÿc5适龄提示：\nÿc1本游戏仅允许年满18周岁的玩家登录及游戏。\n\nÿc5本公司积极履行《网络游戏行业防沉迷自律公约》\n\n健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。\n\n根据国家新闻出版署《关于防止未成年人沉迷网络游戏的通知》《关于进一步严格管理切实防止未成年人沉迷网络游戏的通知》，所有用户必须用本人身份信息进行实名登记，未成年人将纳入防沉迷限制。",
     "ptBR": "ÿc5适龄提示：\nÿc1本游戏仅允许年满18周岁的玩家登录及游戏。\n\nÿc5本公司积极履行《网络游戏行业防沉迷自律公约》\n\n健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。\n\n根据国家新闻出版署《关于防止未成年人沉迷网络游戏的通知》《关于进一步严格管理切实防止未成年人沉迷网络游戏的通知》，所有用户必须用本人身份信息进行实名登记，未成年人将纳入防沉迷限制。",
     "ruRU": "ÿc5适龄提示：\nÿc1本游戏仅允许年满18周岁的玩家登录及游戏。\n\nÿc5本公司积极履行《网络游戏行业防沉迷自律公约》\n\n健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。\n\n根据国家新闻出版署《关于防止未成年人沉迷网络游戏的通知》《关于进一步严格管理切实防止未成年人沉迷网络游戏的通知》，所有用户必须用本人身份信息进行实名登记，未成年人将纳入防沉迷限制。",
-    "zhCN": "ÿc5适龄提示：\nÿc1本游戏仅允许年满18周岁的玩家登录及游戏。\n\nÿc5本公司积极履行《网络游戏行业防沉迷自律公约》\n\n健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。\n\n根据国家新闻出版署《关于防止未成年人沉迷网络游戏的通知》《关于进一步严格管理切实防止未成年人沉迷网络游戏的通知》，所有用户必须用本人身份信息进行实名登记，未成年人将纳入防沉迷限制。"
+    "zhCN": "ÿc5适龄提示：\nÿc1本游戏仅允许年满 18 周岁的玩家登录及游戏。\n\nÿc5本公司积极履行《网络游戏行业防沉迷自律公约》\n\n健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。\n\n根据国家新闻出版署《关于防止未成年人沉迷网络游戏的通知》《关于进一步严格管理切实防止未成年人沉迷网络游戏的通知》，所有用户必须用本人身份信息进行实名登记，未成年人将纳入防沉迷限制。"
   },
   {
     "id": 27115,
@@ -29679,7 +29679,7 @@
     "jaJP": "《暗黑破坏神2》重制版",
     "ptBR": "《暗黑破坏神2》重制版",
     "ruRU": "《暗黑破坏神2》重制版",
-    "zhCN": "《暗黑破坏神2》重制版"
+    "zhCN": "《暗黑破坏神 2》重制版"
   },
   {
     "id": 27117,
@@ -29713,7 +29713,7 @@
     "jaJP": "1、本游戏适用于年满18周岁及以上的用户（本游戏暂不允许未满18周岁的未成年人用户使用）。本游戏为虚拟场景和情节，现实生活中请勿沉浸游戏、模仿相关行为。",
     "ptBR": "1、本游戏适用于年满18周岁及以上的用户（本游戏暂不允许未满18周岁的未成年人用户使用）。本游戏为虚拟场景和情节，现实生活中请勿沉浸游戏、模仿相关行为。",
     "ruRU": "1、本游戏适用于年满18周岁及以上的用户（本游戏暂不允许未满18周岁的未成年人用户使用）。本游戏为虚拟场景和情节，现实生活中请勿沉浸游戏、模仿相关行为。",
-    "zhCN": "1、本游戏适用于年满18周岁及以上的用户（本游戏暂不允许未满18周岁的未成年人用户使用）。本游戏为虚拟场景和情节，现实生活中请勿沉浸游戏、模仿相关行为。"
+    "zhCN": "1、本游戏适用于年满 18 周岁及以上的用户（本游戏暂不允许未满 18 周岁的未成年人用户使用）。本游戏为虚拟场景和情节，现实生活中请勿沉浸游戏、模仿相关行为。"
   },
   {
     "id": 27119,
@@ -29866,7 +29866,7 @@
     "jaJP": "ゲームを作成するには%d秒お待ちください。",
     "ptBR": "Você precisa esperar mais %d segundo(s) antes de criar um jogo.",
     "ruRU": "Перед созданием новой игры надо подождать еще %d сек.",
-    "zhCN": "您必须再等待%d秒才能创建游戏。"
+    "zhCN": "您必须再等待 %d 秒才能创建游戏。"
   },
   {
     "id": 27128,
@@ -29883,7 +29883,7 @@
     "jaJP": "ゲームに参加するには%d秒お待ちください。",
     "ptBR": "Você precisa esperar mais %d segundo(s) antes de entrar em um jogo.",
     "ruRU": "Перед подключением к игре надо подождать еще %d сек.",
-    "zhCN": "您必须再等待%d秒才能加入游戏。"
+    "zhCN": "您必须再等待 %d 秒才能加入游戏。"
   },
   {
     "id": 27129,
@@ -29900,7 +29900,7 @@
     "jaJP": "残り %d秒",
     "ptBR": "%d segundo(s) restante(s)",
     "ruRU": "Остается %d сек",
-    "zhCN": "剩余%d秒"
+    "zhCN": "剩余 %d 秒"
   },
   {
     "id": 27130,
@@ -29951,7 +29951,7 @@
     "jaJP": "想定時間: %d秒",
     "ptBR": "Tempo estimado: %d segundos",
     "ruRU": "Расчетное время: %d сек",
-    "zhCN": "预计时间：%d秒"
+    "zhCN": "预计时间：%d 秒"
   },
   {
     "id": 27133,
@@ -29968,7 +29968,7 @@
     "jaJP": "想定時間: %d時間以上",
     "ptBR": "Tempo estimado: mais de %d horas",
     "ruRU": "Расчетное время: более %d ч",
-    "zhCN": "预计时间：%d小时以上"
+    "zhCN": "预计时间：%d 小时以上"
   },
   {
     "id": 27134,
@@ -30036,7 +30036,7 @@
     "jaJP": "スキルを割り当てたキーをUIに表示します。",
     "ptBR": "Ative esta opção para exibir as habilidades vinculadas aos atalhos na interface do jogo",
     "ruRU": "Включите, чтобы в интерфейсе отображались активные умения, назначенные на клавиши",
-    "zhCN": "启动此选项可以在游戏内UI上显示已经绑定热键的技能"
+    "zhCN": "启动此选项可以在游戏内 UI 上显示已经绑定热键的技能"
   },
   {
     "id": 27138,
@@ -30070,7 +30070,7 @@
     "jaJP": "想定時間; 約%d分以内",
     "ptBR": "Tempo estimado: menos de %d minutos",
     "ruRU": "Расчетное время: менее %d мин",
-    "zhCN": "预计时间：少于%d分钟"
+    "zhCN": "预计时间：少于 %d 分钟"
   },
   {
     "id": 27140,
@@ -30206,7 +30206,7 @@
     "jaJP": "現在のラダー・シーズンは%d分%d秒後に終わります。シーズンが終わると現在の共有保管箱内のアイテムが削除されますのでご注意下さい。",
     "ptBR": "A temporada de competição atual termina em %d minutos e %d segundos.  Todos os itens remanescentes das abas de baú compartilhado da temporada de competição anterior serão excluídos.",
     "ruRU": "Текущий рейтинговый сезон завершится через %d мин. и %d сек. Все предметы, оставшиеся на вкладках общего тайника пред. сезона, будут удалены.",
-    "zhCN": "当前天梯赛季将于%d分%d秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
+    "zhCN": "当前天梯赛季将于 %d 分 %d 秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
   },
   {
     "id": 27174,
@@ -30223,7 +30223,7 @@
     "jaJP": "現在のラダー・シーズンは1分%d秒後に終わります。シーズンが終わると現在の共有保管箱内のアイテムが削除されますのでご注意下さい。",
     "ptBR": "A temporada de competição atual termina em 1 minuto e %d segundos.  Todos os itens remanescentes das abas de baú compartilhado da temporada de competição anterior serão excluídos.",
     "ruRU": "Текущий рейтинговый сезон завершится через 1 мин. и %d сек. Все предметы, оставшиеся на вкладках общего тайника пред. сезона, будут удалены.",
-    "zhCN": "当前天梯赛季将于1分%d秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
+    "zhCN": "当前天梯赛季将于 1 分 %d 秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
   },
   {
     "id": 27175,
@@ -30240,7 +30240,7 @@
     "jaJP": "現在のラダー・シーズンは後%d秒後に終わります。シーズンが終わると現在の共有保管箱内のアイテムが削除されますのでご注意下さい。",
     "ptBR": "A temporada de competição atual termina em %d segundos.  Todos os itens remanescentes das abas de baú compartilhado da temporada de competição anterior serão excluídos.",
     "ruRU": "Текущий рейтинговый сезон завершится через %d сек. Все предметы, оставшиеся на вкладках общего тайника предыдущего сезона, будут удалены.",
-    "zhCN": "当前天梯赛季将于%d秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
+    "zhCN": "当前天梯赛季将于 %d 秒后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
   },
   {
     "id": 27176,
@@ -30257,7 +30257,7 @@
     "jaJP": "現在のラダー・シーズンは%d分後に終わります。シーズンが終わると現在の共有保管箱内のアイテムが削除されますのでご注意下さい。",
     "ptBR": "A temporada de competição atual termina em %d minutos.  Todos os itens remanescentes das abas de baú compartilhado da temporada de competição anterior serão excluídos.",
     "ruRU": "Текущий рейтинговый сезон завершится через %d мин. Все предметы, оставшиеся на вкладках общего тайника предыдущего сезона, будут удалены.",
-    "zhCN": "当前天梯赛季将于%d分钟后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
+    "zhCN": "当前天梯赛季将于 %d 分钟后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
   },
   {
     "id": 27177,
@@ -30274,7 +30274,7 @@
     "jaJP": "現在のラダー・シーズンは1分後に終わります。シーズンが終わると現在の共有保管箱内のアイテムが削除されますのでご注意下さい。",
     "ptBR": "A temporada de competição atual termina em 1 minuto.  Todos os itens remanescentes das abas de baú compartilhado da temporada de competição anterior serão excluídos.",
     "ruRU": "Текущий рейтинговый сезон завершится через 1 мин. Все предметы, оставшиеся на вкладках общего тайника предыдущего сезона, будут удалены.",
-    "zhCN": "当前天梯赛季将于1分钟后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
+    "zhCN": "当前天梯赛季将于 1 分钟后结束。遗留在上一个天梯赛季的共享储藏箱页中的所有物品都将被删除。"
   },
   {
     "id": 27178,
@@ -30291,7 +30291,7 @@
     "jaJP": "%d分%d秒後、現在のラダー・シーズンが終わり、このサーバーは自動的にシャットダウンされます。",
     "ptBR": "Este reino será desativado quando a temporada de competição atual terminar em %d minutos e %d segundos.",
     "ruRU": "Данный игровой мир прекратит работу, после того как текущий рейтинговый сезон завершится через %d мин. и %d сек.",
-    "zhCN": "当前天梯赛季将于%d分%d秒后结束，届时该服务器将关闭。"
+    "zhCN": "当前天梯赛季将于 %d 分 %d 秒后结束，届时该服务器将关闭。"
   },
   {
     "id": 27179,
@@ -30308,7 +30308,7 @@
     "jaJP": "1分%d秒後、現在のラダー・シーズンが終わり、このサーバーは自動的にシャットダウンされます。",
     "ptBR": "Este reino será desativado quando a temporada de competição atual terminar em 1 minuto e %d segundos.",
     "ruRU": "Данный игровой мир прекратит работу, после того как текущий рейтинговый сезон завершится через 1 мин. и %d сек.",
-    "zhCN": "当前天梯赛季将于1分%d秒后结束，届时该服务器将关闭。"
+    "zhCN": "当前天梯赛季将于 1 分 %d 秒后结束，届时该服务器将关闭。"
   },
   {
     "id": 27180,
@@ -30325,7 +30325,7 @@
     "jaJP": "%d秒後、現在のラダー・シーズンが終わり、このサーバーは自動的にシャットダウンされます。",
     "ptBR": "Este reino será desativado quando a temporada de competição atual terminar em %d segundos.",
     "ruRU": "Данный игровой мир прекратит работу, после того как текущий рейтинговый сезон завершится через %d сек.",
-    "zhCN": "当前天梯赛季将于%d秒后结束，届时该服务器将关闭。"
+    "zhCN": "当前天梯赛季将于 %d 秒后结束，届时该服务器将关闭。"
   },
   {
     "id": 27181,
@@ -30342,7 +30342,7 @@
     "jaJP": "%d分後、現在のラダー・シーズンが終わり、このサーバーは自動的にシャットダウンされます。\n",
     "ptBR": "Este reino será desativado quando a temporada de competição atual terminar em %d minutos.",
     "ruRU": "Данный игровой мир прекратит работу, после того как текущий рейтинговый сезон завершится через %d мин.",
-    "zhCN": "当前天梯赛季将于%d分钟后结束，届时该服务器将关闭。"
+    "zhCN": "当前天梯赛季将于 %d 分钟后结束，届时该服务器将关闭。"
   },
   {
     "id": 27182,
@@ -30359,7 +30359,7 @@
     "jaJP": "1分後、現在のラダー・シーズンが終わり、このサーバーは自動的にシャットダウンされます。",
     "ptBR": "Este reino será desativado quando a temporada de competição atual terminar em 1 minuto.",
     "ruRU": "Данный игровой мир прекратит работу, после того как текущий рейтинговый сезон завершится через 1 мин.",
-    "zhCN": "当前天梯赛季将于1分钟后结束，届时该服务器将关闭。"
+    "zhCN": "当前天梯赛季将于 1 分钟后结束，届时该服务器将关闭。"
   },
   {
     "id": 27183,
@@ -30376,7 +30376,7 @@
     "jaJP": "ラダー・シーズン%dが始まりました！",
     "ptBR": "A temporada de competição %d começou!",
     "ruRU": "Начался %d-й рейтинговый сезон!",
-    "zhCN": "第%d天梯赛季正式开幕！"
+    "zhCN": "第 %d 天梯赛季正式开幕！"
   },
   {
     "id": 27185,
@@ -30546,7 +30546,7 @@
     "jaJP": "シーズン %dは%sから始まります。",
     "ptBR": "A temporada %d começará em %s.",
     "ruRU": "%d-й сезон начнется через %s.",
-    "zhCN": "第%d赛季开始倒计时：%s"
+    "zhCN": "第 %d 赛季开始倒计时：%s"
   },
   {
     "id": 27195,
@@ -30699,7 +30699,7 @@
     "jaJP": "VFX品質",
     "ptBR": "Qualidade dos efeitos visuais",
     "ruRU": "Качество эффектов",
-    "zhCN": "VFX质量"
+    "zhCN": "VFX 质量"
   },
   {
     "id": 27205,
@@ -30733,7 +30733,7 @@
     "jaJP": "ゲームの難易度が%iになり、ディアブロの軍勢は強化されました。",
     "ptBR": "Ajuste de dificuldade do jogo definido como %i. Os lacaios de Diablo estão mais fortes.",
     "ruRU": "Сложность игры: %i. Прислужники Диабло становятся сильнее.",
-    "zhCN": "游戏难度设为%i，迪亚波罗的爪牙变强了。"
+    "zhCN": "游戏难度设为 %i，迪亚波罗的爪牙变强了。"
   },
   {
     "id": 27207,
@@ -30750,7 +30750,7 @@
     "jaJP": "ゲームの難易度が%iになり、ディアブロの軍勢は弱体化されました。",
     "ptBR": "Ajuste de dificuldade do jogo definido como %i. Os lacaios de Diablo estão mais fracos.",
     "ruRU": "Сложность игры: %i. Прислужники Диабло становятся слабее.",
-    "zhCN": "游戏难度设为%i，迪亚波罗的爪牙变弱了。"
+    "zhCN": "游戏难度设为 %i，迪亚波罗的爪牙变弱了。"
   },
   {
     "id": 27208,
@@ -30920,7 +30920,7 @@
     "jaJP": "かつての3DFXモードを再現します。\nGDIがソフトウェア・ラスタライザーを\nフィルターなしでエミュレートします。\nGlideがオリジナルの3DFXフィルタリングを\nエミュレートします。",
     "ptBR": "GDI simula um rasterizador de software sem filtros.\nGlide simula os filtros 3DFX do original.\nResurrected elimina os artefatos do modo 3DFX.",
     "ruRU": "Интерфейс GDI эмулирует программный растеризатор без фильтрации.\nGlide эмулирует оригинальную фильтрацию 3DFX.\nВ версии Resurrected устранены присущие 3DFX артефакты.",
-    "zhCN": "GDI模拟一个没有滤波的软件光栅化程序。\nGlide模拟原版图像的3DFX滤波。\n“重制版”处理3DFX模式的工件。"
+    "zhCN": "GDI 模拟一个没有滤波的软件光栅化程序。\nGlide 模拟原版图像的 3DFX 滤波。\n“重制版”处理 3DFX 模式的工件。"
   },
   {
     "id": 27222,
@@ -31379,7 +31379,7 @@
     "jaJP": "作成者: %s",
     "ptBR": "Criado por %s",
     "ruRU": "Автор: %s",
-    "zhCN": "由%s创建"
+    "zhCN": "由 %s 创建"
   },
   {
     "id": 27255,
@@ -31549,7 +31549,7 @@
     "jaJP": "長押しでゲーム名 %sを報告します。",
     "ptBR": "Pressione e segure para denunciar o nome de jogo %s.",
     "ruRU": "Нажмите и удерживайте, чтобы пожаловаться на название игры \"%s\".",
-    "zhCN": "按下并按住以举报游戏名称%s。"
+    "zhCN": "按下并按住以举报游戏名称 %s。"
   },
   {
     "id": 27265,
@@ -31838,7 +31838,7 @@
     "jaJP": "おぞましい震えが大地を襲った:  %s",
     "ptBR": "Tremores corrompidos atingem %s!",
     "ruRU": "Тлетворные толчки снова бушуют! Их цель – %s!",
-    "zhCN": "腐化的余震正在袭击%s！"
+    "zhCN": "腐化的余震正在袭击 %s！"
   },
   {
     "id": 27292,
@@ -31855,7 +31855,7 @@
     "jaJP": "おぞましい震えが%sから去った。",
     "ptBR": "Os tremores corrompidos desaparecem de %s.",
     "ruRU": "Тлетворные толчки затихли. %s теперь в безопасности.",
-    "zhCN": "腐化的余震从%s逐渐退去了。"
+    "zhCN": "腐化的余震从 %s 逐渐退去了。"
   },
   {
     "id": 27293,
@@ -32110,7 +32110,7 @@
     "jaJP": "さらに+%d",
     "ptBR": "+%d a mais",
     "ruRU": "Еще +%d",
-    "zhCN": "+%d个"
+    "zhCN": "+%d 个"
   },
   {
     "id": 27318,
@@ -32178,7 +32178,7 @@
     "jaJP": "使者の追跡まで%s！",
     "ptBR": "Um Arauto está caçando você em %s!",
     "ruRU": "Глашатай охотится на вас в области %s!",
-    "zhCN": "使者正在%s追猎你！"
+    "zhCN": "使者正在 %s 追猎你！"
   },
   {
     "id": 27322,
@@ -32569,7 +32569,7 @@
     "jaJP": "現在、シーズン%dが進行中です",
     "ptBR": "A Temporada %d é a Temporada atual",
     "ruRU": "Текущий сезон — %d-й",
-    "zhCN": "当前赛季为第%d赛季"
+    "zhCN": "当前赛季为第 %d 赛季"
   },
   {
     "id": 27375,
@@ -32722,7 +32722,7 @@
     "jaJP": "ページ %u/%u",
     "ptBR": "Página %u/%u",
     "ruRU": "Стр. %u из %u",
-    "zhCN": "第%u/%u页"
+    "zhCN": "第%u/%u 页"
   },
   {
     "id": 27386,
@@ -33164,7 +33164,7 @@
     "jaJP": "ルール %d",
     "ptBR": "Regra %d",
     "ruRU": "Правило %d",
-    "zhCN": "规则%d"
+    "zhCN": "规则 %d"
   },
   {
     "id": 27698,
@@ -34626,7 +34626,7 @@
     "jaJP": "ガーデンモードに切り替え\n\nガーデンを有効化した状態で\n「ディアブロ II」をプレイする",
     "ptBR": "alternar modo de Jardim\n\nJogue Diablo 2 com jardim\nativado",
     "ruRU": "переключить режим сада\n\nИграть в Diablo 2 с включенным\nрежимом сада",
-    "zhCN": "切换花园模式\n\n启用花园模式游玩\n《暗黑破坏神2》"
+    "zhCN": "切换花园模式\n\n启用花园模式游玩\n《暗黑破坏神 2》"
   },
   {
     "id": 27961,
@@ -35017,7 +35017,7 @@
     "jaJP": "注意:「ウォーロックの君臨」キャラクターに変換すると拡張版のゲームでは使用できなくなります。",
     "ptBR": "Aviso: Depois de converter um personagem para RotW, você não poderá usá-lo em jogos de Expansão de Diablo II.",
     "ruRU": "Внимание: перенеся персонажа в версию \"ГЧ\", вы не сможете играть им в других дополнениях для Diablo II.",
-    "zhCN": "警告：将角色转换到“术士君临”后，就无法在《暗黑破坏神2》扩展内容里游戏。"
+    "zhCN": "警告：将角色转换到“术士君临”后，就无法在《暗黑破坏神 2》扩展内容里游戏。"
   },
   {
     "id": 27993,
@@ -35187,7 +35187,7 @@
     "jaJP": " （右クリックで%uを移動）",
     "ptBR": " (Clique com o botão direito para mover %u)",
     "ruRU": " (Перенести %u – ПКМ)",
-    "zhCN": " （右键点击移动%u个）"
+    "zhCN": " （右键点击移动%u 个）"
   },
   {
     "id": 28008,

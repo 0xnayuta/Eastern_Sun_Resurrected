@@ -1442,7 +1442,7 @@
     "jaJP": "残り%dつの封印を解く。",
     "ptBR": "Rompa os %d selos restantes.",
     "ruRU": "Осталось разбить печатей: %d.",
-    "zhCN": "打破剩余的%d个封印。"
+    "zhCN": "打破剩余的 %d 个封印。"
   },
   {
     "id": 1007,
@@ -2343,7 +2343,7 @@
     "jaJP": "〈極寒の高原〉で残り%d人の兵士を救出する。",
     "ptBR": "Resgate mais %d soldados nas Terras Altas Gélidas.",
     "ruRU": "Осталось солдат в плену на Мерзлом нагорье: %d.",
-    "zhCN": "在冰冻高地营救%d名士兵。"
+    "zhCN": "在冰冻高地营救 %d 名士兵。"
   },
   {
     "id": 22625,

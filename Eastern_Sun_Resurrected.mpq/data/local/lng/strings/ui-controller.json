@@ -99,7 +99,7 @@
     "jaJP": "%dゴールドですべての装備を修理しますか？",
     "ptBR": "Reparar todos os equipamentos por %d de ouro?",
     "ruRU": "Починить снаряжение за %d золота?",
-    "zhCN": "花费%d金币修复所有装备？"
+    "zhCN": "花费 %d 金币修复所有装备？"
   },
   {
     "id": 23981,
@@ -218,7 +218,7 @@
     "jaJP": "\uE013長押しでライフの基本値が20増加",
     "ptBR": "Segure \uE013 para adicionar 20 pontos de vida permanentemente",
     "ruRU": "Удерживайте \uE013, чтобы добавить 20 единиц здоровья",
-    "zhCN": "按住\uE013永久增加20点生命值"
+    "zhCN": "按住\uE013永久增加 20 点生命值"
   },
   {
     "id": 24002,
@@ -490,7 +490,7 @@
     "jaJP": " （長押しで%s）",
     "ptBR": " (Segure para %s)",
     "ruRU": " (Удерживайте – %s)",
-    "zhCN": "（按住%s）"
+    "zhCN": "（按住 %s）"
   },
   {
     "id": 26031,
@@ -881,7 +881,7 @@
     "jaJP": "%sを使う",
     "ptBR": "Usar %s",
     "ruRU": "Использовать «%s»",
-    "zhCN": "使用%s"
+    "zhCN": "使用 %s"
   },
   {
     "id": 26092,
@@ -1255,7 +1255,7 @@
     "jaJP": "ベルトスロット1  \uE003",
     "ptBR": "Espaço do cinto 1  \uE003",
     "ruRU": "Ячейка пояса 1  \uE003",
-    "zhCN": "腰带栏1 \uE003"
+    "zhCN": "腰带栏 1 \uE003"
   },
   {
     "id": 26183,
@@ -1272,7 +1272,7 @@
     "jaJP": "ベルトスロット2  \uE001",
     "ptBR": "Espaço do cinto 2  \uE001",
     "ruRU": "Ячейка пояса 2  \uE001",
-    "zhCN": "腰带栏2 \uE001"
+    "zhCN": "腰带栏 2 \uE001"
   },
   {
     "id": 26184,
@@ -1289,7 +1289,7 @@
     "jaJP": "ベルトスロット3  \uE002",
     "ptBR": "Espaço do cinto 3  \uE002",
     "ruRU": "Ячейка пояса 3  \uE002",
-    "zhCN": "腰带栏3 \uE002"
+    "zhCN": "腰带栏 3 \uE002"
   },
   {
     "id": 26185,
@@ -1306,7 +1306,7 @@
     "jaJP": "ベルトスロット4  \uE004",
     "ptBR": "Espaço do cinto 4  \uE004",
     "ruRU": "Ячейка пояса 4  \uE004",
-    "zhCN": "腰带栏4 \uE004"
+    "zhCN": "腰带栏 4 \uE004"
   },
   {
     "id": 26186,
@@ -1408,7 +1408,7 @@
     "jaJP": "\uE011  スキル2",
     "ptBR": "\uE011  Habilidade 2",
     "ruRU": "\uE011  Умение 2",
-    "zhCN": "\uE011  技能2"
+    "zhCN": "\uE011  技能 2"
   },
   {
     "id": 26192,
@@ -1425,7 +1425,7 @@
     "jaJP": "\uE00F  スキル1",
     "ptBR": "\uE00F  Habilidade 1",
     "ruRU": "\uE00F  Умение 1",
-    "zhCN": "\uE00F  技能1"
+    "zhCN": "\uE00F  技能 1"
   },
   {
     "id": 26193,
@@ -1697,7 +1697,7 @@
     "jaJP": "長押しで%s",
     "ptBR": "Segure para %s",
     "ruRU": "Удерживайте – %s",
-    "zhCN": "按住%s"
+    "zhCN": "按住 %s"
   },
   {
     "id": 26411,
@@ -4094,7 +4094,7 @@
     "jaJP": "コントローラーの左右のスティックを入れ替えます。",
     "ptBR": "Ative para trocar a entrada do botão esquerdo pela do botão direito e vice-versa.",
     "ruRU": "Этот параметр переключает функции ввода левого и правого джойстиков.",
-    "zhCN": "启用后可以交替L摇杆和R摇杆的输入。"
+    "zhCN": "启用后可以交替 L 摇杆和 R 摇杆的输入。"
   },
   {
     "id": 26959,
@@ -4706,7 +4706,7 @@
     "jaJP": "PlayStation™Networkリーダーボードを表示",
     "ptBR": "Mostrar classificações da PlayStation™Network",
     "ruRU": "Показать рейтинги PlayStation™Network",
-    "zhCN": "索尼PlayStation™Network天梯榜"
+    "zhCN": "索尼 PlayStation™Network 天梯榜"
   },
   {
     "id": 27143,
@@ -4723,7 +4723,7 @@
     "jaJP": "リーダーボードをPlayStation™Networkのユーザーのみで表示します。",
     "ptBR": "Faz os placares exibirem somente usuários da PlayStation™Network.",
     "ruRU": "Позволяет отображать в рейтинговых таблицах только пользователей PlayStation™Network.",
-    "zhCN": "只在天梯榜上显示PlayStation™Network的用户。"
+    "zhCN": "只在天梯榜上显示 PlayStation™Network 的用户。"
   },
   {
     "id": 27203,
@@ -4876,7 +4876,7 @@
     "jaJP": "%uを移動",
     "ptBR": "Mover %u",
     "ruRU": "Перенести %u",
-    "zhCN": "移动%u个"
+    "zhCN": "移动%u 个"
   },
   {
     "id": 28053,
@@ -4927,7 +4927,7 @@
     "jaJP": "DUALSHOCK®4ワイヤレスコントローラーを再接続してください",
     "ptBR": "Reconecte o controle sem fio DUALSHOCK®4",
     "ruRU": "Пожалуйста, подключите беспроводной контроллер DUALSHOCK®4 повторно",
-    "zhCN": "请重新连接DUALSHOCK®4 无线控制器"
+    "zhCN": "请重新连接 DUALSHOCK®4 无线控制器"
   },
   {
     "id": 28056,
@@ -4944,7 +4944,7 @@
     "jaJP": "DualSense™ワイヤレスコントローラーを再接続してください",
     "ptBR": "Reconecte o controle sem fio DualSense™",
     "ruRU": "Пожалуйста, подключите беспроводной контроллер DualSense™ повторно",
-    "zhCN": "请重新连接DualSense™ 无线控制器"
+    "zhCN": "请重新连接 DualSense™ 无线控制器"
   },
   {
     "id": 28087,

@@ -116,7 +116,7 @@
     "jaJP": "ミュート: 選択したキャラクターの相手からメッセージが送られてこないようにします。ミュートしたキャラクターには赤い×のエフェクトが表示されます。このボタンは自分以外のキャラクターを選択すると使えるようになります。",
     "ptBR": "SILENCIAR bloqueia as mensagens do personagem que você selecionou. Os personagens que você silenciou são marcados com um X vermelho. Esse botão é ativado assim que você seleciona outro personagem.",
     "ruRU": "ЗАБЛОКИРОВАТЬ – запрещает выбранному персонажу посылать вам сообщения. Заблокированные персонажи отмечены красным крестом. Эта кнопка активируется, когда вы выбираете другого персонажа.",
-    "zhCN": "“屏蔽”将会屏蔽您选中的角色所发出的信息。被屏蔽的角色会用红色的X图形标记。此按钮会在你选择一个角色时被激活。"
+    "zhCN": "“屏蔽”将会屏蔽您选中的角色所发出的信息。被屏蔽的角色会用红色的 X 图形标记。此按钮会在你选择一个角色时被激活。"
   },
   {
     "id": 693,
@@ -167,7 +167,7 @@
     "jaJP": "例: プレイヤーDoomhammerが「は手を振って挨拶をした」と入力してエモートボタンを押すと: 「Doomhammer は手を振って挨拶をした」というメッセージがチャンネル内の全員に送られます。このボタンはテキストボックスに入力を始めると使えるようになります。",
     "ptBR": "Por exemplo, se Apocalipse quiser cumprimentar todos os jogadores no canal de bate-papo, ele poderia digitar <diz olá.> e clicar no botão EMOTE. Todos no canal receberão a mensagem <Apocalipse diz olá.> Esse botão é ativado assim que você começa a digitar na caixa de texto.",
     "ruRU": "Например, если Doomhammer хочет поприветствовать всех игроков в чате, он может написать <приветственно машет рукой.> и нажать кнопку ЭМОЦИИ. Все в чате получат сообщение <Doomhammer приветственно машет рукой.> Эта кнопка активируется, когда вы начинаете набирать сообщение.",
-    "zhCN": "例如，如果Doomhammer想要在聊天频道中问候所有的玩家，他可以输入<打招呼>，然后点击“表情”按钮。频道里的每个人都会收到消息，<Doomhammer打招呼>。当在文本框中开始输入信息时，此按钮将被激活。"
+    "zhCN": "例如，如果 Doomhammer 想要在聊天频道中问候所有的玩家，他可以输入<打招呼>，然后点击“表情”按钮。频道里的每个人都会收到消息，<Doomhammer打招呼>。当在文本框中开始输入信息时，此按钮将被激活。"
   },
   {
     "id": 696,
@@ -388,7 +388,7 @@
     "jaJP": "最大プレイヤー数: 同時にゲームに参加できるキャラクターの数を設定します。初期状態では4に設定されています。ボックス隣の上矢印と下矢印をクリックすることで数値を変更できます。設定可能な最大値は8です。",
     "ptBR": "Número Máximo de Jogadores define um limite de personagens simultâneos no jogo. A configuração padrão é 4. Você pode alterar o número de jogadores, até o máximo de 8, clicando nas setas ao lado da caixa.",
     "ruRU": "Максимальное количество игроков устанавливает лимит на количество игроков, которые могут одновременно находиться в игре. По умолчанию их 4. Количество игроков можно увеличить вплоть до 8, нажимая стрелки вверх-вниз рядом с окошком.",
-    "zhCN": "“最大玩家人数”会设置游戏中最多存在的角色数量。默认设置为4。您可以通过点击数字框旁边的上下箭头自行设置玩家的数量，最大不能超过8名。"
+    "zhCN": "“最大玩家人数”会设置游戏中最多存在的角色数量。默认设置为 4。您可以通过点击数字框旁边的上下箭头自行设置玩家的数量，最大不能超过 8 名。"
   },
   {
     "id": 710,
@@ -405,7 +405,7 @@
     "jaJP": "レベル差制限: 参加できるキャラクターのレベル差の範囲です。あなたのキャラクターのレベルを基準に、設定された差を上回る、あるいは下回るレベルのキャラクターは参加できなくなります。初期状態では4に設定されています。",
     "ptBR": "Diferença de Nível define uma faixa acima e abaixo do nível do seu personagem para os outros personagens que entrarem em seu jogo. A configuração padrão é 4 para especificar quem pode entrar.",
     "ruRU": "Разница между персонажами определяет, насколько уровень других игроков может быть выше или ниже вашего. По умолчанию это значение равно 4.",
-    "zhCN": "”角色等级差“会设置允许进入游戏的其他角色与您的等级差别。默认设置为4。"
+    "zhCN": "”角色等级差“会设置允许进入游戏的其他角色与您的等级差别。默认设置为 4。"
   },
   {
     "id": 711,
@@ -422,7 +422,7 @@
     "jaJP": "レベル差制限を適用しない場合は、この設定項目の隣にあるチェックボックスをクリックしてチェックを外してください。数値が4に設定されている場合、ゲームに参加するキャラクターはあなたのキャラクターから見て、レベルの差が上下4以内である必要があります。ボックス隣の上矢印と下矢印をクリックすると数値を変更できます。",
     "ptBR": "Para criar um jogo sem restrições de nível, clique na caixa de seleção ao lado da opção. O número 4 significa que qualquer personagem que entrar em seu jogo deverá ter uma diferença de até 4 níveis em relação ao seu personagem. Você pode alterar a diferença de nível clicando nas setas ao lado da caixa.",
     "ruRU": "Чтобы отменить ограничение по уровню, снимите галочку рядом с этой опцией. Цифра 4 означает, что игрок может присоединиться к игре, если его уровень отличается от вашего не более чем на 4. Разницу в уровне можно изменить, нажимая стрелки рядом с окошком.",
-    "zhCN": "要想取消等级限制，点击此选项旁边的勾选框。此处显示的数字“4”代表着任何与您的角色相差不超过4级的角色都可以加入您的游戏。您可以点击此文本框旁边的上下箭头来改变等级差限制。"
+    "zhCN": "要想取消等级限制，点击此选项旁边的勾选框。此处显示的数字“4”代表着任何与您的角色相差不超过 4 级的角色都可以加入您的游戏。您可以点击此文本框旁边的上下箭头来改变等级差限制。"
   },
   {
     "id": 712,
@@ -575,7 +575,7 @@
     "jaJP": "自分のレルムの「Diablo II」ラダー（ランキングシステム）における、キャラクターのランキングを表示します。",
     "ptBR": "Permite visualizar a classificação de seu personagem nas Competições de Diablo II em seu Reino.",
     "ruRU": "Показывает позицию вашего персонажа в рейтинге Diablo II в вашем игровом мире.",
-    "zhCN": "可以查看您的角色在您所在服务器的《暗黑破坏神2》天梯中的排名。"
+    "zhCN": "可以查看您的角色在您所在服务器的《暗黑破坏神 2》天梯中的排名。"
   },
   {
     "id": 721,
@@ -932,7 +932,7 @@
     "jaJP": "選択したテキストのコピー、切り取り、貼り付けを行うキーボードショートカットです。Ctrl+Aでテキストボックスの全テキストを選択できます。Ctrl+Mで音楽のオン・オフを切り替えられます。Ctrl+Nで選択しているキャラクターのアカウント名を貼り付けることができます。",
     "ptBR": "Use esses comandos para copiar, cortar e colar o texto selecionado. Use Ctrl+A para selecionar todo o conteúdo do campo de texto. Use Ctrl+M para ligar/desligar a música. Use Ctrl+N para colar o nome da conta de um personagem selecionado.",
     "ruRU": "Позволяет копировать, вырезать и вставлять выделенный текст. Ctrl+A выделяет весь текст в поле. Ctrl+M включает и отключает музыку. Ctrl+N вставляет имя учетной записи выбранного персонажа.",
-    "zhCN": "使用这些命令可以复制、剪切或粘贴高亮显示的文本。使用ctrl+a可以选择文本字段中的所有文本。使用ctrl+m可以打开/关闭音乐。使用ctrl+n可以粘贴您所选中的角色的账户名称。"
+    "zhCN": "使用这些命令可以复制、剪切或粘贴高亮显示的文本。使用 ctrl+a 可以选择文本字段中的所有文本。使用 ctrl+m 可以打开/关闭音乐。使用 ctrl+n 可以粘贴您所选中的角色的账户名称。"
   },
   {
     "id": 752,
@@ -1068,7 +1068,7 @@
     "jaJP": "/d2notify",
     "ptBR": "/d2notify",
     "ruRU": "/d2notify",
-    "zhCN": "/d2通知"
+    "zhCN": "/d2 通知"
   },
   {
     "id": 763,
@@ -1204,7 +1204,7 @@
     "jaJP": "Battle.netに対応している他のBlizzard製ゲームのラダー情報を表示します。各ゲームのプログラムIDは以下の通りです: 「StarCraft」 <STAR>、「Brood War」 <STARX>、「Warcraft II: Battle.net Edition」 <W2BN>",
     "ptBR": "Fornece as estatísticas de Competição de outros jogos da Blizzard compatíveis com o Battle.net. Estes são os IDs de programa para cada jogo: StarCraft <STAR>, Brood War <STARX> e Warcraft II: Battle.net Edition <W2BN>.",
     "ruRU": "Выводит рейтинги других игр Blizzard в системе Battle.net. ID игр: StarCraft – <STAR>, Brood War – <STARX>, Warcraft II: Battle.net Edition – <W2BN>.",
-    "zhCN": "提供战网支持的其他暴雪游戏的天梯数据。每个游戏的简称如下：星际争霸<STAR>，母巢之战<STARX>，魔兽争霸II战网版本<W2BN>。"
+    "zhCN": "提供战网支持的其他暴雪游戏的天梯数据。每个游戏的简称如下：星际争霸<STAR>，母巢之战<STARX>，魔兽争霸 II 战网版本<W2BN>。"
   },
   {
     "id": 772,
@@ -1238,7 +1238,7 @@
     "jaJP": "Battle.netのチャットチャンネルで「Tab」キーを押すごとに、最近実行したコマンドの内10件が新しいものから順に表示されます。",
     "ptBR": "Usar a tecla \"Tab\" na sala de bate-papo do Battle.net mostra os últimos 10 comandos utilizados.",
     "ruRU": "С помощью кнопки Tab можно переключаться между последними десятью командами в чате Battle.net.",
-    "zhCN": "在战网聊天室中可以使用“Tab”键循环浏览你之前发出的最后10个命令。"
+    "zhCN": "在战网聊天室中可以使用“Tab”键循环浏览你之前发出的最后 10 个命令。"
   },
   {
     "id": 774,
@@ -1391,7 +1391,7 @@
     "jaJP": "/d2notify",
     "ptBR": "/d2notify",
     "ruRU": "/d2notify",
-    "zhCN": "/d2通知"
+    "zhCN": "/d2 通知"
   },
   {
     "id": 784,
@@ -1578,7 +1578,7 @@
     "jaJP": "ソフトウェアの新しいバージョンがあります。ゲームのプログラムを完全にアンインストールしてからオリジナルのゲームCDで再インストールを行い、Battle.netに再接続してください。",
     "ptBR": "Há uma nova versão do software disponível. Desinstale completamente o programa do jogo, reinstale usando o CD original e reconecte-se ao Battle.net.",
     "ruRU": "Доступна новая версия программы. Пожалуйста, полностью удалите игру, заново установите ее с  CD-диска и подключитесь к Battle.net.",
-    "zhCN": "有新版本的软件可供使用。请完全卸载您的游戏程序，使用原始CD重新安装，再重新连接到战网。"
+    "zhCN": "有新版本的软件可供使用。请完全卸载您的游戏程序，使用原始 CD 重新安装，再重新连接到战网。"
   },
   {
     "id": 5184,
@@ -1612,7 +1612,7 @@
     "jaJP": "インターネット接続の回線状態が悪い、またはポート6112経由でのUDPパケット処理が行われていません。この状態でもチャットは行えますが、ゲームをプレイすることはできません。お使いのインターネット・サービスプロバイダー、またはシステム管理者にこのポートの開放手順をお問い合わせください。",
     "ptBR": "Sua conexão de Internet está muito fraca ou não está processando pacotes UDP pela porta 6112. Você poderá usar o bate-papo, mas não poderá jogar. Entre em contato com seu provedor de Internet ou administrador de sistemas para obter ajuda para abrir essa porta.",
     "ruRU": "Недостаточная скорость интернет-cоединения, либо пакеты UDP не обрабатываются через порт 6112. Вы сможете общаться в чате, но не сможете играть. Если вам нужна помощь, чтобы открыть этот порт, обратитесь к своему интернет-провайдеру или системному администратору.",
-    "zhCN": "您的互联网连接情况不佳，或是未能通过6112端口处理UDP数据包。您可以聊天，但不能进行游戏。请与因特网服务提供商或系统管理员联系，以获得协助打开此端口。"
+    "zhCN": "您的互联网连接情况不佳，或是未能通过 6112 端口处理 UDP 数据包。您可以聊天，但不能进行游戏。请与因特网服务提供商或系统管理员联系，以获得协助打开此端口。"
   },
   {
     "id": 5187,
@@ -1697,7 +1697,7 @@
     "jaJP": "インターネット・サービスプロバイダーに16ビット接続で接続しています。",
     "ptBR": "Você está usando uma conexão de 16 bits com o provedor de Internet.",
     "ruRU": "Установлено 16-битное подключение к интернет-провайдеру.",
-    "zhCN": "您正在使用16位数据连接接入因特网服务提供商。"
+    "zhCN": "您正在使用 16 位数据连接接入因特网服务提供商。"
   },
   {
     "id": 5192,
@@ -1714,7 +1714,7 @@
     "jaJP": "Battle.netのご利用には、インターネットに32ビット接続で接続する必要があります。インターネット・サービスプロバイダーから提供されている最新の接続ソフトウェアをお使いになっているか、ご確認ください。",
     "ptBR": "O Battle.net requer uma conexão de Internet de 32 bits. Verifique se está usando a versão mais recente do software de conexão do provedor de Internet.",
     "ruRU": "Для доступа к службе Battle.net требуется 32-битное подключение к Интернету. Убедитесь, что вы используете для подключения актуальное программное обеспечение от своего интернет-провайдера.",
-    "zhCN": "您需要通过32位数据连接才能使用战网。请确保你从互联网服务提供商处获得最新的连接软件。"
+    "zhCN": "您需要通过 32 位数据连接才能使用战网。请确保你从互联网服务提供商处获得最新的连接软件。"
   },
   {
     "id": 5193,
@@ -1731,7 +1731,7 @@
     "jaJP": "TCP/IP接続を開放できません。OpenTransportが正しくインストールされているかご確認ください。また、Battle.netへの接続前に、インターネット・サービスプロバイダーに接続する必要があります。",
     "ptBR": "Não é possível abrir uma conexão TCP/IP. Verifique se OpenTransport foi instalado corretamente. Também pode ser necessário se conectar ao provedor de Internet antes de se conectar ao Battle.net.",
     "ruRU": "Не удалось установить подключение TCP/IP. Убедитесь, что программное обеспечение OpenTransport установлено корректно. Возможно, вам придется подключиться к своему интернет-провайдеру перед соединением с Battle.net.",
-    "zhCN": "无法打开TCP/IP连接。确保正确安装了OpenTransport。您可能需要先连接到您的互联网服务提供商，才能够连接到战网。"
+    "zhCN": "无法打开 TCP/IP 连接。确保正确安装了 OpenTransport。您可能需要先连接到您的互联网服务提供商，才能够连接到战网。"
   },
   {
     "id": 5195,
@@ -1816,7 +1816,7 @@
     "jaJP": "現在レルムの改修中です。15分後にもう一度お試しください。",
     "ptBR": "O reino está passando por reformas. Tente novamente em 15 minutos.",
     "ruRU": "Игровой мир в процессе обновления. Пожалуйста, попробуйте еще раз через 15 минут.",
-    "zhCN": "服务器正在维护。请在15分钟后再次尝试。"
+    "zhCN": "服务器正在维护。请在 15 分钟后再次尝试。"
   },
   {
     "id": 5231,
@@ -1986,7 +1986,7 @@
     "jaJP": "入力されたIDが正しくありません。",
     "ptBR": "Você inseriu um ID inválido.",
     "ruRU": "Введен некорректный ID.",
-    "zhCN": "您输入的ID无效。"
+    "zhCN": "您输入的 ID 无效。"
   },
   {
     "id": 5241,
@@ -2003,7 +2003,7 @@
     "jaJP": "入力したパスワードが間違っています。自分のキャラクターがBattle.netに3ヶ月間以上ログインしていない、またはパスワードを忘れてしまった場合は、以下を選択することができます: ",
     "ptBR": "Você inseriu uma senha incorreta. Se o personagem não foi usado no Battle.net por 3 meses ou se você esqueceu a senha, pode selecionar ",
     "ruRU": "Введен некорректный пароль. Если вы не играли своим персонажем в Battle.net в течение 3 месяцев или забыли свой пароль, вы можете выбрать ",
-    "zhCN": "您输入了错误的密码。如果您的角色已经3个月没有登陆战网，或者您忘记了密码，可以选择"
+    "zhCN": "您输入了错误的密码。如果您的角色已经 3 个月没有登陆战网，或者您忘记了密码，可以选择"
   },
   {
     "id": 5242,
@@ -2326,7 +2326,7 @@
     "jaJP": "%sからのメッセージ: %s",
     "ptBR": "De %s: %s",
     "ruRU": "От %s: %s",
-    "zhCN": "来自%s：%s"
+    "zhCN": "来自 %s：%s"
   },
   {
     "id": 5333,
@@ -2343,7 +2343,7 @@
     "jaJP": "%sへのメッセージ: %s",
     "ptBR": "Enviado para %s: %s",
     "ruRU": "Для %s: %s",
-    "zhCN": "发送到%s：%s"
+    "zhCN": "发送到 %s：%s"
   },
   {
     "id": 5337,
@@ -2377,7 +2377,7 @@
     "jaJP": "インターネットのリンクをクリックしました。ウェブブラウザが起動します。Battle.netにはWindowsのタスクバーから戻ることができます。",
     "ptBR": "Você clicou em um link da Internet. O navegador da web será iniciado. Você pode usar a barra de tarefas do Windows para voltar ao Battle.net.",
     "ruRU": "Вы щелкнули по интернет-ссылке. Сейчас будет запущен ваш браузер. Используйте панель задач Windows, чтобы вернуться в Battle.net.",
-    "zhCN": "您点击了一个因特网链接，将会启动网络浏览器。您可以使用Windows的任务栏返回战网。"
+    "zhCN": "您点击了一个因特网链接，将会启动网络浏览器。您可以使用 Windows 的任务栏返回战网。"
   },
   {
     "id": 5339,
@@ -2394,7 +2394,7 @@
     "jaJP": "Battle.netへの接続が切断されました。OKを押すと%sへの接続が切断されます。キャンセルを押すと接続状態が維持されます。",
     "ptBR": "Você se desconectou do Battle.net. Pressione OK para interromper a conexão com %s. Pressione Cancelar para manter a conexão.",
     "ruRU": "Вы отключились от Battle.net. Нажмите «ОК», чтобы прервать подключение к %s. Нажмите «Отмена», чтобы сохранить подключение.",
-    "zhCN": "您与战网的连接已断开。按下“确认”可以挂起到%s的连接，按“取消”则保持连接。"
+    "zhCN": "您与战网的连接已断开。按下“确认”可以挂起到 %s 的连接，按“取消”则保持连接。"
   },
   {
     "id": 5340,
@@ -2428,7 +2428,7 @@
     "jaJP": "URLを開けませんでした。URLが無効である可能性があります。",
     "ptBR": "Não foi possível abrir este URL. O URL parece ser inválido.",
     "ruRU": "Не удалось перейти по этому адресу URL. Возможно, адрес некорректен.",
-    "zhCN": "无法打开此URL。此URL似乎无效。"
+    "zhCN": "无法打开此 URL。此 URL 似乎无效。"
   },
   {
     "id": 5342,
@@ -2445,7 +2445,7 @@
     "jaJP": "Battle.netからウェブブラウザを起動するには、バージョン1.1以降のInternet Configが必要です。Internet Configがお使いのコンピューターにインストールされているかご確認ください。",
     "ptBR": "Para abrir um navegador da web pelo Battle.net, é necessário ter Internet Config 1.1 ou mais recente.  Verifique se Internet Config está instalado no seu computador.",
     "ruRU": "Чтобы запустить веб-браузер с помощью Battle.net, требуется программное обеспечение Internet Config 1.1 или более новая версия.  Убедитесь, что на вашем компьютере установлен Internet Config.",
-    "zhCN": "从战网启动网络浏览器需要您的计算机上安装了1.1或者更新版本的因特网配置。"
+    "zhCN": "从战网启动网络浏览器需要您的计算机上安装了 1.1 或者更新版本的因特网配置。"
   },
   {
     "id": 5343,
@@ -2496,7 +2496,7 @@
     "jaJP": "インターネットのリンクをクリックしました。ウェブブラウザが起動します。以下をお使いください: ",
     "ptBR": "Você clicou em um link da Internet. O navegador da web será iniciado. Use ",
     "ruRU": "Вы щелкнули по интернет-ссылке. Сейчас будет запущен ваш браузер. Используйте",
-    "zhCN": "你已经点击了一个到因特网的链接。您的web浏览器现在将被启动。使用"
+    "zhCN": "你已经点击了一个到因特网的链接。您的 web 浏览器现在将被启动。使用"
   },
   {
     "id": 5346,
@@ -3108,7 +3108,7 @@
     "jaJP": "%sを押すとオフラインでプレイ",
     "ptBR": "Pressione %s para jogar offline",
     "ruRU": "Нажмите %s для игры в локальном режиме",
-    "zhCN": "按下%s开始离线游戏"
+    "zhCN": "按下 %s 开始离线游戏"
   },
   {
     "id": 27111,
@@ -3142,6 +3142,6 @@
     "jaJP": "ディアブロ II リザレクテッドをプレイするには17歳以上でなくてはなりません。",
     "ptBR": "Você precisa ter pelo menos 18 anos para jogar Diablo II: Resurrected",
     "ruRU": "К игре в Diablo II Resurrected не допускаются пользователи моложе 18 лет.",
-    "zhCN": "你至少要满18周岁才能玩《暗黑破坏神2》：重制版"
+    "zhCN": "你至少要满 18 周岁才能玩《暗黑破坏神 2》：重制版"
   }
 ]

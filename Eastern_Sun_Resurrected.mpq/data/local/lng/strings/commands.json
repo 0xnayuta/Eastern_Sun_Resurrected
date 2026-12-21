@@ -337,7 +337,7 @@
     "jaJP": "%sにフレンドリクエストを送りました。",
     "ptBR": "Solicitação de amizade enviada para %s.",
     "ruRU": "Запрос на добавление в друзья отправлен игроку: %s.",
-    "zhCN": "已向%s发送好友请求。"
+    "zhCN": "已向 %s 发送好友请求。"
   },
   {
     "id": 25020,
@@ -354,7 +354,7 @@
     "jaJP": "%sにリクエストを送れませんでした。",
     "ptBR": "Falha ao enviar solicitação para %s.",
     "ruRU": "Запрос на добавление в друзья не отправлен игроку %s.",
-    "zhCN": "向%s发送请求失败。"
+    "zhCN": "向 %s 发送请求失败。"
   },
   {
     "id": 25021,
@@ -371,7 +371,7 @@
     "jaJP": "%sは未回答の招待数が上限に達しています。",
     "ptBR": "%s tem muitas solicitações pendentes.",
     "ruRU": "Игрок %s получил слишком много приглашений.",
-    "zhCN": "%s有太多尚未处理的邀请。"
+    "zhCN": "%s 有太多尚未处理的邀请。"
   },
   {
     "id": 25022,
@@ -405,7 +405,7 @@
     "jaJP": "%sはすでにフレンドです。",
     "ptBR": "%s já está na sua lista de amigos.",
     "ruRU": "Игрок %s уже является вашим другом.",
-    "zhCN": "你和%s已经是好友了。"
+    "zhCN": "你和 %s 已经是好友了。"
   },
   {
     "id": 25024,
@@ -422,7 +422,7 @@
     "jaJP": "%sはすでに招待済みです。",
     "ptBR": "Você já enviou uma solicitação para %s.",
     "ruRU": "Игрок %s уже получил приглашение от вас.",
-    "zhCN": "你已经邀请了%s。"
+    "zhCN": "你已经邀请了 %s。"
   },
   {
     "id": 25025,
@@ -456,7 +456,7 @@
     "jaJP": "%sはこれ以上フレンドを追加できません。",
     "ptBR": "%s não pode adicionar mais amigos.",
     "ruRU": "Игрок %s не может добавить новых друзей.",
-    "zhCN": "%s无法添加更多的好友。"
+    "zhCN": "%s 无法添加更多的好友。"
   },
   {
     "id": 25027,
@@ -490,7 +490,7 @@
     "jaJP": "%sをブロックしました。",
     "ptBR": "Você bloqueou %s.",
     "ruRU": "Вы заблокировали игрока: %s.",
-    "zhCN": "你屏蔽了%s。"
+    "zhCN": "你屏蔽了 %s。"
   },
   {
     "id": 25029,
@@ -575,7 +575,7 @@
     "jaJP": "%sから受け取った未回答の招待はありません。",
     "ptBR": "Nenhuma solicitação pendente de %s",
     "ruRU": "Нет активных приглашений от игрока %s",
-    "zhCN": "没有来自%s的尚未处理的邀请"
+    "zhCN": "没有来自 %s 的尚未处理的邀请"
   },
   {
     "id": 25034,
@@ -592,7 +592,7 @@
     "jaJP": "%sに送った未回答の招待はありません。",
     "ptBR": "Nenhuma solicitação pendente enviada para %s",
     "ruRU": "Нет активных приглашений для игрока %s",
-    "zhCN": "没有发送给%s的尚未处理的邀请"
+    "zhCN": "没有发送给 %s 的尚未处理的邀请"
   },
   {
     "id": 25035,
@@ -1119,7 +1119,7 @@
     "jaJP": "d2notify",
     "ptBR": "notificaçao",
     "ruRU": "d2notify",
-    "zhCN": "D2通知"
+    "zhCN": "D2 通知"
   },
   {
     "id": 25066,
@@ -1408,7 +1408,7 @@
     "jaJP": "%sからのフレンドリクエストを承諾しました。",
     "ptBR": "A solicitação de amizade de %s foi aceita.",
     "ruRU": "Принят запрос на добавление в друзья от игрока %s.",
-    "zhCN": "已接受来自%s的好友请求。"
+    "zhCN": "已接受来自 %s 的好友请求。"
   },
   {
     "id": 25083,
@@ -1425,7 +1425,7 @@
     "jaJP": "%sからのフレンドリクエストを承諾できませんでした。",
     "ptBR": "Falha ao aceitar a solicitação de amizade de %s.",
     "ruRU": "Не удалось принять запрос на добавление в друзья от игрока %s.",
-    "zhCN": "接受来自%s的好友请求失败。"
+    "zhCN": "接受来自 %s 的好友请求失败。"
   },
   {
     "id": 25084,
@@ -1442,7 +1442,7 @@
     "jaJP": "%sからのフレンドリクエストを拒否しました。",
     "ptBR": "A solicitação de amizade de %s foi recusada.",
     "ruRU": "Отклонен запрос на добавление в друзья от игрока %s.",
-    "zhCN": "已拒绝来自%s的好友请求。"
+    "zhCN": "已拒绝来自 %s 的好友请求。"
   },
   {
     "id": 25085,
@@ -1459,7 +1459,7 @@
     "jaJP": "%sからのフレンドリクエストを拒否できませんでした。",
     "ptBR": "Falha ao recusar a solicitação de amizade de %s.",
     "ruRU": "Не удалось отклонить запрос на добавление в друзья от игрока %s.",
-    "zhCN": "拒绝来自%s的好友请求失败。"
+    "zhCN": "拒绝来自 %s 的好友请求失败。"
   },
   {
     "id": 25086,
@@ -1476,7 +1476,7 @@
     "jaJP": "%sをフレンドから外しました。",
     "ptBR": "Removeu %s da lista de amigos.",
     "ruRU": "Из списка друзей удален игрок %s.",
-    "zhCN": "已移除好友%s。"
+    "zhCN": "已移除好友 %s。"
   },
   {
     "id": 25087,
@@ -1493,7 +1493,7 @@
     "jaJP": "%sをフレンドから外せませんでした。",
     "ptBR": "Falha ao remover %s da lista de amigos.",
     "ruRU": "Не удалось удалить игрока %s.",
-    "zhCN": "未能成功移除好友%s。"
+    "zhCN": "未能成功移除好友 %s。"
   },
   {
     "id": 25090,
@@ -1527,7 +1527,7 @@
     "jaJP": "バグ報告や意見を送ります。",
     "ptBR": "Envia um bug ou feedback.",
     "ruRU": "Сообщить о неполадке или направить отзыв.",
-    "zhCN": "提交bug或反馈。"
+    "zhCN": "提交 bug 或反馈。"
   },
   {
     "id": 25092,
@@ -1884,7 +1884,7 @@
     "jaJP": "あなたは%s（%s）です。",
     "ptBR": "Você é %s (%s).",
     "ruRU": "Вы – %s (%s).",
-    "zhCN": "你是%s（%s）。"
+    "zhCN": "你是 %s（%s）。"
   },
   {
     "id": 25114,
@@ -2513,7 +2513,7 @@
     "jaJP": "IDに合致する招待が見つかりません。/channel list receivedコマンドを使って受信済みのチャンネルへの招待リストと対応する招待IDを確認してください。",
     "ptBR": "Não foi possível encontrar um convite correspondente ao ID de convite fornecido. Use o comando /channel list received para ver uma lista de convites de canais recebidos e insira o ID de convite correspondente.",
     "ruRU": "Не удалось найти приглашение по ID. Воспользуйтесь командой /channel list received для просмотра полученных приглашений в каналы и введите ID нужного приглашения.",
-    "zhCN": "无法找到与邀请ID对应的频道邀请。请使用/频道 列表 接收 命令查看你收到的所有频道邀请列表，并输入相对应的邀请ID。"
+    "zhCN": "无法找到与邀请 ID 对应的频道邀请。请使用/频道 列表 接收 命令查看你收到的所有频道邀请列表，并输入相对应的邀请 ID。"
   },
   {
     "id": 25151,
@@ -2547,7 +2547,7 @@
     "jaJP": "%sから招待を受け取りました。%sチャンネル: %s",
     "ptBR": "%s convidou você para entrar em um canal %s: %s",
     "ruRU": "%s приглашает вас в канал (%s): %s",
-    "zhCN": "%s邀请你加入一个%s频道：%s"
+    "zhCN": "%s 邀请你加入一个 %s 频道：%s"
   },
   {
     "id": 25153,
@@ -2632,7 +2632,7 @@
     "jaJP": "%sがチャンネル%sから追放されました。",
     "ptBR": "%s foi expulso do canal %s.",
     "ruRU": "Игрок %s исключен из канала %s.",
-    "zhCN": "%s已被踢出了%s频道。"
+    "zhCN": "%s 已被踢出了 %s 频道。"
   },
   {
     "id": 25158,
@@ -2649,7 +2649,7 @@
     "jaJP": "%sをチャンネル%sから追放できませんでした。",
     "ptBR": "Não foi possível expulsar %s do canal %s.",
     "ruRU": "Не удалось исключить игрока %s из канала %s.",
-    "zhCN": "无法将%s踢出%s频道。"
+    "zhCN": "无法将 %s 踢出 %s 频道。"
   },
   {
     "id": 25159,
@@ -2666,7 +2666,7 @@
     "jaJP": "あなたは%sをチャンネル%sの管理者に設定しました。",
     "ptBR": "Você designou %s como moderador do canal %s.",
     "ruRU": "Вы выбрали игрока %s в качестве модератора канала %s.",
-    "zhCN": "你已将%s指定为%s频道的管理员。"
+    "zhCN": "你已将 %s 指定为 %s 频道的管理员。"
   },
   {
     "id": 25160,
@@ -2683,7 +2683,7 @@
     "jaJP": "%sをチャンネル%sの管理者に設定できませんでした。",
     "ptBR": "Não foi possível designar %s como moderador do canal %s.",
     "ruRU": "Не удалось выбрать игрока %s в качестве модератора канала %s.",
-    "zhCN": "无法将%s指定为%s频道的管理员。"
+    "zhCN": "无法将 %s 指定为 %s 频道的管理员。"
   },
   {
     "id": 25161,
@@ -2700,7 +2700,7 @@
     "jaJP": "チャンネル%sへの%sからの招待を拒否しました。",
     "ptBR": "Você recusou um convite de %s para o canal %s.",
     "ruRU": "Вы отклонили приглашение в канал %s от игрока %s.",
-    "zhCN": "你拒绝了%s频道的邀请（来自%s）。"
+    "zhCN": "你拒绝了 %s 频道的邀请（来自 %s）。"
   },
   {
     "id": 25162,
@@ -2717,7 +2717,7 @@
     "jaJP": "チャンネル%sへの%sからの招待を拒否できませんでした。",
     "ptBR": "Não foi possível recusar o convite de %s para o canal %s.",
     "ruRU": "Не удалось отклонить приглашение в канал %s от игрока %s.",
-    "zhCN": "无法拒绝%s频道的邀请（来自%s）。"
+    "zhCN": "无法拒绝 %s 频道的邀请（来自 %s）。"
   },
   {
     "id": 25163,
@@ -2734,7 +2734,7 @@
     "jaJP": "チャンネル%sへの%sからの招待を承諾しました。",
     "ptBR": "Você aceitou um convite de %s para o canal %s.",
     "ruRU": "Вы приняли приглашение в канал %s от игрока %s.",
-    "zhCN": "你接受了%s频道的邀请（来自%s）。"
+    "zhCN": "你接受了 %s 频道的邀请（来自 %s）。"
   },
   {
     "id": 25164,
@@ -2751,7 +2751,7 @@
     "jaJP": "チャンネル%sへの%sからの招待を承諾できませんでした。",
     "ptBR": "Não foi possível aceitar o convite de %s para o canal %s.",
     "ruRU": "Не удалось принять приглашение в канал %s от игрока %s.",
-    "zhCN": "无法接受%s频道的邀请（来自%s）。"
+    "zhCN": "无法接受 %s 频道的邀请（来自 %s）。"
   },
   {
     "id": 25165,
@@ -2768,7 +2768,7 @@
     "jaJP": "%sをチャンネル%sに招待しました。",
     "ptBR": "Você convidou %s para um entrar no canal %s.",
     "ruRU": "Вы пригласили игрока %s в канал %s.",
-    "zhCN": "你邀请%s加入%s频道。"
+    "zhCN": "你邀请 %s 加入 %s 频道。"
   },
   {
     "id": 25166,
@@ -2785,7 +2785,7 @@
     "jaJP": "%sをチャンネル%sに招待できませんでした。",
     "ptBR": "Não foi possível convidar %s para o canal %s.",
     "ruRU": "Не удалось пригласить игрока %s в канал %s.",
-    "zhCN": "无法邀请%s加入%s频道。"
+    "zhCN": "无法邀请 %s 加入 %s 频道。"
   },
   {
     "id": 25167,
@@ -2819,7 +2819,7 @@
     "jaJP": "%sがチャンネル%sの現在の管理者です。",
     "ptBR": "%s agora é moderador do canal %s.",
     "ruRU": "Игрок %s — теперь модератор канала %s.",
-    "zhCN": "%s成为了%s频道的管理员。"
+    "zhCN": "%s 成为了 %s 频道的管理员。"
   },
   {
     "id": 25169,
@@ -2853,7 +2853,7 @@
     "jaJP": "%sをゲームに招待しました。",
     "ptBR": "Você convidou %s para um jogo.",
     "ruRU": "Вы пригласили игрока: %s.",
-    "zhCN": "你邀请了%s加入游戏。"
+    "zhCN": "你邀请了 %s 加入游戏。"
   },
   {
     "id": 25171,
@@ -2870,7 +2870,7 @@
     "jaJP": "%sをゲームに招待できませんでした。",
     "ptBR": "Falha ao convidar %s para um jogo.",
     "ruRU": "Не удалось пригласить игрока: %s.",
-    "zhCN": "邀请%s加入游戏失败。"
+    "zhCN": "邀请 %s 加入游戏失败。"
   },
   {
     "id": 25172,
@@ -2887,7 +2887,7 @@
     "jaJP": "オンライン状態を%sにしました。",
     "ptBR": "Seu status online foi definido como %s.",
     "ruRU": "Ваш сетевой статус теперь – «%s».",
-    "zhCN": "已将你的在线状态设置为%s。"
+    "zhCN": "已将你的在线状态设置为 %s。"
   },
   {
     "id": 25173,
@@ -2904,7 +2904,7 @@
     "jaJP": "オンライン状態を%sにできませんでした。",
     "ptBR": "Falha ao definir seu status online como %s.",
     "ruRU": "Не удалось задать сетевой статус «%s».",
-    "zhCN": "无法将你的在线状态设置为%s。"
+    "zhCN": "无法将你的在线状态设置为 %s。"
   },
   {
     "id": 25174,
@@ -2921,7 +2921,7 @@
     "jaJP": "あなたのオンライン状態は既に%sになっています。",
     "ptBR": "Seu status online já está definido como %s.",
     "ruRU": "У вас уже выбран сетевой статус «%s».",
-    "zhCN": "你的在线状态已经设置为%s。"
+    "zhCN": "你的在线状态已经设置为 %s。"
   },
   {
     "id": 25175,
@@ -3108,7 +3108,7 @@
     "jaJP": "現在のラダー・シーズンは%dです。",
     "ptBR": "Temporada de competição atual: %d.",
     "ruRU": "Текущий рейтинговый сезон: %d.",
-    "zhCN": "当前天梯赛季为第%d赛季。"
+    "zhCN": "当前天梯赛季为第 %d 赛季。"
   },
   {
     "id": 25187,
@@ -3125,7 +3125,7 @@
     "jaJP": "シーズン %dは%sに終了します。",
     "ptBR": "A temporada %d terminará em %s.",
     "ruRU": "%d-й сезон завершится в %s.",
-    "zhCN": "第%d赛季将于%s结束。"
+    "zhCN": "第 %d 赛季将于 %s 结束。"
   },
   {
     "id": 25188,
@@ -3159,7 +3159,7 @@
     "jaJP": "次のシーズンは%sから始まります。",
     "ptBR": "A próxima temporada começará em %s.",
     "ruRU": "Следующий сезон начнется в %s.",
-    "zhCN": "下一赛季将于%s开始。"
+    "zhCN": "下一赛季将于 %s 开始。"
   },
   {
     "id": 25190,
@@ -3363,7 +3363,7 @@
     "jaJP": "「/%s コマンド」と入力することで、そのコマンドのヘルプを確認できます。",
     "ptBR": "Digite /%s ASSUNTO para informações sobre um assunto específico.",
     "ruRU": "Чтобы узнать подробнее о конкретной теме, введите: /%s ТЕМА",
-    "zhCN": "输入 /%s话题 获取指定话题的信息。"
+    "zhCN": "输入 /%s 话题 获取指定话题的信息。"
   },
   {
     "id": 25992,
@@ -3669,6 +3669,6 @@
     "jaJP": "%sに送った未回答の招待はありません。",
     "ptBR": "Nenhuma solicitação pendente para %s",
     "ruRU": "Нет активных приглашений: %s",
-    "zhCN": "没有发送给%s的尚未处理的请求"
+    "zhCN": "没有发送给 %s 的尚未处理的请求"
   }
 ]

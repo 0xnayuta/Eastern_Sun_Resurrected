@@ -2461,7 +2461,7 @@
         "plPL": "%+d obrażeń od trucizny do ataków przez %d sekund",
         "ptBR": "%+d dano de veneno em ataques por %d segundos",
         "ruRU": "%+d к урону ядом от атак за %d сек.",
-        "zhCN": "%+d 毒素伤害，持续%d秒",
+        "zhCN": "%+d 毒素伤害，持续 %d 秒",
         "zhTW": "%+d 毒素傷害對攻擊在 %d 秒內"
     },
     {
@@ -3022,7 +3022,7 @@
         "plPL": "Poziom %d %s Aura po wyposażeniu",
         "ptBR": "Aura de Nível %d %s Quando Equipado",
         "ruRU": "Аура %d-го ур. '%s' при экипировке",
-        "zhCN": "装备时获得%d级%s光环",
+        "zhCN": "装备时获得 %d 级 %s 光环",
         "zhTW": "裝備時提供 %d 級 %s 光環"
     },
     {
@@ -3311,7 +3311,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s Kiedy Umierasz",
         "ptBR": "%d%% Chance de Lançar Nível %d %s Quando Você Morrer",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при смерти",
-        "zhCN": "%d%% 几率在死亡时施放%d级%s",
+        "zhCN": "%d%% 几率在死亡时施放 %d 级 %s",
         "zhTW": "%d%% 機率在你死亡時施放等級 %d %s"
     },
     {
@@ -3328,7 +3328,7 @@
         "plPL": "%d%% szans na rzucenie poziomu %d %s przy awansie na wyższy poziom",
         "ptBR": "%d%% Chance de Lançar Nível %d %s ao subir de Nível",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при повышении уровня",
-        "zhCN": "%d%% 几率在升级时施放%d级%s",
+        "zhCN": "%d%% 几率在升级时施放 %d 级 %s",
         "zhTW": "%d%% 機率在升級時施放等級 %d %s"
     },
     {
@@ -3345,7 +3345,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s, gdy Zabijesz Wroga",
         "ptBR": "%d%% Chance to Cast Level %d %s ao Matar um Inimigo",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при убийстве врага",
-        "zhCN": "%d%% 几率在消灭一名敌人时施放%d级%s",
+        "zhCN": "%d%% 几率在消灭一名敌人时施放 %d 级 %s",
         "zhTW": "%d%% 機率在你擊殺敵人時施放等級 %d %s"
     },
     {
@@ -3702,7 +3702,7 @@
         "plPL": "Poziom %d %s (%d/%d Naładowań)",
         "ptBR": "Nível %d %s (%d/%d Cargas)",
         "ruRU": "Ур. %d: %s (%d/%d зарядов)",
-        "zhCN": "%d级%s（%d/%d 次充能）",
+        "zhCN": "%d 级 %s（%d/%d 次充能）",
         "zhTW": "等級 %d %s (%d/%d 次數)"
     },
     {
@@ -3821,7 +3821,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при атаке в ближнем бою",
-        "zhCN": "%d%% 几率在攻击时施放%d级%s",
+        "zhCN": "%d%% 几率在攻击时施放 %d 级 %s",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -3838,7 +3838,7 @@
         "plPL": "%d%% szans na rzucenie poziomu %d %s przy trafieniu",
         "ptBR": "%d%% Chance de Lançar Nível %d %s ao Atacar",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при ударе",
-        "zhCN": "%d%% 几率在击中时施放%d级%s",
+        "zhCN": "%d%% 几率在击中时施放 %d 级 %s",
         "zhTW": "%d%% 機率在攻擊時施放等級 %d %s"
     },
     {
@@ -3855,7 +3855,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s po Uderzeniu",
         "ptBR": "%d%% Chance to Cast Level %d %s ao Ser Atacado",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при получении удара",
-        "zhCN": "%d%% 几率在被击中时施放%d级%s",
+        "zhCN": "%d%% 几率在被击中时施放 %d 级 %s",
         "zhTW": "%d%% 機率在受到攻擊時施放等級 %d %s"
     },
     {
@@ -3923,7 +3923,7 @@
         "plPL": "%+d do %s %s",
         "ptBR": "%+d para %s %s",
         "ruRU": "%+d к умению '%s' %s",
-        "zhCN": "%+d 至%s %s",
+        "zhCN": "%+d 至 %s %s",
         "zhTW": "%+d 到 %s %s"
     },
     {
@@ -3940,7 +3940,7 @@
         "plPL": "%+d do %s",
         "ptBR": "%+d para %s",
         "ruRU": "%+d к умению '%s'",
-        "zhCN": "%+d 至%s",
+        "zhCN": "%+d 至 %s",
         "zhTW": "%+d 到 %s"
     },
     {
@@ -4400,7 +4400,7 @@
         "jaJP": "（%+d）ランダムな%sスキル%s向上",
         "ptBR": "%+d para uma habilidade de %s aleatória %s",
         "ruRU": "%+d к случайному умению класса \"%s\" (%s)",
-        "zhCN": "%+d 随机%s技能%s"
+        "zhCN": "%+d 随机 %s 技能 %s"
     },
     {
         "id": 28016,
@@ -4434,7 +4434,7 @@
         "jaJP": "以下のうち%s: ",
         "ptBR": "%s do seguinte:",
         "ruRU": "%s из следующих свойств:",
-        "zhCN": "以下属性中的%s："
+        "zhCN": "以下属性中的 %s："
     },
     {
         "id": 28084,
@@ -4467,7 +4467,7 @@
         "plPL": "ÿc@Obrażenia od zaklęć błyskawic z energii już nie działają\nTen efekt może kumulować się do 25 razy\nMasz 25% szans na zyskanie 1% obrażeń od zaklęć błyskawic na każde 100 siły przy otrzymywaniu obrażeń przez 5 sekund",
         "ptBR": "ÿc@Dano de feitiço de raio de energia não funciona mais\nEste efeito pode acumular até 25 vezes\nVocê tem 25% de chance de ganhar 1% de dano de feitiço de raio para cada 100 de força ao receber dano por 5 segundos",
         "ruRU": "ÿc@Урон заклинаний молнии от энергии больше не действует\nЭтот эффект суммируется до 25 раз\nПри получении урона есть 25% шанс получить +1% к урону заклинаний молнии за каждые 100 силы на 5 сек.",
-        "zhCN": "ÿc@能量提供的闪电法术伤害不再生效\n该效果最多可叠加25次\n受到伤害时有25%机率每100点力量获得1%闪电法术伤害，持续5秒",
+        "zhCN": "ÿc@能量提供的闪电法术伤害不再生效\n该效果最多可叠加 25 次\n受到伤害时有 25% 机率每 100 点力量获得 1% 闪电法术伤害，持续 5 秒",
         "zhTW": "ÿc@能量提供的閃電法術傷害不再生效\n該效果最多可疊加25次\n受到傷害時有25%機率每100點力量獲得1%閃電法術傷害，持續5秒"
     },
     {
@@ -4705,7 +4705,7 @@
         "plPL": "%+d do minimalnych obrażeń żywiołowych od ataków",
         "ptBR": "%+d de Dano Elemental Mínimo em Ataques",
         "ruRU": "%+d к минимальному урону стихиями от атак",
-        "zhCN": "攻击造成%+d最小火焰伤害",
+        "zhCN": "攻击造成 %+d 最小火焰伤害",
         "zhTW": "%+d 最低元素傷害對攻擊"
     },
     {
@@ -4722,7 +4722,7 @@
         "plPL": "%+d do Maksymalnych Obrażenia Żywiołowych w Atakach",
         "ptBR": "%+d de Dano Elemental Máximo em Ataques",
         "ruRU": "%+d к максимальному урону стихиями от атак",
-        "zhCN": "攻击造成%+d最小火焰伤害",
+        "zhCN": "攻击造成 %+d 最小火焰伤害",
         "zhTW": "%+d 最高元素傷害加成於攻擊"
     },
     {
@@ -6184,7 +6184,7 @@
         "plPL": "celów i trafień: +1 co 20 poziomów    \nPodwójne Kły, Feroczne Ugryzienie, maksymalna liczba Thunderclaws",
         "ptBR": "de alvos e acertos: +1 a cada 20 níveis    \nPresas Gêmeas, Mordida Ferocíssima, número máximo de Garras do Trovão",
         "ruRU": "целей и ударов: +1 за каждые 20 уровней\n'Двойные клыки', 'Свирепый укус', 'Громовые когти' — макс. число",
-        "zhCN": "目标和命中：每20级 +1    \n双牙、凶猛撕咬、雷霆之爪最大数量",
+        "zhCN": "目标和命中：每 20 级 +1    \n双牙、凶猛撕咬、雷霆之爪最大数量",
         "zhTW": "目標和命中：每20級 +1    \n雙牙、兇猛咬擊、雷爪最大數量"
     },
     {
@@ -6201,7 +6201,7 @@
         "plPL": "\nna każde 25 poziomów w dowolnej umiejętności Golema    \n+1 do maksymalnego limitu przywołanych Golemów",
         "ptBR": "\npor 25 Níveis em qualquer Habilidade de Golem    \n+1 ao Limite Máximo de Golems Invocados",
         "ruRU": "\nза каждые 25 уровней любого умения голема\n+1 к максимальному лимиту призванных големов",
-        "zhCN": "\n每25级任何魔像技能    \n+1至最大召唤魔像上限",
+        "zhCN": "\n每 25 级任何魔像技能    \n+1 至最大召唤魔像上限",
         "zhTW": "\n每25級任何傀儡技能    \n+1至最大召喚傀儡上限"
     },
     {
@@ -6490,7 +6490,7 @@
         "plPL": "Zyskaj 1% obrażeń od zaklęć za każde 2% zabójczego uderzenia i za każde 2% druzgocącego uderzenia",
         "ptBR": "Ganha 1% de dano de feitiço para cada 2% de golpe mortal e para cada 2% de golpe esmagador",
         "ruRU": "Дает +1% к урону заклинаний за каждые 2% смертельного удара и за каждые 2% сокрушительного удара",
-        "zhCN": "每2%致命攻击和每2%粉碎打击获得1%法术伤害",
+        "zhCN": "每 2% 致命攻击和每 2% 粉碎打击获得 1% 法术伤害",
         "zhTW": "每2%致命攻擊和每2%粉碎打擊獲得1%法術傷害"
     },
     {
@@ -6524,7 +6524,7 @@
         "plPL": "Zyskaj 10% Zwiększonego Obrażenia za każde 1% Odporności na Fizyczne obrażenia",
         "ptBR": "Ganha 10% de Dano Aumentado para cada 1% de Resistência Física",
         "ruRU": "Дает +10% к урону за каждый 1% сопротивления физ. урону",
-        "zhCN": "每增加1%物理抗性，获得10%增强伤害",
+        "zhCN": "每增加 1% 物理抗性，获得 10% 增强伤害",
         "zhTW": "每增加1%物理抗性，獲得10%增強傷害"
     },
     {
@@ -6966,7 +6966,7 @@
         "plPL": "Zyskaj 1 Many za każdy 2% Regeneracji Many",
         "ptBR": "Ganhe 1 Mana para cada 2% de Regeneração de Mana",
         "ruRU": "Дает +1 к мане за каждые 2% восстановления маны",
-        "zhCN": "每2%法力再生，获得1点法力",
+        "zhCN": "每 2% 法力再生，获得 1 点法力",
         "zhTW": "每2%法力再生獲得1點法力"
     },
     {
@@ -11879,7 +11879,7 @@
         "plPL": "2 sekundy 100% całkowitych obrażeń fizycznych, 75% uniku lub 100% całkowitych obrażeń od zaklęć\nPo zabiciu wroga masz 5% szans na uzyskanie na",
         "ptBR": "2 segundos 100% de dano físico total, 75% de esquiva ou 100% de dano mágico total\nAo matar um inimigo, você tem 5% de chance de ganhar por",
         "ruRU": "75% уклонения или +100% к общему урону заклинаний на 2 сек.\n5% шанс при убийстве получить +100% к общему физическому урону атак,",
-        "zhCN": "击杀敌人时有5%的机率获得以下其中一项，持续2秒：100%总物理攻击伤害、75%闪避或100%总法术伤害",
+        "zhCN": "击杀敌人时有 5% 的机率获得以下其中一项，持续 2 秒：100% 总物理攻击伤害、75% 闪避或 100% 总法术伤害",
         "zhTW": "持續2秒：100%總物理攻擊傷害、75%閃避或100%總法術傷害\n擊殺敵人時有5%的機率獲得以下其中一項，"
     },
     {
@@ -11896,7 +11896,7 @@
         "plPL": "fizycznym obrażeniem za każde 10000 pancerza\nMasz 10% szans na trafienie krytyczne z 1% większym całkowitym",
         "ptBR": "de dano físico total para cada 10000 de armadura\nVocê tem 10% de chance de causar um acerto crítico com 1% a mais",
         "ruRU": "физического урона атак за каждые 10 000 защиты\n10% шанс нанести критический удар с бонусом +1% к общему",
-        "zhCN": "每拥有10000点护甲，获得1%额外总物理攻击伤害\n你有10%的几率造成暴击，",
+        "zhCN": "每拥有 10000 点护甲，获得 1% 额外总物理攻击伤害\n你有 10% 的几率造成暴击，",
         "zhTW": "每擁有10000點護甲，獲得1%額外總物理攻擊傷害\n你有10%的機率造成致命一擊，"
     },
     {
@@ -11930,7 +11930,7 @@
         "plPL": "zadając 25% obrażeń broni wszystkim trafionym wrogom\nWykonanie innej akcji wysyła je naprzód,\nPodczas rzucania wokół ciebie pojawiają się shurikeny.",
         "ptBR": "causando 25% do dano da arma aos inimigos em seu caminho\nQualquer outra ação os lança para a frente,\nEnquanto arremessa, shurikens surgem ao seu redor.",
         "ruRU": "к вам, нанося 25% урона оружия всем врагам на пути\nЛюбое другое действие направляет сюрикены\nПока вы метаете оружие, вокруг вас появляются сюрикены",
-        "zhCN": "投掷时，手里剑会在你周围生成。执行其他任何动作都会将它们射出，对路径上的敌人造成25%武器伤害",
+        "zhCN": "投掷时，手里剑会在你周围生成。执行其他任何动作都会将它们射出，对路径上的敌人造成 25% 武器伤害",
         "zhTW": "對路徑上的敵人造成25%武器傷害\n執行其他任何動作都會將它們射出，\n投擲時，手裡劍會在你周圍生成。"
     },
     {
@@ -11947,7 +11947,7 @@
         "plPL": "jakbyś posiadał 500% premii do złota i magicznych przedmiotów\nTwoje zabójstwa mają 10% szans, by liczyć się tak,",
         "ptBR": "500% de ouro e descoberta de itens mágicos\nSeus abates têm 10% de chance de contar como se você tivesse",
         "ruRU": "+500% к поиску золота и магических предметов\nВаши убийства с вероятностью 10% засчитываются так, словно у вас",
-        "zhCN": "你的击杀有10%的机率视为拥有500%的金币与寻获魔法物品加成",
+        "zhCN": "你的击杀有 10% 的机率视为拥有 500% 的金币与寻获魔法物品加成",
         "zhTW": "500%的金幣與尋獲魔法物品加成\n你的擊殺有10%的機率視為擁有"
     },
     {
@@ -11981,7 +11981,7 @@
         "plPL": "Za każde 50 Energii zyskujesz +1 do promienia światła i +1% zdobywanego doświadczenia",
         "ptBR": "Ganhe +1 de raio de luz e +1% de experiência para cada 50 de Energia",
         "ruRU": "Дает +1 к радиусу света и +1% к получаемому опыту за каждые 50 ед. энергии",
-        "zhCN": "每50点能量获得+1照明范围与+1%经验值获得",
+        "zhCN": "每 50 点能量获得+1 照明范围与+1% 经验值获得",
         "zhTW": "每50點能量獲得+1照明範圍與+1%經驗值獲得"
     },
     {
@@ -12015,7 +12015,7 @@
         "plPL": "Maks. 100 kumulacji\nPrzy trafieniu zyskujesz 3-5% obrażeń od krwawienia przez 1 sekundę.",
         "ptBR": "Máximo de acúmulos: 100\nAo atingir um inimigo, ganhe de 3% a 5% de dano de sangramento por 1 segundo.",
         "ruRU": "Макс. эффектов: 100\nДает 3%–5% урона кровотечением за 1 сек. при ударе",
-        "zhCN": "命中时获得3%-5%的1秒流血伤害。最多可叠加100层",
+        "zhCN": "命中时获得 3%-5% 的 1 秒流血伤害。最多可叠加 100 层",
         "zhTW": "最多可疊加100層\n命中時獲得3%-5%的1秒流血傷害。"
     },
     {
@@ -12032,7 +12032,7 @@
         "plPL": "Wrogowie poniżej 15% życia giną natychmiast\nTwoje trafienia obniżają odporność fizyczną i magiczną o 1% za każdy 1% aktualnego życia przeciwnika.",
         "ptBR": "Inimigos abaixo de 15% de vida morrem instantaneamente\nSeus ataques reduzem as resistências física e mágica em 1% para cada 1% da vida atual do inimigo.",
         "ruRU": "Пораженные вами враги с уровнем здоровья ниже 15% погибают мгновенно\nВаши удары снижают физ. и маг. сопротивление врага на 1% за каждый 1% его текущего здоровья",
-        "zhCN": "你的攻击每根据敌人目前生命值每1%降低1%物理与魔法抗性。生命值低于15%的敌人立即死亡",
+        "zhCN": "你的攻击每根据敌人目前生命值每 1% 降低 1% 物理与魔法抗性。生命值低于 15% 的敌人立即死亡",
         "zhTW": "生命值低於15%的敵人立即死亡\n你的攻擊每根據敵人目前生命值每1%降低1%物理與魔法抗性。"
     },
     {
@@ -12049,7 +12049,7 @@
         "plPL": "jako obrażenia od ognia lub zimna\nCo 10 ataków uwalniasz Novę zadającą 100% obrażeń broni",
         "ptBR": "da arma como dano de fogo ou gelo\nA cada 10 ataques, libera uma nova que causa 100% do dano",
         "ruRU": "оружия в виде огня или холода\nКаждые 10 атак выпускает кольцо, наносящее 100% урона",
-        "zhCN": "每攻击10次，释放一次新星，造成100%武器伤害作为火焰或冰冷伤害",
+        "zhCN": "每攻击 10 次，释放一次新星，造成 100% 武器伤害作为火焰或冰冷伤害",
         "zhTW": "傷害作為火焰或冰冷傷害\n每攻擊10次，釋放一次新星，造成100%武器"
     },
     {
@@ -12066,7 +12066,7 @@
         "plPL": "Efekt działa także na Największe Zła\nodporności o 100%. Czas zamrożenia skaluje się z redukcją czasu odnowienia do 2 sekund.\nCo 10 rzuconych zaklęć zamrażasz wszystkich pobliskich wrogów na 1 sekundę i obniżasz wszystkie",
         "ptBR": "Funciona contra os Males Primordiais\nresistências em 100%. A duração do congelamento aumenta com a redução de recarga até 2 segundos.\nA cada 10 magias lançadas, congela todos os inimigos próximos por 1 segundo e reduz todas as",
         "ruRU": "Эффект действует даже на Великие Зла\nна 100%. Длительность заморозки растет от сокращения перезарядки, до 2 сек.\nКаждые 10 применений заклинаний замораживает ближайших врагов на 1 сек. и снижает все сопротивления",
-        "zhCN": "每施放10个法术，冻结附近所有敌人1秒并降低其全部抗性100%。冰冻时间受冷却缩减影响，最长2秒。此效果对三大魔王同样生效",
+        "zhCN": "每施放 10 个法术，冻结附近所有敌人 1 秒并降低其全部抗性 100%。冰冻时间受冷却缩减影响，最长 2 秒。此效果对三大魔王同样生效",
         "zhTW": "此效果對三大魔王同樣生效\n100%。冰凍時間受冷卻縮減影響，最長2秒。\n每施放10個法術，凍結附近所有敵人1秒並降低其全部抗性"
     },
     {
@@ -12083,7 +12083,7 @@
         "plPL": "oraz liczby fal uderzeniowych Charge\nMasz 50% szans na podwojenie liczby trafień Smite",
         "ptBR": "de Golpe e de ondas de choque de Investida\nVocê tem 50% de chance de dobrar o número de acertos",
         "ruRU": "'Возмездия' и число ударных волн 'Рывка'\n50% шанс удвоить количество ударов",
-        "zhCN": "你有50%的机率使重击的命中次数与冲锋的冲击波数量加倍",
+        "zhCN": "你有 50% 的机率使重击的命中次数与冲锋的冲击波数量加倍",
         "zhTW": "次數與衝鋒的衝擊波數量加倍\n你有50%的機率使重擊的命中"
     },
     {
@@ -12100,7 +12100,7 @@
         "plPL": "Maks. 500 kumulacji\nzimna i błyskawic oraz obniżasz odporności przeciwnika na te żywioły o 2% na 2 sekundy.\nCo 10 trafień zyskujesz 5% obrażeń od zaklęć ognia,",
         "ptBR": "Máximo de acúmulos: 500\ngelo e eletricidade e reduz as resistências correspondentes do inimigo em 2% por 2 segundos.\nA cada 10 acertos, você ganha 5% de dano mágico de fogo,",
         "ruRU": "Макс. эффектов: 500\nсопротивления врага огню, холоду и молнии на 2% на 2 сек.\nКаждые 10 попаданий дает +5% к урону заклинаний огня, холода и молнии и снижает",
-        "zhCN": "每10次命中，获得5%火焰、冰冷与闪电法术伤害，并使敌人的对应抗性降低2%，持续2秒。最多可叠加500层",
+        "zhCN": "每 10 次命中，获得 5% 火焰、冰冷与闪电法术伤害，并使敌人的对应抗性降低 2%，持续 2 秒。最多可叠加 500 层",
         "zhTW": "最多可疊加500層\n並使敵人的對應抗性降低2%，持續2秒。\n每10次命中，獲得5%火焰、冰冷與閃電法術傷害，"
     },
     {
@@ -12117,7 +12117,7 @@
         "plPL": "Wyższe redukcje występują rzadziej, do 150%\nbroni i losowo obniżając wszystkie ich odporności.\nCo 5 ataków osądzasz wszystkich pobliskich wrogów, zadając 200% obrażeń",
         "ptBR": "Reduções maiores ocorrem com menos frequência, até 150%\ne reduzindo aleatoriamente todas as resistências deles.\nA cada 5 ataques, julga todos os inimigos próximos, causando 200% do dano da arma",
         "ruRU": "Более сильное снижение происходит реже, вплоть до 150%\nи случайным образом снижая все их сопротивления\nКаждые 5 атак вершит суд над ближайшими врагами, нанося 200% урона оружия",
-        "zhCN": "每攻击5次，审判附近所有敌人，造成200%武器伤害，并随机降低其全部抗性。较高的抗性降低出现机率较低，最高150%",
+        "zhCN": "每攻击 5 次，审判附近所有敌人，造成 200% 武器伤害，并随机降低其全部抗性。较高的抗性降低出现机率较低，最高 150%",
         "zhTW": "較高的抗性降低出現機率較低，最高150%\n並隨機降低其全部抗性。\n每攻擊5次，審判附近所有敵人，造成200%武器傷害，"
     },
     {
@@ -12134,7 +12134,7 @@
         "plPL": "regeneracji życia równą 0,5% jego maksymalnego życia\nTwój Duch Natury jest teraz niezniszczalny i zapewnia aurę",
         "ptBR": "regeneração de vida equivalente a 0,5% da vida máxima dele\nSeu Espírito da Natureza agora é invencível e concede uma aura de",
         "ruRU": "восстановления здоровья, равную 0,5% от его максимального здоровья\nВаш 'Дух природы' теперь неуязвим и дает ауру",
-        "zhCN": "你的自然之灵现在无敌，并提供相当于其最大生命值0.5%的生命恢复光环",
+        "zhCN": "你的自然之灵现在无敌，并提供相当于其最大生命值 0.5% 的生命恢复光环",
         "zhTW": "最大生命值0.5%的生命恢復光環\n你的自然之靈現在無敵，並提供相當於其"
     },
     {
@@ -12151,7 +12151,7 @@
         "plPL": "Zemsta traktuje twoje życie tak, jakby było o 25% niższe",
         "ptBR": "Vingança trata sua vida como se fosse 25% menor",
         "ruRU": "'Отмщение' считает ваш запас здоровья на 25% ниже фактического",
-        "zhCN": "复仇会将你的生命值视为降低了25%",
+        "zhCN": "复仇会将你的生命值视为降低了 25%",
         "zhTW": "復仇會將你的生命值視為降低了25%"
     },
     {
@@ -12168,7 +12168,7 @@
         "plPL": "Przy pełnym życiu zyskujesz 30% dodatkowej szansy na unik",
         "ptBR": "Você tem 30% de chance adicional de esquiva com a vida máxima",
         "ruRU": "При полном здоровье вы получаете +30% к уклонению",
-        "zhCN": "生命值全满时获得30%额外闪避机率",
+        "zhCN": "生命值全满时获得 30% 额外闪避机率",
         "zhTW": "生命值全滿時獲得30%額外閃避機率"
     },
     {
@@ -12202,7 +12202,7 @@
         "plPL": "i obniżają całkowitą obronę trafionych wrogów o 100%\nTornada otrzymują premię synergii od wszystkich zaklęć zadających obrażenia fizyczne\nPodczas Wiru uwalniasz tornada zadające obrażenia fizyczne.",
         "ptBR": "reduzem a defesa total dos inimigos afetados em 100%\nOs tornados recebem bônus de sinergia de todas as magias de dano físico e\nEnquanto usa Redemoinho, você libera tornados que causam dano físico.",
         "ruRU": "и снижают общую защиту пораженных врагов на 100%\nТорнадо получают бонус синергии от всех заклинаний физического урона\nВо время 'Вихря' вы выпускаете торнадо, наносящие физический урон",
-        "zhCN": "旋风斩期间，你会释放造成物理伤害的龙卷风。龙卷风获得所有物理伤害法术的协同加成，并使受影响敌人的总防御降低100%",
+        "zhCN": "旋风斩期间，你会释放造成物理伤害的龙卷风。龙卷风获得所有物理伤害法术的协同加成，并使受影响敌人的总防御降低 100%",
         "zhTW": "並使受影響敵人的總防禦降低100%\n龍捲風獲得所有物理傷害法術的協同加成，\n旋風斬期間，你會釋放造成物理傷害的龍捲風。"
     },
     {
@@ -12219,7 +12219,7 @@
         "plPL": "3 sekundy otrzymujesz losowo od 1% do 50% całkowitych obrażeń od zaklęć\nCo",
         "ptBR": "1% e 50% de dano mágico total a cada 3 segundos\nVocê recebe aleatoriamente entre",
         "ruRU": "от 1% до 50% каждые 3 сек.\nВы получаете случайный бонус к общему урону заклинаний",
-        "zhCN": "每3秒随机获得1%至50%的总法术伤害",
+        "zhCN": "每 3 秒随机获得 1% 至 50% 的总法术伤害",
         "zhTW": "3秒隨機獲得1%至50%的總法術傷害\n每"
     },
     {
@@ -12236,7 +12236,7 @@
         "plPL": "ale nie dodaje już obrażeń od błyskawic do ataków\nŚwięty Szok zadaje teraz o 1% więcej całkowitych obrażeń co 2 poziomy,",
         "ptBR": "mas não concede mais dano elétrico aos ataques\nChoque Sagrado agora causa 1% a mais de dano total a cada 2 níveis,",
         "ruRU": "но больше не добавляет урон молнией к атакам\n'Священный шок' теперь наносит на 1% больше общего урона за каждые 2 уровня,",
-        "zhCN": "神圣冲击现在每2级提高1%总伤害，但不再为攻击附加闪电伤害",
+        "zhCN": "神圣冲击现在每 2 级提高 1% 总伤害，但不再为攻击附加闪电伤害",
         "zhTW": "但不再為攻擊附加閃電傷害\n神聖衝擊現在每2級提高1%總傷害，"
     },
     {
@@ -12253,7 +12253,7 @@
         "plPL": "Zyskujesz 1-2 obrażeń od zimna do ataków za każde 10 maksymalnej many",
         "ptBR": "Concede 1-2 de dano de gelo aos ataques a cada 10 de mana máxima",
         "ruRU": "Дает 1–2 ед. урона холодом к атакам за каждые 10 ед. максимальной маны",
-        "zhCN": "每10点最大法力使攻击获得1-2点冰冷伤害",
+        "zhCN": "每 10 点最大法力使攻击获得 1-2 点冰冷伤害",
         "zhTW": "每10點最大法力使攻擊獲得1-2點冰冷傷害"
     },
     {
@@ -12270,7 +12270,7 @@
         "plPL": "broni jako obrażenia od błyskawic. Łańcuch Błyskawic odbija się bez końca\nMasz 25% szans na wyzwolenie Łańcucha Błyskawic zadającego 100% obrażeń",
         "ptBR": "dano da arma como dano elétrico. A Corrente Elétrica ricocheteia infinitamente\nVocê tem 25% de chance de lançar uma Corrente Elétrica que causa 100% do",
         "ruRU": "урона оружия в виде молнии. Цепная молния перескакивает бесконечно\n25% шанс выпустить цепную молнию, наносящую 100%",
-        "zhCN": "你有25%的机率释放一道连锁闪电，造成100%武器伤害作为闪电伤害。连锁闪电可无限弹射",
+        "zhCN": "你有 25% 的机率释放一道连锁闪电，造成 100% 武器伤害作为闪电伤害。连锁闪电可无限弹射",
         "zhTW": "傷害作為閃電傷害。連鎖閃電可無限彈射\n你有25%的機率釋放一道連鎖閃電，造成100%武器"
     },
     {
@@ -12287,7 +12287,7 @@
         "plPL": "Trafieni przeciwnicy poniżej 20% życia giną natychmiast\nTwoje trafienia obniżają odporność fizyczną o 3% za każde 2% aktualnego życia przeciwnika.",
         "ptBR": "Inimigos abaixo de 20% de vida morrem instantaneamente\nSeus golpes aplicam uma redução de 3% na resistência física para cada 2% da vida atual do inimigo.",
         "ruRU": "текущего здоровья. Пораженные вами враги с уровнем здоровья ниже 20% погибают мгновенно\nВаши удары снижают физ. сопротивление на 3% за каждые 2% вражеского",
-        "zhCN": "你的攻击每根据敌人目前生命值每2%施加3%物理抗性降低。生命值低于20%的敌人会立即死亡",
+        "zhCN": "你的攻击每根据敌人目前生命值每 2% 施加 3% 物理抗性降低。生命值低于 20% 的敌人会立即死亡",
         "zhTW": "生命值低於20%的敵人會立即死亡\n你的攻擊每根據敵人目前生命值每2%施加3%物理抗性降低。"
     },
     {
@@ -12304,7 +12304,7 @@
         "plPL": "o 50% podczas działania efektu. Otrzymanie ciosu resetuje premię\nmaksymalnie do 100%. Twoja całkowita obrona jest zmniejszona\nPo trafieniu zyskujesz 1% całkowitych obrażeń fizycznych na 5 sekund,",
         "ptBR": "50% durante o efeito. Sofrer um golpe reinicia esse bônus\naté 100%. Sua defesa total é reduzida em\nAo atingir um inimigo, você ganha 1% de dano físico total por 5 segundos,",
         "ruRU": "Во время действия эффекта ваша общая защита снижена на 50%\n5 сек., вплоть до 100%. Получение удара сбрасывает этот бонус\nПри ударе вы получаете +1% к общему физическому урону атак на",
-        "zhCN": "每次击中敌人可获得1%总物理伤害，持续5秒，最高100%。效果期间你的总防御降低50%，受到攻击会重置该加成",
+        "zhCN": "每次击中敌人可获得 1% 总物理伤害，持续 5 秒，最高 100%。效果期间你的总防御降低 50%，受到攻击会重置该加成",
         "zhTW": "效果期間你的總防禦降低50%，受到攻擊會重置該加成\n最高100%。\n每次擊中敵人可獲得1%總物理傷害，持續5秒，"
     },
     {
@@ -12321,7 +12321,7 @@
         "plPL": "Efekty Scorch z tego przedmiotu zadają obrażenia od ognia równe 25% obrażeń broni",
         "ptBR": "As ativações de Scorch deste item causam 25% do dano da arma como dano de fogo",
         "ruRU": "Срабатывания 'Испепеления' от этого предмета наносят 25% урона оружия огнем",
-        "zhCN": "此物品触发的灼烧造成25%武器伤害作为火焰伤害",
+        "zhCN": "此物品触发的灼烧造成 25% 武器伤害作为火焰伤害",
         "zhTW": "此物品觸發的灼燒造成25%武器傷害作為火焰傷害"
     },
     {
@@ -12355,7 +12355,7 @@
         "plPL": "ale ich pozostałe premie są zwiększone o 50%\nTwoje pancerze żywiołów nie zapewniają już obrony,",
         "ptBR": "mas seus outros bônus são aumentados em 50%\nSuas armaduras elementais não concedem mais defesa,",
         "ruRU": "остальные их бонусы увеличены на 50%\nВаши стихийные доспехи больше не дают защиту, но",
-        "zhCN": "你的元素护甲不再提供防御，但其余加成提高50%",
+        "zhCN": "你的元素护甲不再提供防御，但其余加成提高 50%",
         "zhTW": "但其餘加成提高50%\n你的元素護甲不再提供防禦，"
     },
     {
@@ -12389,7 +12389,7 @@
         "plPL": "ale nie zapewnia już obrażeń fizycznych ani miażdżącego ciosu\nOrle Oko jest teraz trwałe i zapewnia 20% swoich obrażeń fizycznych jako obrażenia od zaklęć,",
         "ptBR": "mas não concede mais dano físico nem golpe esmagador\nOlho de Águia agora é permanente e concede 20% de seu dano físico como dano mágico,",
         "ruRU": "в виде урона заклинаний, но больше не дает физический урон и сокрушительный удар\n'Орлиный глаз' теперь действует постоянно и дает 20% своего физического урона",
-        "zhCN": "鹰眼现在永久生效，并将其20%的物理伤害转化为法术伤害，但不再提供物理伤害或粉碎性打击",
+        "zhCN": "鹰眼现在永久生效，并将其 20% 的物理伤害转化为法术伤害，但不再提供物理伤害或粉碎性打击",
         "zhTW": "轉化為法術傷害，但不再提供物理傷害或粉碎性打擊\n鷹眼現在永久生效，並將其20%的物理傷害"
     },
     {
@@ -12423,7 +12423,7 @@
         "plPL": "odnowienia i ustawia czas trwania na 5 sekund\nPodwaja skuteczność Pancerza Cyklonu, ale dodaje 10 sekund",
         "ptBR": "recarga e define sua duração para 5 segundos\nDobra a eficácia da Armadura de Ciclone, mas adiciona 10 segundos de",
         "ruRU": "перезарядки и устанавливает длительность 5 сек.\nУдваивает эффективность 'Доспеха циклона', но добавляет 10 сек.",
-        "zhCN": "旋风护甲效果加倍，但增加10秒冷却时间，并将持续时间设为5秒",
+        "zhCN": "旋风护甲效果加倍，但增加 10 秒冷却时间，并将持续时间设为 5 秒",
         "zhTW": "並將持續時間設為5秒\n旋風護甲效果加倍，但增加10秒冷卻時間，"
     },
     {
@@ -12440,7 +12440,7 @@
         "plPL": "zadając 10% swoich obrażeń od trucizny w ciągu 1 sekundy\nTrucizna zadaje teraz krwawienie zamiast obrażeń od trucizny,",
         "ptBR": "causando 10% de seu dano de veneno durante 1 segundo\nVeneno agora concede dano de sangramento em vez de veneno,",
         "ruRU": "10% своего урона ядом за 1 сек.\n'Яд' теперь дает урон кровотечением вместо яда, нанося",
-        "zhCN": "剧毒现在造成流血而非中毒，在1秒内造成其毒素伤害的10%",
+        "zhCN": "剧毒现在造成流血而非中毒，在 1 秒内造成其毒素伤害的 10%",
         "zhTW": "在1秒內造成其毒素傷害的10%\n劇毒現在造成流血而非中毒，"
     },
     {
@@ -12457,7 +12457,7 @@
         "plPL": "Dodaje %d%%-%d%% obrażeń od krwawienia w ciągu 1 sekundy",
         "ptBR": "Adiciona %d%%-%d%% de dano de sangramento durante 1 segundo",
         "ruRU": "Добавляет %d%%–%d%% урона кровотечением за 1 сек.",
-        "zhCN": "在1秒内造成%d%%-%d%%流血伤害",
+        "zhCN": "在 1 秒内造成 %d%%-%d%% 流血伤害",
         "zhTW": "在1秒內造成%d%%-%d%%流血傷害"
     },
     {
@@ -12474,7 +12474,7 @@
         "plPL": "dodatkowych 100% obrażeń od broni po trafieniu\nWrogowie oddaleni o ponad 15 jardów mają 40% szans na otrzymanie",
         "ptBR": "100% de dano de arma adicional ao serem atingidos\nInimigos a mais de 15 jardas têm 40% de chance de sofrer",
         "ruRU": "100% доп. урона оружия при попадании\nВраги дальше 15 ярдов с вероятностью 40% получают",
-        "zhCN": "15码外的敌人在被击中时有40%的机率承受100%额外武器伤害",
+        "zhCN": "15 码外的敌人在被击中时有 40% 的机率承受 100% 额外武器伤害",
         "zhTW": "機率承受100%額外武器傷害\n15碼外的敵人在被擊中時有40%的"
     },
     {
@@ -12491,7 +12491,7 @@
         "plPL": "Słowa zyskują 4% całkowitych obrażeń od magii za każdy promień światła\n80% słów wielokrotnie wyszukuje pobliskich wrogów\n10% słów uwalnia niszczycielską ogłuszającą magiczną nowę\n10% słów obniża odporność przeciwnika na magię o 100%",
         "ptBR": "As palavras ganham 4% de dano mágico total por raio de luz\n80% das palavras procuram repetidamente inimigos próximos\n10% das palavras liberam uma devastadora nova mágica atordoante\n10% das palavras reduzem a resistência mágica dos inimigos em 100%",
         "ruRU": "Слова получают +4% к общему магическому урону за каждую единицу радиуса света\n80% слов многократно наводятся на ближайших врагов\n10% слов выпускают разрушительное оглушающее магическое кольцо\n10% слов снижают сопротивление магии врага на 100%",
-        "zhCN": "文字每点光照范围获得4%总魔法伤害\n80%的文字会反复追踪附近敌人\n10%的文字会释放毁灭性的晕眩魔法新星\n10%的文字会降低敌人100%的魔法抗性",
+        "zhCN": "文字每点光照范围获得 4% 总魔法伤害\n80% 的文字会反复追踪附近敌人\n10% 的文字会释放毁灭性的晕眩魔法新星\n10% 的文字会降低敌人 100% 的魔法抗性",
         "zhTW": "文字每點光照範圍獲得4%總魔法傷害\n80%的文字會反覆追蹤附近敵人\n10%的文字會釋放毀滅性的暈眩魔法新星\n10%的文字會降低敵人100%的魔法抗性"
     },
     {
@@ -12525,7 +12525,7 @@
         "plPL": "Tracisz 4% wszystkich odporności na 1 sekundę. Maksymalnie 25 ładunków\nale ty\nKażde rzucenie obniża odporności żywiołowe, magiczne i fizyczne celu oraz pobliskich wrogów o 12%,",
         "ptBR": "Perde 4% de todas as resistências por 1 segundo. Máximo de acúmulos: 25\nmágicas e físicas do alvo e dos inimigos próximos, mas você\nCada conjuração reduz em 12% as resistências elementais,",
         "ruRU": "теряете 4% всех сопротивлений на 1 сек. Макс. эффектов: 25\nврагов сопротивления стихиям, магии и физ. урону, но вы\nКаждое применение снижает на 12% у цели и окружающих",
-        "zhCN": "失去4%总抗性，持续1秒。最多25层\n每次施法使目标及周围敌人的元素、魔法与物理抗性降低12%，但你",
+        "zhCN": "失去 4% 总抗性，持续 1 秒。最多 25 层\n每次施法使目标及周围敌人的元素、魔法与物理抗性降低 12%，但你",
         "zhTW": "失去4%總抗性，持續1秒。最多25層\n但你\n每次施法使目標及周圍敵人的元素、魔法與物理抗性降低12%，"
     },
     {
@@ -13988,7 +13988,7 @@
         "jaJP": "右クリックでライフの基本値が20増加",
         "ptBR": "Clique com o botão direito para adicionar 20 pontos de vida permanentemente",
         "ruRU": "Щелкните ПКМ, чтобы навсегда получить +20 к здоровью",
-        "zhCN": "右键点击永久添加20点到生命值"
+        "zhCN": "右键点击永久添加 20 点到生命值"
     },
     {
         "id": 30458,
@@ -14022,7 +14022,7 @@
         "jaJP": "右クリックで永続的にフルリセット1回を獲得",
         "ptBR": "Clique com o botão direito para ganhar 1 redefinição total e permanente",
         "ruRU": "Щелкните ПКМ, чтобы навсегда получить 1 полный сброс характеристик",
-        "zhCN": "右键使用，增加1次完整洗点机会"
+        "zhCN": "右键使用，增加 1 次完整洗点机会"
     },
     {
         "id": 30460,
@@ -14294,7 +14294,7 @@
         "jaJP": "（クリスタルには5ポイント必要）\n（3ポイント必要）\n現在の出力：欠陥のある宝石/クリスタル\nキューブで出力サイズを選択",
         "ptBR": "(precisa de 5 pts para cristais)  \n(precisa de 3 pts)  \nSaída Atual: Joia/Cristal Imperfeito  \nCubo para selecionar o tamanho da saída",
         "ruRU": "(требуется 5 очков для кристаллов)\n(требуется 3 очка)\nТекущий результат: Мутный самоцвет/кристалл\nПоместите в куб для выбора размера",
-        "zhCN": "（需要5点用于水晶）\n（需要3点）\n当前输出：瑕疵宝石/水晶  \n立方体选择输出大小"
+        "zhCN": "（需要 5 点用于水晶）\n（需要 3 点）\n当前输出：瑕疵宝石/水晶  \n立方体选择输出大小"
     },
     {
         "id": 30476,
@@ -14328,7 +14328,7 @@
         "jaJP": "(27ポイント必要)\n現在の出力: 完璧な宝石\nキューブで出力サイズを選択",
         "ptBR": "(needs 27 pts)    \nSaída Atual: Joia Impecável    \nCubo para selecionar o tamanho da saída",
         "ruRU": "(требуется 27 очков)\nТекущий результат: Безупречный самоцвет\nПоместите в куб для выбора размера",
-        "zhCN": "（需要27点）\n当前输出：完美宝石\n立方体选择输出大小"
+        "zhCN": "（需要 27 点）\n当前输出：完美宝石\n立方体选择输出大小"
     },
     {
         "id": 30478,
@@ -14583,7 +14583,7 @@
         "plPL": "Sprzedaj za złoto lub rozbij za pomocą sekretnego przepisu 25, aby uzyskać kryształy",
         "ptBR": "Venda por ouro ou destrua com a receita secreta 25 para obter cristais",
         "ruRU": "Продайте за золото или раздробите секретным рецептом 25 для получения кристаллов",
-        "zhCN": "出售换取金币，或使用秘方25粉碎以获得水晶"
+        "zhCN": "出售换取金币，或使用秘方 25 粉碎以获得水晶"
     },
     {
         "id": 30493,
@@ -14668,7 +14668,7 @@
         "jaJP": "昇進石を使って変換し、ティア4に進む。",
         "ptBR": "Transmute com sua Pedra de Ascendência para progredir em direção ao nível 4",
         "ruRU": "Смешайте в кубе с Камнем возвышения для продвижения к 4-й ступени",
-        "zhCN": "使用你的升华石进行转化，以向第4级进展。"
+        "zhCN": "使用你的升华石进行转化，以向第 4 级进展。"
     },
     {
         "id": 30498,
@@ -17711,7 +17711,7 @@
         "jaJP": "-10 Tinkeringポイント\n必要レベル +2\nスーパーチャージされたTinkeringボーナスを追加\n->\n(この巻物)\n3 ÿc1ハートÿc0、3 ÿcQソウルÿc0 またはその他の器官1個\n任意の武器/防具",
         "ptBR": "-10 Pontos de Engenharia\nRequisito de Nível +2\nadiciona um bônus de engenharia turbinado\n->\n(este pergaminho)\n3 ÿc1Coraçõesÿc0, 3 ÿcQAlmasÿc0 ou qualquer outro 1 Órgão\nQualquer Arma/Armadura",
         "ruRU": "-10 очков модификации\nТребуемый уровень +2\nдобавляет усиленный бонус модификации\n->\n(этот свиток)\n3 ÿc1Сердцаÿc0, 3 ÿcQДушиÿc0 или 1 любой другой орган\nЛюбое оружие/броня",
-        "zhCN": "-10 巧手点数\n等级需求 +2\n附加额外强化的巧手奖励\n->\n（此卷轴）\n3个 ÿc1心脏ÿc0，3个 ÿcQ灵魂ÿc0 或任何其他 1个 器官\n任何武器/防具"
+        "zhCN": "-10 巧手点数\n等级需求 +2\n附加额外强化的巧手奖励\n->\n（此卷轴）\n3 个 ÿc1心脏ÿc0，3 个 ÿcQ灵魂ÿc0 或任何其他 1 个 器官\n任何武器/防具"
     },
     {
         "id": 30677,
@@ -17762,7 +17762,7 @@
         "jaJP": "ランダムな無傷の宝石2個\n->\n(この巻物)\n任意の ÿc@クラフトアイテムÿc0\n\n50%の確率で鉱石の欠片\n20%の確率で欠けたクリスタル\n30%の確率で砕けたクリスタル\n->\n(この巻物)\n任意の ÿc7鉱石ÿc0",
         "ptBR": "2 Gemas Perfeitas Aleatórias\n->\n(este pergaminho)\nQualquer ÿc@Item Criadoÿc0\n\n50% de Chance de Lascas de Minério\n20% de Chance de Cristal Rachado\n30% de Chance de Cristal Lascado\n->\n(este pergaminho)\nQualquer ÿc7Minérioÿc0",
         "ruRU": "2 случайных безупречных самоцвета\n->\n(этот свиток)\nЛюбой ÿc@крафтовый предметÿc0\n\n50% шанс получить осколки руды\n20% шанс получить мутный кристалл\n30% шанс получить надколотый кристалл\n->\n(этот свиток)\nЛюбая ÿc7рудаÿc0",
-        "zhCN": "2颗随机无瑕宝石\n->\n（此卷轴）\n任意ÿc@手工装备ÿc0\n\n50%概率获得矿石碎片\n20%概率获得缺陷水晶\n30%概率获得碎裂水晶\n->\n（此卷轴）\n任意ÿc7矿石ÿc0"
+        "zhCN": "2 颗随机无瑕宝石\n->\n（此卷轴）\n任意ÿc@手工装备ÿc0\n\n50% 概率获得矿石碎片\n20% 概率获得缺陷水晶\n30% 概率获得碎裂水晶\n->\n（此卷轴）\n任意ÿc7矿石ÿc0"
     },
     {
         "id": 30680,
@@ -17779,7 +17779,7 @@
         "jaJP": "ÿc4カエデの葉ÿc0\n->\n(この巻物)\n16 完璧な宝石\n16 ÿc;ドラゴンストーンÿc0",
         "ptBR": "ÿc4Folha de Bordoÿc0\n->\n(este pergaminho)\n16 Gemas Perfeitas\n16 ÿc;Pedras de Dragãoÿc0",
         "ruRU": "ÿc4Кленовый листÿc0\n->\n(этот свиток)\n16 Совершенных самоцветов\n16 ÿc;Драконьих камнейÿc0",
-        "zhCN": "ÿc4枫叶ÿc0\n->\n（此卷轴）\n16个 完美宝石\n16个 ÿc;龙之石ÿc0"
+        "zhCN": "ÿc4枫叶ÿc0\n->\n（此卷轴）\n16 个 完美宝石\n16 个 ÿc;龙之石ÿc0"
     },
     {
         "id": 30681,
@@ -17796,7 +17796,7 @@
         "jaJP": "同じサイズの ÿc9レアÿc0 チャーム\n->\n(この巻物)\n7個の 同じサイズの ÿc3マジックÿc0 チャーム",
         "ptBR": "ÿc9Auleto Raroÿc0 do mesmo tamanho\n->\n(este pergaminho)\n7 ÿc3Amuletos Mágicosÿc0 do mesmo tamanho",
         "ruRU": "ÿc9Редкийÿc0 талисман того же размера\n->\n(этот свиток)\n7 ÿc3Магическихÿc0 талисманов того же размера",
-        "zhCN": "同尺寸的 ÿc9稀有ÿc0 护身符\n->\n（此卷轴）\n7个 同尺寸的 ÿc3魔法ÿc0 护身符"
+        "zhCN": "同尺寸的 ÿc9稀有ÿc0 护身符\n->\n（此卷轴）\n7 个 同尺寸的 ÿc3魔法ÿc0 护身符"
     },
     {
         "id": 30682,
@@ -17813,7 +17813,7 @@
         "jaJP": "同じサイズの ÿc9レアÿc0 チャーム\n->\n(この巻物)\n4 完璧な宝石\nÿc9レアÿc0 チャーム",
         "ptBR": "ÿc9Auleto Raroÿc0 do mesmo tamanho\n->\n(este pergaminho)\n4 Gemas Perfeitas\nÿc9Amuletto Raroÿc0",
         "ruRU": "ÿc9Редкийÿc0 талисман того же размера\n->\n(этот свиток)\n4 Совершенных самоцвета\nÿc9Редкийÿc0 талисман",
-        "zhCN": "同尺寸的 ÿc9稀有ÿc0 护身符\n->\n（此卷轴）\n4个 完美宝石\nÿc9稀有ÿc0 护身符"
+        "zhCN": "同尺寸的 ÿc9稀有ÿc0 护身符\n->\n（此卷轴）\n4 个 完美宝石\nÿc9稀有ÿc0 护身符"
     },
     {
         "id": 30683,
@@ -17830,7 +17830,7 @@
         "jaJP": "ÿc9レアÿc0 ジュエル\n->\n(この巻物)\n2個の ÿc4ユニークÿc0 リング/アミュレット",
         "ptBR": "ÿc9Jóia Raraÿc0\n->\n(este pergaminho)\n2 ÿc4Anéis/Amuletos Únicosÿc0",
         "ruRU": "ÿc9Редкийÿc0 драгоценный камень\n->\n(этот свиток)\n2 ÿc4Уникальныхÿc0 кольца/амулета",
-        "zhCN": "ÿc9稀有ÿc0 珠宝\n->\n（此卷轴）\n2个 ÿc4暗金ÿc0 戒指/护身符"
+        "zhCN": "ÿc9稀有ÿc0 珠宝\n->\n（此卷轴）\n2 个 ÿc4暗金ÿc0 戒指/护身符"
     },
     {
         "id": 30684,
@@ -17847,7 +17847,7 @@
         "jaJP": "ÿc4ユニークÿc0 ジュエル/クィヴァー\n->\n(この巻物)\n7個の ÿc4ユニークÿc0 ジュエル/クィヴァー",
         "ptBR": "ÿc4Jóia/Aljava Únicaÿc0\n->\n(este pergaminho)\n7 ÿc4Jóias/Aljavas Únicasÿc0",
         "ruRU": "ÿc4Уникальныйÿc0 драгоценный камень/колчан\n->\n(этот свиток)\n7 ÿc4Уникальныхÿc0 драг. камней/колчанов",
-        "zhCN": "ÿc4暗金ÿc0 珠宝/箭袋\n->\n（此卷轴）\n7个 ÿc4暗金ÿc0 珠宝/箭袋"
+        "zhCN": "ÿc4暗金ÿc0 珠宝/箭袋\n->\n（此卷轴）\n7 个 ÿc4暗金ÿc0 珠宝/箭袋"
     },
     {
         "id": 30685,
@@ -17864,7 +17864,7 @@
         "jaJP": "同じモッドのグローブ\n->\n(この巻物)\nÿc1欠けたルビーÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 ベルト\n\n同じモッドのグローブ\n->\n(この巻物)\nÿc1欠けたルビーÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 ベルト",
         "ptBR": "Luvas com os mesmos mods\n->\n(este pergaminho)\nÿc1Rubi Lascadoÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nÿc4Cinto Únicoÿc0\n\nLuvas com os mesmos mods\n->\n(este pergaminho)\nÿc1Rubi Lascadoÿc0\n2 Elixires\nÿc9Cinto Raroÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanalÿc0",
         "ruRU": "Перчатки с теми же свойствами\n->\n(этот свиток)\nÿc1Надколотый рубинÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныйÿc0 пояс\n\nПерчатки с теми же свойствами\n->\n(этот свиток)\nÿc1Надколотый рубинÿc0\n2 Эликсира\nÿc9Редкийÿc0/ÿc2Комплектныйÿc0/ÿc@Крафтовыйÿc0 пояс",
-        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc1碎裂的红宝石ÿc0\n2个 ÿc4枫叶ÿc0\n2个 灵药\nÿc4暗金ÿc0 腰带\n\n相同属性的手套\n->\n（此卷轴）\nÿc1碎裂的红宝石ÿc0\n2个 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 腰带"
+        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc1碎裂的红宝石ÿc0\n2 个 ÿc4枫叶ÿc0\n2 个 灵药\nÿc4暗金ÿc0 腰带\n\n相同属性的手套\n->\n（此卷轴）\nÿc1碎裂的红宝石ÿc0\n2 个 灵药\nÿc9稀有ÿc0/\uF00A套装\uF00B/\uF00C手工\uF00D 腰带"
     },
     {
         "id": 30686,
@@ -17966,7 +17966,7 @@
         "jaJP": "20秒で1自動修理\n追加\n->\n（この巻物）\nエリクサー\nÿc5ティラニウム鉱石ÿc0\nエセリアル以外の武器/防具",
         "ptBR": "Reparo Automático de 1 em 20 Segundos\nAdiciona\n->\n(este pergaminho)\nElixir\nÿc5Minério de Tirânioÿc0\nQualquer Arma/Armadura Não Etérea",
         "ruRU": "Автопочинка: 1 ед. за 20 сек.\nдобавляет\n->\n(этот свиток)\nЭликсир\nÿc5Тираниевая рудаÿc0\nЛюбое неэфирное оружие/броня",
-        "zhCN": "增加20秒内自动修复1点耐久度\n>\n-\n（此卷轴）\n灵药\nÿc5泰兰尼斯矿石ÿc0\n任何非无形武器/防具"
+        "zhCN": "增加 20 秒内自动修复 1 点耐久度\n>\n-\n（此卷轴）\n灵药\nÿc5泰兰尼斯矿石ÿc0\n任何非无形武器/防具"
     },
     {
         "id": 30692,
@@ -18051,7 +18051,7 @@
         "jaJP": "ソケットを1つ追加\n->\n(このスクロール)\nÿc1脳ÿc0\nエリクサー\nÿc9レアÿc0ジュエル\nÿc2セットÿc0アミュレット",
         "ptBR": "Adiciona 1 engaste\n->\n(este pergaminho)\nÿc1Cérebroÿc0\nElixir\nJóia ÿc9raraÿc0\nAmuleto de ÿc2conjuntoÿc0",
         "ruRU": "добавляет 1 гнездо\n->\n(этот свиток)\nÿc1Мозгÿc0\nЭликсир\nÿc9Редкийÿc0 драг. камень\nÿc2Комплектныйÿc0 амулет",
-        "zhCN": "增加1个插槽\n->\n（此卷轴）\nÿc1大脑ÿc0\n灵药\nÿc9稀有ÿc0珠宝\nÿc2套装ÿc0项链"
+        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc1大脑ÿc0\n灵药\nÿc9稀有ÿc0珠宝\nÿc2套装ÿc0项链"
     },
     {
         "id": 30697,
@@ -18068,7 +18068,7 @@
         "jaJP": "ソケットを1つ追加\n->\n(このスクロール)\nÿc9目ÿc0\nエリクサー\nÿc4ユニークÿc0ジュエル\nÿc4ユニークÿc0リング",
         "ptBR": "Adiciona 1 engaste\n->\n(este pergaminho)\nÿc9Olhoÿc0\nElixir\nJóia ÿc4únicaÿc0\nAnel ÿc4únicoÿc0",
         "ruRU": "добавляет 1 гнездо\n->\n(этот свиток)\nÿc9Глазÿc0\nЭликсир\nÿc4Уникальныйÿc0 драг. камень\nÿc4Уникальноеÿc0 кольцо",
-        "zhCN": "增加1个插槽\n->\n（此卷轴）\nÿc9眼睛ÿc0\n灵药\nÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0戒指"
+        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc9眼睛ÿc0\n灵药\nÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0戒指"
     },
     {
         "id": 30698,
@@ -18085,7 +18085,7 @@
         "jaJP": "ソケットを1つ追加\n->\n(このスクロール)\nÿc1脳ÿc0\nエリクサー\nÿc4ユニークÿc0ジュエル\nÿc4ユニークÿc0アミュレット",
         "ptBR": "Adiciona 1 engaste\n->\n(este pergaminho)\nÿc1Cérebroÿc0\nElixir\nJóia ÿc4únicaÿc0\nAmuleto ÿc4únicoÿc0",
         "ruRU": "добавляет 1 гнездо\n->\n(этот свиток)\nÿc1Мозгÿc0\nЭликсир\nÿc4Уникальныйÿc0 драг. камень\nÿc4Уникальныйÿc0 амулет",
-        "zhCN": "增加1个插槽\n->\n（此卷轴）\nÿc1大脑ÿc0\n灵药\nÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0项链"
+        "zhCN": "增加 1 个插槽\n->\n（此卷轴）\nÿc1大脑ÿc0\n灵药\nÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0项链"
     },
     {
         "id": 30699,
@@ -18102,7 +18102,7 @@
         "jaJP": "ソケット1つ付き\n同じモッドのスクエアチャーム\n->\n(このスクロール)\n2個の ÿc1ステーキÿc0\n2個の エリクサー\n2個の ÿc3マジックÿc0ジュエル\nÿc3マジックÿc0スモールチャーム",
         "ptBR": "com 1 engaste\nPatinu quadrado com as mesmas mods\n->\n(este pergaminho)\n2 ÿc1Bifesÿc0\n2 Elixires\n2 Jóias ÿc3mágicasÿc0\nPequeno patinu ÿc3mágicoÿc0",
         "ruRU": "с 1 гнездом\nКвадратный талисман с теми же свойствами\n->\n(этот свиток)\n2 ÿc1Стейкаÿc0\n2 Эликсира\n2 ÿc3Магическихÿc0 драг. камня\nÿc3Магическийÿc0 малый талисман",
-        "zhCN": "带有1个插槽\n相同属性的方形护身符\n->\n（此卷轴）\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc3魔法ÿc0珠宝\nÿc3魔法ÿc0小型护身符"
+        "zhCN": "带有 1 个插槽\n相同属性的方形护身符\n->\n（此卷轴）\n2 个 ÿc1牛排ÿc0\n2 个 灵药\n2 个 ÿc3魔法ÿc0珠宝\nÿc3魔法ÿc0小型护身符"
     },
     {
         "id": 30700,
@@ -18119,7 +18119,7 @@
         "jaJP": "ソケット1つ付き\n同じモッドのオッドチャーム\n->\n(このスクロール)\n2個の ÿc1ステーキÿc0\n2個の エリクサー\n2個の ÿc3マジックÿc0ジュエル\nÿc3マジックÿc0グランドチャーム",
         "ptBR": "com 1 engaste\nPatinu estranho com as mesmas mods\n->\n(este pergaminho)\n2 ÿc1Bifesÿc0\n2 Elixires\n2 Jóias ÿc3mágicasÿc0\nGrande patinu ÿc3mágicoÿc0",
         "ruRU": "с 1 гнездом\nНеобычный талисман с теми же свойствами\n->\n(этот свиток)\n2 ÿc1Стейкаÿc0\n2 Эликсира\n2 ÿc3Магическихÿc0 драг. камня\nÿc3Магическийÿc0 великий талисман",
-        "zhCN": "带有1个插槽\n相同属性的奇特护身符\n->\n（此卷轴）\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc3魔法ÿc0珠宝\nÿc3魔法ÿc0超大护身符"
+        "zhCN": "带有 1 个插槽\n相同属性的奇特护身符\n->\n（此卷轴）\n2 个 ÿc1牛排ÿc0\n2 个 灵药\n2 个 ÿc3魔法ÿc0珠宝\nÿc3魔法ÿc0超大护身符"
     },
     {
         "id": 30701,
@@ -18136,7 +18136,7 @@
         "jaJP": "ソケット1つ付き\n同じモッドのスクエアチャーム\n->\n(このスクロール)\n2個の ÿc1ステーキÿc0\n2個の エリクサー\n2個の ÿc4ユニークÿc0ジュエル\nÿc4ユニークÿc0スモールチャーム",
         "ptBR": "com 1 engaste\nPatinu quadrado com as mesmas mods\n->\n(este pergaminho)\n2 ÿc1Bifesÿc0\n2 Elixires\n2 Jóias ÿc4únicasÿc0\nPequeno patinu ÿc4únicoÿc0",
         "ruRU": "с 1 гнездом\nКвадратный талисман с теми же свойствами\n->\n(этот свиток)\n2 ÿc1Стейкаÿc0\n2 Эликсира\n2 ÿc4Уникальныхÿc0 драг. камня\nÿc4Уникальныйÿc0 малый талисман",
-        "zhCN": "带有1个插槽\n相同属性的方形护身符\n->\n（此卷轴）\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0小型护身符"
+        "zhCN": "带有 1 个插槽\n相同属性的方形护身符\n->\n（此卷轴）\n2 个 ÿc1牛排ÿc0\n2 个 灵药\n2 个 ÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0小型护身符"
     },
     {
         "id": 30702,
@@ -18153,7 +18153,7 @@
         "jaJP": "ソケット1つ付き\n同じモッドのオッドチャーム\n->\n(このスクロール)\n2個の ÿc1ステーキÿc0\n2個の エリクサー\n2個の ÿc4ユニークÿc0ジュエル\nÿc4ユニークÿc0グランド/オッドチャーム",
         "ptBR": "com 1 engaste\nPatinu estranho com as mesmas mods\n->\n(este pergaminho)\n2 ÿc1Bifesÿc0\n2 Elixires\n2 Jóias ÿc4únicasÿc0\nGrande/Estranho patinu ÿc4únicoÿc0",
         "ruRU": "с 1 гнездом\nНеобычный талисман с теми же свойствами\n->\n(этот свиток)\n2 ÿc1Стейкаÿc0\n2 Эликсира\n2 ÿc4Уникальныхÿc0 драг. камня\nÿc4Уникальныйÿc0 великий/необычный талисман",
-        "zhCN": "带有1个插槽\n相同属性的奇特护身符\n->\n（此卷轴）\n2个 ÿc1牛排ÿc0\n2个 灵药\n2个 ÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0超大/奇特护身符"
+        "zhCN": "带有 1 个插槽\n相同属性的奇特护身符\n->\n（此卷轴）\n2 个 ÿc1牛排ÿc0\n2 个 灵药\n2 个 ÿc4暗金ÿc0珠宝\nÿc4暗金ÿc0超大/奇特护身符"
     },
     {
         "id": 30703,
@@ -18170,7 +18170,7 @@
         "jaJP": "ベテランのオッドチャーム\n->\n(このスクロール)\nÿc4カエデの葉ÿc0\nエリクサー\n7個の ÿc9レアÿc0チャーム\n初心者のオッドチャーム",
         "ptBR": "Patinu estranho de veterano\n->\n(este pergaminho)\nÿc4Folha de bordoÿc0\nElixir\n7 Patinus ÿc9rarosÿc0\nPatinu estranho de novato",
         "ruRU": "Необычный талисман ветерана\n->\n(этот свиток)\nÿc4Кленовый листÿc0\nЭликсир\n7 ÿc9Редкихÿc0 талисманов\nНеобычный талисман новичка",
-        "zhCN": "老兵的奇特护身符\n->\n（此卷轴）\nÿc4枫叶ÿc0\n灵药\n7个 ÿc9稀有ÿc0护身符\n菜鸟的奇特护身符"
+        "zhCN": "老兵的奇特护身符\n->\n（此卷轴）\nÿc4枫叶ÿc0\n灵药\n7 个 ÿc9稀有ÿc0护身符\n菜鸟的奇特护身符"
     },
     {
         "id": 30704,
@@ -18187,7 +18187,7 @@
         "plPL": "o 2 dla innych\no 1 dla broni\nusuwa wymaganego poziomu\n->\n(ten zwój)\nIdealny klejnot\nÿc4Liść klonuÿc0\nPrzedmiot z karą do wymaganego poziomu",
         "ptBR": "em 2 para outros\nem 1 para armas\nremove req de nível\n->\n(este pergaminho)\nGema Perfeita\nÿc4Folha de bordoÿc0\nItem com penalidade de req de nível",
         "ruRU": "на 2 для прочих предметов\nна 1 для оружия\nснижает требование к уровню\n->\n(этот свиток)\nСовершенный самоцвет\nÿc4Кленовый листÿc0\nПредмет со штрафом требования к уровню",
-        "zhCN": "其他物品降低2点\n武器降低1点\n移除等级需求\n->\n（此卷轴）\n完美宝石\nÿc4枫叶ÿc0\n具有等级需求惩罚的物品"
+        "zhCN": "其他物品降低 2 点\n武器降低 1 点\n移除等级需求\n->\n（此卷轴）\n完美宝石\nÿc4枫叶ÿc0\n具有等级需求惩罚的物品"
     },
     {
         "id": 30705,
@@ -19223,7 +19223,7 @@
         "plPL": "ÿc5Maksymalna liczba reliktów na postać: 250ÿc0\nKliknij prawym przyciskiem myszy, aby na stałe zyskać 1 punkt statystyk",
         "ptBR": "ÿc5Máximo de relíquias por personagem: 250ÿc0\nClique com o botão direito para ganhar permanentemente 1 ponto de atributo",
         "ruRU": "ÿc5Максимум реликвий на персонажа: 250ÿc0\nЩелкните ПКМ, чтобы навсегда получить 1 очко характеристик",
-        "zhCN": "ÿc5每个角色的最大遗物数量：250ÿc0\n右键点击以永久获得1点属性点",
+        "zhCN": "ÿc5每个角色的最大遗物数量：250ÿc0\n右键点击以永久获得 1 点属性点",
         "zhTW": "ÿc5每個角色的最大遺物數量：250ÿc0\n右鍵點擊以永久獲得1點屬性點"
     },
     {
@@ -19343,7 +19343,7 @@
         "plPL": "Ataki w zwarciu mają 25% szansy na wprawienie Cię w stan delirium i sprawienie,\nże zobaczysz potępione czaszki. Każda podniesiona czaszka zapewnia 2% obrażeń krytycznych i 10%\nobrażeń od zaklęć magicznych, -3% odporności na żywioły i truciznę oraz -1% odporności fizycznej i magicznej\nMaksymalne stosy: 50",
         "ptBR": "Ataques corpo a corpo têm 25% de chance de deixar você delirante e fazer\nvocê ver caveiras amaldiçoadas. Cada caveira coletada concede 2% de dano crítico e 10%\nde dano de feitiço mágico, -3% de resistência elemental e a veneno, e -1% de resistência física e mágica\nPilhas máximas: 50",
         "ruRU": "Макс. эффектов: 50\nмагических заклинаний, -3% к сопротивлению стихиям и яду и -1% к физ. и маг. сопротивлению\nвидеть проклятые черепа. Каждый подобранный череп дает +2% к крит. урону, +10% к урону\nАтаки в ближнем бою с вероятностью 25% ввергают вас в бред и заставляют",
-        "zhCN": "最多叠加50层\n魔法法术伤害，元素及毒素抗性降低3%，物理及魔法抗性降低1%\n看到受诅咒的骷髅。每拾取一个，暴击伤害提高2%，并提高10%\n近战攻击有25%几率使你陷入谵妄，并使你"
+        "zhCN": "最多叠加 50 层\n魔法法术伤害，元素及毒素抗性降低 3%，物理及魔法抗性降低 1%\n看到受诅咒的骷髅。每拾取一个，暴击伤害提高 2%，并提高 10%\n近战攻击有 25% 几率使你陷入谵妄，并使你"
     },
     {
         "id": 30773,
@@ -19427,7 +19427,7 @@
         "plPL": "%+d do %s (All Classes)",
         "ptBR": "%+d para %s (All Classes)",
         "ruRU": "%+d к умению '%s' (все классы)",
-        "zhCN": "%+d 至%s（All Classes）",
+        "zhCN": "%+d 至 %s（All Classes）",
         "zhTW": "%+d 到 %s (All Classes)"
     },
     {
@@ -20023,7 +20023,7 @@
         "jaJP": "治癒とマナのポーションの効果が20%増加する。",
         "ptBR": "Aumenta o efeito das poções de cura e de mana em 20%.",
         "ruRU": "Увеличивает эффект зелий лечения и маны на 20%.",
-        "zhCN": "治疗和法力药水的效果提高20%。"
+        "zhCN": "治疗和法力药水的效果提高 20%。"
     },
     {
         "id": 30814,
@@ -20057,7 +20057,7 @@
         "jaJP": "ユーティリティポーションの効果が5%増加する。",
         "ptBR": "Aumenta o efeito das poções de utilidade em 5%.",
         "ruRU": "Увеличивает эффект вспомогательных зелий на 5%.",
-        "zhCN": "辅助药水的效果提高5%。"
+        "zhCN": "辅助药水的效果提高 5%。"
     },
     {
         "id": 30816,
@@ -20091,7 +20091,7 @@
         "jaJP": "治癒とマナのポーションが25%の確率で代わりに回復ポーションとしてドロップする。",
         "ptBR": "Poções de cura e de mana têm 25% de chance de cair como poções de rejuvenescimento.",
         "ruRU": "Зелья лечения и маны с вероятностью 25% выпадают вместо этого зельями восстановления.",
-        "zhCN": "治疗和法力药水有25%的几率改为以回复药水的形式掉落。"
+        "zhCN": "治疗和法力药水有 25% 的几率改为以回复药水的形式掉落。"
     },
     {
         "id": 30818,
@@ -20159,7 +20159,7 @@
         "jaJP": "回復ポーションが10%の確率で代わりにランダムなユーティリティポーションとしてドロップする。",
         "ptBR": "Poções de rejuvenescimento têm 10% de chance de cair como uma poção de utilidade aleatória.",
         "ruRU": "Зелья восстановления с вероятностью 10% выпадают вместо этого случайным вспомогательным зельем.",
-        "zhCN": "回复药水有10%的几率改为以随机辅助药水的形式掉落。"
+        "zhCN": "回复药水有 10% 的几率改为以随机辅助药水的形式掉落。"
     },
     {
         "id": 30822,
@@ -20193,7 +20193,7 @@
         "jaJP": "ドロップするポーションの数が50%増加する。",
         "ptBR": "Aumenta a quantidade de poções que caem em 50%.",
         "ruRU": "Увеличивает количество выпадающих зелий на 50%.",
-        "zhCN": "掉落的药水数量提高50%。"
+        "zhCN": "掉落的药水数量提高 50%。"
     },
     {
         "id": 30824,
@@ -20227,7 +20227,7 @@
         "jaJP": "治癒ポーションは総ダメージを5%軽減し、マナポーションはマナバーン効果を無効にする。",
         "ptBR": "Poções de cura concedem 5% de redução de dano total e poções de mana deixam você imune a efeitos de queima de mana.",
         "ruRU": "Зелья лечения дают 5% снижения общего урона, а зелья маны дают невосприимчивость к эффектам сжигания маны.",
-        "zhCN": "治疗药水为你提供5%的总伤害减免，法力药水使你免疫法力燃烧效果。"
+        "zhCN": "治疗药水为你提供 5% 的总伤害减免，法力药水使你免疫法力燃烧效果。"
     },
     {
         "id": 30826,
@@ -20295,7 +20295,7 @@
         "jaJP": "自身に有効な異なるポーション効果ごとに、すべてのポーションの効果が5%増加する。",
         "ptBR": "O efeito de todas as poções aumenta em 5% para cada efeito de poção diferente ativo em você.",
         "ruRU": "Эффект всех зелий увеличивается на 5% за каждый разный активный на вас эффект зелья.",
-        "zhCN": "你身上每有一种不同的药水效果生效，所有药水的效果提高5%。"
+        "zhCN": "你身上每有一种不同的药水效果生效，所有药水的效果提高 5%。"
     },
     {
         "id": 30830,
@@ -20329,7 +20329,7 @@
         "jaJP": "25%の確率で、ユーティリティポーションを消費せずにその効果を得る。",
         "ptBR": "Você tem 25% de chance de obter os efeitos de uma poção de utilidade sem consumi-la.",
         "ruRU": "С вероятностью 25% вы получаете эффекты вспомогательного зелья, не расходуя его.",
-        "zhCN": "你有25%的几率获得辅助药水的效果而不消耗它。"
+        "zhCN": "你有 25% 的几率获得辅助药水的效果而不消耗它。"
     },
     {
         "id": 30832,
@@ -20397,7 +20397,7 @@
         "jaJP": "ドロップした、または作成したユーティリティポーションが25%の確率で代わりに上位版になる。",
         "ptBR": "Poções de utilidade que caem ou que você cria têm 25% de chance de se tornar uma variante maior.",
         "ruRU": "Выпадающие или созданные вами вспомогательные зелья с вероятностью 25% становятся улучшенным вариантом.",
-        "zhCN": "掉落或你制作的辅助药水有25%的几率改为成为更高级的变体。"
+        "zhCN": "掉落或你制作的辅助药水有 25% 的几率改为成为更高级的变体。"
     },
     {
         "id": 30836,
@@ -20431,7 +20431,7 @@
         "jaJP": "ドラゴンストーン5個を合成すると転生のエリクサーを作成できる。致命的なダメージを受けると、ライフとマナが完全に回復し、1秒間無敵になる。クールダウン:300秒。このパークで作ったアイテムは、パークを習得している間しか使用できない。",
         "ptBR": "Você pode criar o Elixir da reencarnação transmutando 5 Pedras do Dragão. Ao sofrer dano fatal, ele restaura toda a sua vida e mana e concede 1 segundo de invencibilidade. Tempo de recarga: 300 segundos. Itens criados com esta vantagem só podem ser usados enquanto ela estiver aprendida.",
         "ruRU": "Вы можете создать Эликсир перерождения, смешав в кубе 5 Драконьих камней. При получении смертельного урона он полностью восстанавливает здоровье и ману и дает 1 сек. неуязвимости. Перезарядка: 300 сек. Предметы, созданные с помощью этого таланта, можно использовать, только пока он изучен.",
-        "zhCN": "将5块龙石合成，即可制作转生灵药。受到致命伤害时，它会使你的生命和法力完全恢复，并使你获得1秒无敌。冷却时间：300秒。使用此天赋制作的物品只有在习得该天赋时才能使用。"
+        "zhCN": "将 5 块龙石合成，即可制作转生灵药。受到致命伤害时，它会使你的生命和法力完全恢复，并使你获得 1 秒无敌。冷却时间：300 秒。使用此天赋制作的物品只有在习得该天赋时才能使用。"
     },
     {
         "id": 30838,
@@ -20465,7 +20465,7 @@
         "jaJP": "治癒とマナのポーションの効果が50%増加する。治癒とマナのポーションは使用しても消費されなくなる。すべての回復ポーションがライフを完全に回復する。",
         "ptBR": "Aumenta o efeito das poções de cura e de mana em 50%. Poções de cura e de mana não são mais consumidas ao usar. Todas as poções de rejuvenescimento curam você completamente.",
         "ruRU": "Увеличивает эффект зелий лечения и маны на 50%. Зелья лечения и маны больше не расходуются при использовании. Все зелья восстановления полностью исцеляют вас.",
-        "zhCN": "治疗和法力药水的效果提高50%。治疗和法力药水在使用时不再被消耗。所有回复药水都会完全治愈你。"
+        "zhCN": "治疗和法力药水的效果提高 50%。治疗和法力药水在使用时不再被消耗。所有回复药水都会完全治愈你。"
     },
     {
         "id": 30840,
@@ -20499,7 +20499,7 @@
         "jaJP": "ユーティリティポーションが15%の確率でランダムな神殿の効果を付与する。",
         "ptBR": "Suas poções de utilidade têm 15% de chance de conceder o efeito de um santuário aleatório.",
         "ruRU": "Ваши вспомогательные зелья с вероятностью 15% дают вам эффект случайного святилища.",
-        "zhCN": "你的辅助药水有15%的几率为你提供一个随机神殿的效果。"
+        "zhCN": "你的辅助药水有 15% 的几率为你提供一个随机神殿的效果。"
     },
     {
         "id": 30842,
@@ -20533,7 +20533,7 @@
         "jaJP": "武器の物理、属性、呪文ダメージの特性が10%増加する。",
         "ptBR": "Aumenta os modificadores de dano físico, elemental e de feitiço da sua arma em 10%.",
         "ruRU": "Увеличивает модификаторы физического, стихийного урона и урона от заклинаний вашего оружия на 10%.",
-        "zhCN": "使你的武器的物理、元素与法术伤害属性提高10%。"
+        "zhCN": "使你的武器的物理、元素与法术伤害属性提高 10%。"
     },
     {
         "id": 30844,
@@ -20567,7 +20567,7 @@
         "jaJP": "装備の基本防御力が10%増加する。",
         "ptBR": "Aumenta a defesa base do seu equipamento em 10%.",
         "ruRU": "Увеличивает базовую защиту вашего снаряжения на 10%.",
-        "zhCN": "你的装备的基础防御提高10%。"
+        "zhCN": "你的装备的基础防御提高 10%。"
     },
     {
         "id": 30846,
@@ -20601,7 +20601,7 @@
         "jaJP": "武器と防具の能力値要件の合計が25%減少する。",
         "ptBR": "Reduz os requisitos totais de atributos de armas e armaduras em 25%.",
         "ruRU": "Снижает общие требования к характеристикам оружия и доспехов на 25%.",
-        "zhCN": "武器和护甲的总属性需求降低25%。"
+        "zhCN": "武器和护甲的总属性需求降低 25%。"
     },
     {
         "id": 30848,
@@ -20669,7 +20669,7 @@
         "jaJP": "武器と防具が10%の確率で一段階上のティアでドロップする。",
         "ptBR": "Armas e armaduras têm 10% de chance de cair um nível acima.",
         "ruRU": "Оружие и доспехи с вероятностью 10% выпадают на один уровень выше.",
-        "zhCN": "武器和护甲有10%的几率以高一阶的形式掉落。"
+        "zhCN": "武器和护甲有 10% 的几率以高一阶的形式掉落。"
     },
     {
         "id": 30852,
@@ -20703,7 +20703,7 @@
         "jaJP": "ユニーク武器と防具を見つける確率の合計が5%増加する。",
         "ptBR": "Aumenta a chance total de encontrar armas e armaduras únicas em 5%.",
         "ruRU": "Увеличивает общую вероятность найти уникальное оружие и доспехи на 5%.",
-        "zhCN": "找到暗金武器和护甲的总几率提高5%。"
+        "zhCN": "找到暗金武器和护甲的总几率提高 5%。"
     },
     {
         "id": 30854,
@@ -20737,7 +20737,7 @@
         "jaJP": "魔法、レア、およびクラフトの武器と防具が25%の確率で追加の特性を得る。",
         "ptBR": "Armas e armaduras mágicas, raras e craftadas têm 25% de chance de receber um modificador adicional.",
         "ruRU": "Магическое, редкое и крафтовое оружие и доспехи с вероятностью 25% получают дополнительный модификатор.",
-        "zhCN": "魔法、稀有与锻造武器和护甲有25%的几率获得一条额外属性。"
+        "zhCN": "魔法、稀有与锻造武器和护甲有 25% 的几率获得一条额外属性。"
     },
     {
         "id": 30856,
@@ -20771,7 +20771,7 @@
         "jaJP": "装備中の防具はそれぞれ、耐久度ポイントごとに基本防御力が1%追加される。",
         "ptBR": "Cada peça de armadura equipada recebe 1% de defesa base adicional para cada ponto de durabilidade.",
         "ruRU": "Каждый надетый предмет доспехов получает 1% дополнительной базовой защиты за каждую единицу прочности.",
-        "zhCN": "每件已装备的护甲每有一点耐久度，获得1%的额外基础防御。"
+        "zhCN": "每件已装备的护甲每有一点耐久度，获得 1% 的额外基础防御。"
     },
     {
         "id": 30858,
@@ -20805,7 +20805,7 @@
         "jaJP": "装備中の武器のすべての特性の数値が10%増加する。",
         "ptBR": "Aumenta a magnitude de todos os modificadores da sua arma equipada em 10%.",
         "ruRU": "Увеличивает силу всех модификаторов вашего экипированного оружия на 10%.",
-        "zhCN": "你已装备武器上所有属性的数值提高10%。"
+        "zhCN": "你已装备武器上所有属性的数值提高 10%。"
     },
     {
         "id": 30860,
@@ -20839,7 +20839,7 @@
         "jaJP": "装備中のエセリアル武器の基本物理ダメージが25%増加し、エセリアル武器を装備している間、呪文ダメージの合計が10%増加する。",
         "ptBR": "Armas etéreas equipadas recebem 25% a mais de dano físico base e você recebe 10% a mais de dano de feitiço total enquanto tiver uma arma etérea equipada.",
         "ruRU": "Экипированное эфирное оружие получает на 25% больше базового физического урона, а вы получаете на 10% больше общего урона от заклинаний, пока экипировано эфирное оружие.",
-        "zhCN": "已装备的无形武器获得25%的额外基础物理伤害，并且在你装备无形武器时，你获得10%的额外总法术伤害。"
+        "zhCN": "已装备的无形武器获得 25% 的额外基础物理伤害，并且在你装备无形武器时，你获得 10% 的额外总法术伤害。"
     },
     {
         "id": 30862,
@@ -20873,7 +20873,7 @@
         "jaJP": "装備品の耐久度が減らなくなり、装備全体の耐久度25ポイントごとに総ダメージが1%増加する。",
         "ptBR": "O equipamento usado não perde mais durabilidade e você recebe 1% de dano total a cada 25 pontos de durabilidade em todo o seu equipamento.",
         "ruRU": "Надетое снаряжение больше не теряет прочность, а вы получаете 1% общего урона за каждые 25 единиц прочности всего снаряжения.",
-        "zhCN": "已装备的装备不再损失耐久度，并且你的所有装备每有25点耐久度，你获得1%的总伤害。"
+        "zhCN": "已装备的装备不再损失耐久度，并且你的所有装备每有 25 点耐久度，你获得 1% 的总伤害。"
     },
     {
         "id": 30864,
@@ -20907,7 +20907,7 @@
         "jaJP": "近接武器の射程が3増加し、投射物の速度が25%増加する。",
         "ptBR": "Você tem 3 de alcance adicional com armas corpo a corpo e 25% de velocidade de projéteis aumentada.",
         "ruRU": "Вы получаете 3 единицы дополнительной дальности с оружием ближнего боя и на 25% увеличенную скорость снарядов.",
-        "zhCN": "近战武器的攻击距离增加3，投射物速度提高25%。"
+        "zhCN": "近战武器的攻击距离增加 3，投射物速度提高 25%。"
     },
     {
         "id": 30866,
@@ -21043,7 +21043,7 @@
         "jaJP": "アミュレットの特性の効果が10%増加する。",
         "ptBR": "Aumenta o efeito dos modificadores do seu amuleto em 10%.",
         "ruRU": "Увеличивает эффект модификаторов вашего амулета на 10%.",
-        "zhCN": "你的护身符属性的效果提高10%。"
+        "zhCN": "你的护身符属性的效果提高 10%。"
     },
     {
         "id": 30874,
@@ -21077,7 +21077,7 @@
         "jaJP": "指輪の特性の効果が5%増加する。",
         "ptBR": "Aumenta o efeito dos modificadores dos seus anéis em 5%.",
         "ruRU": "Увеличивает эффект модификаторов ваших колец на 5%.",
-        "zhCN": "你的戒指属性的效果提高5%。"
+        "zhCN": "你的戒指属性的效果提高 5%。"
     },
     {
         "id": 30876,
@@ -21111,7 +21111,7 @@
         "jaJP": "ソケットに装着したジュエルと宝石の効果が5%増加する。",
         "ptBR": "Aumenta o efeito de joias e gemas engastadas em 5%.",
         "ruRU": "Увеличивает эффект вставленных драгоценных камней и самоцветов на 5%.",
-        "zhCN": "镶嵌的珠宝和宝石的效果提高5%。"
+        "zhCN": "镶嵌的珠宝和宝石的效果提高 5%。"
     },
     {
         "id": 30878,
@@ -21145,7 +21145,7 @@
         "jaJP": "ドロップする指輪、アミュレット、ジュエルの数が15%増加する。",
         "ptBR": "Aumenta a quantidade de anéis, amuletos e joias que caem em 15%.",
         "ruRU": "Увеличивает количество выпадающих колец, амулетов и драгоценных камней на 15%.",
-        "zhCN": "掉落的戒指、护身符和珠宝数量提高15%。"
+        "zhCN": "掉落的戒指、护身符和珠宝数量提高 15%。"
     },
     {
         "id": 30880,
@@ -21179,7 +21179,7 @@
         "jaJP": "ドロップする宝石の数が25%増加する。",
         "ptBR": "Aumenta a quantidade de gemas que caem em 25%.",
         "ruRU": "Увеличивает количество выпадающих самоцветов на 25%.",
-        "zhCN": "掉落的宝石数量提高25%。"
+        "zhCN": "掉落的宝石数量提高 25%。"
     },
     {
         "id": 30882,
@@ -21213,7 +21213,7 @@
         "jaJP": "ユニークの指輪、アミュレット、ジュエルを見つける確率の合計が5%増加する。",
         "ptBR": "Aumenta a chance total de encontrar anéis, amuletos e joias únicos em 5%.",
         "ruRU": "Увеличивает общую вероятность найти уникальные кольца, амулеты и драгоценные камни на 5%.",
-        "zhCN": "找到暗金戒指、护身符和珠宝的总几率提高5%。"
+        "zhCN": "找到暗金戒指、护身符和珠宝的总几率提高 5%。"
     },
     {
         "id": 30884,
@@ -21247,7 +21247,7 @@
         "jaJP": "魔法、レア、およびクラフトの指輪とアミュレットが25%の確率で追加の特性を得る。",
         "ptBR": "Anéis e amuletos mágicos, raros e craftados têm 25% de chance de receber um modificador adicional.",
         "ruRU": "Магические, редкие и крафтовые кольца и амулеты с вероятностью 25% получают дополнительный модификатор.",
-        "zhCN": "魔法、稀有与手工戒指和护身符有25%的几率获得一条额外属性。"
+        "zhCN": "魔法、稀有与手工戒指和护身符有 25% 的几率获得一条额外属性。"
     },
     {
         "id": 30886,
@@ -21281,7 +21281,7 @@
         "jaJP": "ドロップまたは作成されたジュエルは15%の確率で特性のひとつの数値が倍になる。",
         "ptBR": "Joias saqueadas ou criadas têm 15% de chance de ter um de seus modificadores com magnitude dobrada.",
         "ruRU": "Драгоценные камни с вероятностью 25% получают удвоенную силу одного из своих модификаторов.",
-        "zhCN": "掉落或打造的珠宝有15%的几率使其中一条属性的数值翻倍。"
+        "zhCN": "掉落或打造的珠宝有 15% 的几率使其中一条属性的数值翻倍。"
     },
     {
         "id": 30888,
@@ -21315,7 +21315,7 @@
         "jaJP": "ソケットに装着した異なる色の宝石ごとに、宝石の効果が6%増加する。",
         "ptBR": "Receba 6% de efeito aumentado das gemas para cada gema de uma cor diferente engastada.",
         "ruRU": "Эффект самоцветов увеличивается на 6% за каждый вставленный самоцвет другого цвета.",
-        "zhCN": "你每镶嵌一颗不同颜色的宝石，宝石的效果提高6%。"
+        "zhCN": "你每镶嵌一颗不同颜色的宝石，宝石的效果提高 6%。"
     },
     {
         "id": 30890,
@@ -21349,7 +21349,7 @@
         "jaJP": "マジックの指輪とアミュレットの特性の効果が25%、レアの指輪とアミュレットの特性の効果が15%増加する。",
         "ptBR": "Aumenta o efeito dos modificadores dos seus anéis e amuletos mágicos em 25% e o efeito dos modificadores de anéis e amuletos raros em 15%.",
         "ruRU": "Вы можете носить только одно кольцо, но его модификаторы удваиваются.",
-        "zhCN": "你的魔法戒指和护身符的属性效果提高25%，稀有戒指和护身符的属性效果提高15%。"
+        "zhCN": "你的魔法戒指和护身符的属性效果提高 25%，稀有戒指和护身符的属性效果提高 15%。"
     },
     {
         "id": 30892,
@@ -21383,7 +21383,7 @@
         "jaJP": "ユニークの指輪とアミュレットの特性の効果が10%増加する。",
         "ptBR": "Aumenta o efeito dos modificadores de anéis e amuletos únicos em 10%.",
         "ruRU": "Вы можете освящать кольца и амулеты.",
-        "zhCN": "暗金戒指和护身符的属性效果提高10%。"
+        "zhCN": "暗金戒指和护身符的属性效果提高 10%。"
     },
     {
         "id": 30894,
@@ -21417,7 +21417,7 @@
         "jaJP": "同じアイテムに装着されている同じ宝石1つにつき、宝石の効果が6%増加する。",
         "ptBR": "Gemas ganham 6% a mais de efeito para cada gema idêntica engastada no mesmo item.",
         "ruRU": "Самоцветы получают на 6% больший эффект за каждый такой же самоцвет, вставленный в тот же предмет.",
-        "zhCN": "同一装备上每镶嵌一颗相同的宝石，宝石效果提高6%。"
+        "zhCN": "同一装备上每镶嵌一颗相同的宝石，宝石效果提高 6%。"
     },
     {
         "id": 30896,
@@ -21519,7 +21519,7 @@
         "jaJP": "中の宝石を壊さずにジェムワードを取り外せる。ジェムワードの効果が20%増加する。",
         "ptBR": "Você pode remover palavras de gemas sem destruir as gemas dentro delas. Palavras de gemas recebem 20% de efeito aumentado.",
         "ruRU": "Вы можете вынимать самоцветные слова, не разрушая камни внутри. Самоцветные слова на 20% эффективнее.",
-        "zhCN": "你可以拆下宝石之语而不会摧毁其中的宝石。宝石之语的效果提高20%。"
+        "zhCN": "你可以拆下宝石之语而不会摧毁其中的宝石。宝石之语的效果提高 20%。"
     },
     {
         "id": 30902,
@@ -21553,7 +21553,7 @@
         "jaJP": "直近15秒間に開けたコンテナごとに、総ダメージボーナスを5%得る。",
         "ptBR": "Receba 5% de bônus de dano total para cada recipiente que você abriu nos últimos 15 segundos.",
         "ruRU": "Вы получаете 5% бонуса к общему урону за каждый контейнер, открытый за последние 15 секунд.",
-        "zhCN": "你在过去15秒内每打开一个容器，获得5%的总伤害加成。"
+        "zhCN": "你在过去 15 秒内每打开一个容器，获得 5% 的总伤害加成。"
     },
     {
         "id": 30904,
@@ -21587,7 +21587,7 @@
         "jaJP": "低品質と通常品質のアイテムが25%の確率で代わりに上質でドロップする。",
         "ptBR": "Itens de baixa qualidade e de qualidade normal têm 25% de chance de cair com qualidade superior.",
         "ruRU": "Предметы низкого и обычного качества с вероятностью 25% выпадают вместо этого превосходного качества.",
-        "zhCN": "低质量和普通质量的物品有25%的几率改为以优越品质掉落。"
+        "zhCN": "低质量和普通质量的物品有 25% 的几率改为以优越品质掉落。"
     },
     {
         "id": 30906,
@@ -21621,7 +21621,7 @@
         "jaJP": "ソケットに装着したルーンの効果が5%増加する。",
         "ptBR": "Aumenta o efeito das runas engastadas em 5%.",
         "ruRU": "Увеличивает эффект вставленных рун на 5%.",
-        "zhCN": "镶嵌的符文的效果提高5%。"
+        "zhCN": "镶嵌的符文的效果提高 5%。"
     },
     {
         "id": 30908,
@@ -21655,7 +21655,7 @@
         "jaJP": "ドロップするアイテムの数が10%増加する。",
         "ptBR": "Aumenta a quantidade de itens que caem em 10%.",
         "ruRU": "Увеличивает количество выпадающих предметов на 10%.",
-        "zhCN": "掉落的物品数量提高10%。"
+        "zhCN": "掉落的物品数量提高 10%。"
     },
     {
         "id": 30910,
@@ -21689,7 +21689,7 @@
         "jaJP": "見つけるゴールドの合計が20%増加する。",
         "ptBR": "Aumenta o total de ouro que você encontra em 20%.",
         "ruRU": "Увеличивает общее количество находимого золота на 20%.",
-        "zhCN": "你找到的金币总量提高20%。"
+        "zhCN": "你找到的金币总量提高 20%。"
     },
     {
         "id": 30912,
@@ -21757,7 +21757,7 @@
         "jaJP": "装備可能なすべてのアイテムが50%の確率で1つ以上のソケット付きでドロップする。",
         "ptBR": "Todos os itens equipáveis têm 50% de chance de cair com pelo menos 1 engaste.",
         "ruRU": "Все экипируемые предметы с вероятностью 50% выпадают как минимум с 1 гнездом.",
-        "zhCN": "所有可装备物品有50%的几率掉落时至少带有1个凹槽。"
+        "zhCN": "所有可装备物品有 50% 的几率掉落时至少带有 1 个凹槽。"
     },
     {
         "id": 30916,
@@ -21825,7 +21825,7 @@
         "jaJP": "クーポンで作成したアイテムが5%の確率でエセリアルになる。",
         "ptBR": "Itens criados por cupons têm 5% de chance de se tornar etéreos.",
         "ruRU": "Предметы, созданные купонами, с вероятностью 5% становятся эфирными.",
-        "zhCN": "通过优惠券创造的物品有5%的几率变为无形。"
+        "zhCN": "通过优惠券创造的物品有 5% 的几率变为无形。"
     },
     {
         "id": 30920,
@@ -21859,7 +21859,7 @@
         "jaJP": "神話のユニークアイテムのドロップ率が25%増加する。",
         "ptBR": "Aumenta a chance de queda de itens únicos míticos em 25%.",
         "ruRU": "Увеличивает вероятность выпадения мифических уникальных предметов на 25%.",
-        "zhCN": "神话暗金物品的掉落几率提高25%。"
+        "zhCN": "神话暗金物品的掉落几率提高 25%。"
     },
     {
         "id": 30922,
@@ -21893,7 +21893,7 @@
         "jaJP": "ノーマルのクーポンが25%の確率でエクセプショナルに、エクセプショナルのクーポンが15%の確率でエリートにアップグレードされる。",
         "ptBR": "Cupons normais têm 25% de chance de melhorar para excepcionais e cupons excepcionais têm 15% de chance de melhorar para elite.",
         "ruRU": "Обычные купоны с вероятностью 25% улучшаются до исключительных, а исключительные купоны с вероятностью 15% улучшаются до элитных.",
-        "zhCN": "普通优惠券有25%的几率升级为扩展，扩展优惠券有15%的几率升级为精华。"
+        "zhCN": "普通优惠券有 25% 的几率升级为扩展，扩展优惠券有 15% 的几率升级为精华。"
     },
     {
         "id": 30924,
@@ -21927,7 +21927,7 @@
         "jaJP": "欠けたクリスタルと傷のあるクリスタルが2%の確率でノーマル等級にアップグレードされる。",
         "ptBR": "Cristais lascados e imperfeitos têm 2% de chance de melhorar para o grau normal.",
         "ruRU": "Надколотые и мутные кристаллы с вероятностью 2% улучшаются до обычного уровня.",
-        "zhCN": "碎裂与瑕疵的水晶有2%的几率升级为普通等级。"
+        "zhCN": "碎裂与瑕疵的水晶有 2% 的几率升级为普通等级。"
     },
     {
         "id": 30926,
@@ -22029,7 +22029,7 @@
         "jaJP": "倒したすべてのレアモンスターおよびボスが2%の確率で非常に強力な古代のアーティファクトをドロップする。アーティファクトはこのパークを習得している間しか使用できない。",
         "ptBR": "Cada monstro raro e chefe que você mata tem 2% de chance de soltar um artefato antigo muito poderoso. Artefatos só podem ser usados enquanto esta vantagem estiver aprendida.",
         "ruRU": "Каждый убитый вами редкий монстр или босс с вероятностью 2% оставляет очень могущественный древний артефакт. Артефакты можно использовать, только пока этот талант изучен.",
-        "zhCN": "你杀死的每个稀有怪物与首领有2%的几率掉落一件非常强大的远古神器。只有在习得此天赋时才能使用神器。"
+        "zhCN": "你杀死的每个稀有怪物与首领有 2% 的几率掉落一件非常强大的远古神器。只有在习得此天赋时才能使用神器。"
     },
     {
         "id": 30932,
@@ -22046,7 +22046,7 @@
         "jaJP": "Shift + クリックで習得を取り消す。振り直しポイントを%d消費。",
         "ptBR": "Shift + Clique para desaprender. Custa %d pontos de redistribuição.",
         "ruRU": "Shift + ЛКМ, чтобы сбросить. Стоимость: %d очк. перераспределения.",
-        "zhCN": "Shift + 点击以遗忘。消耗%d点重置点数。"
+        "zhCN": "Shift + 点击以遗忘。消耗 %d 点重置点数。"
     },
     {
         "id": 65020,
@@ -23661,7 +23661,7 @@
         "jaJP": "次のティア: 原始のソウルストーンを獲得する (%d/10)",
         "ptBR": "Próximo tier: capture Pedras de Alma Primordiais (%d/10)",
         "ruRU": "Следующая ступень: соберите Первородные камни душ (%d/10)",
-        "zhCN": "下一阶级：收集原始灵魂石（%d/10)"
+        "zhCN": "下一阶级：收集原始灵魂石（%d/10）"
     },
     {
         "id": 31006,

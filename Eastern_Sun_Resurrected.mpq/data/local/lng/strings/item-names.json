@@ -5214,7 +5214,7 @@
     "koKR": "ÿc1*ÿc0HP1",
     "plPL": "ÿc1*ÿc0HP1",
     "ptBR": "ÿc1*ÿc0HP1",
-    "zhCN": "ÿc1红1ÿc0",
+    "zhCN": "ÿc1红 1ÿc0",
     "zhTW": "ÿc1*ÿc0生命值1",
     "ruRU": "ÿc1*ÿc0ЗД1"
   },
@@ -5231,7 +5231,7 @@
     "koKR": "ÿc1*ÿc0HP2",
     "plPL": "ÿc1*ÿc0HP2",
     "ptBR": "ÿc1*ÿc0HP2",
-    "zhCN": "ÿc1红2ÿc0",
+    "zhCN": "ÿc1红 2ÿc0",
     "zhTW": "ÿc1*ÿc0HP2",
     "ruRU": "ÿc1*ÿc0ЗД2"
   },
@@ -5248,7 +5248,7 @@
     "koKR": "ÿc1*ÿc0HP4",
     "plPL": "ÿc1*ÿc0HP4",
     "ptBR": "ÿc1*ÿc0HP4",
-    "zhCN": "ÿc1红4ÿc0",
+    "zhCN": "ÿc1红 4ÿc0",
     "zhTW": "ÿc1*ÿc0HP4",
     "ruRU": "ÿc1*ÿc0ЗД4"
   },
@@ -5265,7 +5265,7 @@
     "koKR": "ÿc1*ÿc0HP5",
     "plPL": "ÿc1*ÿc0HP5",
     "ptBR": "ÿc1*ÿc0HP5",
-    "zhCN": "ÿc1红5ÿc0",
+    "zhCN": "ÿc1红 5ÿc0",
     "zhTW": "ÿc1*ÿc0生命回復每秒",
     "ruRU": "ÿc1*ÿc0ЗД5"
   },
@@ -5282,7 +5282,7 @@
     "koKR": "ÿc3*ÿc0MP1",
     "plPL": "ÿc3*ÿc0MP1",
     "ptBR": "ÿc3*ÿc0MP1",
-    "zhCN": "ÿc3蓝1ÿc0",
+    "zhCN": "ÿc3蓝 1ÿc0",
     "zhTW": "ÿc3*ÿc0MP1",
     "ruRU": "ÿc3*ÿc0МП1"
   },
@@ -5299,7 +5299,7 @@
     "koKR": "ÿc3*ÿc0MP2",
     "plPL": "ÿc3*ÿc0MP2",
     "ptBR": "ÿc3*ÿc0MP2",
-    "zhCN": "ÿc3蓝2ÿc0",
+    "zhCN": "ÿc3蓝 2ÿc0",
     "zhTW": "ÿc3*ÿc0MP2",
     "ruRU": "ÿc3*ÿc0МП2"
   },
@@ -5316,7 +5316,7 @@
     "koKR": "ÿc3*ÿc0MP4",
     "plPL": "ÿc3*ÿc0MP4",
     "ptBR": "ÿc3*ÿc0MP4",
-    "zhCN": "ÿc3蓝4ÿc0",
+    "zhCN": "ÿc3蓝 4ÿc0",
     "zhTW": "ÿc3*ÿc0MP4",
     "ruRU": "ÿc3*ÿc0МП4"
   },
@@ -5333,7 +5333,7 @@
     "koKR": "ÿc3*ÿc0MP5",
     "plPL": "ÿc3*ÿc0MP5",
     "ptBR": "ÿc3*ÿc0MP5",
-    "zhCN": "ÿc3蓝5ÿc0",
+    "zhCN": "ÿc3蓝 5ÿc0",
     "zhTW": "ÿc3*ÿc0MP5",
     "ruRU": "ÿc3*ÿc0МП5"
   },
@@ -39402,7 +39402,7 @@
     "esMX": "Cadena de Adamantita Drow",
     "jaJP": "ダークエルフのアダマンタイトチェーン",
     "ptBR": "Cota de Adamantita Drow",
-    "zhCN": "暗精灵亚当antium链",
+    "zhCN": "暗精灵亚当 antium 链",
     "ruRU": "Адамантитовая кольчуга дроу"
   },
   {
@@ -52509,7 +52509,7 @@
     "esMX": ": +1 Defensor por cada 20 Niveles",
     "jaJP": ": 20レベルごとに+1ディフェンダー",
     "ptBR": ": +1 Defensor a cada 20 Níveis",
-    "zhCN": "：每20等级增加1个防卫者",
+    "zhCN": "：每 20 等级增加 1 个防卫者",
     "ruRU": ": +1 защитник за каждые 20 уровней"
   },
   {
@@ -53138,7 +53138,7 @@
     "esMX": "Puede aparecer con auras en el nivel de equipo 70 y superior.",
     "jaJP": "装備レベル70以上でオーラを持って出現することがあります。",
     "ptBR": "Pode aparecer com auras em nível de equipamento 70 ou superior.",
-    "zhCN": "在装备等级70及以上可生成光环",
+    "zhCN": "在装备等级 70 及以上可生成光环",
     "ruRU": "Может появляться с аурами при уровне снаряжения 70 и выше"
   },
   {
@@ -53155,7 +53155,7 @@
     "esMX": "Una hacha principal adicional cada 15 niveles",
     "jaJP": "15レベルごとに追加のメインアックスが1つ。",
     "ptBR": "Uma machadinha principal adicional a cada 15 níveis",
-    "zhCN": "每15等级增加一把主斧",
+    "zhCN": "每 15 等级增加一把主斧",
     "ruRU": "+1 дополнительный основной топор каждые 15 уровней"
   },
   {
@@ -53189,7 +53189,7 @@
     "esMX": "Un proyectil principal adicional cada 20 niveles",
     "jaJP": "20レベルごとに追加のメイン弾が1つ増えます",
     "ptBR": "Um projétil principal adicional a cada 20 níveis",
-    "zhCN": "每20等级增加一个主投射物",
+    "zhCN": "每 20 等级增加一个主投射物",
     "ruRU": "+1 дополнительный основной снаряд каждые 20 уровней"
   },
   {
@@ -53206,7 +53206,7 @@
     "esMX": "Puede aparecer con auras en el nivel de equipo 85 y superior.",
     "jaJP": "装備レベル85以上でオーラを持つことができます。",
     "ptBR": "Pode surgir com auras em nível de equipamento 85 ou superior.",
-    "zhCN": "在装备等级85及以上可生成光环",
+    "zhCN": "在装备等级 85 及以上可生成光环",
     "ruRU": "Может появляться с аурами при уровне снаряжения 85 и выше"
   },
   {
@@ -53257,7 +53257,7 @@
     "esMX": "por cada 25 niveles en cualquier habilidad de Golem  \n+1 al límite máximo de Golems invocados",
     "jaJP": "任意のゴーレムスキルごとに25レベルごとに  \n+1 最大召喚ゴーレム制限",
     "ptBR": "por 25 Níveis em qualquer Habilidade de Golem  \n+1 para o Limite Máximo de Golem Invocado",
-    "zhCN": "每25等级任意魔像技能\n+1最大召唤魔像限制",
+    "zhCN": "每 25 等级任意魔像技能\n+1 最大召唤魔像限制",
     "ruRU": "за каждые 25 уровней в любом умении голема\n+1 к макс. числу призванных големов"
   },
   {
@@ -54090,7 +54090,7 @@
     "esMX": "Los bonos de bloqueo aumentan la probabilidad a una tasa del 25%.",
     "jaJP": "ブロックボーナスは、25%の割合でチャンスを増加させます。",
     "ptBR": "Os bônus de bloqueio aumentam a chance em uma taxa de 25%",
-    "zhCN": "格挡加成增加25%的机率",
+    "zhCN": "格挡加成增加 25% 的机率",
     "ruRU": "Бонусы к блоку увеличивают шанс на 25% от своей величины"
   },
   {
@@ -56554,7 +56554,7 @@
     "koKR": "ÿc1*ÿc0HP3",
     "plPL": "ÿc1*ÿc0HP3",
     "ptBR": "ÿc1*ÿc0HP3",
-    "zhCN": "ÿc1红3ÿc0",
+    "zhCN": "ÿc1红 3ÿc0",
     "zhTW": "ÿc1*ÿc0HP3",
     "ruRU": "ÿc1*ÿc0ЗД3"
   },
@@ -56571,7 +56571,7 @@
     "koKR": "ÿc3*ÿc0MP3",
     "plPL": "ÿc3*ÿc0MP3",
     "ptBR": "ÿc3*ÿc0MP3",
-    "zhCN": "ÿc3蓝3ÿc0",
+    "zhCN": "ÿc3蓝 3ÿc0",
     "zhTW": "ÿc3*ÿc0MP3",
     "ruRU": "ÿc3*ÿc0МП3"
   },
@@ -58715,7 +58715,7 @@
     "jaJP": "ÿc@ライフが33%未満のとき、ジャベリンを2倍発射する\nパイア、フロスト、プレイグ・ジャベリン、ライトニング・フューリーが発射",
     "ptBR": "ÿc@o dobro de javelinas quando abaixo de 33% de Vida\nPira, Gelo, Javelina de Praga e Fúria de Raios disparam",
     "ruRU": "ÿc@выпускают вдвое больше дротиков, если здоровье ниже 33%\n'Погребальный костер', 'Морозный дротик', 'Чумной дротик' и 'Неистовство молний'",
-    "zhCN": "ÿc@当生命低于33%时，发射两倍数量的标枪\n火焰、冰霜、瘟疫标枪和闪电之怒"
+    "zhCN": "ÿc@当生命低于 33% 时，发射两倍数量的标枪\n火焰、冰霜、瘟疫标枪和闪电之怒"
   },
   {
     "id": 28238,
@@ -58732,7 +58732,7 @@
     "jaJP": "ÿc@最大スタック: 500  \nおよびスタックごとに1秒あたり10ライフのコストで2%ライフスティール。持続時間は3秒  \n血の強化の各スタックは最大ダメージ10、攻撃速度2%を付与します",
     "ptBR": "ÿc@Máximo de Pilhas: 500  \ne 2% Roubo de Vida ao custo de 10 Vida por segundo por pilha. Dura 3 segundos  \nCada pilha de Empoderamento de Sangue concede 10 Dano Máximo, 2% Velocidade de Ataque",
     "ruRU": "ÿc@Макс. зарядов: 500\nи 2% похищения здоровья ценой 10 здоровья в сек. за заряд. Длится 3 сек.\nКаждый заряд 'Усиления крови' дает +10 к макс. урону, +2% к скорости атаки",
-    "zhCN": "ÿc@最大堆叠数：500\n每堆叠每秒消耗10生命以获得2%生命偷取，持续3秒\n每层血之强化提供10最大伤害、2%攻击速度"
+    "zhCN": "ÿc@最大堆叠数：500\n每堆叠每秒消耗 10 生命以获得 2% 生命偷取，持续 3 秒\n每层血之强化提供 10 最大伤害、2% 攻击速度"
   },
   {
     "id": 28239,
@@ -58817,7 +58817,7 @@
     "jaJP": "ÿc@この効果は最大20回重複し、2秒間持続します\nそれを拾うと15%の総物理ダメージと15%の最大ライフを付与します\n敵にヒットした際に、戦場に光の炎の beacon を召喚する小さなチャンスがあります",
     "ptBR": "ÿc@Esse efeito empilha até 20 vezes e dura 2 segundos  \nque concedem 15% de Dano Físico Total e 15% de Vida Máxima ao coletá-los  \nVocê tem uma pequena chance de invocar os Faróis Flamejantes da Luz no campo de batalha ao atingir um inimigo",
     "ruRU": "ÿc@Эффект суммируется до 20 раз и длится 2 сек.\nкоторые дают +15% к общему физ. урону атак и +15% к макс. здоровью при подборе\nПри попадании по врагу есть небольшой шанс призвать на поле боя Огненные маяки Света",
-    "zhCN": "ÿc@此效果最多堆叠20次，持续2秒  \n拾取时获得15%总物理伤害与15%最大生命\n击中敌人时有小机率在战场上召唤光之烈焰信标"
+    "zhCN": "ÿc@此效果最多堆叠 20 次，持续 2 秒  \n拾取时获得 15% 总物理伤害与 15% 最大生命\n击中敌人时有小机率在战场上召唤光之烈焰信标"
   },
   {
     "id": 28244,
@@ -61264,7 +61264,7 @@
     "plPL": "Przetransmutuj 10 odłamek, aby uwolnić potężną moc\nPromieniuje starożytną mocą...",
     "ptBR": "Transmute 10 estilhaços para liberar um vasto poder\nIrradia um poder ancestral...",
     "ruRU": "Преобразуйте 10 осколков, чтобы высвободить огромную мощь\nИзлучает древнюю силу...",
-    "zhCN": "转化10个碎片以解锁强大的力量\n散发着远古的力量……",
+    "zhCN": "转化 10 个碎片以解锁强大的力量\n散发着远古的力量……",
     "zhTW": "轉化10個碎片以解鎖強大的力量\n散發著遠古的力量..."
   },
   {

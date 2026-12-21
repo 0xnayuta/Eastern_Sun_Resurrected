@@ -694,7 +694,7 @@
     "jaJP": "%d skeletons total",
     "ptBR": "%d skeletons total",
     "ruRU": "%d skeletons total",
-    "zhCN": "总计%d个亡灵"
+    "zhCN": "总计 %d 个亡灵"
   },
   {
     "id": 4347,
@@ -711,7 +711,7 @@
     "jaJP": "%d skeleton total",
     "ptBR": "%d skeleton total",
     "ruRU": "%d skeleton total",
-    "zhCN": "总计%d个亡灵"
+    "zhCN": "总计 %d 个亡灵"
   },
   {
     "id": 4348,
@@ -1374,7 +1374,7 @@
     "jaJP": "%d undead mage",
     "ptBR": "%d undead mage",
     "ruRU": "%d undead mage",
-    "zhCN": "%d个亡灵法师"
+    "zhCN": "%d 个亡灵法师"
   },
   {
     "id": 11002,
@@ -1391,7 +1391,7 @@
     "jaJP": "%d undead magi",
     "ptBR": "%d undead magi",
     "ruRU": "%d undead magi",
-    "zhCN": "%d个亡灵法师"
+    "zhCN": "%d 个亡灵法师"
   },
   {
     "id": 20333,
