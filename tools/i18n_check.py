@@ -148,6 +148,10 @@ def main():
                 elif act != en_ph:
                     add(name, key, "placeholder_mismatch", "error",
                         f"期望 {dict(en_ph)}，实际 {dict(act)}", off_zh, zh)
+            # 颜色码：enUS 与 zhCN 的 ÿc 标记应一一对应，丢失会改变显示颜色
+            if zh and en and Counter(re.findall(r"ÿc[0-9a-zA-Z;:@]", en)) != Counter(re.findall(r"ÿc[0-9a-zA-Z;:@]", zh)):
+                add(name, key, "color_mismatch", "error",
+                    f"enUS {len(re.findall(r'ÿc[0-9a-zA-Z;:@]', en))} 个 / zhCN {len(re.findall(r'ÿc[0-9a-zA-Z;:@]', zh))} 个", off_zh, zh)
             # 禁用词（仅物品词条/需求格式串）
             if key.startswith(BANNED_PREFIXES) and (name, key) not in overrides:
                 for term, why in BANNED.items():
