@@ -14226,7 +14226,7 @@
         "jaJP": "宝石を保存するためのキューブ  \n抽出するためのオープナー付きキューブ  \n出力宝石を選択するためのキューブ  \n出力: ÿc2エメラルドÿc0",
         "ptBR": "Cubos com uma gema para armazenar  \nCubos com um abridor para extrair  \nCubos para selecionar a gema de saída  \nsaída: ÿc2Esmeraldaÿc0",
         "ruRU": "Поместите в куб с самоцветом для хранения\nПоместите в куб с открывалкой для извлечения\nПоместите в куб для выбора самоцвета\nрезультат: ÿc2Изумрудÿc0",
-        "zhCN": "用宝石填充的立方体\n用开启器提取的立方体\n选择输出宝石的立方体\n输出：ÿc2翡翠ÿc0"
+        "zhCN": "用宝石填充的立方体\n用开启器提取的立方体\n选择输出宝石的立方体\n输出：ÿc2绿宝石ÿc0"
     },
     {
         "id": 30473,
@@ -14379,7 +14379,7 @@
         "jaJP": "宝石を保存するためのキューブ  \n抽出するためのオープナー付きキューブ  \n出力宝石を選択するためのキューブ  \n出力: スカル",
         "ptBR": "Cubos com uma gema para armazenar  \nCubos com um abridor para extrair  \nCubos para selecionar a gema de saída  \nsaída: Crânio",
         "ruRU": "Поместите в куб с самоцветом для хранения\nПоместите в куб с открывалкой для извлечения\nПоместите в куб для выбора самоцвета\nрезультат: Череп",
-        "zhCN": "用宝石填充的立方体\n用开瓶器提取的立方体\n选择输出宝石的立方体\n输出：头骨"
+        "zhCN": "用宝石填充的立方体\n用开瓶器提取的立方体\n选择输出宝石的立方体\n输出：头骨宝石"
     },
     {
         "id": 30482,
@@ -14396,7 +14396,7 @@
         "jaJP": "宝石を保存するためのキューブ  \n抽出するためのオープナー付きキューブ  \n出力宝石を選択するためのキューブ  \n出力: ÿc;アメジストÿc0",
         "ptBR": "Cubos com uma gema para armazenar  \nCubos com um abridor para extrair  \nCubos para selecionar a gema de saída  \nsaída: ÿc;Ametistaÿc0",
         "ruRU": "Поместите в куб с самоцветом для хранения\nПоместите в куб с открывалкой для извлечения\nПоместите в куб для выбора самоцвета\nрезультат: ÿc;Аметистÿc0",
-        "zhCN": "用宝石填充的立方体\n用开启器提取的立方体\n选择输出宝石的立方体\n输出：ÿc;紫水晶ÿc0"
+        "zhCN": "用宝石填充的立方体\n用开启器提取的立方体\n选择输出宝石的立方体\n输出：ÿc;紫宝石ÿc0"
     },
     {
         "id": 30483,
@@ -14430,7 +14430,7 @@
         "jaJP": "宝石を保存するためのキューブ  \n抽出するためのオープナー付きキューブ  \n出力宝石を選択するためのキューブ  \n出力: ÿc9トパーズÿc0",
         "ptBR": "Cubos com uma gema para armazenar  \nCubos com um abridor para extrair  \nCubos para selecionar a gema de saída  \nsaída: ÿc9Topázioÿc0",
         "ruRU": "Поместите в куб с самоцветом для хранения\nПоместите в куб с открывалкой для извлечения\nПоместите в куб для выбора самоцвета\nрезультат: ÿc9Топазÿc0",
-        "zhCN": "用宝石合成的立方体\n用开瓶器提取的立方体\n选择输出宝石的立方体\n输出：ÿc9黄玉ÿc0"
+        "zhCN": "用宝石合成的立方体\n用开瓶器提取的立方体\n选择输出宝石的立方体\n输出：ÿc9黄宝石ÿc0"
     },
     {
         "id": 30485,
@@ -17864,7 +17864,7 @@
         "jaJP": "同じモッドの手袋\n->\n（この巻物）\nÿc2欠けたエメラルドÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 ブーツ\n\n同じモッドの手袋\n->\n（この巻物）\nÿc2欠けたエメラルドÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 ブーツ",
         "ptBR": "Luvas com os mesmos mods\n->\n(este pergaminho)\nÿc2Esmeralda Lascadaÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nBotas ÿc4Únicasÿc0\n\nLuvas com os mesmos mods\n->\n(este pergaminho)\nÿc2Esmeralda Lascadaÿc0\n2 Elixires\nBotas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Перчатки с теми же свойствами\n->\n(этот свиток)\nÿc2Надколотый изумрудÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 сапоги\n\nПерчатки с теми же свойствами\n->\n(этот свиток)\nÿc2Надколотый изумрудÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 сапоги",
-        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的翡翠ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 靴子\n\n相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的翡翠ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 靴子"
+        "zhCN": "相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的绿宝石ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 靴子\n\n相同属性的手套\n->\n（此卷轴）\nÿc2碎裂的绿宝石ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 靴子"
     },
     {
         "id": 30687,
@@ -17881,7 +17881,7 @@
         "jaJP": "同じモッドのベルト\n->\n（この巻物）\nÿc9欠けたトパーズÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 手袋\n\n同じモッドのベルト\n->\n（この巻物）\nÿc9欠けたトパーズÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 手袋",
         "ptBR": "Cinto com os mesmos mods\n->\n(este pergaminho)\nÿc9Topázio Lascadoÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nLuvas ÿc4Únicasÿc0\n\nCinto com os mesmos mods\n->\n(este pergaminho)\nÿc9Topázio Lascadoÿc0\n2 Elixires\nLuvas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Пояс с теми же свойствами\n->\n(этот свиток)\nÿc9Надколотый топазÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 перчатки\n\nПояс с теми же свойствами\n->\n(этот свиток)\nÿc9Надколотый топазÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 перчатки",
-        "zhCN": "相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄玉ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄玉ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 手套"
+        "zhCN": "相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄宝石ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的腰带\n->\n（此卷轴）\nÿc9碎裂的黄宝石ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 手套"
     },
     {
         "id": 30688,
@@ -17904,7 +17904,7 @@
         "id": 30689,
         "Key": "35adesc",
         "enUS": "Boots of the same mods\n->\n(this scroll)\nÿc;Chipped Amethystÿc0\n2 ÿc4Maple Leavesÿc0\n2 Elixirs\nÿc4Uniqueÿc0 Gloves\n\nBoots of the same mods\n->\n(this scroll)\nÿc;Chipped Amethystÿc0\n2 Elixirs\nÿc9Rareÿc0/ÿc2Setÿc0/ÿc@Craftedÿc0 Gloves",
-        "zhTW": "相同屬性的靴子\n->\n（此卷軸）\nÿc;碎裂的紫水晶ÿc0\n2 ÿc4楓葉ÿc0\n2 仙丹\nÿc4暗金ÿc0 手套\n\n相同屬性的靴子\n->\n（此卷軸）\nÿc;碎裂的紫水晶ÿc0\n2 仙丹\nÿc9黃金ÿc0/ÿc2套裝ÿc0/ÿc@手工ÿc0 手套",
+        "zhTW": "相同屬性的靴子\n->\n（此卷軸）\nÿc;碎裂的紫宝石ÿc0\n2 ÿc4楓葉ÿc0\n2 仙丹\nÿc4暗金ÿc0 手套\n\n相同屬性的靴子\n->\n（此卷軸）\nÿc;碎裂的紫宝石ÿc0\n2 仙丹\nÿc9黃金ÿc0/ÿc2套裝ÿc0/ÿc@手工ÿc0 手套",
         "deDE": "Stiefel mit denselben Mods\n->\n(droll Schriftrolle)\nÿc;Lädierter Amethystÿc0\n2 ÿc4Ahornbrätterÿc0\n2 Elixiere\nÿc4Einzigartigeÿc0 Handschuhe\n\nStiefel mit denselben Mods\n->\n(droll Schriftrolle)\nÿc;Lädierter Amethystÿc0\n2 Elixiere\nÿc9Rareÿc0/ÿc2Setÿc0/ÿc@Gefertigteÿc0 Handschuhe",
         "esES": "Botas con los mismos mods\n->\n(este pergamino)\nÿc;Amatista fragmentadaÿc0\n2 ÿc4Hojas de arceÿc0\n2 Elixires\nGuantes ÿc4Únicosÿc0\n\nBotas con los mismos mods\n->\n(este pergamino)\nÿc;Amatista fragmentadaÿc0\n2 Elixires\nGuantes ÿc9Rarosÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanalesÿc0",
         "frFR": "Bottes con los mismos mods\n->\n(ce parchemin)\nÿc;Améthyste tailléeÿc0\n2 ÿc4Feuilles d'érableÿc0\n2 Élixirs\nGants ÿc4Uniquesÿc0\n\nBottes con los mismos mods\n->\n(ce parchemin)\nÿc;Améthyste tailléeÿc0\n2 Élixirs\nGants ÿc9Raresÿc0/ÿc2d'Ensembleÿc0/ÿc@Artisanauxÿc0",
@@ -17915,7 +17915,7 @@
         "jaJP": "同じモッドのブーツ\n->\n（この巻物）\nÿc;欠けたアメジストÿc0\n2 ÿc4カエデの葉ÿc0\n2 エリクサー\nÿc4ユニークÿc0 手袋\n\n同じモッドのブーツ\n->\n（この巻物）\nÿc;欠けたアメジストÿc0\n2 エリクサー\nÿc9レアÿc0/ÿc2セットÿc0/ÿc@クラフトÿc0 手袋",
         "ptBR": "Botas com os mesmos mods\n->\n(este pergaminho)\nÿc;Ametista Lascadaÿc0\n2 ÿc4Folhas de Bordoÿc0\n2 Elixires\nLuvas ÿc4Únicasÿc0\n\nBotas com os mesmos mods\n->\n(este pergaminho)\nÿc;Ametista Lascadaÿc0\n2 Elixires\nLuvas ÿc9Rarasÿc0/ÿc2de Conjuntoÿc0/ÿc@Artesanaisÿc0",
         "ruRU": "Сапоги с теми же свойствами\n->\n(этот свиток)\nÿc;Надколотый аметистÿc0\n2 ÿc4Кленовых листаÿc0\n2 Эликсира\nÿc4Уникальныеÿc0 перчатки\n\nСапоги с теми же свойствами\n->\n(этот свиток)\nÿc;Надколотый аметистÿc0\n2 Эликсира\nÿc9Редкиеÿc0/ÿc2Комплектныеÿc0/ÿc@Крафтовыеÿc0 перчатки",
-        "zhCN": "相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫水晶ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫水晶ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 手套"
+        "zhCN": "相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫宝石ÿc0\n2 ÿc4枫叶ÿc0\n2 灵药\nÿc4暗金ÿc0 手套\n\n相同属性的靴子\n->\n（此卷轴）\nÿc;碎裂的紫宝石ÿc0\n2 灵药\nÿc9稀有ÿc0/ÿc2套装ÿc0/ÿc@手工ÿc0 手套"
     },
     {
         "id": 30690,

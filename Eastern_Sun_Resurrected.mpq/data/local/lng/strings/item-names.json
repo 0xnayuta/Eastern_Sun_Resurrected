@@ -5078,7 +5078,7 @@
     "koKR": "ÿc;자수정",
     "plPL": "ÿc;Ametyst",
     "ptBR": "ÿc;Ametista",
-    "zhCN": "ÿc;紫水晶",
+    "zhCN": "ÿc;紫宝石",
     "zhTW": "ÿc;紫水晶",
     "ruRU": "ÿc;Аметист"
   },
@@ -5095,7 +5095,7 @@
     "koKR": "ÿc;흠집 있는 자수정",
     "plPL": "ÿc;Zabrudzony Ametyst",
     "ptBR": "ÿc;Ametista Manchada",
-    "zhCN": "ÿc;瑕疵的紫水晶",
+    "zhCN": "ÿc;瑕疵的紫宝石",
     "zhTW": "ÿc;瑕疵的紫水晶",
     "ruRU": "ÿc;Помутневший аметист"
   },
@@ -5112,7 +5112,7 @@
     "koKR": "ÿc9토파즈",
     "plPL": "ÿc9Topaz",
     "ptBR": "ÿc9Topázio",
-    "zhCN": "ÿc9黄玉",
+    "zhCN": "ÿc9黄宝石",
     "zhTW": "ÿc9黃玉",
     "ruRU": "ÿc9Топаз"
   },
@@ -5129,7 +5129,7 @@
     "koKR": "ÿc9흠이 있는 토파즈",
     "plPL": "ÿc9Zabrudzony Topaz",
     "ptBR": "ÿc9Topázio Manchado",
-    "zhCN": "ÿc9瑕疵黄玉",
+    "zhCN": "ÿc9瑕疵的黄宝石",
     "zhTW": "ÿc9瑕疵黃玉",
     "ruRU": "ÿc9Помутневший топаз"
   },
@@ -5163,7 +5163,7 @@
     "koKR": "ÿc2흠이 있는 에메랄드",
     "plPL": "ÿc2Zabrudzony Szmaragd",
     "ptBR": "ÿc2Esmeralda Manchada",
-    "zhCN": "ÿc2瑕疵翡翠",
+    "zhCN": "ÿc2瑕疵的绿宝石",
     "zhTW": "ÿc2瑕疵綠寶石",
     "ruRU": "ÿc2Помутневший изумруд"
   },
@@ -5197,7 +5197,7 @@
     "koKR": "흠집이 있는 다이아몬드",
     "plPL": "Zabrudzony Diament",
     "ptBR": "Diamante Manchado",
-    "zhCN": "瑕疵钻石",
+    "zhCN": "瑕疵的钻石",
     "zhTW": "瑕疵鑽石",
     "ruRU": "Помутневший алмаз"
   },
@@ -5351,7 +5351,7 @@
     "esMX": "ÿcNCalavera",
     "jaJP": "ÿcNスカル",
     "ptBR": "ÿcNCráneo",
-    "zhCN": "ÿcN骷髅",
+    "zhCN": "ÿcN头骨宝石",
     "ruRU": "ÿcNЧереп"
   },
   {
@@ -5367,7 +5367,7 @@
     "koKR": "ÿcN흠집 있는 해골",
     "plPL": "ÿcNSkaza Czaszki",
     "ptBR": "ÿcNCráneo Manchado",
-    "zhCN": "ÿcN瑕疵骷髅",
+    "zhCN": "ÿcN瑕疵的头骨宝石",
     "zhTW": "ÿcN瑕疵骷髏",
     "ruRU": "ÿcNПомутневший череп"
   },
@@ -40983,7 +40983,7 @@
     "esMX": "ÿc2Esmeralda",
     "jaJP": "ÿc2エメラルド",
     "ptBR": "ÿc2Esmeralda",
-    "zhCN": "ÿc2翡翠",
+    "zhCN": "ÿc2绿宝石",
     "ruRU": "ÿc2Изумруд"
   },
   {
@@ -49364,7 +49364,7 @@
     "esMX": "ÿc2Esmeralda",
     "jaJP": "ÿc2エメラルド",
     "ptBR": "ÿc2Esmeralda",
-    "zhCN": "ÿc2翡翠",
+    "zhCN": "ÿc2绿宝石",
     "ruRU": "ÿc2Изумруд"
   },
   {
@@ -49381,7 +49381,7 @@
     "esMX": "ÿc0Calavera",
     "jaJP": "ÿc0スカル",
     "ptBR": "ÿc0Cráneo",
-    "zhCN": "ÿc0骷髅",
+    "zhCN": "ÿc0头骨宝石",
     "ruRU": "ÿc0Череп"
   },
   {
@@ -50231,7 +50231,7 @@
     "esMX": "ÿc;Amatista",
     "jaJP": "ÿc;アメジスト",
     "ptBR": "ÿc;Ametista",
-    "zhCN": "ÿc;紫水晶",
+    "zhCN": "ÿc;紫宝石",
     "ruRU": "ÿc;Аметист"
   },
   {
@@ -50248,7 +50248,7 @@
     "esMX": "ÿc9Topacio",
     "jaJP": "ÿc9トパーズ",
     "ptBR": "ÿc9Topázio",
-    "zhCN": "ÿc9黄玉",
+    "zhCN": "ÿc9黄宝石",
     "ruRU": "ÿc9Топаз"
   },
   {
@@ -50282,7 +50282,7 @@
     "esMX": "ÿc2Esmeralda",
     "jaJP": "ÿc2エメラルド",
     "ptBR": "ÿc2Esmeralda",
-    "zhCN": "ÿc2翡翠",
+    "zhCN": "ÿc2绿宝石",
     "ruRU": "ÿc2Изумруд"
   },
   {
