@@ -8837,7 +8837,7 @@
     "jaJP": "攻撃時の雹嵐 • 凍結不可 • ヒット時に凍結",
     "ptBR": "Tempestade de Granizo ao Atacar • Não Pode Ser Congelado • Congela ao Acertar",
     "ruRU": "Град на атаке • Невозможно заморозить • Замораживает при ударе",
-    "zhCN": "攻击时冰雹 • 无法被冰冻 • 命中时冰冻"
+    "zhCN": "攻击时冰雹 • 无法被冻结 • 命中时冰冻"
   },
   {
     "id": 47112,
@@ -9058,7 +9058,7 @@
     "jaJP": "凍結しない • ヒット時に減速と凍結 • 被弾時に減速",
     "ptBR": "Não Pode Ser Congelado • Desacelera e Congela ao Acertar • Desacelera ao Ser Atingido",
     "ruRU": "Не может быть заморожен • Замедляет и замораживает при попадании • Замедляет при получении удара",
-    "zhCN": "无法被冰冻 • 击中时减速并冰冻 • 受到攻击时减速"
+    "zhCN": "无法被冻结 • 击中时减速并冰冻 • 受到攻击时减速"
   },
   {
     "id": 47139,
@@ -10860,7 +10860,7 @@
     "jaJP": "冷気耐性デバフ • 凍結不可",
     "ptBR": "Debuff de Resistência ao Frio • Não Pode Ser Congelado",
     "ruRU": "Сопротивление Холоду • Не может быть Заморожен",
-    "zhCN": "冰霜抗性减益 • 无法被冰冻"
+    "zhCN": "冰霜抗性减益 • 无法被冻结"
   },
   {
     "id": 55022,

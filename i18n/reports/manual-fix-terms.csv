@@ -1,0 +1,90 @@
+﻿file,key,field,value,note
+item-modifiers.json,AscendancySoulWardenTier4,zhCN,"魔法吸收 +10%
+无法被冻结",T2 Cannot Be Frozen
+monsters.json,monizual,zhCN,攻击时冰雹 • 无法被冻结 • 命中时冰冻,T2 Cannot Be Frozen
+monsters.json,monlivingice,zhCN,无法被冻结 • 击中时减速并冰冻 • 受到攻击时减速,T2 Cannot Be Frozen
+monsters.json,monbaalmanifestedhatred,zhCN,冰霜抗性减益 • 无法被冻结,T2 Cannot Be Frozen
+item-names.json,Regplev,zhCN,每等级增加法力回复,T2 Mana
+skills.json,manarecovered,zhCN,法力恢复：%d,T2 Mana
+item-names.json,Mana Warden Ascendancy Stone,zhCN,ÿc@法力守卫升华石,T2 Mana
+skills.json,mosaicrepeatchance,zhCN,ÿc@烈火拳、雷电爪和寒冰刃，在释放时有 25% 几率触发两次,T2 Claws of Thunder
+skills.json,clawsofthunderdischarge1,zhCN,雷电爪释放,T2 Claws of Thunder
+skills.json,chaosaura,zhCN,"ÿc@此效果可以叠加
+分别依火焰之拳、冰之刃或雷电之爪的每个等级
+你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害",T2 Claws of Thunder
+item-modifiers.json,twisterlimit,zhCN,ÿc@增加小旋风数量 %+d%%,T2 Twister
+item-modifiers.json,burningsandsdesc,zhCN,"沙暴改为降低火焰抗性而非物理抗性
+小旋风、沙暴和灾变改为造成火焰伤害",T2 Twister
+skills.json,stwister3,zhCN,释放一个暴力的小旋风，当它击中敌人时停止，并释放出寻找附近敌人的额外小旋风。,T2 Twister
+skills.json,scosglenresonancedesc,zhCN,"ÿc@元素法术现在可跨元素产生协同效果
+使烈焰爆、小旋风或冰爆分别发射三倍投射物
+每进行 5 次攻击，获得特定元素的共鸣，强化该元素并…",T2 Twister
+skills.json,warpathtwisterchance,zhCN,小旋风触发概率：%d%%,T2 Twister
+skills.json,twisterweapondamage,zhCN,小旋风武器伤害：%d%%,T2 Twister
+item-modifiers.json,treacherydesc,zhCN,涂毒现在造成流血而非中毒，在 1 秒内造成其毒素伤害的 10%,T2 Venom 指技能
+item-modifiers.json,brilliancedesc,zhCN,"ÿc@寻找（适用于角色的每个插槽）
+获得 5% 经验值加成以及 20% 金币和魔法物品寻找",T4 Extra Gold / Magic Find
+chinese-overlay.json,StrSkill44,zhCN,总计 %d 个骷髅,T5 对齐 skills
+chinese-overlay.json,StrSkill94,zhCN,总计 %d 个骷髅,T5 对齐 skills
+chinese-overlay.json,of the Colossus,zhCN,邪身巨兽之,T5 对齐 item-nameaffixes
+chinese-overlay.json,countesstaunt2,zhCN,你的精华会沸腾。,T5 对齐 vo
+ui.json,UseBookOfSkill,zhCN,右键点击，学习一个自选技能,T5 对齐 item-modifiers
+item-modifiers.json,AscendancyBloodmageTier1,zhCN,"+1 职业技能等级
++45 力量
++45 活力
++45 能量",T3 Vitality
+item-modifiers.json,AscendancyBloodmageTier2,zhCN,"+1 职业技能等级
+20% 力量加成
+20% 活力加成
+20% 能量加成",T3 Vitality
+item-modifiers.json,AscendancyIronboltTier1,zhCN,"+1 职业技能等级
++60 力量
++60 活力",T3 Vitality
+item-modifiers.json,AscendancyIronboltTier2,zhCN,"+1 职业技能等级
+25% 力量加成
+25% 活力加成",T3 Vitality
+item-modifiers.json,AscendancyLifebreakerTier1,zhCN,"+1 职业技能等级
++75 活力",T3 Vitality
+item-modifiers.json,AscendancyLifebreakerTier2,zhCN,"+1 职业技能等级
+30% 活力加成",T3 Vitality
+item-modifiers.json,AscendancyWorldshaperTier1,zhCN,"+1 职业技能等级
++45 力量
++45 敏捷
++45 活力",T3 Vitality
+item-modifiers.json,AscendancyWorldshaperTier2,zhCN,"+1 职业技能等级
+20% 力量加成
+20% 敏捷加成
+20% 活力加成",T3 Vitality
+item-modifiers.json,AscendancySoulWardenTier1,zhCN,"+1 职业技能等级
++60 活力
++60 能量",T3 Vitality
+item-modifiers.json,AscendancySoulWardenTier2,zhCN,"+1 职业技能等级
+25% 活力加成
+25% 能量加成",T3 Vitality
+item-modifiers.json,AscendancyNomadTier1,zhCN,"+1 职业技能等级
++60 敏捷
++60 活力",T3 Vitality
+item-modifiers.json,AscendancyNomadTier2,zhCN,"+1 职业技能等级
+25% 敏捷加成
+25% 活力加成",T3 Vitality
+item-modifiers.json,AscendancyManaWardenTier1,zhCN,"+1 职业技能等级
++45 敏捷
++45 活力
++45 能量",T3 Vitality
+item-modifiers.json,AscendancyManaWardenTier2,zhCN,"+1 职业技能等级
+20% 敏捷加成
+20% 活力加成
+20% 能量加成",T3 Vitality
+item-modifiers.json,necrosummonsextraskills,zhCN,"ÿc@并且你召唤的骷髅王可以使用强化毒素武器。
+如果你的活力至少有 1000，你的召唤骷髅",T3 Vitality
+item-modifiers.json,leddesc,zhCN,"ÿc0每 50 点能量提供 +1% 魔法与物理伤害
+每 50 点能量提供 +1% 火焰、冰霜、闪电与毒素伤害
+ÿc0每 50 点能量提供 +1% 召唤物伤害
+装备等加成提供的软性活力与软性能量，也能以 50% 效率提高生命最大值与法力最大值
+部分技能使用其记录来决定随机效果
+达到特定击杀数量时，解锁专属加成
+记录你击杀的敌人数量",T3 Vitality
+skills.json,strModVitalityPercent,zhCN,%+d%% 活力加成,T3 Vitality
+skills.json,wisdomhitspeedtotal,zhCN,%+d%% 快速打击恢复与快速格挡（每 %d 点活力）,T3 Vitality
+skills.json,vigor3,zhCN,"被动 - 增加活力、跑步/行走速度
+每基础等级提供额外的生命回复，等于总生命的 0.15%",T3 Vitality

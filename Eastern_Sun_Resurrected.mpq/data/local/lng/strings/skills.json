@@ -12577,7 +12577,7 @@
     "jaJP": "パッシブ - 生命力、移動速度を増加させる  \nレベルごとに総生命の0.15%に相当する追加のライフ回復を提供します",
     "ptBR": "passiva - aumenta vitalidade, velocidade de corrida/caminhada  \nFornece reposição adicional de vida igual a 0,15% da vida total por nível base",
     "ruRU": "пассивное умение — повышает живучесть и скорость бега и ходьбы\nДополнительно восполняет здоровье в размере 0,15% от макс. запаса за базовый уровень",
-    "zhCN": "被动 - 增加生命、跑步/行走速度\n每基础等级提供额外的生命回复，等于总生命的 0.15%"
+    "zhCN": "被动 - 增加活力、跑步/行走速度\n每基础等级提供额外的生命回复，等于总生命的 0.15%"
   },
   {
     "id": 64525,
@@ -14175,7 +14175,7 @@
     "jaJP": "敵に当たると止まる暴風を放ち、\n近くの敵を求めて追加の暴風を放出します。",
     "ptBR": "Libere um tornado violento que para ao atingir um inimigo,\nliberando tornados adicionais que buscam inimigos próximos.",
     "ruRU": "Выпускает яростный смерч, который останавливается при попадании во врага,\nвыпуская дополнительные смерчи, ищущие ближайших противников",
-    "zhCN": "释放一个暴力的旋风，当它击中敌人时停止，并释放出寻找附近敌人的额外旋风。"
+    "zhCN": "释放一个暴力的小旋风，当它击中敌人时停止，并释放出寻找附近敌人的额外小旋风。"
   },
   {
     "id": 47079,
@@ -15093,7 +15093,7 @@
     "jaJP": "%+d%% 体力ボーナス",
     "ptBR": "%+d%% Bônus para Vitalidade",
     "ruRU": "%+d%% к живучести",
-    "zhCN": "%+d%% 体力加成"
+    "zhCN": "%+d%% 活力加成"
   },
   {
     "id": 46675,
@@ -15144,7 +15144,7 @@
     "jaJP": "%+d%% ヒット回復速度とブロック速度上昇（バイタリティ%dごと）",
     "ptBR": "%+d%% Recuperação de Acerto e Taxa de Bloqueio mais Rápida por %d Vitalidade",
     "ruRU": "%+d%% к скорости восстановления от ударов и блока за каждые %d ед. живучести",
-    "zhCN": "%+d%% 快速打击恢复与快速格挡（每 %d 点体能）"
+    "zhCN": "%+d%% 快速打击恢复与快速格挡（每 %d 点活力）"
   },
   {
     "id": 46685,
@@ -17490,7 +17490,7 @@
     "jaJP": "回復したマナ: %d",
     "ptBR": "Mana Recuperada: %d",
     "ruRU": "Восполнено маны: %d",
-    "zhCN": "魔力恢复：%d"
+    "zhCN": "法力恢复：%d"
   },
   {
     "id": 46931,
@@ -23610,7 +23610,7 @@
     "plPL": "ÿc@mają 25% szansy na uwolnienie się podwójnie przy wyładowaniu.  \nPięści Ognia, Pazury Thunder i Ostrza Lodu",
     "ptBR": "ÿc@tem 25% de chance de liberar duas vezes ao descarregar.  \nPunhos de Fogo, Garras de Trovão e Lâminas de Gelo",
     "ruRU": "ÿc@с вероятностью 25% срабатывают дважды при разрядке.\nОгненные кулаки, Когти грома и Ледяные клинки",
-    "zhCN": "ÿc@烈火拳、闪电爪和寒冰刃，在释放时有 25% 几率触发两次"
+    "zhCN": "ÿc@烈火拳、雷电爪和寒冰刃，在释放时有 25% 几率触发两次"
   },
   {
     "id": 50264,
@@ -23745,7 +23745,7 @@
     "plPL": "Pazury Thunder Discharge",
     "ptBR": "Garras do Trovão Descarregar",
     "ruRU": "Разрядка когтей грома",
-    "zhCN": "闪电爪释放",
+    "zhCN": "雷电爪释放",
     "zhTW": "雷霆之爪釋放"
   },
   {
@@ -24256,7 +24256,7 @@
     "jaJP": "ÿc@この効果は累積する\n火の拳、氷の刃、または雷の爪のレベルごとに、それぞれ\n45%の確率で5%の火、冷気、または雷の呪文ダメージを得る",
     "ptBR": "ÿc@Este efeito pode acumular\npor cada nível de Punhos de Fogo, Lâminas de Gelo ou Garras de Trovão, respectivamente\nVocê tem 45% de chance de ganhar 5% de dano de feitiço de fogo, frio ou relâmpago",
     "ruRU": "ÿc@Этот эффект может суммироваться\nза каждый уровень 'Огненных кулаков', 'Ледяных клинков' или 'Когтей грома' соответственно\nС вероятностью 45% вы получаете 5% урона заклинаний огня, холода или молнии",
-    "zhCN": "ÿc@此效果可以叠加\n分别依火焰之拳、冰之刃或闪电之爪的每个等级\n你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害"
+    "zhCN": "ÿc@此效果可以叠加\n分别依火焰之拳、冰之刃或雷电之爪的每个等级\n你有 45% 的几率获得 5% 火焰、寒冷或闪电法术伤害"
   },
   {
     "id": 50315,
@@ -24460,7 +24460,7 @@
     "jaJP": "ÿc@エレメンタルスペルはすべての元素で相乗効果を発揮し、\nフレイムバースト、ツイスター、またはフローズンブラストがそれぞれ3倍の弾を発射します。  \n5回攻撃するごとに、特定の元素との共鳴を得て、その元素を強化します。",
     "ptBR": "ÿc@Feitiços elementais agora sinergizam entre todos os elementos,\nfazendo com que Flameburst, Twister ou Frozen Blast disparem três vezes mais projéteis, respectivamente.\nA cada 5 ataques, você ganha Ressonância com um elemento específico, fortalecendo o elemento e",
     "ruRU": "ÿc@Заклинания стихий теперь усиливают друг друга по всем стихиям,\nзаставляя 'Всплеск пламени', 'Смерч' или 'Морозный взрыв' выпускать втрое больше снарядов.\nКаждые 5 атак вы входите в резонанс с определенной стихией, усиливая ее и",
-    "zhCN": "ÿc@元素法术现在可跨元素产生协同效果\n使烈焰爆、旋风或冰爆分别发射三倍投射物\n每进行 5 次攻击，获得特定元素的共鸣，强化该元素并…"
+    "zhCN": "ÿc@元素法术现在可跨元素产生协同效果\n使烈焰爆、小旋风或冰爆分别发射三倍投射物\n每进行 5 次攻击，获得特定元素的共鸣，强化该元素并…"
   },
   {
     "id": 50333,
@@ -29798,7 +29798,7 @@
     "jaJP": "竜巻の発生確率: %d%%",
     "ptBR": "Chance de surgimento de tornado: %d%%",
     "ruRU": "Вероятность появления смерча: %d%%",
-    "zhCN": "龙卷风触发概率：%d%%"
+    "zhCN": "小旋风触发概率：%d%%"
   },
   {
     "id": 50665,
@@ -29815,7 +29815,7 @@
     "jaJP": "竜巻の武器ダメージ: %d%%",
     "ptBR": "Dano de arma do tornado: %d%%",
     "ruRU": "Урон смерча от оружия: %d%%",
-    "zhCN": "龙卷风武器伤害：%d%%"
+    "zhCN": "小旋风武器伤害：%d%%"
   },
   {
     "id": 50666,

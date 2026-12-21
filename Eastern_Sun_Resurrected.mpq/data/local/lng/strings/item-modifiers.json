@@ -4518,7 +4518,7 @@
         "plPL": "ÿc@a twój Przywołany Król Szkieletów może używać Wzmocnionej Broni Zatrutej    \nJeśli masz przynajmniej 1000 witalności, twoje Wzbudzone Szkielety",
         "ptBR": "ÿc@e seu Rei Esqueleto Invocado pode usar Arma Envenenada Potencializada    \nSe você tiver pelo menos 1000 de vitalidade, seus Esqueletos Levantados",
         "ruRU": "ÿc@а призванный Король-скелет может использовать 'Усиленное ядовитое оружие'\nЕсли у вас не менее 1000 живучести, ваши воскрешенные скелеты",
-        "zhCN": "ÿc@并且你召唤的骷髅王可以使用强化毒素武器。\n如果你的体力至少有 1000，你的召唤骷髅",
+        "zhCN": "ÿc@并且你召唤的骷髅王可以使用强化毒素武器。\n如果你的活力至少有 1000，你的召唤骷髅",
         "zhTW": "ÿc@以及你的召喚骷髏王可以使用強化毒素武器    \n如果你擁有至少1000的生命值，你的召喚骷髏"
     },
     {
@@ -5062,7 +5062,7 @@
         "plPL": "ÿc@Zwiększa liczbę Wirów o %+d%%",
         "ptBR": "ÿc@Aumenta a Contagem de Tormentas em %+d%%",
         "ruRU": "ÿc@Увеличивает количество вихрей на %+d%%",
-        "zhCN": "ÿc@增加旋风数量 %+d%%",
+        "zhCN": "ÿc@增加小旋风数量 %+d%%",
         "zhTW": "ÿc@增加旋風數量 %+d%%"
     },
     {
@@ -9635,7 +9635,7 @@
         "plPL": "ÿc@znajdowania za każdy gniazdo w twojej postaci\nZyskujesz 5% zdobywanego doświadczenia oraz 20% złota i magii",
         "ptBR": "ÿc@de encon. por cada engaste no seu personagem\nGanha 5% de experiência obtida e 20% de ouro e magia",
         "ruRU": "ÿc@предметов за каждое гнездо на вашем персонаже\nДает +5% к получаемому опыту и +20% к поиску золота и магических",
-        "zhCN": "ÿc@寻找（适用于角色的每个插槽）\n获得 5% 经验值加成以及 20% 黄金和魔法寻找",
+        "zhCN": "ÿc@寻找（适用于角色的每个插槽）\n获得 5% 经验值加成以及 20% 金币和魔法物品寻找",
         "zhTW": "ÿc@尋找（適用於角色的每個插槽）\n獲得 5% 經驗值加成以及 20% 黃金和魔法尋找"
     },
     {
@@ -12423,7 +12423,7 @@
         "plPL": "zadając 10% swoich obrażeń od trucizny w ciągu 1 sekundy\nTrucizna zadaje teraz krwawienie zamiast obrażeń od trucizny,",
         "ptBR": "causando 10% de seu dano de veneno durante 1 segundo\nVeneno agora concede dano de sangramento em vez de veneno,",
         "ruRU": "10% своего урона ядом за 1 сек.\n'Яд' теперь дает урон кровотечением вместо яда, нанося",
-        "zhCN": "剧毒现在造成流血而非中毒，在 1 秒内造成其毒素伤害的 10%",
+        "zhCN": "涂毒现在造成流血而非中毒，在 1 秒内造成其毒素伤害的 10%",
         "zhTW": "在1秒內造成其毒素傷害的10%\n劇毒現在造成流血而非中毒，"
     },
     {
@@ -14447,7 +14447,7 @@
         "jaJP": "ÿc0エネルギーポイント50ごとに魔法/物理ダメージ+1%%\nエネルギーポイント50ごとに炎/冷気/電撃/毒ダメージ+1%%\nÿc0エネルギーポイント50ごとに召喚ダメージ+1%%\n最大ライフとマナへの増加は、ソフトなバイタリティとエネルギーポイントに50%%の効率で適用されるようになりました\n特定のスキルでランダム効果に使用される\n特定のキルマイルストーンでユニークボーナスを解除\n倒した敵の数を追跡します",
         "ptBR": "ÿc0+1%% de dano mágico/físico a cada 50 pontos de energia\n+1%% de dano de fogo/frio/raio/veneno a cada 50 pontos de energia\nÿc0+1%% de dano de invocação a cada 50 pontos de energia\nAumentos de vida e mana máximos agora funcionam em vitalidade e pontos de energia soft com 50%% de eficiência\nUsado por certas habilidades para seus efeitos aleatórios\nDesbloqueia bônus únicos em marcos de abates específicos\nRastreia a quantidade de inimigos que você matou",
         "ruRU": "ÿc0+1%% к магическому/физическому урону за каждые 50 ед. энергии\n+1%% к урону огнем/холодом/молнией/ядом за каждые 50 ед. энергии\nÿc0+1%% к урону призываемых существ за каждые 50 ед. энергии\nУвеличение макс. здоровья и маны действует на бонусную живучесть и энергию с 50%% эффективностью\nИспользуется некоторыми умениями для случайных эффектов\nОткрывает уникальные бонусы на определенных рубежах убийств\nОтслеживает число убитых вами врагов",
-        "zhCN": "ÿc0每 50 点能量提供 +1% 魔法与物理伤害\n每 50 点能量提供 +1% 火焰、冰霜、闪电与毒素伤害\nÿc0每 50 点能量提供 +1% 召唤物伤害\n装备等加成提供的软性体能与软性能量，也能以 50% 效率提高生命最大值与法力最大值\n部分技能使用其记录来决定随机效果\n达到特定击杀数量时，解锁专属加成\n记录你击杀的敌人数量"
+        "zhCN": "ÿc0每 50 点能量提供 +1% 魔法与物理伤害\n每 50 点能量提供 +1% 火焰、冰霜、闪电与毒素伤害\nÿc0每 50 点能量提供 +1% 召唤物伤害\n装备等加成提供的软性活力与软性能量，也能以 50% 效率提高生命最大值与法力最大值\n部分技能使用其记录来决定随机效果\n达到特定击杀数量时，解锁专属加成\n记录你击杀的敌人数量"
     },
     {
         "id": 30486,
@@ -24222,7 +24222,7 @@
         "jaJP": "+1 クラススキルレベル\n+45 筋力\n+45 体力\n+45 エネルギー",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n+45 de Força\n+45 de Vitalidade\n+45 de Energia",
         "ruRU": "+1 к уровню классовых умений\n+45 к силе\n+45 к живучести\n+45 к энергии",
-        "zhCN": "+1 职业技能等级\n+45 力量\n+45 体能\n+45 能量"
+        "zhCN": "+1 职业技能等级\n+45 力量\n+45 活力\n+45 能量"
     },
     {
         "id": 31042,
@@ -24239,7 +24239,7 @@
         "jaJP": "+1 クラススキルレベル\n+20% 筋力ボーナス\n+20% 体力ボーナス\n+20% エネルギーボーナス",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n20% de Bônus de Força\n20% de Bônus de Vitalidade\n20% de Bônus de Energia",
         "ruRU": "+1 к уровню классовых умений\n+20% к силе\n+20% к живучести\n+20% к энергии",
-        "zhCN": "+1 职业技能等级\n20% 力量加成\n20% 体能加成\n20% 能量加成"
+        "zhCN": "+1 职业技能等级\n20% 力量加成\n20% 活力加成\n20% 能量加成"
     },
     {
         "id": 31043,
@@ -24392,7 +24392,7 @@
         "jaJP": "+1 クラススキルレベル\n+60 筋力\n+60 体力",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n+60 de Força\n+60 de Vitalidade",
         "ruRU": "+1 к уровню классовых умений\n+60 к силе\n+60 к живучести",
-        "zhCN": "+1 职业技能等级\n+60 力量\n+60 体能"
+        "zhCN": "+1 职业技能等级\n+60 力量\n+60 活力"
     },
     {
         "id": 31054,
@@ -24409,7 +24409,7 @@
         "jaJP": "+1 クラススキルレベル\n+25% 筋力ボーナス\n+25% 体力ボーナス",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n25% de Bônus de Força\n25% de Bônus de Vitalidade",
         "ruRU": "+1 к уровню классовых умений\n+25% к силе\n+25% к живучести",
-        "zhCN": "+1 职业技能等级\n25% 力量加成\n25% 体能加成"
+        "zhCN": "+1 职业技能等级\n25% 力量加成\n25% 活力加成"
     },
     {
         "id": 31055,
@@ -24562,7 +24562,7 @@
         "jaJP": "+1 クラススキルレベル\n+75 体力",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n+75 de Vitalidade",
         "ruRU": "+1 к уровню классовых умений\n+75 к живучести",
-        "zhCN": "+1 职业技能等级\n+75 体能"
+        "zhCN": "+1 职业技能等级\n+75 活力"
     },
     {
         "id": 31065,
@@ -24579,7 +24579,7 @@
         "jaJP": "+1 クラススキルレベル\n+30% 体力ボーナス",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n30% de Bônus de Vitalidade",
         "ruRU": "+1 к уровню классовых умений\n+30% к живучести",
-        "zhCN": "+1 职业技能等级\n30% 体能加成"
+        "zhCN": "+1 职业技能等级\n30% 活力加成"
     },
     {
         "id": 31066,
@@ -24647,7 +24647,7 @@
         "jaJP": "+1 クラススキルレベル\n+45 筋力\n+45 敏捷性\n+45 体力",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n+45 de Força\n+45 de Destreza\n+45 de Vitalidade",
         "ruRU": "+1 к уровню классовых умений\n+45 к силе\n+45 к ловкости\n+45 к живучести",
-        "zhCN": "+1 职业技能等级\n+45 力量\n+45 敏捷\n+45 体能"
+        "zhCN": "+1 职业技能等级\n+45 力量\n+45 敏捷\n+45 活力"
     },
     {
         "id": 31071,
@@ -24664,7 +24664,7 @@
         "jaJP": "+1 クラススキルレベル\n+20% 筋力ボーナス\n+20% 敏捷性ボーナス\n+20% 体力ボーナス",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n20% de Bônus de Força\n20% de Bônus de Destreza\n20% de Bônus de Vitalidade",
         "ruRU": "+1 к уровню классовых умений\n+20% к силе\n+20% к ловкости\n+20% к живучести",
-        "zhCN": "+1 职业技能等级\n20% 力量加成\n20% 敏捷加成\n20% 体能加成"
+        "zhCN": "+1 职业技能等级\n20% 力量加成\n20% 敏捷加成\n20% 活力加成"
     },
     {
         "id": 31072,
@@ -24732,7 +24732,7 @@
         "jaJP": "+1 クラススキルレベル\n+60 体力\n+60 エネルギー",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n+60 de Vitalidade\n+60 de Energia",
         "ruRU": "+1 к уровню классовых умений\n+60 к живучести\n+60 к энергии",
-        "zhCN": "+1 职业技能等级\n+60 体能\n+60 能量"
+        "zhCN": "+1 职业技能等级\n+60 活力\n+60 能量"
     },
     {
         "id": 31077,
@@ -24749,7 +24749,7 @@
         "jaJP": "+1 クラススキルレベル\n+25% 体力ボーナス\n+25% エネルギーボーナス",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n25% de Bônus de Vitalidade\n25% de Bônus de Energia",
         "ruRU": "+1 к уровню классовых умений\n+25% к живучести\n+25% к энергии",
-        "zhCN": "+1 职业技能等级\n25% 体能加成\n25% 能量加成"
+        "zhCN": "+1 职业技能等级\n25% 活力加成\n25% 能量加成"
     },
     {
         "id": 31078,
@@ -24783,7 +24783,7 @@
         "jaJP": "魔法吸収 +10%\n凍結されない",
         "ptBR": "Absorção Mágica +10%\nNão pode ser Congelado",
         "ruRU": "Поглощение магии +10%\nНельзя заморозить",
-        "zhCN": "魔法吸收 +10%\n无法被冰冻"
+        "zhCN": "魔法吸收 +10%\n无法被冻结"
     },
     {
         "id": 31080,
@@ -24902,7 +24902,7 @@
         "jaJP": "+1 クラススキルレベル\n+60 敏捷性\n+60 体力",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n+60 de Destreza\n+60 de Vitalidade",
         "ruRU": "+1 к уровню классовых умений\n+60 к ловкости\n+60 к живучести",
-        "zhCN": "+1 职业技能等级\n+60 敏捷\n+60 体能"
+        "zhCN": "+1 职业技能等级\n+60 敏捷\n+60 活力"
     },
     {
         "id": 31088,
@@ -24919,7 +24919,7 @@
         "jaJP": "+1 クラススキルレベル\n+25% 敏捷性ボーナス\n+25% 体力ボーナス",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n25% de Bônus de Destreza\n25% de Bônus de Vitalidade",
         "ruRU": "+1 к уровню классовых умений\n+25% к ловкости\n+25% к живучести",
-        "zhCN": "+1 职业技能等级\n25% 敏捷加成\n25% 体能加成"
+        "zhCN": "+1 职业技能等级\n25% 敏捷加成\n25% 活力加成"
     },
     {
         "id": 31089,
@@ -25072,7 +25072,7 @@
         "jaJP": "+1 クラススキルレベル\n+45 敏捷性\n+45 体力\n+45 エネルギー",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n+45 de Destreza\n+45 de Vitalidade\n+45 de Energia",
         "ruRU": "+1 к уровню классовых умений\n+45 к ловкости\n+45 к живучести\n+45 к энергии",
-        "zhCN": "+1 职业技能等级\n+45 敏捷\n+45 体能\n+45 能量"
+        "zhCN": "+1 职业技能等级\n+45 敏捷\n+45 活力\n+45 能量"
     },
     {
         "id": 31099,
@@ -25089,7 +25089,7 @@
         "jaJP": "+1 クラススキルレベル\n+20% 敏捷性ボーナス\n+20% 体力ボーナス\n+20% エネルギーボーナス",
         "ptBR": "+1 aos Níveis de Habilidades de Classe\n20% de Bônus de Destreza\n20% de Bônus de Vitalidade\n20% de Bônus de Energia",
         "ruRU": "+1 к уровню классовых умений\n+20% к ловкости\n+20% к живучести\n+20% к энергии",
-        "zhCN": "+1 职业技能等级\n20% 敏捷加成\n20% 体能加成\n20% 能量加成"
+        "zhCN": "+1 职业技能等级\n20% 敏捷加成\n20% 活力加成\n20% 能量加成"
     },
     {
         "id": 31100,
@@ -25343,7 +25343,7 @@
         "plPL": "Bonus Króla Lisza: zgładź Króla Lisza na poziomie trudności Piekło przy /players 8, aby zwiększyć efekty skalowania statystyk z 3. i 4. kręgu o 10%",
         "ptBR": "Bônus do Rei Lich: mate o Rei Lich na dificuldade Inferno com /players 8 para aumentar em 10% os efeitos de escalonamento de atributos dos seus tiers 3 e 4",
         "ruRU": "Бонус Короля-лича: убейте Короля-лича на сложности «Ад» при /players 8, чтобы увеличить эффекты масштабирования характеристик 3 и 4 ступени на 10%",
-        "zhCN": "沙暴改为降低火焰抗性而非物理抗性\n龙卷风、沙暴和灾变改为造成火焰伤害",
+        "zhCN": "沙暴改为降低火焰抗性而非物理抗性\n小旋风、沙暴和灾变改为造成火焰伤害",
         "zhTW": "巫妖王加成：在地獄難度、/players 8 下擊殺巫妖王，使你第 3 與第 4 階級的屬性成長效果提高 10%"
     },
     {
