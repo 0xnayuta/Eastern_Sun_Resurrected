@@ -38,7 +38,7 @@ Socketable,Socketed (%i),镶孔 (%i),镶孔（%i）,SAME,official,provisional,
 Skillname275,Blades of Ice,寒冰刃,寒冰刃,SAME,official,locked,技能名
 Skillname259,Burst of Speed,速度爆发,速度爆发,SAME,official,locked,技能名
 Skillname232,Carrion Vine,食腐藤,食腐藤,SAME,official,locked,技能名
-Skillname270,Claws of Thunder,雷电爪,闪电爪,DIFF,esr,provisional,待决策：官方“雷电爪” vs ESR“闪电爪”
+Skillname270,Claws of Thunder,雷电爪,雷电爪,SAME,official,locked,技能名
 Skillname265,Cloak of Shadows,暗影斗篷,暗影斗篷,SAME,official,locked,技能名
 Skillname236,Cyclone Armor,气旋护甲,气旋护甲,SAME,official,locked,技能名
 Skillname277,Death Sentry,死亡守卫,死亡守卫,SAME,official,locked,技能名
@@ -63,7 +63,7 @@ Skillname222,Raven,渡鸦,渡鸦,SAME,official,locked,技能名
 Skillname280,Shadow Master,影身大师,影身大师,SAME,official,locked,技能名
 Skillname269,Shadow Warrior,影身战士,影身战士,SAME,official,locked,技能名
 Skillname244,Shock Wave,震波,震波,SAME,official,locked,技能名
-Skillname257,Shock Web,雷电网,闪电网,DIFF,esr,provisional,待决策：官方“雷电网” vs ESR“闪电网”
+Skillname257,Shock Web,雷电网,雷电网,SAME,official,locked,技能名
 Skillname238,Summon Dire Wolf,召唤狂狼,召唤狂狼,SAME,official,locked,技能名
 Skillname248,Summon Grizzly,召唤灰熊,召唤灰熊,SAME,official,locked,技能名
 Skillname228,Summon Spirit Wolf,召唤灵狼,召唤灵狼,SAME,official,locked,技能名

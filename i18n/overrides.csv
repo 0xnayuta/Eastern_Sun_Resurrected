@@ -1,4 +1,4 @@
-﻿file,key,reason,status,owner,date
+file,key,reason,status,owner,date
 item-modifiers.json,ModStr2h,mod 将 enUS 的 %d 改为 %+d，中文沿用官方术语并保留 %+d 占位符,accepted,,2026-12-21
 item-modifiers.json,ModStr4c,mod 将 enUS 的 %d 改为 %+d，中文沿用官方术语并保留 %+d 占位符,accepted,,2026-12-21
 item-modifiers.json,ItemStatsrejuv2,mod 将治疗量由 100% 改为 50%，按 50% 翻译，非官方数值,accepted,,2026-12-21
@@ -1844,8 +1844,6 @@ monsters.json,monaoebuffondeathgold,N3 术语批量：官方术语对齐,accepte
 monsters.json,monswarmattackgold,N3 术语批量：官方术语对齐,accepted,,2026-12-21
 monsters.json,monsnovagold,N3 术语批量：官方术语对齐,accepted,,2026-12-21
 monsters.json,monstealgold,N3 术语批量：官方术语对齐,accepted,,2026-12-21
-skills.json,Skillname257,N3 术语批量：官方术语对齐,accepted,,2026-12-21
-skills.json,Skillname270,N3 术语批量：官方术语对齐,accepted,,2026-12-21
 skills.json,lichkingessencefiredesc,N3 术语批量：官方术语对齐,accepted,,2026-12-21
 skills.json,frostjavelin3,N3 术语批量：官方术语对齐,accepted,,2026-12-21
 skills.json,shiverarmor3,N3 术语批量：官方术语对齐,accepted,,2026-12-21

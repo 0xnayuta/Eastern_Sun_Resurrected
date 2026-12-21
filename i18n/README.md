@@ -350,5 +350,23 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 
 ## 10. 待办
 
-- 扩充 `glossary.csv`，覆盖技能、UI、状态名。
-- 核对 `official_only` 与 `esr_only` 的存留意图，按文件评审。
+### 已完成
+
+| 项 | 结果 |
+|---|---|
+| 官方基线冻结 | 21 文件、12260 条，`i18n/official/3.4.95041` |
+| batch1–4 官方对齐 | 2777 条，四批归零 |
+| `enus_changed` 320 条 | 按官方术语重译，全部登记 override |
+| 固定值 `%%` | 20 条目、39 处改单 `%`，审计为 0 |
+| N1–N4 规范化 | 标点 721、空格 698、术语 307、新创词 11，规则幂等 |
+| 重复 Key | 内容相同 3 组、内容不同 1 组，按首条优先清理 |
+| `glossary.csv` | 157 条，覆盖技能、UI、状态名，含 `decision` 列 |
+| `official_only` 2877 | 全部为 mod 内容调整（改名 1197、删除 1680），不恢复 |
+| `esr_only` 5937 | 全部为 mod 新增，翻译由批次流程覆盖 |
+| 缺译核查 | `enUS` 非空而 `zhCN` 空：0 条 |
+
+### 剩余
+
+- 可选：`glossary.csv` 继续扩充怪物名、关卡名、词缀名。
+- 可选：`official_only` 的 1197 条改名条目做人工抽查，确认译文随新 Key 迁移。
+- 可选：`D2CommandFriendsRevokeDescription` 已在单机确认取首条，如需可在战网聊天再复核。
