@@ -1,3 +1,4 @@
 *.py
+!tools/*.py
 Eastern_Sun_Resurrected.mpq/esr_launcher_manifest.json
 d2rloader/logs
