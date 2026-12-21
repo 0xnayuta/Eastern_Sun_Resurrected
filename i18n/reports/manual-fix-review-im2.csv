@@ -1,0 +1,16 @@
+﻿file,key,field,value,note
+item-names.json,20f,zhCN,"ÿc4（双手剑，暗影之牙）
+古代兑换券",Two-Handed Sword 误译为轻剑
+item-names.json,Skin of the Flayerd One,zhCN,剥皮者之皮,与 09d 译名不一致
+skills.json,blinkstrike2,zhCN,"瞬移至目标敌人身旁，并攻击其本人及另外四名附近敌人。
+每 10 级增加一次额外攻击，最高至 40 级",four 误译为三名
+skills.json,psychichammerhitssynergy,zhCN,"有 10% 几率使命中次数变为三倍
+若「心灵之锤」与「精神冲击」皆拥有 20 级：",triple the number of hits 误译
+skills.json,omnipotence23,zhCN,"与自然融为一体以获得巨大的伤害加成，但会以自身生命为代价。
+可切换开启或关闭",wellbeing 措辞
+item-modifiers.json,ib2desc,zhCN,"ÿc5单独放入方块合成以翻页ÿc0
+
+也可通过合成 4 个龙石获得赦免之证，或从商人处免费购买
+默认拥有 5 点重置点数，可获得更多点数
+按住 Alt，点击已分配的属性即可重置
+本模组可以免费重置技能点与属性点",补龙石合成与默认 5 点

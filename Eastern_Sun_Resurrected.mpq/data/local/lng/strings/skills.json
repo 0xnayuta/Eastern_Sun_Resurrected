@@ -11421,7 +11421,7 @@
     "jaJP": "標的の敵へ瞬間移動し、その敵と周囲の敵3体を攻撃します\n10レベルごとに追加攻撃が1回増加（最大レベル40まで）",
     "ptBR": "Pisca em um inimigo alvo, atingindo-o e a outros três inimigos próximos\nGolpe extra a cada 10 níveis, até o nível 40",
     "ruRU": "Мгновенно переносится к выбранному врагу, поражая его и еще четырех ближайших противников\nДополнительный удар каждые 10 уровней, вплоть до 40-го уровня",
-    "zhCN": "瞬移至目标敌人身旁，并攻击其本人及另外三名附近敌人。\n每 10 级增加一次额外攻击，最高至 40 级"
+    "zhCN": "瞬移至目标敌人身旁，并攻击其本人及另外四名附近敌人。\n每 10 级增加一次额外攻击，最高至 40 级"
   },
   {
     "id": 47626,
@@ -21534,7 +21534,7 @@
     "plPL": "Masz 10% szansy na potrojenie liczby trafień  \nJeśli zarówno Psychiczny Młot, jak i Eksplozja Umysłu mają 20 poziomów:",
     "ptBR": "Você tem 10% de chance de triplicar o número de acertos  \nSe tanto o Martelo Psíquico quanto a Explosão Mental tiverem 20 níveis:",
     "ruRU": "С вероятностью 10% утраивает число ударов\nЕсли 'Психический молот' и 'Взрыв разума' развиты до 20-го уровня:",
-    "zhCN": "有 10% 几率立即重置冷却\n若「心灵之锤」与「精神冲击」皆拥有 20 级：",
+    "zhCN": "有 10% 几率使命中次数变为三倍\n若「心灵之锤」与「精神冲击」皆拥有 20 级：",
     "jaJP": "ヒット数を3倍にする確率は10%です  \nサイキックハンマーとマインドブラストの両方が20レベルの場合：",
     "esMX": "Tienes un 10% de probabilidad de triplicar el número de golpes  \nSi tanto Martillo Psíquico como Explosión Mental tienen 20 niveles:"
   },
@@ -25616,7 +25616,7 @@
     "jaJP": "自然と一体になり、あなたの健康を犠牲にして\n大きなダメージボーナスを得ることができます。  \nオンとオフを切り替えることができます。",
     "ptBR": "Torne-se um com a natureza para ganhar um enorme\nbônus de dano à custa do seu bem-estar\nPode ser ativado e desativado",
     "ruRU": "Позволяет слиться с природой, даруя огромный бонус\nк урону ценой собственного здоровья\nМожно включать и выключать",
-    "zhCN": "与自然融为一体以获得巨大的伤害加成，但会以自身状态为代价。\n可切换开启或关闭"
+    "zhCN": "与自然融为一体以获得巨大的伤害加成，但会以自身生命为代价。\n可切换开启或关闭"
   },
   {
     "id": 50411,
