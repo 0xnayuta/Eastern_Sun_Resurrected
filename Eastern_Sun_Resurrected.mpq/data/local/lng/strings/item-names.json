@@ -13,7 +13,7 @@
     "esMX": "Maza de Khalim",
     "jaJP": "カリムのフレイル",
     "ptBR": "Flail de Khalim",
-    "zhCN": "克林姆的连枷",
+    "zhCN": "卡林姆的连枷",
     "ruRU": "Кистень Калима"
   },
   {
@@ -30,7 +30,7 @@
     "esMX": "La Voluntad de Khalim",
     "jaJP": "カリムの意志",
     "ptBR": "Vontade de Khalim",
-    "zhCN": "克林姆的遗愿",
+    "zhCN": "卡林姆的意志",
     "ruRU": "Воля Калима"
   },
   {
@@ -47,7 +47,7 @@
     "esMX": "El Mazo de Khalim",
     "jaJP": "カリムのフレイル",
     "ptBR": "Flail de Khalim",
-    "zhCN": "克林姆的连枷",
+    "zhCN": "卡林姆的连枷",
     "ruRU": "Кистень Калима"
   },
   {
@@ -64,7 +64,7 @@
     "esMX": "La Voluntad de Khalim",
     "jaJP": "カリムの意志",
     "ptBR": "Vontade de Khalim",
-    "zhCN": "克林姆的遗愿",
+    "zhCN": "卡林姆的意志",
     "ruRU": "Воля Калима"
   },
   {
@@ -81,7 +81,7 @@
     "esMX": "Ojo de Khalim",
     "jaJP": "カリムの目",
     "ptBR": "Olho de Khalim",
-    "zhCN": "克林姆的眼球",
+    "zhCN": "卡林姆的晶体",
     "ruRU": "Глаз Калима"
   },
   {
@@ -98,7 +98,7 @@
     "esMX": "Cerebro de Khalim",
     "jaJP": "カリムの脳",
     "ptBR": "Cérebro de Khalim",
-    "zhCN": "克林姆的大脑",
+    "zhCN": "卡林姆的智慧",
     "ruRU": "Мозг Калима"
   },
   {
@@ -115,7 +115,7 @@
     "esMX": "El Corazón de Khalim",
     "jaJP": "カリムの心",
     "ptBR": "Coração de Khalim",
-    "zhCN": "克林姆的心脏",
+    "zhCN": "卡林姆的生命核心",
     "ruRU": "Сердце Калима"
   },
   {
@@ -132,7 +132,7 @@
     "esMX": "Capítulo",
     "jaJP": "キャップ",
     "ptBR": "Capacete",
-    "zhCN": "帽子",
+    "zhCN": "软帽",
     "ruRU": "Шапка"
   },
   {
@@ -183,7 +183,7 @@
     "esMX": "Yelmo Completo",
     "jaJP": "フルヘルム",
     "ptBR": "Capacete Completo",
-    "zhCN": "全盔",
+    "zhCN": "全护盔",
     "ruRU": "Закрытый шлем"
   },
   {
@@ -200,7 +200,7 @@
     "esMX": "Gran Yelmo",
     "jaJP": "グレートヘルム",
     "ptBR": "Grande Elmo",
-    "zhCN": "大头盔",
+    "zhCN": "重盔",
     "ruRU": "Большой шлем"
   },
   {
@@ -217,7 +217,7 @@
     "esMX": "Corona",
     "jaJP": "クラウン",
     "ptBR": "Coroa",
-    "zhCN": "皇冠",
+    "zhCN": "王冠",
     "ruRU": "Корона"
   },
   {
@@ -234,7 +234,7 @@
     "esMX": "Máscara",
     "jaJP": "マスク",
     "ptBR": "Máscara",
-    "zhCN": "面具",
+    "zhCN": "覆面甲",
     "ruRU": "Маска"
   },
   {
@@ -251,7 +251,7 @@
     "esMX": "Armadura Acolchada",
     "jaJP": "キルティングアーマー",
     "ptBR": "Armadura Acolchoada",
-    "zhCN": "绗缝铠甲",
+    "zhCN": "内衬甲",
     "ruRU": "Стеганый доспех"
   },
   {
@@ -285,7 +285,7 @@
     "esMX": "Armadura de Cuero Duro",
     "jaJP": "ハードレザーアーマー",
     "ptBR": "Armadura de Couro Duro",
-    "zhCN": "硬皮铠甲",
+    "zhCN": "硬皮甲",
     "ruRU": "Твердый кожаный доспех"
   },
   {
@@ -302,7 +302,7 @@
     "esMX": "Cuero Tachonado",
     "jaJP": "スタッドレザー",
     "ptBR": "Couro Revestido",
-    "zhCN": "铆钉皮革",
+    "zhCN": "钉皮甲",
     "ruRU": "Клепаная кожа"
   },
   {
@@ -319,7 +319,7 @@
     "esMX": "Cota de Malla",
     "jaJP": "リングメイル",
     "ptBR": "Cota de Anéis",
-    "zhCN": "环形锁甲",
+    "zhCN": "环甲",
     "ruRU": "Кольчатый доспех"
   },
   {
@@ -336,7 +336,7 @@
     "esMX": "Cota de Escamas",
     "jaJP": "スケールメイル",
     "ptBR": "Cota de Escamas",
-    "zhCN": "鳞甲",
+    "zhCN": "鱼鳞甲",
     "ruRU": "Чешуйчатый доспех"
   },
   {
@@ -353,7 +353,7 @@
     "esMX": "Cota de Malla",
     "jaJP": "チェーンメイル",
     "ptBR": "Cota de Malha",
-    "zhCN": "链甲",
+    "zhCN": "锁链甲",
     "ruRU": "Кольчуга"
   },
   {
@@ -370,7 +370,7 @@
     "esMX": "Placa de Pecho",
     "jaJP": "胸当て",
     "ptBR": "Peitoral",
-    "zhCN": "胸甲",
+    "zhCN": "胸片甲",
     "ruRU": "Нагрудник"
   },
   {
@@ -387,7 +387,7 @@
     "esMX": "Cota de Mallas",
     "jaJP": "スプリントメイル",
     "ptBR": "Cota de Malha",
-    "zhCN": "护胫甲",
+    "zhCN": "板条甲",
     "ruRU": "Шинный доспех"
   },
   {
@@ -404,7 +404,7 @@
     "esMX": "Cota de Malla",
     "jaJP": "プレートメイル",
     "ptBR": "Cota de Malha",
-    "zhCN": "板甲",
+    "zhCN": "板链甲",
     "ruRU": "Латный доспех"
   },
   {
@@ -421,7 +421,7 @@
     "esMX": "Placa de Campo",
     "jaJP": "フィールドプレート",
     "ptBR": "Placa de Campo",
-    "zhCN": "场地铠甲",
+    "zhCN": "全身板甲",
     "ruRU": "Полевые латы"
   },
   {
@@ -438,7 +438,7 @@
     "esMX": "Placa Gótica",
     "jaJP": "ゴシックプレート",
     "ptBR": "Placa Gótica",
-    "zhCN": "哥特铠甲",
+    "zhCN": "哥特甲",
     "ruRU": "Готические латы"
   },
   {
@@ -455,7 +455,7 @@
     "esMX": "Cota de Placas Completa",
     "jaJP": "フルプレートメイル",
     "ptBR": "Cota de Placas Completa",
-    "zhCN": "全身铠甲",
+    "zhCN": "全身板链甲",
     "ruRU": "Полный латный доспех"
   },
   {
@@ -472,7 +472,7 @@
     "esMX": "Armadura Antigua",
     "jaJP": "古代の鎧",
     "ptBR": "Armadura Antiga",
-    "zhCN": "古代盔甲",
+    "zhCN": "古代甲",
     "ruRU": "Древний доспех"
   },
   {
@@ -489,7 +489,7 @@
     "esMX": "Placa Ligera",
     "jaJP": "ライトプレート",
     "ptBR": "Placa Leve",
-    "zhCN": "轻甲",
+    "zhCN": "轻板甲",
     "ruRU": "Легкие латы"
   },
   {
@@ -523,7 +523,7 @@
     "esMX": "Escudo Pequeño",
     "jaJP": "小型シールド",
     "ptBR": "Escudo Pequeno",
-    "zhCN": "小盾牌",
+    "zhCN": "小盾",
     "ruRU": "Малый щит"
   },
   {
@@ -540,7 +540,7 @@
     "esMX": "Escudo Grande",
     "jaJP": "大盾",
     "ptBR": "Escudo Grande",
-    "zhCN": "大盾牌",
+    "zhCN": "大盾",
     "ruRU": "Большой щит"
   },
   {
@@ -557,7 +557,7 @@
     "esMX": "Escudo cometa",
     "jaJP": "カイトシールド",
     "ptBR": "Escudo de Pipa",
-    "zhCN": "风筝盾",
+    "zhCN": "鸢盾",
     "ruRU": "Каплевидный щит"
   },
   {
@@ -591,7 +591,7 @@
     "esMX": "Escudo Gótico",
     "jaJP": "ゴシックシールド",
     "ptBR": "Escudo Gótico",
-    "zhCN": "哥特盾牌",
+    "zhCN": "哥特盾",
     "ruRU": "Готический щит"
   },
   {
@@ -608,7 +608,7 @@
     "esMX": "Guantes de Cuero",
     "jaJP": "レザーグローブ",
     "ptBR": "Luvas de Couro",
-    "zhCN": "皮革手套",
+    "zhCN": "皮手套",
     "ruRU": "Кожаные перчатки"
   },
   {
@@ -625,7 +625,7 @@
     "esMX": "Guantes Pesados",
     "jaJP": "ヘビーグローブ",
     "ptBR": "Luvas Pesadas",
-    "zhCN": "重型手套",
+    "zhCN": "重手套",
     "ruRU": "Тяжелые перчатки"
   },
   {
@@ -659,7 +659,7 @@
     "esMX": "Guanteletes Ligeros",
     "jaJP": "ライトガントレット",
     "ptBR": "Manoplas Leves",
-    "zhCN": "轻型护手",
+    "zhCN": "轻护手",
     "ruRU": "Легкие рукавицы"
   },
   {
@@ -693,7 +693,7 @@
     "esMX": "Botas",
     "jaJP": "ブーツ",
     "ptBR": "Botas",
-    "zhCN": "靴子",
+    "zhCN": "短靴",
     "ruRU": "Сапоги"
   },
   {
@@ -710,7 +710,7 @@
     "esMX": "Botas Pesadas",
     "jaJP": "重いブーツ",
     "ptBR": "Botas Pesadas",
-    "zhCN": "重型靴子",
+    "zhCN": "重靴",
     "ruRU": "Тяжелые сапоги"
   },
   {
@@ -727,7 +727,7 @@
     "esMX": "Botas de Cadena",
     "jaJP": "チェーンブーツ",
     "ptBR": "Botas de Corrente",
-    "zhCN": "链甲靴",
+    "zhCN": "锁链靴",
     "ruRU": "Кольчужные сапоги"
   },
   {
@@ -744,7 +744,7 @@
     "esMX": "Botas de Placas Ligeras",
     "jaJP": "ライトプレートブーツ",
     "ptBR": "Botas de Placas Leves",
-    "zhCN": "轻铠靴",
+    "zhCN": "轻板甲靴",
     "ruRU": "Легкие латные сапоги"
   },
   {
@@ -761,7 +761,7 @@
     "esMX": "Grebas",
     "jaJP": "グリーヴス",
     "ptBR": "Grevas",
-    "zhCN": "护腿",
+    "zhCN": "护胫靴",
     "ruRU": "Поножи"
   },
   {
@@ -795,7 +795,7 @@
     "esMX": "Cinturón Ligero",
     "jaJP": "ライトベルト",
     "ptBR": "Cinto Leve",
-    "zhCN": "轻型腰带",
+    "zhCN": "轻腰带",
     "ruRU": "Легкий пояс"
   },
   {
@@ -829,7 +829,7 @@
     "esMX": "Cinturón Pesado",
     "jaJP": "ヘビーベルト",
     "ptBR": "Cinto Pesado",
-    "zhCN": "重型腰带",
+    "zhCN": "重腰带",
     "ruRU": "Тяжелый пояс"
   },
   {
@@ -846,7 +846,7 @@
     "esMX": "Cinturón Plated",
     "jaJP": "プレートベルト",
     "ptBR": "Cinto Reforçado",
-    "zhCN": "铠甲腰带",
+    "zhCN": "板甲腰带",
     "ruRU": "Латный пояс"
   },
   {
@@ -897,7 +897,7 @@
     "esMX": "Escudo Pinchado",
     "jaJP": "トゲ付きシールド",
     "ptBR": "Escudo Espinhado",
-    "zhCN": "尖刺盾牌",
+    "zhCN": "尖刺盾",
     "ruRU": "Шипастый щит"
   },
   {
@@ -931,7 +931,7 @@
     "esMX": "Hacha",
     "jaJP": "斧",
     "ptBR": "Machado",
-    "zhCN": "斧头",
+    "zhCN": "斧",
     "ruRU": "Топор"
   },
   {
@@ -948,7 +948,7 @@
     "esMX": "Hacha Doble",
     "jaJP": "ダブルアックス",
     "ptBR": "Machado Duplo",
-    "zhCN": "双斧",
+    "zhCN": "双刃斧",
     "ruRU": "Двойной топор"
   },
   {
@@ -965,7 +965,7 @@
     "esMX": "Pico Militar",
     "jaJP": "軍用ピック",
     "ptBR": "Picareta Militar",
-    "zhCN": "军用镐",
+    "zhCN": "军镐",
     "ruRU": "Клевец"
   },
   {
@@ -982,7 +982,7 @@
     "esMX": "Hacha de Guerra",
     "jaJP": "戦斧",
     "ptBR": "Machado de Guerra",
-    "zhCN": "战争斧",
+    "zhCN": "战斧",
     "ruRU": "Боевой топор"
   },
   {
@@ -1016,7 +1016,7 @@
     "esMX": "Hacha Ancha",
     "jaJP": "ブロードアックス",
     "ptBR": "Machado Largo",
-    "zhCN": "宽斧",
+    "zhCN": "宽刃斧",
     "ruRU": "Широкий топор"
   },
   {
@@ -1033,7 +1033,7 @@
     "esMX": "Hacha de Batalla",
     "jaJP": "バトルアックス",
     "ptBR": "Machado de Batalha",
-    "zhCN": "战斧",
+    "zhCN": "战斗斧",
     "ruRU": "Секира"
   },
   {
@@ -1050,7 +1050,7 @@
     "esMX": "Hacha Grande",
     "jaJP": "グレートアックス",
     "ptBR": "Grande Machado",
-    "zhCN": "大斧",
+    "zhCN": "重斧",
     "ruRU": "Большая секира"
   },
   {
@@ -1118,7 +1118,7 @@
     "esMX": "Varita de Hueso",
     "jaJP": "骨の杖",
     "ptBR": "Varinha de Osso",
-    "zhCN": "骨杖",
+    "zhCN": "白骨魔杖",
     "ruRU": "Костяной жезл"
   },
   {
@@ -1135,7 +1135,7 @@
     "esMX": "Varita Tenebrosa",
     "jaJP": "グリムワンド",
     "ptBR": "Varinha Sombria",
-    "zhCN": "阴郁魔杖",
+    "zhCN": "恐怖魔杖",
     "ruRU": "Мрачный жезл"
   },
   {
@@ -1152,7 +1152,7 @@
     "esMX": "Clava",
     "jaJP": "クラブ",
     "ptBR": "Clava",
-    "zhCN": "棍棒",
+    "zhCN": "木棒",
     "ruRU": "Дубина"
   },
   {
@@ -1220,7 +1220,7 @@
     "esMX": "Clava con Púas",
     "jaJP": "トゲ付きクラブ",
     "ptBR": "Clava Espinhosa",
-    "zhCN": "尖刺木棒",
+    "zhCN": "狼牙棒",
     "ruRU": "Шипастая дубина"
   },
   {
@@ -1237,7 +1237,7 @@
     "esMX": "Maza",
     "jaJP": "メイス",
     "ptBR": "Clava",
-    "zhCN": "锤子",
+    "zhCN": "钉锤",
     "ruRU": "Булава"
   },
   {
@@ -1254,7 +1254,7 @@
     "esMX": "Estrella de la Mañana",
     "jaJP": "モーニングスター",
     "ptBR": "Estrela da Manhã",
-    "zhCN": "晨星",
+    "zhCN": "流星锤",
     "ruRU": "Моргенштерн"
   },
   {
@@ -1271,7 +1271,7 @@
     "esMX": "Maza",
     "jaJP": "フレイル",
     "ptBR": "Mace",
-    "zhCN": "链锤",
+    "zhCN": "连枷",
     "ruRU": "Кистень"
   },
   {
@@ -1288,7 +1288,7 @@
     "esMX": "Martillo de Guerra",
     "jaJP": "ウォーハンマー",
     "ptBR": "Martelo de Guerra",
-    "zhCN": "战争锤",
+    "zhCN": "战锤",
     "ruRU": "Боевой молот"
   },
   {
@@ -1305,7 +1305,7 @@
     "esMX": "Maza",
     "jaJP": "マウル",
     "ptBR": "Martelo",
-    "zhCN": "重击",
+    "zhCN": "大锤",
     "ruRU": "Кувалда"
   },
   {
@@ -1322,7 +1322,7 @@
     "esMX": "Gran Maza",
     "jaJP": "グレートモール",
     "ptBR": "Grande Martelo",
-    "zhCN": "巨锤",
+    "zhCN": "重锤",
     "ruRU": "Большая кувалда"
   },
   {
@@ -1373,7 +1373,7 @@
     "esMX": "Sable",
     "jaJP": "サーベル",
     "ptBR": "Sabre",
-    "zhCN": "匕首",
+    "zhCN": "军刀",
     "ruRU": "Сабля"
   },
   {
@@ -1390,7 +1390,7 @@
     "esMX": "Falchión",
     "jaJP": "ファルシオン",
     "ptBR": "Falchion",
-    "zhCN": "弯刀",
+    "zhCN": "弯刃剑",
     "ruRU": "Фальшион"
   },
   {
@@ -1424,7 +1424,7 @@
     "esMX": "Espada Ancha",
     "jaJP": "ブロードソード",
     "ptBR": "Espada Larga",
-    "zhCN": "宽剑",
+    "zhCN": "阔剑",
     "ruRU": "Палаш"
   },
   {
@@ -1492,7 +1492,7 @@
     "esMX": "Claymore",
     "jaJP": "クレイモア",
     "ptBR": "Claymore",
-    "zhCN": "大剑",
+    "zhCN": "双手大剑",
     "ruRU": "Клеймор"
   },
   {
@@ -1526,7 +1526,7 @@
     "esMX": "Espada Bastarda",
     "jaJP": "バスタードソード",
     "ptBR": "Espada Bastarda",
-    "zhCN": "混合剑",
+    "zhCN": "手半剑",
     "ruRU": "Полуторный меч"
   },
   {
@@ -1543,7 +1543,7 @@
     "esMX": "Flamberge",
     "jaJP": "フランベルジュ",
     "ptBR": "Flamberge",
-    "zhCN": "火焰剑",
+    "zhCN": "焰刃剑",
     "ruRU": "Фламберг"
   },
   {
@@ -1560,7 +1560,7 @@
     "esMX": "Gran Espada",
     "jaJP": "グレートソード",
     "ptBR": "Grande Espada",
-    "zhCN": "大剑",
+    "zhCN": "重剑",
     "ruRU": "Великий меч"
   },
   {
@@ -1594,7 +1594,7 @@
     "esMX": "Daga",
     "jaJP": "ダーク",
     "ptBR": "Adaga",
-    "zhCN": "匕首",
+    "zhCN": "长匕首",
     "ruRU": "Кортик"
   },
   {
@@ -1611,7 +1611,7 @@
     "esMX": "Kris",
     "jaJP": "クリス",
     "ptBR": "Kris",
-    "zhCN": "克里斯",
+    "zhCN": "波刃剑",
     "ruRU": "Крис"
   },
   {
@@ -1628,7 +1628,7 @@
     "esMX": "Cuchilla",
     "jaJP": "ブレード",
     "ptBR": "Lâmina",
-    "zhCN": "刀刃",
+    "zhCN": "短刃",
     "ruRU": "Клинок"
   },
   {
@@ -1645,7 +1645,7 @@
     "esMX": "Cuchillo arrojadizo",
     "jaJP": "投げナイフ",
     "ptBR": "Faca de Arremesso",
-    "zhCN": "投掷刀",
+    "zhCN": "投掷小刀",
     "ruRU": "Метательный нож"
   },
   {
@@ -1679,7 +1679,7 @@
     "esMX": "Cuchillo Equilibrado",
     "jaJP": "バランスの取れたナイフ",
     "ptBR": "Faca Equilibrada",
-    "zhCN": "平衡刀",
+    "zhCN": "平衡飞刀",
     "ruRU": "Сбалансированный нож"
   },
   {
@@ -1696,7 +1696,7 @@
     "esMX": "Hacha Equilibrada",
     "jaJP": "バランスの斧",
     "ptBR": "Machado Balanceado",
-    "zhCN": "平衡斧",
+    "zhCN": "平衡飞斧",
     "ruRU": "Сбалансированный топор"
   },
   {
@@ -1730,7 +1730,7 @@
     "esMX": "Pilum",
     "jaJP": "ピルム",
     "ptBR": "Pilum",
-    "zhCN": "标枪",
+    "zhCN": "长标枪",
     "ruRU": "Пилум"
   },
   {
@@ -1764,7 +1764,7 @@
     "esMX": "Lanza",
     "jaJP": "グレイブ",
     "ptBR": "Glaive",
-    "zhCN": "长矛",
+    "zhCN": "梭镖",
     "ruRU": "Глефа"
   },
   {
@@ -1781,7 +1781,7 @@
     "esMX": "Lanza Arrojadiza",
     "jaJP": "投げ槍",
     "ptBR": "Lança de Arremesso",
-    "zhCN": "投掷矛",
+    "zhCN": "投枪",
     "ruRU": "Метательное копье"
   },
   {
@@ -1832,7 +1832,7 @@
     "esMX": "Pica de Marca",
     "jaJP": "ブランドストック",
     "ptBR": "Brandistock",
-    "zhCN": "品牌长杖",
+    "zhCN": "羽剑杖",
     "ruRU": "Рунка"
   },
   {
@@ -1849,7 +1849,7 @@
     "esMX": "Spetum",
     "jaJP": "スペタム",
     "ptBR": "Spetum",
-    "zhCN": "长矛",
+    "zhCN": "镋钯",
     "ruRU": "Спонтан"
   },
   {
@@ -1866,7 +1866,7 @@
     "esMX": "Pica",
     "jaJP": "パイク",
     "ptBR": "Lança",
-    "zhCN": "矛",
+    "zhCN": "尖枪",
     "ruRU": "Пика"
   },
   {
@@ -1883,7 +1883,7 @@
     "esMX": "Bardiche",
     "jaJP": "バルディッシュ",
     "ptBR": "Bardiche",
-    "zhCN": "斧钺",
+    "zhCN": "大砍刀",
     "ruRU": "Бердыш"
   },
   {
@@ -1900,7 +1900,7 @@
     "esMX": "Voulge",
     "jaJP": "ヴォルジ",
     "ptBR": "Voulge",
-    "zhCN": "长柄斧",
+    "zhCN": "斧戟",
     "ruRU": "Вульж"
   },
   {
@@ -1917,7 +1917,7 @@
     "esMX": "Guadaña",
     "jaJP": "鎌",
     "ptBR": "Foice",
-    "zhCN": "镰刀",
+    "zhCN": "巨镰",
     "ruRU": "Коса"
   },
   {
@@ -1951,7 +1951,7 @@
     "esMX": "Hacha de guerra",
     "jaJP": "ハルバード",
     "ptBR": "Lança longa",
-    "zhCN": "长柄斧",
+    "zhCN": "斧枪",
     "ruRU": "Алебарда"
   },
   {
@@ -2019,7 +2019,7 @@
     "esMX": "Bastón Torcido",
     "jaJP": "ねじれた杖",
     "ptBR": "Cajado Retorcido",
-    "zhCN": "扭曲法杖",
+    "zhCN": "多节杖",
     "ruRU": "Сучковатый посох"
   },
   {
@@ -2036,7 +2036,7 @@
     "esMX": "Bastón de Batalla",
     "jaJP": "バトルスタッフ",
     "ptBR": "Cajado de Batalha",
-    "zhCN": "战斗法杖",
+    "zhCN": "战斗杖",
     "ruRU": "Боевой посох"
   },
   {
@@ -2053,7 +2053,7 @@
     "esMX": "Bastón de Guerra",
     "jaJP": "戦争の杖",
     "ptBR": "Cajado de Guerra",
-    "zhCN": "战争法杖",
+    "zhCN": "战杖",
     "ruRU": "Воинский посох"
   },
   {
@@ -2087,7 +2087,7 @@
     "esMX": "Arco del Cazador",
     "jaJP": "ハンターの弓",
     "ptBR": "Arco do Caçador",
-    "zhCN": "猎人的弓",
+    "zhCN": "猎弓",
     "ruRU": "Охотничий лук"
   },
   {
@@ -2138,7 +2138,7 @@
     "esMX": "Arco de Batalla Corto",
     "jaJP": "ショートバトルボウ",
     "ptBR": "Arco de Batalha Curto",
-    "zhCN": "短战斗弓",
+    "zhCN": "短战弓",
     "ruRU": "Короткий боевой лук"
   },
   {
@@ -2155,7 +2155,7 @@
     "esMX": "Arco de Batalla Largo",
     "jaJP": "ロングバトルボウ",
     "ptBR": "Arco de Batalha Longo",
-    "zhCN": "长战斗弓",
+    "zhCN": "长战弓",
     "ruRU": "Длинный боевой лук"
   },
   {
@@ -2172,7 +2172,7 @@
     "esMX": "Arco de Guerra Corto",
     "jaJP": "ショートウォーバウ",
     "ptBR": "Arco de Guerra Curto",
-    "zhCN": "短战弓",
+    "zhCN": "短战争弓",
     "ruRU": "Короткий военный лук"
   },
   {
@@ -2189,7 +2189,7 @@
     "esMX": "Arco de Guerra Largo",
     "jaJP": "ロングウォーボウ",
     "ptBR": "Arco de Guerra Longo",
-    "zhCN": "长战弓",
+    "zhCN": "长战争弓",
     "ruRU": "Длинный военный лук"
   },
   {
@@ -2240,7 +2240,7 @@
     "esMX": "Ballesta Pesada",
     "jaJP": "ヘビー クロスボウ",
     "ptBR": "Balestra Pesada",
-    "zhCN": "重型弩",
+    "zhCN": "重弩",
     "ruRU": "Тяжелый арбалет"
   },
   {
@@ -2257,7 +2257,7 @@
     "esMX": "Ballesta Repetidora",
     "jaJP": "リピーティングクロスボウ",
     "ptBR": "Balestra Repetidora",
-    "zhCN": "重复弩",
+    "zhCN": "连击弩",
     "ruRU": "Многозарядный арбалет"
   },
   {
@@ -2274,7 +2274,7 @@
     "esMX": "Escudo Espinado",
     "jaJP": "棘の盾",
     "ptBR": "Escudo Espinhento",
-    "zhCN": "刺钉盾牌",
+    "zhCN": "尖刃盾",
     "ruRU": "Колючий щит"
   },
   {
@@ -2291,7 +2291,7 @@
     "esMX": "Escudo Grim",
     "jaJP": "グリムシールド",
     "ptBR": "Escudo Sombrio",
-    "zhCN": "阴郁之盾",
+    "zhCN": "恐怖大盾",
     "ruRU": "Мрачный щит"
   },
   {
@@ -2308,7 +2308,7 @@
     "esMX": "Yelmo Grim",
     "jaJP": "グリムヘルム",
     "ptBR": "Capacete Sombrio",
-    "zhCN": "阴郁头盔",
+    "zhCN": "恐怖头盔",
     "ruRU": "Мрачный шлем"
   },
   {
@@ -2359,7 +2359,7 @@
     "esMX": "Cinturón de Malla",
     "jaJP": "メッシュベルト",
     "ptBR": "Cinto de Malha",
-    "zhCN": "网状腰带",
+    "zhCN": "网纹腰带",
     "ruRU": "Плетеный пояс"
   },
   {
@@ -2376,7 +2376,7 @@
     "esMX": "Cinturón de Piel de Tiburón",
     "jaJP": "サメ革のベルト",
     "ptBR": "Cinto de Pele de Tubarão",
-    "zhCN": "鲨皮腰带",
+    "zhCN": "鲨鱼皮带",
     "ruRU": "Пояс из акульей кожи"
   },
   {
@@ -2427,7 +2427,7 @@
     "esMX": "Botas de Batalla",
     "jaJP": "バトルブーツ",
     "ptBR": "Botas de Batalha",
-    "zhCN": "战斗靴",
+    "zhCN": "战靴",
     "ruRU": "Боевые сапоги"
   },
   {
@@ -2444,7 +2444,7 @@
     "esMX": "Botas de Malla",
     "jaJP": "メッシュブーツ",
     "ptBR": "Botas de Malha",
-    "zhCN": "网状靴",
+    "zhCN": "网纹靴",
     "ruRU": "Плетеные сапоги"
   },
   {
@@ -2461,7 +2461,7 @@
     "esMX": "Botas de Piel de Tiburón",
     "jaJP": "サメ革のブーツ",
     "ptBR": "Botas de Pele de Tubarão",
-    "zhCN": "鲨皮靴",
+    "zhCN": "鲨鱼皮靴",
     "ruRU": "Сапоги из акульей кожи"
   },
   {
@@ -2512,7 +2512,7 @@
     "esMX": "Brazaletes Pesados",
     "jaJP": "ヘビーブレイサー",
     "ptBR": "Braçadeiras Pesadas",
-    "zhCN": "重型护腕",
+    "zhCN": "铁皮手套",
     "ruRU": "Тяжелые наручи"
   },
   {
@@ -2529,7 +2529,7 @@
     "esMX": "Guantes de Piel de Tiburón",
     "jaJP": "サメの皮のグローブ",
     "ptBR": "Luvas de Pele de Tubarão",
-    "zhCN": "鲨皮手套",
+    "zhCN": "鲨鱼皮手套",
     "ruRU": "Перчатки из акульей кожи"
   },
   {
@@ -2563,7 +2563,7 @@
     "esMX": "Escudo Antiguo",
     "jaJP": "古代の盾",
     "ptBR": "Escudo Antigo",
-    "zhCN": "古老的盾牌",
+    "zhCN": "古代盾",
     "ruRU": "Древний щит"
   },
   {
@@ -2580,7 +2580,7 @@
     "esMX": "Pavés",
     "jaJP": "パヴィス",
     "ptBR": "Pavise",
-    "zhCN": "帕维斯",
+    "zhCN": "巨盾",
     "ruRU": "Павеза"
   },
   {
@@ -2614,7 +2614,7 @@
     "esMX": "Escudo",
     "jaJP": "スクトゥム",
     "ptBR": "Escudo",
-    "zhCN": "盾牌",
+    "zhCN": "椭圆盾",
     "ruRU": "Скутум"
   },
   {
@@ -2648,7 +2648,7 @@
     "esMX": "Defensor",
     "jaJP": "ディフェンダー",
     "ptBR": "Defensor",
-    "zhCN": "防御者",
+    "zhCN": "防卫盾",
     "ruRU": "Щит защитника"
   },
   {
@@ -2665,7 +2665,7 @@
     "esMX": "Placa de Mago",
     "jaJP": "メイジプレート",
     "ptBR": "Placa de Mago",
-    "zhCN": "法师铠甲",
+    "zhCN": "法师铠",
     "ruRU": "Магические латы"
   },
   {
@@ -2682,7 +2682,7 @@
     "esMX": "Placa Ornada",
     "jaJP": "装飾されたプレート",
     "ptBR": "Placa Ornada",
-    "zhCN": "华丽铠甲",
+    "zhCN": "花纹战甲",
     "ruRU": "Украшенные латы"
   },
   {
@@ -2699,7 +2699,7 @@
     "esMX": "Armadura del Caos",
     "jaJP": "カオスアーマー",
     "ptBR": "Armadura do Caos",
-    "zhCN": "混沌盔甲",
+    "zhCN": "混沌护甲",
     "ruRU": "Доспех хаоса"
   },
   {
@@ -2716,7 +2716,7 @@
     "esMX": "Placa Embosada",
     "jaJP": "エンボス加工されたプレート",
     "ptBR": "Placa Emboçada",
-    "zhCN": "压花板",
+    "zhCN": "浮雕纹甲",
     "ruRU": "Тисненые латы"
   },
   {
@@ -2733,7 +2733,7 @@
     "esMX": "Armadura de Diente de Tiburón",
     "jaJP": "サメの歯の鎧",
     "ptBR": "Armadura Dente de Tubarão",
-    "zhCN": "鲨齿铠甲",
+    "zhCN": "鲨齿战甲",
     "ruRU": "Зубастый доспех"
   },
   {
@@ -2750,7 +2750,7 @@
     "esMX": "Abrigo de Templario",
     "jaJP": "テンプラーコート",
     "ptBR": "Capa do Templário",
-    "zhCN": "圣骑士外套",
+    "zhCN": "圣殿骑士铠",
     "ruRU": "Доспех храмовника"
   },
   {
@@ -2767,7 +2767,7 @@
     "esMX": "Armadura Castaña",
     "jaJP": "赤褐色の鎧",
     "ptBR": "Armadura Acastanhada",
-    "zhCN": "赤褐色铠甲",
+    "zhCN": "褐锈甲",
     "ruRU": "Бурый доспех"
   },
   {
@@ -2784,7 +2784,7 @@
     "esMX": "Cota de malla",
     "jaJP": "キュイラス",
     "ptBR": "Cuirass",
-    "zhCN": "胸甲",
+    "zhCN": "重装胸甲",
     "ruRU": "Кираса"
   },
   {
@@ -2801,7 +2801,7 @@
     "esMX": "Armadura de Malla",
     "jaJP": "メッシュアーマー",
     "ptBR": "Armadura de Malha",
-    "zhCN": "网状盔甲",
+    "zhCN": "札甲",
     "ruRU": "Плетеный доспех"
   },
   {
@@ -2818,7 +2818,7 @@
     "esMX": "Mail Tigulado",
     "jaJP": "ティグレーテッド メイル",
     "ptBR": "Malha Tigulada",
-    "zhCN": "虎皮铠甲",
+    "zhCN": "固片锁甲",
     "ruRU": "Пластинчатый доспех"
   },
   {
@@ -2835,7 +2835,7 @@
     "esMX": "Cota Enlazada",
     "jaJP": "リンクドメイル",
     "ptBR": "Cota de Malha Ligada",
-    "zhCN": "链甲",
+    "zhCN": "锁环甲",
     "ruRU": "Связная кольчуга"
   },
   {
@@ -2852,7 +2852,7 @@
     "esMX": "Armadura Trenzada",
     "jaJP": "トレリスアーマー",
     "ptBR": "Armadura Treliçada",
-    "zhCN": "格子盔甲",
+    "zhCN": "镶片铠甲",
     "ruRU": "Решетчатый доспех"
   },
   {
@@ -2886,7 +2886,7 @@
     "esMX": "Armadura de Piel de Serpiente",
     "jaJP": "蛇皮の鎧",
     "ptBR": "Armadura de Pele de Serpente",
-    "zhCN": "蛇皮盔甲",
+    "zhCN": "蛇皮甲",
     "ruRU": "Доспех из змеиной кожи"
   },
   {
@@ -2903,7 +2903,7 @@
     "esMX": "Armadura Fantasma",
     "jaJP": "ゴーストアーマー",
     "ptBR": "Armadura Fantasma",
-    "zhCN": "幽灵盔甲",
+    "zhCN": "幽灵甲",
     "ruRU": "Призрачный доспех"
   },
   {
@@ -2920,7 +2920,7 @@
     "esMX": "Máscara de la Muerte",
     "jaJP": "死のマスク",
     "ptBR": "Máscara da Morte",
-    "zhCN": "死亡面具",
+    "zhCN": "死者面甲",
     "ruRU": "Посмертная маска"
   },
   {
@@ -2937,7 +2937,7 @@
     "esMX": "Gran Corona",
     "jaJP": "グランドクラウン",
     "ptBR": "Coroa Grande",
-    "zhCN": "大冠",
+    "zhCN": "宝冠盔",
     "ruRU": "Большая корона"
   },
   {
@@ -2954,7 +2954,7 @@
     "esMX": "Bacinete",
     "jaJP": "バジネット",
     "ptBR": "Basinet",
-    "zhCN": "头盔",
+    "zhCN": "喙面盔",
     "ruRU": "Бацинет"
   },
   {
@@ -2971,7 +2971,7 @@
     "esMX": "Casco",
     "jaJP": "ヘルメット",
     "ptBR": "Capacete",
-    "zhCN": "头盔",
+    "zhCN": "护鼻盔",
     "ruRU": "Каска"
   },
   {
@@ -2988,7 +2988,7 @@
     "esMX": "Sallet",
     "jaJP": "サレット",
     "ptBR": "Sallet",
-    "zhCN": "头盔",
+    "zhCN": "轻盔",
     "ruRU": "Салад"
   },
   {
@@ -3022,7 +3022,7 @@
     "esMX": "Chu-Ko-Nu",
     "jaJP": "Chu-Ko-Nu",
     "ptBR": "Chu-Ko-Nu",
-    "zhCN": "楚-Ko-努",
+    "zhCN": "巧工弩",
     "ruRU": "Чо-ко-ну"
   },
   {
@@ -3073,7 +3073,7 @@
     "esMX": "Ballesta",
     "jaJP": "アーバレスト",
     "ptBR": "Arbalete",
-    "zhCN": "弩炮",
+    "zhCN": "巨弩",
     "ruRU": "Арбалест"
   },
   {
@@ -3141,7 +3141,7 @@
     "esMX": "Arco de Asedio Corto",
     "jaJP": "ショート・シージ・ボウ",
     "ptBR": "Arco de Cerco Curto",
-    "zhCN": "短攻城弓",
+    "zhCN": "小型攻城弓",
     "ruRU": "Короткий осадный лук"
   },
   {
@@ -3158,7 +3158,7 @@
     "esMX": "Arco Doble",
     "jaJP": "ダブルボウ",
     "ptBR": "Arco Duplo",
-    "zhCN": "双弓",
+    "zhCN": "双臂弓",
     "ruRU": "Двойной лук"
   },
   {
@@ -3192,7 +3192,7 @@
     "esMX": "Arco Afilado",
     "jaJP": "レイザーボウ",
     "ptBR": "Arco Afiado",
-    "zhCN": "剃刀弓",
+    "zhCN": "刀锋弓",
     "ruRU": "Бритвенный лук"
   },
   {
@@ -3209,7 +3209,7 @@
     "esMX": "Arco Edge",
     "jaJP": "エッジボウ",
     "ptBR": "Arco Edge",
-    "zhCN": "边缘弓",
+    "zhCN": "刃弓",
     "ruRU": "Заточенный лук"
   },
   {
@@ -3226,7 +3226,7 @@
     "esMX": "Bastón Rúnico",
     "jaJP": "ルーンスタッフ",
     "ptBR": "Cajado Rúnico",
-    "zhCN": "符文法杖",
+    "zhCN": "符文杖",
     "ruRU": "Рунический посох"
   },
   {
@@ -3243,7 +3243,7 @@
     "esMX": "Bastón Gótico",
     "jaJP": "ゴシックスタッフ",
     "ptBR": "Cajado Gótico",
-    "zhCN": "哥特法杖",
+    "zhCN": "哥特杖",
     "ruRU": "Готический посох"
   },
   {
@@ -3260,7 +3260,7 @@
     "esMX": "Bastón de Cedro",
     "jaJP": "シダーの杖",
     "ptBR": "Cajado de Cedro",
-    "zhCN": "雪松法杖",
+    "zhCN": "雪松杖",
     "ruRU": "Кедровый посох"
   },
   {
@@ -3277,7 +3277,7 @@
     "esMX": "Bastón de madera",
     "jaJP": "クォータースタッフ",
     "ptBR": "Cajado",
-    "zhCN": "四分杖",
+    "zhCN": "铁头棒",
     "ruRU": "Шест"
   },
   {
@@ -3294,7 +3294,7 @@
     "esMX": "Jo Bastón",
     "jaJP": "ジョスタッフ",
     "ptBR": "Cajado Jo",
-    "zhCN": "乔杖",
+    "zhCN": "杖棍",
     "ruRU": "Посох дзё"
   },
   {
@@ -3311,7 +3311,7 @@
     "esMX": "Guadaña Tenebrosa",
     "jaJP": "グリムサイズ",
     "ptBR": "Foice Sombria",
-    "zhCN": "grim scythe",
+    "zhCN": "恐怖镰刀",
     "ruRU": "Мрачная коса"
   },
   {
@@ -3328,7 +3328,7 @@
     "esMX": "Bec-de-Corbin",
     "jaJP": "カラスのくちばし",
     "ptBR": "Bec-de-Corbin",
-    "zhCN": "鸦嘴杖",
+    "zhCN": "鸦喙锤戟",
     "ruRU": "Клюв ворона"
   },
   {
@@ -3345,7 +3345,7 @@
     "esMX": "Partizán",
     "jaJP": "パルティザン",
     "ptBR": "Partidário",
-    "zhCN": "长矛",
+    "zhCN": "双刃矛戟",
     "ruRU": "Протазан"
   },
   {
@@ -3379,7 +3379,7 @@
     "esMX": "Factura",
     "jaJP": "ビル",
     "ptBR": "Conta",
-    "zhCN": "账单",
+    "zhCN": "钩镰枪",
     "ruRU": "Билль"
   },
   {
@@ -3396,7 +3396,7 @@
     "esMX": "Hacha Lochaber",
     "jaJP": "ロカバー斧",
     "ptBR": "Machado Lochaber",
-    "zhCN": "洛哈伯斧",
+    "zhCN": "罗佳伯长斧",
     "ruRU": "Лохаберский топор"
   },
   {
@@ -3413,7 +3413,7 @@
     "esMX": "Lanza",
     "jaJP": "ランス",
     "ptBR": "Lança",
-    "zhCN": "长矛",
+    "zhCN": "骑枪",
     "ruRU": "Рыцарское копье"
   },
   {
@@ -3430,7 +3430,7 @@
     "esMX": "Yari",
     "jaJP": "槍",
     "ptBR": "Yari",
-    "zhCN": "矛",
+    "zhCN": "长枪",
     "ruRU": "Яри"
   },
   {
@@ -3447,7 +3447,7 @@
     "esMX": "Tenedor de Guerra",
     "jaJP": "戦争のフォーク",
     "ptBR": "Garfada de Guerra",
-    "zhCN": "战争叉",
+    "zhCN": "战叉",
     "ruRU": "Боевые вилы"
   },
   {
@@ -3464,7 +3464,7 @@
     "esMX": "Fuscina",
     "jaJP": "フスキナ",
     "ptBR": "Fuscina",
-    "zhCN": "长矛",
+    "zhCN": "叉戟枪",
     "ruRU": "Фусцина"
   },
   {
@@ -3481,7 +3481,7 @@
     "esMX": "Lanza de Guerra",
     "jaJP": "戦槍",
     "ptBR": "Lança de Guerra",
-    "zhCN": "战争长矛",
+    "zhCN": "战矛",
     "ruRU": "Воинское копье"
   },
   {
@@ -3515,7 +3515,7 @@
     "esMX": "Espícula",
     "jaJP": "スピキュラム",
     "ptBR": "Spiculum",
-    "zhCN": "尖刺",
+    "zhCN": "斧刃戟枪",
     "ruRU": "Спикулум"
   },
   {
@@ -3532,7 +3532,7 @@
     "esMX": "Simbilan",
     "jaJP": "シンビラン",
     "ptBR": "Simbilan",
-    "zhCN": "Simbilan",
+    "zhCN": "重梭镖",
     "ruRU": "Симбилан"
   },
   {
@@ -3549,7 +3549,7 @@
     "esMX": "Gran Pilum",
     "jaJP": "グレートピルム",
     "ptBR": "Grande Pilum",
-    "zhCN": "伟大的皮鲁姆",
+    "zhCN": "重标枪",
     "ruRU": "Большой пилум"
   },
   {
@@ -3583,7 +3583,7 @@
     "esMX": "Hurlbat",
     "jaJP": "ハールバット",
     "ptBR": "Hurlbat",
-    "zhCN": "投掷飞镖",
+    "zhCN": "飞蝠斧",
     "ruRU": "Метательный чекан"
   },
   {
@@ -3600,7 +3600,7 @@
     "esMX": "Dardo de Guerra",
     "jaJP": "戦争のダーツ",
     "ptBR": "Dardo de Guerra",
-    "zhCN": "战争飞镖",
+    "zhCN": "战镖",
     "ruRU": "Боевая стрелка"
   },
   {
@@ -3617,7 +3617,7 @@
     "esMX": "Francisca",
     "jaJP": "フランシスカ",
     "ptBR": "Francisca",
-    "zhCN": "弗朗西斯卡",
+    "zhCN": "法兰飞斧",
     "ruRU": "Франциска"
   },
   {
@@ -3634,7 +3634,7 @@
     "esMX": "Dardo de Batalla",
     "jaJP": "バトルダート",
     "ptBR": "Dardo de Batalha",
-    "zhCN": "战斗飞镖",
+    "zhCN": "战斗镖",
     "ruRU": "Воинская стрелка"
   },
   {
@@ -3651,7 +3651,7 @@
     "esMX": "Cinquedeas",
     "jaJP": "シンクエデアス",
     "ptBR": "Cinquedeas",
-    "zhCN": "五刀",
+    "zhCN": "五指短剑",
     "ruRU": "Чинкуэда"
   },
   {
@@ -3668,7 +3668,7 @@
     "esMX": "Rondel",
     "jaJP": "ロンドル",
     "ptBR": "Rondel",
-    "zhCN": "圆刀",
+    "zhCN": "袖匕",
     "ruRU": "Рондель"
   },
   {
@@ -3685,7 +3685,7 @@
     "esMX": "Daga",
     "jaJP": "短剣",
     "ptBR": "Punhal",
-    "zhCN": "匕首",
+    "zhCN": "锐匕",
     "ruRU": "Пуаньяр"
   },
   {
@@ -3702,7 +3702,7 @@
     "esMX": "Espada del Ejecutor",
     "jaJP": "処刑人の剣",
     "ptBR": "Espada do Executor",
-    "zhCN": "处决者之剑",
+    "zhCN": "行刑剑",
     "ruRU": "Меч палача"
   },
   {
@@ -3719,7 +3719,7 @@
     "esMX": "Zweihander",
     "jaJP": "ツヴァイハンダー",
     "ptBR": "Zweihander",
-    "zhCN": "双手剑",
+    "zhCN": "双手重剑",
     "ruRU": "Цвайхандер"
   },
   {
@@ -3753,7 +3753,7 @@
     "esMX": "Falcata Daciana",
     "jaJP": "ダキアのファルクス",
     "ptBR": "Falcão Daciano",
-    "zhCN": "达契亚弯刀",
+    "zhCN": "达契亚镰剑",
     "ruRU": "Дакийский фалькс"
   },
   {
@@ -3770,7 +3770,7 @@
     "esMX": "Espadón",
     "jaJP": "エスパドン",
     "ptBR": "Espadon",
-    "zhCN": "双手剑",
+    "zhCN": "西铁大剑",
     "ruRU": "Эспадон"
   },
   {
@@ -3838,7 +3838,7 @@
     "esMX": "Espada Dimensional",
     "jaJP": "次元の刃",
     "ptBR": "Lâmina Dimensional",
-    "zhCN": "维度之刃",
+    "zhCN": "次元之刃",
     "ruRU": "Пространственный клинок"
   },
   {
@@ -3855,7 +3855,7 @@
     "esMX": "Tulwar",
     "jaJP": "ツルワール",
     "ptBR": "Tulwar",
-    "zhCN": "图尔瓦尔",
+    "zhCN": "塔瓦弯刀",
     "ruRU": "Тальвар"
   },
   {
@@ -3872,7 +3872,7 @@
     "esMX": "Shamshir",
     "jaJP": "シャムシール",
     "ptBR": "Shamshir",
-    "zhCN": "沙姆希尔",
+    "zhCN": "沙漠弯刀",
     "ruRU": "Шамшир"
   },
   {
@@ -3889,7 +3889,7 @@
     "esMX": "Cuchilla",
     "jaJP": "カットラス",
     "ptBR": "Cutlass",
-    "zhCN": "弯刀",
+    "zhCN": "短弯刀",
     "ruRU": "Корд"
   },
   {
@@ -3906,7 +3906,7 @@
     "esMX": "Gladio",
     "jaJP": "グラディウス",
     "ptBR": "Gládio",
-    "zhCN": "格拉迪乌斯",
+    "zhCN": "角斗短剑",
     "ruRU": "Гладиус"
   },
   {
@@ -3923,7 +3923,7 @@
     "esMX": "Martillo de Hierro",
     "jaJP": "鉄の槌",
     "ptBR": "Martelo de Ferro",
-    "zhCN": "铁锤",
+    "zhCN": "尖头锤",
     "ruRU": "Железный молот"
   },
   {
@@ -3940,7 +3940,7 @@
     "esMX": "Clava de Guerra",
     "jaJP": "戦闘用クラブ",
     "ptBR": "Clava de Guerra",
-    "zhCN": "战争权杖",
+    "zhCN": "战棒",
     "ruRU": "Боевая дубина"
   },
   {
@@ -3974,7 +3974,7 @@
     "esMX": "Maza",
     "jaJP": "ノート",
     "ptBR": "Cajado",
-    "zhCN": "鞭子",
+    "zhCN": "链子锤",
     "ruRU": "Кнут"
   },
   {
@@ -3991,7 +3991,7 @@
     "esMX": "Estrella Serrada",
     "jaJP": "ギザギザの星",
     "ptBR": "Estrela Serrilhada",
-    "zhCN": "锯齿星",
+    "zhCN": "锯齿星锤",
     "ruRU": "Зубчатая звезда"
   },
   {
@@ -4008,7 +4008,7 @@
     "esMX": "Maza con Flancos",
     "jaJP": "フランジ付きメイス",
     "ptBR": "Clava Flangeada",
-    "zhCN": "带齿锤",
+    "zhCN": "凸缘钉锤",
     "ruRU": "Пернач"
   },
   {
@@ -4025,7 +4025,7 @@
     "esMX": "Clava Espinosa",
     "jaJP": "棘付きクラブ",
     "ptBR": "Clava Espinhosa",
-    "zhCN": "刺棍",
+    "zhCN": "尖刺棒",
     "ruRU": "Колючая дубина"
   },
   {
@@ -4059,7 +4059,7 @@
     "esMX": "Aspersor de Agua Sagrada",
     "jaJP": "聖水スプリンクラー",
     "ptBR": "Sprinkler de Água Sagrada",
-    "zhCN": "圣水喷洒器",
+    "zhCN": "圣水礼杖",
     "ruRU": "Кропило"
   },
   {
@@ -4093,7 +4093,7 @@
     "esMX": "Maza",
     "jaJP": "こん棒",
     "ptBR": "Clava",
-    "zhCN": "木槌",
+    "zhCN": "大棒",
     "ruRU": "Палица"
   },
   {
@@ -4110,7 +4110,7 @@
     "esMX": "Varita Sepulcral",
     "jaJP": "墓の杖",
     "ptBR": "Varinha Sepulcral",
-    "zhCN": "墓碑法杖",
+    "zhCN": "陪葬魔杖",
     "ruRU": "Могильный жезл"
   },
   {
@@ -4127,7 +4127,7 @@
     "esMX": "Varita de Tumba",
     "jaJP": "トゥームワンド",
     "ptBR": "Varinha da Tumba",
-    "zhCN": "墓穴法杖",
+    "zhCN": "随葬魔杖",
     "ruRU": "Погребальный жезл"
   },
   {
@@ -4144,7 +4144,7 @@
     "esMX": "Varita Petrificada",
     "jaJP": "石化した杖",
     "ptBR": "Varinha Petrificada",
-    "zhCN": "石化法杖",
+    "zhCN": "石化魔杖",
     "ruRU": "Окаменелый жезл"
   },
   {
@@ -4161,7 +4161,7 @@
     "esMX": "Varita Quemada",
     "jaJP": "焼けた杖",
     "ptBR": "Varinha Queimada",
-    "zhCN": "烧焦的魔杖",
+    "zhCN": "烧制魔杖",
     "ruRU": "Обгорелый жезл"
   },
   {
@@ -4212,7 +4212,7 @@
     "esMX": "Tabar",
     "jaJP": "タバール",
     "ptBR": "Tabar",
-    "zhCN": "塔巴尔",
+    "zhCN": "塔巴战斧",
     "ruRU": "Табар"
   },
   {
@@ -4229,7 +4229,7 @@
     "esMX": "Hacha Barbuda",
     "jaJP": "ひげの斧",
     "ptBR": "Machado Barbado",
-    "zhCN": "胡须斧",
+    "zhCN": "钩斧",
     "ruRU": "Бородатый топор"
   },
   {
@@ -4246,7 +4246,7 @@
     "esMX": "Hacha Militar",
     "jaJP": "軍用斧",
     "ptBR": "Machado Militar",
-    "zhCN": "军用斧",
+    "zhCN": "军斧",
     "ruRU": "Военный топор"
   },
   {
@@ -4263,7 +4263,7 @@
     "esMX": "Naga",
     "jaJP": "ナガ",
     "ptBR": "Naga",
-    "zhCN": "娜迦",
+    "zhCN": "蛇妖斧",
     "ruRU": "Нага"
   },
   {
@@ -4280,7 +4280,7 @@
     "esMX": "Martillo de Cuervo",
     "jaJP": "クロウビル",
     "ptBR": "Cotovelo de Corvo",
-    "zhCN": "乌鸦锤",
+    "zhCN": "鸦嘴锄",
     "ruRU": "Вороний клюв"
   },
   {
@@ -4297,7 +4297,7 @@
     "esMX": "Hacha Gemela",
     "jaJP": "ツインアックス",
     "ptBR": "Machado Duplo",
-    "zhCN": "双斧",
+    "zhCN": "双锋斧",
     "ruRU": "Парный топор"
   },
   {
@@ -4314,7 +4314,7 @@
     "esMX": "Hacha",
     "jaJP": "肉切り包丁",
     "ptBR": "Cortador",
-    "zhCN": "切肉刀",
+    "zhCN": "剁肉斧",
     "ruRU": "Тесак"
   },
   {
@@ -4331,7 +4331,7 @@
     "esMX": "Hacha",
     "jaJP": "ハチェット",
     "ptBR": "Machadinha",
-    "zhCN": "斧头",
+    "zhCN": "小斧",
     "ruRU": "Топорик"
   },
   {
@@ -4365,7 +4365,7 @@
     "esMX": "Poción de Gas Estrangulador",
     "jaJP": "絞殺ガスポーション",
     "ptBR": "Poção de Gás Estrangulante",
-    "zhCN": "刺鼻毒气药水",
+    "zhCN": "呛息毒气药水",
     "ruRU": "Зелье удушающего газа"
   },
   {
@@ -4382,7 +4382,7 @@
     "esMX": "Poción Fulminante",
     "jaJP": "雷鳴のポーション",
     "ptBR": "Poção Fulminante",
-    "zhCN": "烈性药水",
+    "zhCN": "爆燃药水",
     "ruRU": "Вспыхивающее зелье"
   },
   {
@@ -4433,7 +4433,7 @@
     "esMX": "Poción de Gas Rancio",
     "jaJP": "腐臭ガスのポーション",
     "ptBR": "Poção de Gás Rancido",
-    "zhCN": "腐臭毒气药水",
+    "zhCN": "恶臭毒气药水",
     "ruRU": "Зелье едкого газа"
   },
   {
@@ -4484,7 +4484,7 @@
     "esMX": "Pierna de Wirt",
     "jaJP": "ウィルトの足",
     "ptBR": "Perna de Wirt",
-    "zhCN": "维特的腿",
+    "zhCN": "怀特的腿",
     "ruRU": "Нога Вирта"
   },
   {
@@ -4552,7 +4552,7 @@
     "esMX": "Bastón Horádrico",
     "jaJP": "ホラドリックスタッフ",
     "ptBR": "Cajado Horádrico",
-    "zhCN": "赫拉迪姆之杖",
+    "zhCN": "赫拉迪姆法杖",
     "ruRU": "Хорадримский посох"
   },
   {
@@ -4569,7 +4569,7 @@
     "esMX": "Eje del Bastón Horádrico",
     "jaJP": "ホラドリックスタッフのシャフト",
     "ptBR": "Cabo do Bastão Horadrico",
-    "zhCN": "赫拉迪姆之杖的杖身",
+    "zhCN": "赫拉迪姆法杖的杖身",
     "ruRU": "Древко Хорадримского посоха"
   },
   {
@@ -4586,7 +4586,7 @@
     "esMX": "Elixir",
     "jaJP": "エリクサー",
     "ptBR": "Elixir",
-    "zhCN": "灵药",
+    "zhCN": "药剂",
     "ruRU": "Эликсир"
   },
   {
@@ -4687,7 +4687,7 @@
     "koKR": "ÿc2*ÿc0반대",
     "plPL": "ÿc2*ÿc0Anty",
     "ptBR": "ÿc2*ÿc0Anti",
-    "zhCN": "ÿc2*ÿc0反对",
+    "zhCN": "ÿc2*ÿc0解毒",
     "zhTW": "ÿc2*ÿc0反",
     "ruRU": "ÿc2*ÿc0Анти"
   },
@@ -4704,7 +4704,7 @@
     "koKR": "ÿc;*ÿc025%",
     "plPL": "ÿc;*ÿc025%",
     "ptBR": "ÿc;*ÿc025%",
-    "zhCN": "ÿc;ÿc025%",
+    "zhCN": "ÿc;*ÿc025%",
     "zhTW": "ÿc;*ÿc025%",
     "ruRU": "ÿc;*ÿc025%"
   },
@@ -4721,7 +4721,7 @@
     "koKR": "ÿc;*ÿc050%",
     "plPL": "ÿc;*ÿc050%",
     "ptBR": "ÿc;*ÿc050%",
-    "zhCN": "ÿc;50%ÿc0",
+    "zhCN": "ÿc;*ÿc050%",
     "zhTW": "ÿc;*ÿc050%",
     "ruRU": "ÿc;*ÿc050%"
   },
@@ -4756,7 +4756,7 @@
     "esMX": "Amuleto",
     "jaJP": "アミュレット",
     "ptBR": "Amuleto",
-    "zhCN": "护身符",
+    "zhCN": "护符",
     "ruRU": "Амулет"
   },
   {
@@ -4773,7 +4773,7 @@
     "esMX": "Parte superior del Bastón Horádrico",
     "jaJP": "ホラドリックスタッフの頂部",
     "ptBR": "Topo do Bastão Horádrico",
-    "zhCN": "赫拉迪姆之杖的杖顶",
+    "zhCN": "赫拉迪姆法杖的杖头",
     "ruRU": "Навершие Хорадримского посоха"
   },
   {
@@ -4824,7 +4824,7 @@
     "esMX": "Llave de las Piedras del Templo",
     "jaJP": "ケルンストーンの鍵",
     "ptBR": "Chave para as Pedras do Cairn",
-    "zhCN": "石阵之钥",
+    "zhCN": "石阵密文",
     "ruRU": "Ключ к Каирнским камням"
   },
   {
@@ -4841,7 +4841,7 @@
     "esMX": "Flechas",
     "jaJP": "矢",
     "ptBR": "Flechas",
-    "zhCN": "弓矢",
+    "zhCN": "箭矢",
     "ruRU": "Стрелы"
   },
   {
@@ -4858,7 +4858,7 @@
     "esMX": "Antorcha",
     "jaJP": "トーチ",
     "ptBR": "Tocha",
-    "zhCN": "火炬",
+    "zhCN": "火把",
     "ruRU": "Факел"
   },
   {
@@ -4875,7 +4875,7 @@
     "esMX": "Pernos",
     "jaJP": "ボルト",
     "ptBR": "Parafusos",
-    "zhCN": "弩箭",
+    "zhCN": "弩矢",
     "ruRU": "Болты"
   },
   {
@@ -4926,7 +4926,7 @@
     "esMX": "La Llave de la Torre Negra",
     "jaJP": "黒い塔の鍵",
     "ptBR": "A Chave da Torre Negra",
-    "zhCN": "黑塔之钥",
+    "zhCN": "黑塔钥匙",
     "ruRU": "Ключ от Черной башни"
   },
   {
@@ -4943,7 +4943,7 @@
     "esMX": "Una Figurita de Jade",
     "jaJP": "翡翠の像",
     "ptBR": "Uma Estatueta de Jade",
-    "zhCN": "翠玉塑像",
+    "zhCN": "玉石雕像",
     "ruRU": "Нефритовая статуэтка"
   },
   {
@@ -4977,7 +4977,7 @@
     "esMX": "El Tomo de Lam Esen",
     "jaJP": "ラーム・エセンのトーム",
     "ptBR": "Tomo de Lam Esen",
-    "zhCN": "蓝伊森之书",
+    "zhCN": "兰姆·艾森之书",
     "ruRU": "Фолиант Лам Эсена"
   },
   {
@@ -4994,7 +4994,7 @@
     "esMX": "El Tomo de Lam Esen",
     "jaJP": "ラーム・エセンのトーム",
     "ptBR": "Tomo de Lam Esen",
-    "zhCN": "蓝伊森之书",
+    "zhCN": "兰姆·艾森之书",
     "ruRU": "Фолиант Лам Эсена"
   },
   {
@@ -5011,7 +5011,7 @@
     "esMX": "Cubo Horádrico",
     "jaJP": "ホラドリック・キューブ",
     "ptBR": "Cubo Horádrico",
-    "zhCN": "赫拉迪姆方块",
+    "zhCN": "赫拉迪姆魔盒",
     "ruRU": "Хорадримский куб"
   },
   {
@@ -5385,7 +5385,7 @@
     "esMX": "Cuervo",
     "jaJP": "カラス",
     "ptBR": "Corvo",
-    "zhCN": "掠鸦",
+    "zhCN": "渡鸦",
     "ruRU": "Ворон"
   },
   {
@@ -5402,7 +5402,7 @@
     "esMX": "Imp",
     "jaJP": "インプ",
     "ptBR": "Imp",
-    "zhCN": "小恶魔",
+    "zhCN": "顽魔",
     "ruRU": "Бес"
   },
   {
@@ -5419,7 +5419,7 @@
     "esMX": "Armagedón",
     "jaJP": "アルマゲドン",
     "ptBR": "Armagedom",
-    "zhCN": "末世",
+    "zhCN": "末日",
     "ruRU": "Армагеддон"
   },
   {
@@ -5436,7 +5436,7 @@
     "esMX": "Sierra",
     "jaJP": "ノコギリ",
     "ptBR": "Serra",
-    "zhCN": "之锯",
+    "zhCN": "利锯",
     "ruRU": "Пила"
   },
   {
@@ -5470,7 +5470,7 @@
     "esMX": "Visage",
     "jaJP": "ビサージュ",
     "ptBR": "Visagem",
-    "zhCN": "面容",
+    "zhCN": "面罩",
     "ruRU": "Лик"
   },
   {
@@ -5487,7 +5487,7 @@
     "esMX": "Cresta",
     "jaJP": "クレスト",
     "ptBR": "Coroa",
-    "zhCN": "饰章",
+    "zhCN": "头冠",
     "ruRU": "Гребень"
   },
   {
@@ -5504,7 +5504,7 @@
     "esMX": "Diadema",
     "jaJP": "サークレット",
     "ptBR": "Diadema",
-    "zhCN": "饰环",
+    "zhCN": "头环",
     "ruRU": "Венец"
   },
   {
@@ -5538,7 +5538,7 @@
     "esMX": "Capucha",
     "jaJP": "フード",
     "ptBR": "Capuz",
-    "zhCN": "兜帽",
+    "zhCN": "头罩",
     "ruRU": "Капюшон"
   },
   {
@@ -5555,7 +5555,7 @@
     "esMX": "Máscara",
     "jaJP": "マスク",
     "ptBR": "Máscara",
-    "zhCN": "面具",
+    "zhCN": "覆面甲",
     "ruRU": "Маска"
   },
   {
@@ -5572,7 +5572,7 @@
     "esMX": "Ceño",
     "jaJP": "ブロウ",
     "ptBR": "Sobrancelha",
-    "zhCN": "之额",
+    "zhCN": "护额",
     "ruRU": "Чело"
   },
   {
@@ -5589,7 +5589,7 @@
     "esMX": "Casco",
     "jaJP": "兜",
     "ptBR": "Capacete",
-    "zhCN": "头盔",
+    "zhCN": "战盔",
     "ruRU": "Каска"
   },
   {
@@ -5606,7 +5606,7 @@
     "esMX": "Visor",
     "jaJP": "バイザー",
     "ptBR": "Visor",
-    "zhCN": "护面",
+    "zhCN": "面甲",
     "ruRU": "Забрало"
   },
   {
@@ -5623,7 +5623,7 @@
     "esMX": "Capucha",
     "jaJP": "フード",
     "ptBR": "Capuz",
-    "zhCN": "风帽",
+    "zhCN": "兜帽",
     "ruRU": "Клобук"
   },
   {
@@ -5640,7 +5640,7 @@
     "esMX": "Esconder",
     "jaJP": "隠れる",
     "ptBR": "Esconder",
-    "zhCN": "毛皮",
+    "zhCN": "兽皮",
     "ruRU": "Шкура"
   },
   {
@@ -5657,7 +5657,7 @@
     "esMX": "Piel",
     "jaJP": "ペルト",
     "ptBR": "Pelagem",
-    "zhCN": "兽皮",
+    "zhCN": "毛皮",
     "ruRU": "Мех"
   },
   {
@@ -5691,7 +5691,7 @@
     "esMX": "Abrigo",
     "jaJP": "コート",
     "ptBR": "Casaco",
-    "zhCN": "外袍",
+    "zhCN": "外衣",
     "ruRU": "Кафтан"
   },
   {
@@ -5708,7 +5708,7 @@
     "esMX": "Envolver",
     "jaJP": "ラップ",
     "ptBR": "Envolver",
-    "zhCN": "裹护",
+    "zhCN": "罩衣",
     "ruRU": "Покров"
   },
   {
@@ -5725,7 +5725,7 @@
     "esMX": "Traje",
     "jaJP": "スーツ",
     "ptBR": "Conjunto",
-    "zhCN": "衣装",
+    "zhCN": "束衣",
     "ruRU": "Облачение"
   },
   {
@@ -5742,7 +5742,7 @@
     "esMX": "Capa",
     "jaJP": "クローク",
     "ptBR": "Capa",
-    "zhCN": "斗蓬",
+    "zhCN": "披风",
     "ruRU": "Плащ"
   },
   {
@@ -5759,7 +5759,7 @@
     "esMX": "Manto",
     "jaJP": "覆い",
     "ptBR": "Manto",
-    "zhCN": "罩衣",
+    "zhCN": "罩袍",
     "ruRU": "Саван"
   },
   {
@@ -5776,7 +5776,7 @@
     "esMX": "Jack",
     "jaJP": "ジャック",
     "ptBR": "Jack",
-    "zhCN": "水兵",
+    "zhCN": "夹克",
     "ruRU": "Куртка"
   },
   {
@@ -5793,7 +5793,7 @@
     "esMX": "Manto",
     "jaJP": "マントル",
     "ptBR": "Manto",
-    "zhCN": "披风",
+    "zhCN": "斗篷",
     "ruRU": "Мантия"
   },
   {
@@ -5827,7 +5827,7 @@
     "esMX": "Insignia",
     "jaJP": "バッジ",
     "ptBR": "Insígnia",
-    "zhCN": "徽章",
+    "zhCN": "纹章",
     "ruRU": "Знак"
   },
   {
@@ -5844,7 +5844,7 @@
     "esMX": "Roca",
     "jaJP": "岩",
     "ptBR": "Pedra",
-    "zhCN": "之岩",
+    "zhCN": "磐石",
     "ruRU": "Скала"
   },
   {
@@ -5861,7 +5861,7 @@
     "esMX": "Aegis",
     "jaJP": "エイジス",
     "ptBR": "Aegis",
-    "zhCN": "之御",
+    "zhCN": "壁垒",
     "ruRU": "Эгида"
   },
   {
@@ -5878,7 +5878,7 @@
     "esMX": "Guardia",
     "jaJP": "ウォード",
     "ptBR": "Proteção",
-    "zhCN": "守护",
+    "zhCN": "守御",
     "ruRU": "Оберег"
   },
   {
@@ -5895,7 +5895,7 @@
     "esMX": "Torre",
     "jaJP": "タワー",
     "ptBR": "Torre",
-    "zhCN": "之塔",
+    "zhCN": "塔盾",
     "ruRU": "Башня"
   },
   {
@@ -5912,7 +5912,7 @@
     "esMX": "Escudo",
     "jaJP": "シールド",
     "ptBR": "Escudo",
-    "zhCN": "之盾",
+    "zhCN": "盾牌",
     "ruRU": "Щит"
   },
   {
@@ -5929,7 +5929,7 @@
     "esMX": "Ala",
     "jaJP": "ウィング",
     "ptBR": "Asa",
-    "zhCN": "之翼",
+    "zhCN": "飞翼",
     "ruRU": "Крыло"
   },
   {
@@ -5946,7 +5946,7 @@
     "esMX": "Marca",
     "jaJP": "マーク",
     "ptBR": "Marca",
-    "zhCN": "标记",
+    "zhCN": "记号",
     "ruRU": "Метка"
   },
   {
@@ -5963,7 +5963,7 @@
     "esMX": "Emblema",
     "jaJP": "エンブレム",
     "ptBR": "Emblema",
-    "zhCN": "纹章",
+    "zhCN": "徽章",
     "ruRU": "Эмблема"
   },
   {
@@ -5980,7 +5980,7 @@
     "esMX": "Mano",
     "jaJP": "手",
     "ptBR": "Mão",
-    "zhCN": "手",
+    "zhCN": "之手",
     "ruRU": "Длань"
   },
   {
@@ -6014,7 +6014,7 @@
     "esMX": "Garra",
     "jaJP": "爪",
     "ptBR": "Garra",
-    "zhCN": "爪",
+    "zhCN": "利爪",
     "ruRU": "Коготь"
   },
   {
@@ -6031,7 +6031,7 @@
     "esMX": "Garras",
     "jaJP": "クランチス",
     "ptBR": "Garras",
-    "zhCN": "之握",
+    "zhCN": "之扼",
     "ruRU": "Тиски"
   },
   {
@@ -6048,7 +6048,7 @@
     "esMX": "Agarrar",
     "jaJP": "グリップ",
     "ptBR": "Agarre",
-    "zhCN": "抓握",
+    "zhCN": "紧握",
     "ruRU": "Хватка"
   },
   {
@@ -6065,7 +6065,7 @@
     "esMX": "Agarrar",
     "jaJP": "掴む",
     "ptBR": "Agarre",
-    "zhCN": "之握",
+    "zhCN": "掌握",
     "ruRU": "Захват"
   },
   {
@@ -6099,7 +6099,7 @@
     "esMX": "Tocar",
     "jaJP": "タッチ",
     "ptBR": "Toque",
-    "zhCN": "之触",
+    "zhCN": "触摸",
     "ruRU": "Касание"
   },
   {
@@ -6116,7 +6116,7 @@
     "esMX": "Dedo",
     "jaJP": "指",
     "ptBR": "Dedo",
-    "zhCN": "手指",
+    "zhCN": "护指",
     "ruRU": "Перст"
   },
   {
@@ -6133,7 +6133,7 @@
     "esMX": "nudillo",
     "jaJP": "ナックル",
     "ptBR": "Nocaute",
-    "zhCN": "指节",
+    "zhCN": "指拳",
     "ruRU": "Костяшка"
   },
   {
@@ -6150,7 +6150,7 @@
     "esMX": "Shank",
     "jaJP": "シャンク",
     "ptBR": "Faca",
-    "zhCN": "尖钻",
+    "zhCN": "护腿",
     "ruRU": "Голень"
   },
   {
@@ -6167,7 +6167,7 @@
     "esMX": "Espolón",
     "jaJP": "スパー",
     "ptBR": "Espora",
-    "zhCN": "驱刺",
+    "zhCN": "马刺靴",
     "ruRU": "Шпора"
   },
   {
@@ -6184,7 +6184,7 @@
     "esMX": "Pisada",
     "jaJP": "踏みつけ",
     "ptBR": "Pisoteio",
-    "zhCN": "步履",
+    "zhCN": "步行鞋",
     "ruRU": "Поступь"
   },
   {
@@ -6201,7 +6201,7 @@
     "esMX": "Acechador",
     "jaJP": "ストーカー",
     "ptBR": "Perseguidor",
-    "zhCN": "潜猎者",
+    "zhCN": "潜行靴",
     "ruRU": "Следопыт"
   },
   {
@@ -6218,7 +6218,7 @@
     "esMX": "Grebas",
     "jaJP": "グリーヴス",
     "ptBR": "Grevas",
-    "zhCN": "护腿",
+    "zhCN": "护胫",
     "ruRU": "Поножи"
   },
   {
@@ -6235,7 +6235,7 @@
     "esMX": "Blazer",
     "jaJP": "ブレイザー",
     "ptBR": "Blazer",
-    "zhCN": "炎光",
+    "zhCN": "拓荒靴",
     "ruRU": "Пламя"
   },
   {
@@ -6252,7 +6252,7 @@
     "esMX": "Clavos",
     "jaJP": "爪",
     "ptBR": "Unhas",
-    "zhCN": "尖钉",
+    "zhCN": "钉头鞋",
     "ruRU": "Когти"
   },
   {
@@ -6269,7 +6269,7 @@
     "esMX": "Pisotear",
     "jaJP": "踏みつけ",
     "ptBR": "Pisotear",
-    "zhCN": "蹂躏",
+    "zhCN": "登山鞋",
     "ruRU": "Топот"
   },
   {
@@ -6286,7 +6286,7 @@
     "esMX": "Zapatos de charol",
     "jaJP": "ブローグ",
     "ptBR": "Sapatos de Brogue",
-    "zhCN": "粗皮鞋",
+    "zhCN": "粗革皮鞋",
     "ruRU": "Башмаки"
   },
   {
@@ -6303,7 +6303,7 @@
     "esMX": "Rastreo",
     "jaJP": "トラック",
     "ptBR": "Rastrear",
-    "zhCN": "踪迹",
+    "zhCN": "足履",
     "ruRU": "След"
   },
   {
@@ -6337,7 +6337,7 @@
     "esMX": "Broche",
     "jaJP": "クラスプ",
     "ptBR": "Fecho",
-    "zhCN": "之扣",
+    "zhCN": "扣环",
     "ruRU": "Застежка"
   },
   {
@@ -6371,7 +6371,7 @@
     "esMX": "Arnés",
     "jaJP": "ハーネス",
     "ptBR": "Arnés",
-    "zhCN": "装束",
+    "zhCN": "束带",
     "ruRU": "Сбруя"
   },
   {
@@ -6388,7 +6388,7 @@
     "esMX": "Bloquear",
     "jaJP": "ロック",
     "ptBR": "Trancar",
-    "zhCN": "锁扣",
+    "zhCN": "扣锁",
     "ruRU": "Замок"
   },
   {
@@ -6405,7 +6405,7 @@
     "esMX": "Frontera",
     "jaJP": "フリンジ",
     "ptBR": "Franja",
-    "zhCN": "边饰",
+    "zhCN": "铰链",
     "ruRU": "Кайма"
   },
   {
@@ -6422,7 +6422,7 @@
     "esMX": "Enroscado",
     "jaJP": "巻きつき",
     "ptBR": "Enrolamento",
-    "zhCN": "绕卷",
+    "zhCN": "缠腰",
     "ruRU": "Обмотка"
   },
   {
@@ -6439,7 +6439,7 @@
     "esMX": "Cadena",
     "jaJP": "チェーン",
     "ptBR": "Corrente",
-    "zhCN": "之链",
+    "zhCN": "腰链",
     "ruRU": "Цепь"
   },
   {
@@ -6456,7 +6456,7 @@
     "esMX": "Látigo",
     "jaJP": "ラッシュ",
     "ptBR": "Chicote",
-    "zhCN": "鞭笞",
+    "zhCN": "腰绳",
     "ruRU": "Плеть"
   },
   {
@@ -6473,7 +6473,7 @@
     "esMX": "Cuerda",
     "jaJP": "コード",
     "ptBR": "Corda",
-    "zhCN": "捆绳",
+    "zhCN": "腰索",
     "ruRU": "Шнур"
   },
   {
@@ -6490,7 +6490,7 @@
     "esMX": "Nudo",
     "jaJP": "ノット",
     "ptBR": "Nó",
-    "zhCN": "之结",
+    "zhCN": "绳结",
     "ruRU": "Узел"
   },
   {
@@ -6507,7 +6507,7 @@
     "esMX": "Círculo",
     "jaJP": "サークル",
     "ptBR": "Círculo",
-    "zhCN": "之环",
+    "zhCN": "圆圈",
     "ruRU": "Круг"
   },
   {
@@ -6524,7 +6524,7 @@
     "esMX": "Bucle",
     "jaJP": "ループ",
     "ptBR": "Laço",
-    "zhCN": "之圈",
+    "zhCN": "环圈",
     "ruRU": "Петля"
   },
   {
@@ -6541,7 +6541,7 @@
     "esMX": "Ojo",
     "jaJP": "目",
     "ptBR": "Olho",
-    "zhCN": "之眼",
+    "zhCN": "法瞳",
     "ruRU": "Око"
   },
   {
@@ -6558,7 +6558,7 @@
     "esMX": "Girar",
     "jaJP": "ターン",
     "ptBR": "Virar",
-    "zhCN": "转回",
+    "zhCN": "腰环",
     "ruRU": "Виток"
   },
   {
@@ -6575,7 +6575,7 @@
     "esMX": "Espiral",
     "jaJP": "スパイラル",
     "ptBR": "Espiral",
-    "zhCN": "螺旋",
+    "zhCN": "螺环",
     "ruRU": "Спираль"
   },
   {
@@ -6592,7 +6592,7 @@
     "esMX": "Torsión",
     "jaJP": "コイル",
     "ptBR": "Bobina",
-    "zhCN": "盘绕",
+    "zhCN": "线圈",
     "ruRU": "Кольцо"
   },
   {
@@ -6609,7 +6609,7 @@
     "esMX": "Giro",
     "jaJP": "渦",
     "ptBR": "Giro",
-    "zhCN": "旋回",
+    "zhCN": "环带",
     "ruRU": "Круговорот"
   },
   {
@@ -6626,7 +6626,7 @@
     "esMX": "Banda",
     "jaJP": "バンド",
     "ptBR": "Banda",
-    "zhCN": "之箍",
+    "zhCN": "指环",
     "ruRU": "Обод"
   },
   {
@@ -6643,7 +6643,7 @@
     "esMX": "Remolino",
     "jaJP": "渦",
     "ptBR": "Redemoinho",
-    "zhCN": "旋螺",
+    "zhCN": "环盘",
     "ruRU": "Завиток"
   },
   {
@@ -6660,7 +6660,7 @@
     "esMX": "Talisman",
     "jaJP": "タリスマン",
     "ptBR": "Talismã",
-    "zhCN": "护符",
+    "zhCN": "护身符",
     "ruRU": "Талисман"
   },
   {
@@ -6694,7 +6694,7 @@
     "esMX": "Soga",
     "jaJP": "ロープ",
     "ptBR": "Laço",
-    "zhCN": "套索",
+    "zhCN": "绳套",
     "ruRU": "Удавка"
   },
   {
@@ -6745,7 +6745,7 @@
     "esMX": "Cuentas",
     "jaJP": "ビーズ",
     "ptBR": "Contas",
-    "zhCN": "串珠",
+    "zhCN": "念珠",
     "ruRU": "Бусы"
   },
   {
@@ -6762,7 +6762,7 @@
     "esMX": "Torc",
     "jaJP": "トルク",
     "ptBR": "Torcente",
-    "zhCN": "颈饰",
+    "zhCN": "颈圈",
     "ruRU": "Гривна"
   },
   {
@@ -6779,7 +6779,7 @@
     "esMX": "Gargantilla",
     "jaJP": "ゴルゲット",
     "ptBR": "Gorgette",
-    "zhCN": "颈甲",
+    "zhCN": "护颈",
     "ruRU": "Горжет"
   },
   {
@@ -6796,7 +6796,7 @@
     "esMX": "Madera",
     "jaJP": "木",
     "ptBR": "Madeira",
-    "zhCN": "之木",
+    "zhCN": "木头",
     "ruRU": "Древо"
   },
   {
@@ -6830,7 +6830,7 @@
     "esMX": "Maza",
     "jaJP": "鈍器",
     "ptBR": "Clava",
-    "zhCN": "棍棒",
+    "zhCN": "大头棒",
     "ruRU": "Дубина"
   },
   {
@@ -6847,7 +6847,7 @@
     "esMX": "Maza",
     "jaJP": "こん棒",
     "ptBR": "Clava",
-    "zhCN": "木槌",
+    "zhCN": "大棒",
     "ruRU": "Палица"
   },
   {
@@ -6915,7 +6915,7 @@
     "esMX": "Barra",
     "jaJP": "バー",
     "ptBR": "Barra",
-    "zhCN": "栅栏",
+    "zhCN": "木条",
     "ruRU": "Брус"
   },
   {
@@ -6932,7 +6932,7 @@
     "esMX": "Hacha",
     "jaJP": "切り裂き",
     "ptBR": "Corte",
-    "zhCN": "劈斩",
+    "zhCN": "劈砍",
     "ruRU": "Секач"
   },
   {
@@ -6949,7 +6949,7 @@
     "esMX": "Cayado",
     "jaJP": "クルック",
     "ptBR": "Cajado",
-    "zhCN": "弯钩",
+    "zhCN": "曲木",
     "ruRU": "Посох"
   },
   {
@@ -6966,7 +6966,7 @@
     "esMX": "Mar",
     "jaJP": "マール",
     "ptBR": "Mar",
-    "zhCN": "毁损",
+    "zhCN": "残害",
     "ruRU": "Порча"
   },
   {
@@ -6983,7 +6983,7 @@
     "esMX": "Concha",
     "jaJP": "シェル",
     "ptBR": "Concha",
-    "zhCN": "壳甲",
+    "zhCN": "之壳",
     "ruRU": "Панцирь"
   },
   {
@@ -7000,7 +7000,7 @@
     "esMX": "Estaca",
     "jaJP": "ステーク",
     "ptBR": "Estaca",
-    "zhCN": "桩棍",
+    "zhCN": "木棍",
     "ruRU": "Кол"
   },
   {
@@ -7034,7 +7034,7 @@
     "esMX": "Pálido",
     "jaJP": "ペイル",
     "ptBR": "Pálido",
-    "zhCN": "苍白",
+    "zhCN": "栅木",
     "ruRU": "Копье"
   },
   {
@@ -7051,7 +7051,7 @@
     "esMX": "Brida",
     "jaJP": "フランジ",
     "ptBR": "Flange",
-    "zhCN": "凸缘",
+    "zhCN": "棱甲",
     "ruRU": "Грань"
   },
   {
@@ -7068,7 +7068,7 @@
     "esMX": "Arsenal del Berserker",
     "jaJP": "バーサーカーの武器庫",
     "ptBR": "Arsenal do Berserker",
-    "zhCN": "狂战士的武装",
+    "zhCN": "狂战士的兵械",
     "ruRU": "Арсенал берсерка"
   },
   {
@@ -7102,7 +7102,7 @@
     "esMX": "Guardia",
     "jaJP": "ウォード",
     "ptBR": "Proteção",
-    "zhCN": "守护",
+    "zhCN": "防护",
     "ruRU": "Оберег"
   },
   {
@@ -7119,7 +7119,7 @@
     "esMX": "Diente",
     "jaJP": "歯",
     "ptBR": "Dente",
-    "zhCN": "之牙",
+    "zhCN": "尖牙",
     "ruRU": "Зуб"
   },
   {
@@ -7136,7 +7136,7 @@
     "esMX": "Orbe",
     "jaJP": "オーブ",
     "ptBR": "Orbe",
-    "zhCN": "法球",
+    "zhCN": "宝球",
     "ruRU": "Сфера"
   },
   {
@@ -7153,7 +7153,7 @@
     "esMX": "Regla",
     "jaJP": "ルール",
     "ptBR": "Regra",
-    "zhCN": "规则",
+    "zhCN": "统治",
     "ruRU": "Власть"
   },
   {
@@ -7170,7 +7170,7 @@
     "esMX": "Martillo de Cuervo",
     "jaJP": "クロウビル",
     "ptBR": "Cotovelo de Corvo",
-    "zhCN": "乌鸦锤",
+    "zhCN": "鸦嘴锄",
     "ruRU": "Вороний клюв"
   },
   {
@@ -7204,7 +7204,7 @@
     "esMX": "Mano",
     "jaJP": "手",
     "ptBR": "Mão",
-    "zhCN": "手",
+    "zhCN": "死手",
     "ruRU": "Рука"
   },
   {
@@ -7238,7 +7238,7 @@
     "esMX": "Señal",
     "jaJP": "サイン",
     "ptBR": "Sinal",
-    "zhCN": "符印",
+    "zhCN": "印记",
     "ruRU": "Знак"
   },
   {
@@ -7289,7 +7289,7 @@
     "esMX": "Garra",
     "jaJP": "爪",
     "ptBR": "Garra",
-    "zhCN": "爪",
+    "zhCN": "克爪",
     "ruRU": "Коготь"
   },
   {
@@ -7306,7 +7306,7 @@
     "esMX": "Manilla",
     "jaJP": "カフ",
     "ptBR": "Punho",
-    "zhCN": "袖铐",
+    "zhCN": "袖手套",
     "ruRU": "Наруч"
   },
   {
@@ -7323,7 +7323,7 @@
     "esMX": "Varita",
     "jaJP": "ロッド",
     "ptBR": "Cajado",
-    "zhCN": "节杖",
+    "zhCN": "小杖",
     "ruRU": "Жезл"
   },
   {
@@ -7340,7 +7340,7 @@
     "esMX": "Malla",
     "jaJP": "メッシュ",
     "ptBR": "Malha",
-    "zhCN": "网衣",
+    "zhCN": "札甲",
     "ruRU": "Плетение"
   },
   {
@@ -7357,7 +7357,7 @@
     "esMX": "Columna",
     "jaJP": "脊椎",
     "ptBR": "Espinha",
-    "zhCN": "脊柱",
+    "zhCN": "支柱",
     "ruRU": "Хребет"
   },
   {
@@ -7374,7 +7374,7 @@
     "esMX": "Refugio",
     "jaJP": "シェルター",
     "ptBR": "Abrigo",
-    "zhCN": "庇护",
+    "zhCN": "遮蔽",
     "ruRU": "Убежище"
   },
   {
@@ -7408,7 +7408,7 @@
     "esMX": "Cota de Malla",
     "jaJP": "ハウバーク",
     "ptBR": "Hauberk",
-    "zhCN": "锁子甲",
+    "zhCN": "半身甲",
     "ruRU": "Хауберк"
   },
   {
@@ -7425,7 +7425,7 @@
     "esMX": "Guardia",
     "jaJP": "ガード",
     "ptBR": "Guarda",
-    "zhCN": "守卫",
+    "zhCN": "之御",
     "ruRU": "Страж"
   },
   {
@@ -7459,7 +7459,7 @@
     "esMX": "Hacha",
     "jaJP": "ハチェット",
     "ptBR": "Machadinha",
-    "zhCN": "斧头",
+    "zhCN": "小斧",
     "ruRU": "Топорик"
   },
   {
@@ -7476,7 +7476,7 @@
     "esMX": "Tocar",
     "jaJP": "タッチ",
     "ptBR": "Toque",
-    "zhCN": "触碰",
+    "zhCN": "死触",
     "ruRU": "Касание"
   },
   {
@@ -7510,7 +7510,7 @@
     "esMX": "Cabeza",
     "jaJP": "頭部",
     "ptBR": "Cabeça",
-    "zhCN": "头部",
+    "zhCN": "头",
     "ruRU": "Голова"
   },
   {
@@ -7527,7 +7527,7 @@
     "esMX": "Cuernos",
     "jaJP": "角",
     "ptBR": "Chifres",
-    "zhCN": "角",
+    "zhCN": "牛角",
     "ruRU": "Рога"
   },
   {
@@ -7544,7 +7544,7 @@
     "esMX": "Trampa",
     "jaJP": "スネア",
     "ptBR": "Armadilha",
-    "zhCN": "束缚",
+    "zhCN": "陷阱",
     "ruRU": "Силок"
   },
   {
@@ -7595,7 +7595,7 @@
     "esMX": "El Diente Roto",
     "jaJP": "ザ・グナッシャー",
     "ptBR": "O Dente Afiado",
-    "zhCN": "噬咬者",
+    "zhCN": "外壳撕咬",
     "ruRU": "Зубодробилка"
   },
   {
@@ -7612,7 +7612,7 @@
     "esMX": "Deathspade",
     "jaJP": "デススペード",
     "ptBR": "Deathspade",
-    "zhCN": "死亡之铲",
+    "zhCN": "死亡黑桃",
     "ruRU": "Лопата смерти"
   },
   {
@@ -7629,7 +7629,7 @@
     "esMX": "Hueso de Hoja",
     "jaJP": "ブレードボーン",
     "ptBR": "Bladebone",
-    "zhCN": "肩胛骨",
+    "zhCN": "刃骨",
     "ruRU": "Костяной клинок"
   },
   {
@@ -7646,7 +7646,7 @@
     "esMX": "Divisor de Cráneos",
     "jaJP": "スカルスプリッター",
     "ptBR": "Divisor de Crânios",
-    "zhCN": "劈颅斧",
+    "zhCN": "凿颅者",
     "ruRU": "Череполом"
   },
   {
@@ -7663,7 +7663,7 @@
     "esMX": "Rasguño",
     "jaJP": "レイクスカー",
     "ptBR": "Rasga-Carne",
-    "zhCN": "耙痕",
+    "zhCN": "钯肉斧",
     "ruRU": "Когтистый шрам"
   },
   {
@@ -7697,7 +7697,7 @@
     "esMX": "Pala de la Muerte",
     "jaJP": "ゴアシャベル",
     "ptBR": "Goreshovel",
-    "zhCN": "血锹",
+    "zhCN": "铲肉斧",
     "ruRU": "Кровавая лопата"
   },
   {
@@ -7731,7 +7731,7 @@
     "esMX": "Cerebrocorte",
     "jaJP": "ブレインヒュー",
     "ptBR": "Cortador de Cérebros",
-    "zhCN": "劈脑",
+    "zhCN": "劈颅者",
     "ruRU": "Мозгорез"
   },
   {
@@ -7782,7 +7782,7 @@
     "esMX": "Torbellino",
     "jaJP": "メイルストローム",
     "ptBR": "Maremoto",
-    "zhCN": "漩涡",
+    "zhCN": "漩涡之力",
     "ruRU": "Водоворот"
   },
   {
@@ -7799,7 +7799,7 @@
     "esMX": "Gravencolumna",
     "jaJP": "グレイブンスパイン",
     "ptBR": "Espinha de Graven",
-    "zhCN": "墓穴之脊",
+    "zhCN": "支柱雕塑",
     "ruRU": "Могильный хребет"
   },
   {
@@ -7816,7 +7816,7 @@
     "esMX": "Lamento de Ume",
     "jaJP": "ウメの嘆き",
     "ptBR": "Lamento de Ume",
-    "zhCN": "梅花叹",
+    "zhCN": "婴灵的哀歌",
     "ruRU": "Плач Уме"
   },
   {
@@ -7833,7 +7833,7 @@
     "esMX": "Felloak",
     "jaJP": "フェローク",
     "ptBR": "Felloak",
-    "zhCN": "魔橡树",
+    "zhCN": "凶猛橡木",
     "ruRU": "Погибельный дуб"
   },
   {
@@ -7867,7 +7867,7 @@
     "esMX": "Mango Oxidado",
     "jaJP": "サビの取っ手",
     "ptBR": "Punho de Ferrugem",
-    "zhCN": "锈蚀把手",
+    "zhCN": "腐锈权柄",
     "ruRU": "Ржавая рукоять"
   },
   {
@@ -7884,7 +7884,7 @@
     "esMX": "Ojo de Tormenta",
     "jaJP": "ストームアイ",
     "ptBR": "Olho da Tempestade",
-    "zhCN": "暴风眼",
+    "zhCN": "风暴之眼",
     "ruRU": "Око бури"
   },
   {
@@ -7901,7 +7901,7 @@
     "esMX": "Clavo Robusto",
     "jaJP": "ストウトネイル",
     "ptBR": "Stoutnail",
-    "zhCN": "特粗铁钉",
+    "zhCN": "坚硬钉爪",
     "ruRU": "Толстый гвоздь"
   },
   {
@@ -7918,7 +7918,7 @@
     "esMX": "Crushflange",
     "jaJP": "クラッシュフランジ",
     "ptBR": "Crushflange",
-    "zhCN": "碎击钉锤",
+    "zhCN": "四叶破甲锤",
     "ruRU": "Сокрушительный пернач"
   },
   {
@@ -7935,7 +7935,7 @@
     "esMX": "Sangre Ascendente",
     "jaJP": "ブラッドライズ",
     "ptBR": "Sangue Ascendente",
-    "zhCN": "血升",
+    "zhCN": "赤色飞星",
     "ruRU": "Кровавый рассвет"
   },
   {
@@ -7952,7 +7952,7 @@
     "esMX": "El Tan Do Li Ga del General",
     "jaJP": "将軍のタン・ド・リ・ガ",
     "ptBR": "O Tan Do Li Ga do General",
-    "zhCN": "将军的连枷",
+    "zhCN": "将军的短连枷",
     "ruRU": "Генеральский Тан До Ли Га"
   },
   {
@@ -8003,7 +8003,7 @@
     "esMX": "Martillo de Acero",
     "jaJP": "スティールドライバー",
     "ptBR": "Martelo de Aço",
-    "zhCN": "打钢锤",
+    "zhCN": "钢榔头",
     "ruRU": "Сталебой"
   },
   {
@@ -8020,7 +8020,7 @@
     "esMX": "Rixot's Keen",
     "jaJP": "リクソットの鋭さ",
     "ptBR": "Rixot's Keen",
-    "zhCN": "瑞克塞斯的利刃",
+    "zhCN": "瑞克撒特的挽歌",
     "ruRU": "Клинок Риксота"
   },
   {
@@ -8037,7 +8037,7 @@
     "esMX": "Cresciente de Sangre",
     "jaJP": "ブラッドクレセント",
     "ptBR": "Crescente de Sangue",
-    "zhCN": "血红新月",
+    "zhCN": "赤色新月",
     "ruRU": "Кровавый полумесяц"
   },
   {
@@ -8054,7 +8054,7 @@
     "esMX": "Pincho de Krintiz",
     "jaJP": "クリンティズの串刺し",
     "ptBR": "Espeto de Krintiz",
-    "zhCN": "克里维兹的肉叉",
+    "zhCN": "克林茨的肉叉",
     "ruRU": "Вертел Кринтиза"
   },
   {
@@ -8071,7 +8071,7 @@
     "esMX": "Gleamscythe",
     "jaJP": "グリームサイズ",
     "ptBR": "Gleamscythe",
-    "zhCN": "闪耀镰刀",
+    "zhCN": "寒光镰刀",
     "ruRU": "Сияющая коса"
   },
   {
@@ -8088,7 +8088,7 @@
     "esMX": "El filo de Griswold",
     "jaJP": "グリズウォルドの刃",
     "ptBR": "Borda de Griswold",
-    "zhCN": "格里斯瓦德之刃",
+    "zhCN": "格里斯沃尔德之锋",
     "ruRU": "Лезвие Гризвольда"
   },
   {
@@ -8122,7 +8122,7 @@
     "esMX": "Punto de Culwen",
     "jaJP": "カルウェンの尖峰",
     "ptBR": "Ponto de Culwen",
-    "zhCN": "库尔温的尖刃",
+    "zhCN": "库文之刺",
     "ruRU": "Острие Калвена"
   },
   {
@@ -8156,7 +8156,7 @@
     "esMX": "Desgarrar el alma",
     "jaJP": "ソウルフレイ",
     "ptBR": "Desgosto da Alma",
-    "zhCN": "剥魂",
+    "zhCN": "剥魂者",
     "ruRU": "Живодер душ"
   },
   {
@@ -8173,7 +8173,7 @@
     "esMX": "Punzón de Kinemil",
     "jaJP": "キネミルの針",
     "ptBR": "Kinemil's Awl",
-    "zhCN": "金麦尔的钻锥",
+    "zhCN": "金麦尔的锥子",
     "ruRU": "Шило Кинемила"
   },
   {
@@ -8207,7 +8207,7 @@
     "esMX": "Sierra de corte",
     "jaJP": "リップソー",
     "ptBR": "Serra de Corte",
-    "zhCN": "齿锯",
+    "zhCN": "碎肉锯",
     "ruRU": "Потрошитель"
   },
   {
@@ -8224,7 +8224,7 @@
     "esMX": "El Patriarca",
     "jaJP": "大族長",
     "ptBR": "O Patriarca",
-    "zhCN": "尊父",
+    "zhCN": "大族长",
     "ruRU": "Патриарх"
   },
   {
@@ -8275,7 +8275,7 @@
     "esMX": "El Jade Tan Do",
     "jaJP": "翡翠のタン・ド",
     "ptBR": "O Jade Tan Do",
-    "zhCN": "玉匕",
+    "zhCN": "玉尖刀",
     "ruRU": "Нефритовый Тан До"
   },
   {
@@ -8292,7 +8292,7 @@
     "esMX": "Fragmento Espectral",
     "jaJP": "スペクトラル シャード",
     "ptBR": "Fragmento Espectral",
-    "zhCN": "虹彩裂片",
+    "zhCN": "彩虹碎片",
     "ruRU": "Призрачный осколок"
   },
   {
@@ -8326,7 +8326,7 @@
     "esMX": "Razortine",
     "jaJP": "レイザーティン",
     "ptBR": "Razortine",
-    "zhCN": "剃刀叉",
+    "zhCN": "剃刀尖齿",
     "ruRU": "Острый зубец"
   },
   {
@@ -8343,7 +8343,7 @@
     "esMX": "Ladrón de Sangre",
     "jaJP": "ブラッドシーフ",
     "ptBR": "Ladrão de Sangue",
-    "zhCN": "血贼",
+    "zhCN": "精华搬运者",
     "ruRU": "Кровокрад"
   },
   {
@@ -8360,7 +8360,7 @@
     "esMX": "Lanza de Yaggai",
     "jaJP": "ヤガイの槍",
     "ptBR": "Lança de Yaggai",
-    "zhCN": "雅该长矛",
+    "zhCN": "亚盖长枪",
     "ruRU": "Копье Яггая"
   },
   {
@@ -8377,7 +8377,7 @@
     "esMX": "El Tannr Gorerod",
     "jaJP": "ザ・タナール・ゴレロッド",
     "ptBR": "A Vara Gorerod de Tannr",
-    "zhCN": "坦纳血杖",
+    "zhCN": "皮匠的刺枪",
     "ruRU": "Кровавый жезл Таннра"
   },
   {
@@ -8394,7 +8394,7 @@
     "esMX": "Hacha de Dimoak",
     "jaJP": "ディモアクの斧",
     "ptBR": "Dimoak's Hew",
-    "zhCN": "迪马克的砍刀",
+    "zhCN": "迪马克的劈斧",
     "ruRU": "Секач Димоака"
   },
   {
@@ -8411,7 +8411,7 @@
     "esMX": "Steelgoad",
     "jaJP": "スティールゴード",
     "ptBR": "Steelgoad",
-    "zhCN": "铁刺棒",
+    "zhCN": "钢刺棒",
     "ruRU": "Стальное острие"
   },
   {
@@ -8428,7 +8428,7 @@
     "esMX": "Cosecha de Almas",
     "jaJP": "ソウルハーベスト",
     "ptBR": "Colheita de Almas",
-    "zhCN": "灵魂收割者",
+    "zhCN": "收魂者",
     "ruRU": "Жатва душ"
   },
   {
@@ -8445,7 +8445,7 @@
     "esMX": "La Rama de Batalla",
     "jaJP": "バトルブランチ",
     "ptBR": "A Ramificação de Batalha",
-    "zhCN": "战斗枝桠",
+    "zhCN": "突围者",
     "ruRU": "Боевая ветвь"
   },
   {
@@ -8462,7 +8462,7 @@
     "esMX": "Woestave",
     "jaJP": "ウエスタヴェ",
     "ptBR": "Woestave",
-    "zhCN": "悲哀护杖",
+    "zhCN": "降灾长戟",
     "ruRU": "Посох скорби"
   },
   {
@@ -8479,7 +8479,7 @@
     "esMX": "El Segador Grimorio",
     "jaJP": "死神",
     "ptBR": "O Ceifador",
-    "zhCN": "狰狞夺魂者",
+    "zhCN": "恐怖收割者",
     "ruRU": "Мрачный жнец"
   },
   {
@@ -8530,7 +8530,7 @@
     "esMX": "Aguja de Lazarus",
     "jaJP": "ラザラスの尖塔",
     "ptBR": "Pico de Lázaro",
-    "zhCN": "拉撒雷兹之杖",
+    "zhCN": "拉扎鲁斯的螺旋杖",
     "ruRU": "Шпиль Лазаря"
   },
   {
@@ -8547,7 +8547,7 @@
     "esMX": "La Salamandra",
     "jaJP": "サラマンダー",
     "ptBR": "A Salamandra",
-    "zhCN": "火精灵",
+    "zhCN": "沙罗曼",
     "ruRU": "Саламандра"
   },
   {
@@ -8564,7 +8564,7 @@
     "esMX": "El Jang Bong de Hierro",
     "jaJP": "アイアンジャンボン",
     "ptBR": "O Jang Bong de Ferro",
-    "zhCN": "铁长棒",
+    "zhCN": "铁长棍",
     "ruRU": "Железный Чан Бон"
   },
   {
@@ -8581,7 +8581,7 @@
     "esMX": "Pluma Ojo",
     "jaJP": "プラックアイ",
     "ptBR": "Pluckeye",
-    "zhCN": "夺人目",
+    "zhCN": "剜眼",
     "ruRU": "Вырвиглаз"
   },
   {
@@ -8598,7 +8598,7 @@
     "esMX": "Cuerda Marchita",
     "jaJP": "ウィザーストリング",
     "ptBR": "Corda do Apodrecimento",
-    "zhCN": "凋萎之弦",
+    "zhCN": "凋零之击",
     "ruRU": "Иссушающая тетива"
   },
   {
@@ -8615,7 +8615,7 @@
     "esMX": "Garra de Cuervo",
     "jaJP": "レイヴンクロー",
     "ptBR": "Garra de Corvo",
-    "zhCN": "掠鸦之爪",
+    "zhCN": "赤鸦之爪",
     "ruRU": "Вороний коготь"
   },
   {
@@ -8632,7 +8632,7 @@
     "esMX": "Arco de la Pícara",
     "jaJP": "ローグの弓",
     "ptBR": "Arco da Ladra",
-    "zhCN": "侠盗之弓",
+    "zhCN": "游猎之弓",
     "ruRU": "Лук разбойницы"
   },
   {
@@ -8649,7 +8649,7 @@
     "esMX": "Golpe de Tormenta",
     "jaJP": "ストームストライク",
     "ptBR": "Golpe Tempestuoso",
-    "zhCN": "暴风之击",
+    "zhCN": "风暴之击",
     "ruRU": "Удар бури"
   },
   {
@@ -8666,7 +8666,7 @@
     "esMX": "Wizendraw",
     "jaJP": "ウィゼンドロー",
     "ptBR": "Wizendraw",
-    "zhCN": "凋谢弓弦",
+    "zhCN": "凋零劲弦",
     "ruRU": "Иссохшая тетива"
   },
   {
@@ -8683,7 +8683,7 @@
     "esMX": "Aplauso del Infierno",
     "jaJP": "ヘルクラップ",
     "ptBR": "Hellclap",
-    "zhCN": "地狱轰鸣",
+    "zhCN": "地狱飞啸",
     "ruRU": "Адский раскат"
   },
   {
@@ -8700,7 +8700,7 @@
     "esMX": "Blastbark",
     "jaJP": "ブラストバーク",
     "ptBR": "Blastbark",
-    "zhCN": "爆裂咆哮",
+    "zhCN": "爆裂喧嚣",
     "ruRU": "Взрывная кора"
   },
   {
@@ -8717,7 +8717,7 @@
     "esMX": "Leadcrow",
     "jaJP": "リードクロー",
     "ptBR": "Leadcrow",
-    "zhCN": "铅乌鸦",
+    "zhCN": "铅鸦",
     "ruRU": "Свинцовый ворон"
   },
   {
@@ -8734,7 +8734,7 @@
     "esMX": "Ichorsting",
     "jaJP": "イコースティング",
     "ptBR": "Ichorsting",
-    "zhCN": "脓毒之刺",
+    "zhCN": "灵液之刺",
     "ruRU": "Гнойное жало"
   },
   {
@@ -8751,7 +8751,7 @@
     "esMX": "Hellcast",
     "jaJP": "ヘルキャスト",
     "ptBR": "Hellcast",
-    "zhCN": "地狱掷弩",
+    "zhCN": "狱火投手",
     "ruRU": "Адский выстрел"
   },
   {
@@ -8768,7 +8768,7 @@
     "esMX": "Doomslinger",
     "jaJP": "運命の弾丸",
     "ptBR": "Doomslinger",
-    "zhCN": "毁灭投索",
+    "zhCN": "末日投手",
     "ruRU": "Вестник рока"
   },
   {
@@ -8785,7 +8785,7 @@
     "esMX": "El Bonete de Biggin",
     "jaJP": "ビギンズのボネット",
     "ptBR": "Chapéu do Biggin",
-    "zhCN": "毕格因的软帽",
+    "zhCN": "幼童软帽",
     "ruRU": "Чепец Биггина"
   },
   {
@@ -8802,7 +8802,7 @@
     "esMX": "Tarnhelm",
     "jaJP": "ターネルム",
     "ptBR": "Tarnhelm",
-    "zhCN": "塔因头盔",
+    "zhCN": "塔恩之盔",
     "ruRU": "Шлем-невидимка"
   },
   {
@@ -8819,7 +8819,7 @@
     "esMX": "Coifa de la Gloria",
     "jaJP": "栄光のコイフ",
     "ptBR": "Coifa da Glória",
-    "zhCN": "光荣罩盔",
+    "zhCN": "荣光锁帽",
     "ruRU": "Шлем славы"
   },
   {
@@ -8836,7 +8836,7 @@
     "esMX": "Duskdeep",
     "jaJP": "ダスクディープ",
     "ptBR": "Duskdeep",
-    "zhCN": "黄昏深处",
+    "zhCN": "黄昏薄暮",
     "ruRU": "Сумеречная глубь"
   },
   {
@@ -8853,7 +8853,7 @@
     "esMX": "Cráneo de Gusano",
     "jaJP": "ワームスカル",
     "ptBR": "Caveira de Verme",
-    "zhCN": "蠕虫头骨",
+    "zhCN": "蛆虫头骨",
     "ruRU": "Червивый череп"
   },
   {
@@ -8887,7 +8887,7 @@
     "esMX": "Corona de los No Muertos",
     "jaJP": "アンデッドクラウン",
     "ptBR": "Coroa dos Mortos-Vivos",
-    "zhCN": "不死皇冠",
+    "zhCN": "不死王冠",
     "ruRU": "Корона нежити"
   },
   {
@@ -8904,7 +8904,7 @@
     "esMX": "La Cara del Horror",
     "jaJP": "恐怖の顔",
     "ptBR": "A Face do Horror",
-    "zhCN": "恐惧之脸",
+    "zhCN": "恐惧面容",
     "ruRU": "Лик ужаса"
   },
   {
@@ -8921,7 +8921,7 @@
     "esMX": "Greyform",
     "jaJP": "グレイフォーム",
     "ptBR": "Greyform",
-    "zhCN": "灰暮之形",
+    "zhCN": "灰影",
     "ruRU": "Серая форма"
   },
   {
@@ -8938,7 +8938,7 @@
     "esMX": "La Forma de Blinkbat",
     "jaJP": "ブリンクバットの形",
     "ptBR": "Forma de Blinkbat",
-    "zhCN": "闪蝠之躯",
+    "zhCN": "火蝠之影",
     "ruRU": "Облик нетопыря"
   },
   {
@@ -8972,7 +8972,7 @@
     "esMX": "Twitchthroe",
     "jaJP": "ツイッチスロウ",
     "ptBR": "Twitchthroe",
-    "zhCN": "抽动挣扎",
+    "zhCN": "抽动的挣扎",
     "ruRU": "Судорога"
   },
   {
@@ -8989,7 +8989,7 @@
     "esMX": "Brillo Oscuro",
     "jaJP": "ダークグロウ",
     "ptBR": "Brilho Sombrio",
-    "zhCN": "暗光",
+    "zhCN": "黑暗幽光",
     "ruRU": "Темное сияние"
   },
   {
@@ -9006,7 +9006,7 @@
     "esMX": "Hawkmail",
     "jaJP": "ホークメール",
     "ptBR": "Hawkmail",
-    "zhCN": "鹰甲",
+    "zhCN": "雄鹰甲",
     "ruRU": "Ястребиная кольчуга"
   },
   {
@@ -9023,7 +9023,7 @@
     "esMX": "Cota Chispeante",
     "jaJP": "スパーキング メイル",
     "ptBR": "Cota de Faísca",
-    "zhCN": "电光之甲",
+    "zhCN": "电光锁甲",
     "ruRU": "Искрящаяся кольчуга"
   },
   {
@@ -9040,7 +9040,7 @@
     "esMX": "Veneno Guardián",
     "jaJP": "ベノム・ウォード",
     "ptBR": "Veneno Guardião",
-    "zhCN": "毒之守御",
+    "zhCN": "毒液禁区",
     "ruRU": "Защита от яда"
   },
   {
@@ -9057,7 +9057,7 @@
     "esMX": "Iceblink",
     "jaJP": "アイスブリンク",
     "ptBR": "Iceblink",
-    "zhCN": "冰晶",
+    "zhCN": "闪耀冰晶",
     "ruRU": "Ледяной отблеск"
   },
   {
@@ -9074,7 +9074,7 @@
     "esMX": "Huesoflesh",
     "jaJP": "ボーンフレッシュ",
     "ptBR": "Carne de Osso",
-    "zhCN": "骨肉",
+    "zhCN": "骨肉分离",
     "ruRU": "Костяная плоть"
   },
   {
@@ -9091,7 +9091,7 @@
     "esMX": "Rockfleece",
     "jaJP": "ロックフリース",
     "ptBR": "Fleece de Rocha",
-    "zhCN": "石羊毛",
+    "zhCN": "石中毛",
     "ruRU": "Каменное руно"
   },
   {
@@ -9108,7 +9108,7 @@
     "esMX": "Rattlecage",
     "jaJP": "ラトルケージ",
     "ptBR": "Roupão de Ossos",
-    "zhCN": "震骨",
+    "zhCN": "作响之笼",
     "ruRU": "Гремящая клетка"
   },
   {
@@ -9142,7 +9142,7 @@
     "esMX": "Sedas del Victorioso",
     "jaJP": "勝者のシルク",
     "ptBR": "Seda do Vencedor",
-    "zhCN": "胜利者的丝绸",
+    "zhCN": "胜者的丝绸",
     "ruRU": "Шелка победителя"
   },
   {
@@ -9159,7 +9159,7 @@
     "esMX": "Atuendo Celestial",
     "jaJP": "天の衣",
     "ptBR": "Vestimenta Celestial",
-    "zhCN": "天堂装束",
+    "zhCN": "天界圣衣",
     "ruRU": "Небесное облачение"
   },
   {
@@ -9193,7 +9193,7 @@
     "esMX": "Disco Umbral",
     "jaJP": "影の円盤",
     "ptBR": "Disco Umbral",
-    "zhCN": "阴影圆盘",
+    "zhCN": "太阳黑轮",
     "ruRU": "Теневой диск"
   },
   {
@@ -9210,7 +9210,7 @@
     "esMX": "Stormguild",
     "jaJP": "ストームギルド",
     "ptBR": "Guilda da Tempestade",
-    "zhCN": "风暴同盟",
+    "zhCN": "风暴行会",
     "ruRU": "Грозовая гильдия"
   },
   {
@@ -9227,7 +9227,7 @@
     "esMX": "Muro de los Sin Ojos",
     "jaJP": "目のない者の壁",
     "ptBR": "Muralha dos Sem Olhos",
-    "zhCN": "无眼者之墙",
+    "zhCN": "无眼之墙",
     "ruRU": "Стена безглазых"
   },
   {
@@ -9244,7 +9244,7 @@
     "esMX": "Swordback Hold",
     "jaJP": "ソードバックホールド",
     "ptBR": "Swordback Hold",
-    "zhCN": "剑棘之盾",
+    "zhCN": "剑背之架",
     "ruRU": "Зубчатый щит"
   },
   {
@@ -9261,7 +9261,7 @@
     "esMX": "Choque de Acero",
     "jaJP": "スティールクラッシュ",
     "ptBR": "Steelclash",
-    "zhCN": "钢铁冲击",
+    "zhCN": "响钢",
     "ruRU": "Стальной звон"
   },
   {
@@ -9278,7 +9278,7 @@
     "esMX": "Bverrit Keep",
     "jaJP": "バヴェリット・キープ",
     "ptBR": "Bverrit Keep",
-    "zhCN": "布雷维特要塞",
+    "zhCN": "贝弗提的壁垒",
     "ruRU": "Оплот Бверрита"
   },
   {
@@ -9295,7 +9295,7 @@
     "esMX": "La Guardia",
     "jaJP": "ザ・ウォード",
     "ptBR": "A Proteção",
-    "zhCN": "庇护结界",
+    "zhCN": "御敌",
     "ruRU": "Оберег"
   },
   {
@@ -9312,7 +9312,7 @@
     "esMX": "La Mano de Broc",
     "jaJP": "ブロックの手",
     "ptBR": "A Mão de Broc",
-    "zhCN": "柏克之手",
+    "zhCN": "布洛克之手",
     "ruRU": "Длань Брока"
   },
   {
@@ -9329,7 +9329,7 @@
     "esMX": "Puño de Sangre",
     "jaJP": "ブラッドフィスト",
     "ptBR": "Punho de Sangue",
-    "zhCN": "血拳",
+    "zhCN": "战损拳套",
     "ruRU": "Кровавый кулак"
   },
   {
@@ -9346,7 +9346,7 @@
     "esMX": "Guardias de Oportunidad",
     "jaJP": "チャンスガード",
     "ptBR": "Guardiões da Sorte",
-    "zhCN": "运气守护",
+    "zhCN": "吉运守护",
     "ruRU": "Стражи удачи"
   },
   {
@@ -9380,7 +9380,7 @@
     "esMX": "Frostburn",
     "jaJP": "フロストバーン",
     "ptBR": "Frostburn",
-    "zhCN": "霜燃",
+    "zhCN": "霜灼",
     "ruRU": "Морозный ожог"
   },
   {
@@ -9397,7 +9397,7 @@
     "esMX": "Hotspur",
     "jaJP": "ホットスパー",
     "ptBR": "Hotspur",
-    "zhCN": "热靴刺",
+    "zhCN": "热刺靴",
     "ruRU": "Горячие шпоры"
   },
   {
@@ -9414,7 +9414,7 @@
     "esMX": "Gorefoot",
     "jaJP": "ゴアフット",
     "ptBR": "Gorefoot",
-    "zhCN": "血腥之足",
+    "zhCN": "鏖战裹脚",
     "ruRU": "Кровавая пята"
   },
   {
@@ -9431,7 +9431,7 @@
     "esMX": "Tacos de Cthon",
     "jaJP": "クトンの足跡",
     "ptBR": "Passos de Cthon",
-    "zhCN": "凯松的足靴",
+    "zhCN": "克索恩的征途",
     "ruRU": "Поступь Ктона"
   },
   {
@@ -9448,7 +9448,7 @@
     "esMX": "Dedos de Goblin",
     "jaJP": "ゴブリンのつま先",
     "ptBR": "Dedão de Goblin",
-    "zhCN": "哥布林脚趾",
+    "zhCN": "哥布林之趾",
     "ruRU": "Гоблинский носок"
   },
   {
@@ -9465,7 +9465,7 @@
     "esMX": "Tearhaunch",
     "jaJP": "ティアハンチ",
     "ptBR": "Tearhaunch",
-    "zhCN": "撕裂之腿",
+    "zhCN": "刺股靴",
     "ruRU": "Рваные поножи"
   },
   {
@@ -9499,7 +9499,7 @@
     "esMX": "Cinturón de Serpiente",
     "jaJP": "スネークコード",
     "ptBR": "Corda de Serpente",
-    "zhCN": "蛇索",
+    "zhCN": "蛇皮索",
     "ruRU": "Змеиный шнур"
   },
   {
@@ -9533,7 +9533,7 @@
     "esMX": "Goldwrap",
     "jaJP": "ゴールドラップ",
     "ptBR": "Goldwrap",
-    "zhCN": "黄金裹腰",
+    "zhCN": "金织带",
     "ruRU": "Золотой пояс"
   },
   {
@@ -9550,7 +9550,7 @@
     "esMX": "Cinturón de Hoja",
     "jaJP": "ブレイドバックル",
     "ptBR": "Cinto da Lâmina",
-    "zhCN": "刀锋扣带",
+    "zhCN": "刀刃腰扣",
     "ruRU": "Клинковая пряжка"
   },
   {
@@ -9567,7 +9567,7 @@
     "esMX": "Relicario de Nokozan",
     "jaJP": "ノコザンの遺物",
     "ptBR": "Relíquia Nokozan",
-    "zhCN": "诺科蓝遗物",
+    "zhCN": "诺克兰的遗物",
     "ruRU": "Реликвия Нокозана"
   },
   {
@@ -9584,7 +9584,7 @@
     "esMX": "El Ojo de Etlich",
     "jaJP": "エトリックの目",
     "ptBR": "O Olho de Etlich",
-    "zhCN": "艾利曲之眼",
+    "zhCN": "艾利奇之眼",
     "ruRU": "Око Этлиха"
   },
   {
@@ -9601,7 +9601,7 @@
     "esMX": "El Curio Mahim-Oak",
     "jaJP": "マヒム・オークの好奇心",
     "ptBR": "O Curio Mahim-Oak",
-    "zhCN": "玛哈姆橡木古董",
+    "zhCN": "马哈姆橡木珍品",
     "ruRU": "Диковинка Махим-Оук"
   },
   {
@@ -9618,7 +9618,7 @@
     "esMX": "Anillo de Nagel",
     "jaJP": "ナゲルリング",
     "ptBR": "Nagelring",
-    "zhCN": "拿各的戒指",
+    "zhCN": "纳格尔之戒",
     "ruRU": "Кольцо Нагеля"
   },
   {
@@ -9635,7 +9635,7 @@
     "esMX": "Manald Heal",
     "jaJP": "マナルドヒール",
     "ptBR": "Manald Heal",
-    "zhCN": "玛那德的治疗",
+    "zhCN": "马纳德的治疗",
     "ruRU": "Исцеление Манальда"
   },
   {
@@ -9652,7 +9652,7 @@
     "esMX": "Bastón de los Reyes",
     "jaJP": "王の杖",
     "ptBR": "Cajado dos Reis",
-    "zhCN": "国王之杖",
+    "zhCN": "列王之杖",
     "ruRU": "Посох королей"
   },
   {
@@ -9669,7 +9669,7 @@
     "esMX": "Bastón Horádrico",
     "jaJP": "ホラドリックスタッフ",
     "ptBR": "Cajado Horádrico",
-    "zhCN": "赫拉迪姆之杖",
+    "zhCN": "赫拉迪姆法杖",
     "ruRU": "Хорадримский посох"
   },
   {
@@ -9703,7 +9703,7 @@
     "esMX": "Gibete de Cain",
     "jaJP": "ケインの絞首台",
     "ptBR": "Gibete de Cain",
-    "zhCN": "凯恩的绞架",
+    "zhCN": "凯恩的绞刑架",
     "ruRU": "Клетка Каина"
   },
   {
@@ -9720,7 +9720,7 @@
     "esMX": "Jarra",
     "jaJP": "ジャグ",
     "ptBR": "Jarro",
-    "zhCN": "罐子",
+    "zhCN": "壶",
     "ruRU": "Кувшин"
   },
   {
@@ -9737,7 +9737,7 @@
     "esMX": "Nido de Rata",
     "jaJP": "ラットの巣",
     "ptBR": "Ninho de Rato",
-    "zhCN": "老鼠窝",
+    "zhCN": "鼠窝",
     "ruRU": "Крысиное гнездо"
   },
   {
@@ -9771,7 +9771,7 @@
     "esMX": "El Diario de Horazon",
     "jaJP": "ホラゾンの日記",
     "ptBR": "Diário de Horazon",
-    "zhCN": "赫拉森的日志",
+    "zhCN": "霍拉松的日志",
     "ruRU": "Дневник Хоразона"
   },
   {
@@ -9788,7 +9788,7 @@
     "esMX": "Cuerpo de Wirt",
     "jaJP": "ウィルトの遺体",
     "ptBR": "Corpo de Wirt",
-    "zhCN": "维特的尸体",
+    "zhCN": "怀特的身体",
     "ruRU": "Тело Вирта"
   },
   {
@@ -9822,7 +9822,7 @@
     "esMX": "La Vara de Milabrega",
     "jaJP": "ミラブレガの杖",
     "ptBR": "Cajado de Milabrega",
-    "zhCN": "米拉伯佳节杖",
+    "zhCN": "米拉伯佳的权杖",
     "ruRU": "Жезл Милабреги"
   },
   {
@@ -9839,7 +9839,7 @@
     "esMX": "Orbe de Milabrega",
     "jaJP": "ミラブレガのオーブ",
     "ptBR": "Orbe de Milabrega",
-    "zhCN": "米拉伯佳之球",
+    "zhCN": "米拉伯佳的宝球",
     "ruRU": "Сфера Милабреги"
   },
   {
@@ -9856,7 +9856,7 @@
     "esMX": "Cráneo Infernal",
     "jaJP": "地獄の頭蓋骨",
     "ptBR": "Cranio Infernal",
-    "zhCN": "炼狱头骨",
+    "zhCN": "地狱颅骨",
     "ruRU": "Череп преисподней"
   },
   {
@@ -9873,7 +9873,7 @@
     "esMX": "Antorcha Infernal",
     "jaJP": "地獄のトーチ",
     "ptBR": "Tocha Infernal",
-    "zhCN": "炼狱火炬",
+    "zhCN": "地狱火炬",
     "ruRU": "Факел преисподней"
   },
   {
@@ -9890,7 +9890,7 @@
     "esMX": "Signo Infernal",
     "jaJP": "地獄の印",
     "ptBR": "Sinal Infernal",
-    "zhCN": "炼狱符印",
+    "zhCN": "地狱印记",
     "ruRU": "Знак преисподней"
   },
   {
@@ -9907,7 +9907,7 @@
     "esMX": "Cabeza de Berserker",
     "jaJP": "バーサーカーのヘッドギア",
     "ptBR": "Capacete do Berserker",
-    "zhCN": "狂战士头盔",
+    "zhCN": "狂战士的头盔",
     "ruRU": "Шлем берсерка"
   },
   {
@@ -9924,7 +9924,7 @@
     "esMX": "Haubert del Berserker",
     "jaJP": "バーサーカーのハウバーク",
     "ptBR": "Haubert do Berserker",
-    "zhCN": "狂战士锁子甲",
+    "zhCN": "狂战士的半身甲",
     "ruRU": "Хауберк берсерка"
   },
   {
@@ -9941,7 +9941,7 @@
     "esMX": "Hacha de Berserker",
     "jaJP": "バーサーカーの斧",
     "ptBR": "Machado do Berserker",
-    "zhCN": "狂战士手斧",
+    "zhCN": "狂战士的手斧",
     "ruRU": "Топорик берсерка"
   },
   {
@@ -9958,7 +9958,7 @@
     "esMX": "Mano de la Muerte",
     "jaJP": "死の手",
     "ptBR": "Mão da Morte",
-    "zhCN": "死亡之手",
+    "zhCN": "死神之手",
     "ruRU": "Длань смерти"
   },
   {
@@ -9975,7 +9975,7 @@
     "esMX": "Guardia de la Muerte",
     "jaJP": "死の守護者",
     "ptBR": "Guarda da Morte",
-    "zhCN": "死亡之护",
+    "zhCN": "死神之卫",
     "ruRU": "Стража смерти"
   },
   {
@@ -9992,7 +9992,7 @@
     "esMX": "Toque de la Muerte",
     "jaJP": "死のタッチ",
     "ptBR": "Toque da Morte",
-    "zhCN": "死亡之触",
+    "zhCN": "死神之触",
     "ruRU": "Касание смерти"
   },
   {
@@ -10026,7 +10026,7 @@
     "esMX": "Vínculo Ártico",
     "jaJP": "北極の束縛",
     "ptBR": "Vínculo Ártico",
-    "zhCN": "北极捆索",
+    "zhCN": "北极束带",
     "ruRU": "Арктический кушак"
   },
   {
@@ -10060,7 +10060,7 @@
     "esMX": "El Signo de Arcanna",
     "jaJP": "アルカナの印",
     "ptBR": "Sinal de Arcanna",
-    "zhCN": "阿卡娜的符印",
+    "zhCN": "阿卡娜的符号",
     "ruRU": "Знак Арканны"
   },
   {
@@ -10094,7 +10094,7 @@
     "esMX": "Carne de Arcanna",
     "jaJP": "アルカナの肉",
     "ptBR": "Carne de Arcanna",
-    "zhCN": "阿卡娜的血肉",
+    "zhCN": "阿卡娜的外壳",
     "ruRU": "Плоть Арканны"
   },
   {
@@ -10111,7 +10111,7 @@
     "esMX": "Cuerda de la Bruja Salvaje",
     "jaJP": "ウィッチワイルドストリング",
     "ptBR": "Corda da Bruxa Selvagem",
-    "zhCN": "狂巫之弦",
+    "zhCN": "狂法劲弦",
     "ruRU": "Тетива дикой ведьмы"
   },
   {
@@ -10128,7 +10128,7 @@
     "esMX": "Cráneo de Engendro del Infierno",
     "jaJP": "ヘルスパウン スカル",
     "ptBR": "Cráneo do Spawn do Inferno",
-    "zhCN": "地狱之子头骨",
+    "zhCN": "地狱魔颅骨",
     "ruRU": "Череп порождения ада"
   },
   {
@@ -10145,7 +10145,7 @@
     "esMX": "Hacha Berserker",
     "jaJP": "バーサーカーアックス",
     "ptBR": "Machado Berserker",
-    "zhCN": "狂战士斧",
+    "zhCN": "狂战斧",
     "ruRU": "Топор берсерка"
   },
   {
@@ -10179,7 +10179,7 @@
     "esMX": "Estilete",
     "jaJP": "スティレット",
     "ptBR": "Stileto",
-    "zhCN": "细高跟鞋",
+    "zhCN": "小剑",
     "ruRU": "Стилет"
   },
   {
@@ -10230,7 +10230,7 @@
     "esMX": "Cuerno de Diablo",
     "jaJP": "ディアブロの角",
     "ptBR": "Chifre de Diablo",
-    "zhCN": "迪亚布罗之角",
+    "zhCN": "迪亚波罗的角",
     "ruRU": "Рог Диабло"
   },
   {
@@ -10247,7 +10247,7 @@
     "esMX": "Ojo de Baal",
     "jaJP": "バールの目",
     "ptBR": "Olho de Baal",
-    "zhCN": "巴尔之眼",
+    "zhCN": "巴尔的眼睛",
     "ruRU": "Глаз Баала"
   },
   {
@@ -10264,7 +10264,7 @@
     "esMX": "Cerebro de Mephisto",
     "jaJP": "メフィストの脳",
     "ptBR": "Cérebro de Mephisto",
-    "zhCN": "墨菲斯托之脑",
+    "zhCN": "墨菲斯托的智慧",
     "ruRU": "Мозг Мефисто"
   },
   {
@@ -10281,7 +10281,7 @@
     "esMX": "Estandarte de Héroes",
     "jaJP": "英雄の標準",
     "ptBR": "Estandarte dos Heróis",
-    "zhCN": "英雄旗帜",
+    "zhCN": "英雄的旗帜",
     "ruRU": "Штандарт героев"
   },
   {
@@ -10298,7 +10298,7 @@
     "esMX": "Esencia Torcida del Sufrimiento",
     "jaJP": "歪んだ苦悩のエッセンス",
     "ptBR": "Essência Torcida do Sofrimento",
-    "zhCN": "扭曲的苦怨精华",
+    "zhCN": "扭曲的痛苦精华",
     "ruRU": "Искаженная эссенция страдания"
   },
   {
@@ -10315,7 +10315,7 @@
     "esMX": "Esencia Cargada de Odio",
     "jaJP": "憎悪の帯電したエッセンス",
     "ptBR": "Essência Carregada de Ódio",
-    "zhCN": "充盈的憎恨精华",
+    "zhCN": "充能的憎恨精华",
     "ruRU": "Заряженная эссенция ненависти"
   },
   {
@@ -10349,7 +10349,7 @@
     "esMX": "Esencia Putrefacta de Destrucción",
     "jaJP": "腐敗した破壊のエッセンス",
     "ptBR": "Essência Podre de Destruição",
-    "zhCN": "溃烂的毁灭精华",
+    "zhCN": "腐烂的毁灭精华",
     "ruRU": "Гниющая эссенция разрушения"
   },
   {
@@ -10366,7 +10366,7 @@
     "esMX": "Katar",
     "jaJP": "カタール",
     "ptBR": "Katar",
-    "zhCN": "卡塔尔",
+    "zhCN": "拳剑",
     "ruRU": "Катар"
   },
   {
@@ -10383,7 +10383,7 @@
     "esMX": "Cuchilla de Muñeca",
     "jaJP": "手首の刃",
     "ptBR": "Lâmina de Pulso",
-    "zhCN": "腕刀",
+    "zhCN": "腕刃",
     "ruRU": "Наручный клинок"
   },
   {
@@ -10400,7 +10400,7 @@
     "esMX": "Cestus",
     "jaJP": "カストゥス",
     "ptBR": "Cesto",
-    "zhCN": "拳套",
+    "zhCN": "缠刃拳套",
     "ruRU": "Цестус"
   },
   {
@@ -10417,7 +10417,7 @@
     "esMX": "Garras",
     "jaJP": "爪",
     "ptBR": "Garras",
-    "zhCN": "爪子",
+    "zhCN": "手爪刀",
     "ruRU": "Когти"
   },
   {
@@ -10434,7 +10434,7 @@
     "esMX": "Garras de Hoja",
     "jaJP": "ブレードタロン",
     "ptBR": "Garras de Lâmina",
-    "zhCN": "刀锋爪",
+    "zhCN": "刃爪",
     "ruRU": "Лезвийные когти"
   },
   {
@@ -10451,7 +10451,7 @@
     "esMX": "Tijeras Katar",
     "jaJP": "ハサミカタール",
     "ptBR": "Tesoura Katar",
-    "zhCN": "剪刀匕首",
+    "zhCN": "剪咬拳剑",
     "ruRU": "Ножницы-катар"
   },
   {
@@ -10468,7 +10468,7 @@
     "esMX": "Quhab",
     "jaJP": "クアハブ",
     "ptBR": "Quhab",
-    "zhCN": "Quhab",
+    "zhCN": "拳刃",
     "ruRU": "Кухаб"
   },
   {
@@ -10502,7 +10502,7 @@
     "esMX": "Faja",
     "jaJP": "ファシア",
     "ptBR": "Fascia",
-    "zhCN": "筋膜",
+    "zhCN": "刀刃拳套",
     "ruRU": "Фасция"
   },
   {
@@ -10536,7 +10536,7 @@
     "esMX": "Garras Mayores",
     "jaJP": "グレータークロー",
     "ptBR": "Garras Maiores",
-    "zhCN": "更大的爪子",
+    "zhCN": "大型手爪刀",
     "ruRU": "Большие когти"
   },
   {
@@ -10553,7 +10553,7 @@
     "esMX": "Garras Mayores",
     "jaJP": "グレータータロン",
     "ptBR": "Garras Maiores",
-    "zhCN": "更大的爪子",
+    "zhCN": "大型刃爪",
     "ruRU": "Большие когти-лезвия"
   },
   {
@@ -10570,7 +10570,7 @@
     "esMX": "Tijeras Quhab",
     "jaJP": "ハサミのクワハブ",
     "ptBR": "Tesouras Quhab",
-    "zhCN": "剪刀夸哈布",
+    "zhCN": "剪咬拳刃",
     "ruRU": "Ножницы-кухаб"
   },
   {
@@ -10587,7 +10587,7 @@
     "esMX": "Suwayyah",
     "jaJP": "スワイヤ",
     "ptBR": "Suwayyah",
-    "zhCN": "苏瓦亚",
+    "zhCN": "手推剑",
     "ruRU": "Сувайя"
   },
   {
@@ -10621,7 +10621,7 @@
     "esMX": "Puño de Guerra",
     "jaJP": "戦の拳",
     "ptBR": "Punho de Guerra",
-    "zhCN": "战争之拳",
+    "zhCN": "战争拳套",
     "ruRU": "Боевой кулак"
   },
   {
@@ -10638,7 +10638,7 @@
     "esMX": "Cestus de Batalla",
     "jaJP": "バトルケスタス",
     "ptBR": "Cestus de Batalha",
-    "zhCN": "战斗拳套",
+    "zhCN": "战斗缠刃拳套",
     "ruRU": "Боевой цестус"
   },
   {
@@ -10655,7 +10655,7 @@
     "esMX": "Garras Ferales",
     "jaJP": "獣の爪",
     "ptBR": "Garras Ferozes",
-    "zhCN": "野性爪",
+    "zhCN": "狂野钩爪",
     "ruRU": "Дикие когти"
   },
   {
@@ -10672,7 +10672,7 @@
     "esMX": "Garras Rúnicas",
     "jaJP": "ルニックタロン",
     "ptBR": "Garras Rúnicas",
-    "zhCN": "符文爪",
+    "zhCN": "符文刃爪",
     "ruRU": "Рунические когти"
   },
   {
@@ -10689,7 +10689,7 @@
     "esMX": "Tijeras Suwayyah",
     "jaJP": "ハサミスワイヤ",
     "ptBR": "Tesouras Suwayyah",
-    "zhCN": "剪刀苏瓦亚",
+    "zhCN": "剪咬手推剑",
     "ruRU": "Ножницы-сувайя"
   },
   {
@@ -10706,7 +10706,7 @@
     "esMX": "Hacha de guerra",
     "jaJP": "トマホーク",
     "ptBR": "Tomahawk",
-    "zhCN": "战斧",
+    "zhCN": "土著战斧",
     "ruRU": "Томагавк"
   },
   {
@@ -10723,7 +10723,7 @@
     "esMX": "Cresciente Pequeño",
     "jaJP": "小さな三日月",
     "ptBR": "Pequeno Crescente",
-    "zhCN": "小新月",
+    "zhCN": "新月斧",
     "ruRU": "Малый полумесяц"
   },
   {
@@ -10740,7 +10740,7 @@
     "esMX": "Hacha Ettin",
     "jaJP": "エッティンアックス",
     "ptBR": "Machado Ettin",
-    "zhCN": "双头巨斧",
+    "zhCN": "双头斧",
     "ruRU": "Топор эттина"
   },
   {
@@ -10757,7 +10757,7 @@
     "esMX": "Pico de Guerra",
     "jaJP": "ウォースパイク",
     "ptBR": "Pico de Guerra",
-    "zhCN": "战争尖刺",
+    "zhCN": "战争尖斧",
     "ruRU": "Боевой клевец"
   },
   {
@@ -10774,7 +10774,7 @@
     "esMX": "Hacha Feral",
     "jaJP": "獣の斧",
     "ptBR": "Machado Feral",
-    "zhCN": "野蛮斧",
+    "zhCN": "狂野利斧",
     "ruRU": "Дикий топор"
   },
   {
@@ -10791,7 +10791,7 @@
     "esMX": "Hacha de filo plateado",
     "jaJP": "銀の刃の斧",
     "ptBR": "Machado de Lâmina Prateada",
-    "zhCN": "银边斧",
+    "zhCN": "镀银斧",
     "ruRU": "Посеребренный топор"
   },
   {
@@ -10808,7 +10808,7 @@
     "esMX": "Decapitador",
     "jaJP": "首斬り者",
     "ptBR": "Decapitador",
-    "zhCN": "斩首者",
+    "zhCN": "斩首斧",
     "ruRU": "Обезглавливатель"
   },
   {
@@ -10842,7 +10842,7 @@
     "esMX": "Hacha Gloriosa",
     "jaJP": "栄光の斧",
     "ptBR": "Machado Glorioso",
-    "zhCN": "荣耀斧",
+    "zhCN": "荣耀之斧",
     "ruRU": "Славный топор"
   },
   {
@@ -10859,7 +10859,7 @@
     "esMX": "Varita Pulida",
     "jaJP": "磨かれた杖",
     "ptBR": "Varinha Polida",
-    "zhCN": "抛光法杖",
+    "zhCN": "洗练魔杖",
     "ruRU": "Отполированный жезл"
   },
   {
@@ -10876,7 +10876,7 @@
     "esMX": "Varita Fantasma",
     "jaJP": "ゴーストワンド",
     "ptBR": "Varinha Fantasma",
-    "zhCN": "幽灵法杖",
+    "zhCN": "幽灵魔杖",
     "ruRU": "Призрачный жезл"
   },
   {
@@ -10893,7 +10893,7 @@
     "esMX": "Varita de Lich",
     "jaJP": "リッチの杖",
     "ptBR": "Varinha de Lich",
-    "zhCN": "巫妖魔杖",
+    "zhCN": "邪妖魔杖",
     "ruRU": "Жезл лича"
   },
   {
@@ -10910,7 +10910,7 @@
     "esMX": "Varita Desenterrada",
     "jaJP": "発掘された杖",
     "ptBR": "Varinha Desenterrada",
-    "zhCN": "发掘之杖",
+    "zhCN": "出土魔杖",
     "ruRU": "Выкопанный жезл"
   },
   {
@@ -10927,7 +10927,7 @@
     "esMX": "Maza",
     "jaJP": "バトン",
     "ptBR": "Cajado",
-    "zhCN": "警棍",
+    "zhCN": "戒律棒",
     "ruRU": "Дубинка"
   },
   {
@@ -10944,7 +10944,7 @@
     "esMX": "Cetro Poderoso",
     "jaJP": "マイティセプター",
     "ptBR": "Cetro Poderoso",
-    "zhCN": "强大的权杖",
+    "zhCN": "强威权杖",
     "ruRU": "Могучий скипетр"
   },
   {
@@ -10961,7 +10961,7 @@
     "esMX": "Báculo de Serafín",
     "jaJP": "セラフの杖",
     "ptBR": "Cajado Serafim",
-    "zhCN": "天使之杖",
+    "zhCN": "炽天使杖",
     "ruRU": "Жезл серафима"
   },
   {
@@ -10978,7 +10978,7 @@
     "esMX": "Caduceo",
     "jaJP": "カドゥケウス",
     "ptBR": "Caduceu",
-    "zhCN": "杖头蛇",
+    "zhCN": "使者杖",
     "ruRU": "Кадуцей"
   },
   {
@@ -10995,7 +10995,7 @@
     "esMX": "Clava del Tirano",
     "jaJP": "タイラントクラブ",
     "ptBR": "Clava do Tirano",
-    "zhCN": "暴君之杖",
+    "zhCN": "暴君棒",
     "ruRU": "Дубина тирана"
   },
   {
@@ -11012,7 +11012,7 @@
     "esMX": "Maza Reforzada",
     "jaJP": "強化メイス",
     "ptBR": "Clava Reforçada",
-    "zhCN": "强化锤",
+    "zhCN": "加固锤",
     "ruRU": "Усиленная булава"
   },
   {
@@ -11029,7 +11029,7 @@
     "esMX": "Estrella del Diablo",
     "jaJP": "デビルスター",
     "ptBR": "Estrela do Diabo",
-    "zhCN": "魔星",
+    "zhCN": "恶魔流星",
     "ruRU": "Дьявольская звезда"
   },
   {
@@ -11046,7 +11046,7 @@
     "esMX": "Azote",
     "jaJP": "スカージ",
     "ptBR": "Flagelo",
-    "zhCN": "灾难",
+    "zhCN": "鞭锤",
     "ruRU": "Бич"
   },
   {
@@ -11063,7 +11063,7 @@
     "esMX": "Maza Legendaria",
     "jaJP": "伝説のマレット",
     "ptBR": "Martelo Lendário",
-    "zhCN": "传奇锤",
+    "zhCN": "传奇重锤",
     "ruRU": "Легендарный молот"
   },
   {
@@ -11080,7 +11080,7 @@
     "esMX": "Maza de Ogro",
     "jaJP": "オーガマウル",
     "ptBR": "Clava de Ogro",
-    "zhCN": "巨魔锤",
+    "zhCN": "食肉魔锤",
     "ruRU": "Кувалда огра"
   },
   {
@@ -11097,7 +11097,7 @@
     "esMX": "Martillo del Trueno",
     "jaJP": "サンダーマウル",
     "ptBR": "Martelo do Trovão",
-    "zhCN": "雷霆锤",
+    "zhCN": "雷锤",
     "ruRU": "Громовая кувалда"
   },
   {
@@ -11114,7 +11114,7 @@
     "esMX": "Falcata",
     "jaJP": "ファルカタ",
     "ptBR": "Falcata",
-    "zhCN": "法尔卡塔",
+    "zhCN": "猎鹰剑",
     "ruRU": "Фальката"
   },
   {
@@ -11131,7 +11131,7 @@
     "esMX": "Atagán",
     "jaJP": "アタガン",
     "ptBR": "Ataghan",
-    "zhCN": "阿塔甘",
+    "zhCN": "叶根刀",
     "ruRU": "Ятаган-атаган"
   },
   {
@@ -11148,7 +11148,7 @@
     "esMX": "Espada Elegante",
     "jaJP": "エレガントブレード",
     "ptBR": "Lâmina Elegante",
-    "zhCN": "优雅之刃",
+    "zhCN": "精致剑",
     "ruRU": "Изящный клинок"
   },
   {
@@ -11165,7 +11165,7 @@
     "esMX": "Bisel de Hidra",
     "jaJP": "ハイドラエッジ",
     "ptBR": "Borda da Hidra",
-    "zhCN": "水蛇之刃",
+    "zhCN": "九头蛇刃",
     "ruRU": "Клинок гидры"
   },
   {
@@ -11182,7 +11182,7 @@
     "esMX": "Espada de Fase",
     "jaJP": "フェーズブレード",
     "ptBR": "Lâmina de Fase",
-    "zhCN": "相位刀",
+    "zhCN": "相位之刃",
     "ruRU": "Фазовый клинок"
   },
   {
@@ -11199,7 +11199,7 @@
     "esMX": "Espada de Conquista",
     "jaJP": "征服の剣",
     "ptBR": "Espada da Conquista",
-    "zhCN": "征服之剑",
+    "zhCN": "征服剑",
     "ruRU": "Меч завоевания"
   },
   {
@@ -11216,7 +11216,7 @@
     "esMX": "Espada Críptica",
     "jaJP": "クリプティックソード",
     "ptBR": "Espada Críptica",
-    "zhCN": "神秘之剑",
+    "zhCN": "秘文剑",
     "ruRU": "Таинственный меч"
   },
   {
@@ -11233,7 +11233,7 @@
     "esMX": "Espada Mítica",
     "jaJP": "神話の剣",
     "ptBR": "Espada Mítica",
-    "zhCN": "神话之剑",
+    "zhCN": "神话剑",
     "ruRU": "Мифический меч"
   },
   {
@@ -11250,7 +11250,7 @@
     "esMX": "Espada Legendaria",
     "jaJP": "レジェンドソード",
     "ptBR": "Espada Lendária",
-    "zhCN": "传奇剑",
+    "zhCN": "传说剑",
     "ruRU": "Легендарный меч"
   },
   {
@@ -11267,7 +11267,7 @@
     "esMX": "Espada de las Tierras Altas",
     "jaJP": "ハイランドブレード",
     "ptBR": "Lâmina das Terras Altas",
-    "zhCN": "高地刀",
+    "zhCN": "高地剑",
     "ruRU": "Клинок горца"
   },
   {
@@ -11284,7 +11284,7 @@
     "esMX": "Espada de Balrog",
     "jaJP": "バルログの刃",
     "ptBR": "Lâmina do Balrog",
-    "zhCN": "巴尔罗格之刃",
+    "zhCN": "炎魔剑",
     "ruRU": "Клинок балрога"
   },
   {
@@ -11318,7 +11318,7 @@
     "esMX": "Espada Colosal",
     "jaJP": "コロッサスソード",
     "ptBR": "Espada Colossal",
-    "zhCN": "巨人剑",
+    "zhCN": "巨神剑",
     "ruRU": "Меч колосса"
   },
   {
@@ -11335,7 +11335,7 @@
     "esMX": "Espada Colosal",
     "jaJP": "コロッサスブレード",
     "ptBR": "Lâmina Colossal",
-    "zhCN": "巨人之刃",
+    "zhCN": "巨神刃",
     "ruRU": "Клинок колосса"
   },
   {
@@ -11369,7 +11369,7 @@
     "esMX": "Punta de Mithril",
     "jaJP": "ミスリルポイント",
     "ptBR": "Ponto de Mithril",
-    "zhCN": "秘银尖刺",
+    "zhCN": "秘银刺",
     "ruRU": "Мифриловое острие"
   },
   {
@@ -11386,7 +11386,7 @@
     "esMX": "Cuchillo Diente de Sable",
     "jaJP": "牙付きナイフ",
     "ptBR": "Faca Denteada",
-    "zhCN": "尖牙刀",
+    "zhCN": "牙刃刀",
     "ruRU": "Клыкастый нож"
   },
   {
@@ -11403,7 +11403,7 @@
     "esMX": "Pico Legendario",
     "jaJP": "レジェンドスパイク",
     "ptBR": "Pico Lendário",
-    "zhCN": "传奇尖刺",
+    "zhCN": "传说匕刺",
     "ruRU": "Легендарный шип"
   },
   {
@@ -11454,7 +11454,7 @@
     "esMX": "Cuchillo Alado",
     "jaJP": "翼のあるナイフ",
     "ptBR": "Faca Alada",
-    "zhCN": "翅膀刀",
+    "zhCN": "翼刀",
     "ruRU": "Крылатый нож"
   },
   {
@@ -11471,7 +11471,7 @@
     "esMX": "Hacha Alada",
     "jaJP": "翼の斧",
     "ptBR": "Machado Alado",
-    "zhCN": "翅膀斧",
+    "zhCN": "翼斧",
     "ruRU": "Крылатый топор"
   },
   {
@@ -11488,7 +11488,7 @@
     "esMX": "Jabalina Hipérion",
     "jaJP": "ハイペリオンジャベリン",
     "ptBR": "Javelina Hyperion",
-    "zhCN": "超能标枪",
+    "zhCN": "亥伯龙标枪",
     "ruRU": "Гиперионский дротик"
   },
   {
@@ -11505,7 +11505,7 @@
     "esMX": "Pilum Estigio",
     "jaJP": "スティジアン・ピルム",
     "ptBR": "Pilum Estigiano",
-    "zhCN": "冥河长矛",
+    "zhCN": "地狱长标枪",
     "ruRU": "Стигийский пилум"
   },
   {
@@ -11522,7 +11522,7 @@
     "esMX": "Lanza de Balrog",
     "jaJP": "バルログの槍",
     "ptBR": "Lança do Balrog",
-    "zhCN": "巴尔罗格之矛",
+    "zhCN": "炎魔矛",
     "ruRU": "Копье балрога"
   },
   {
@@ -11539,7 +11539,7 @@
     "esMX": "Lanza Fantasma",
     "jaJP": "ゴーストグレイブ",
     "ptBR": "Lança Fantasma",
-    "zhCN": "幽灵长矛",
+    "zhCN": "幽灵梭戟",
     "ruRU": "Призрачная глефа"
   },
   {
@@ -11556,7 +11556,7 @@
     "esMX": "Arpón Alado",
     "jaJP": "翼のあるハープーン",
     "ptBR": "Harpoon Alado",
-    "zhCN": "翼叉",
+    "zhCN": "双股叉",
     "ruRU": "Крылатый гарпун"
   },
   {
@@ -11573,7 +11573,7 @@
     "esMX": "Lanza Hipérion",
     "jaJP": "ハイペリオンスピア",
     "ptBR": "Lança Hyperion",
-    "zhCN": "超能长矛",
+    "zhCN": "亥伯龙矛",
     "ruRU": "Гиперионское копье"
   },
   {
@@ -11590,7 +11590,7 @@
     "esMX": "Pica Estigia",
     "jaJP": "スティジアンパイク",
     "ptBR": "Pique Estigiana",
-    "zhCN": "冥河长矛",
+    "zhCN": "地狱长枪",
     "ruRU": "Стигийская пика"
   },
   {
@@ -11607,7 +11607,7 @@
     "esMX": "Cazador de Manos",
     "jaJP": "マンキャッチャー",
     "ptBR": "Mancatcher",
-    "zhCN": "捕人者",
+    "zhCN": "捕人叉",
     "ruRU": "Ловец людей"
   },
   {
@@ -11624,7 +11624,7 @@
     "esMX": "Lanza Fantasma",
     "jaJP": "ゴーストスピア",
     "ptBR": "Lança Fantasma",
-    "zhCN": "幽灵之矛",
+    "zhCN": "幽灵矛",
     "ruRU": "Призрачное копье"
   },
   {
@@ -11641,7 +11641,7 @@
     "esMX": "Pica de Guerra",
     "jaJP": "戦争の槍",
     "ptBR": "Lança de Guerra",
-    "zhCN": "战争长矛",
+    "zhCN": "战争长枪",
     "ruRU": "Боевая пика"
   },
   {
@@ -11658,7 +11658,7 @@
     "esMX": "Hacha de Ogro",
     "jaJP": "オーガアックス",
     "ptBR": "Machado de Ogre",
-    "zhCN": "食人魔斧",
+    "zhCN": "食肉魔斧",
     "ruRU": "Топор огра"
   },
   {
@@ -11675,7 +11675,7 @@
     "esMX": "Voulge Coloso",
     "jaJP": "コロッサスヴォルジ",
     "ptBR": "Colosso Voulge",
-    "zhCN": "巨人长矛",
+    "zhCN": "巨神戟",
     "ruRU": "Вульж колосса"
   },
   {
@@ -11692,7 +11692,7 @@
     "esMX": "Guadaña",
     "jaJP": "スラッシャー",
     "ptBR": "Cortador",
-    "zhCN": "镰刀",
+    "zhCN": "砍斧",
     "ruRU": "Молотилка"
   },
   {
@@ -11709,7 +11709,7 @@
     "esMX": "Hacha Críptica",
     "jaJP": "クリプティックアックス",
     "ptBR": "Machado Críptico",
-    "zhCN": "神秘斧",
+    "zhCN": "秘文斧",
     "ruRU": "Таинственный топор"
   },
   {
@@ -11726,7 +11726,7 @@
     "esMX": "Gran Hacha de Dos Manos",
     "jaJP": "グレートポールアックス",
     "ptBR": "Grande Pique",
-    "zhCN": "大长斧",
+    "zhCN": "重长柄斧",
     "ruRU": "Большой полэкс"
   },
   {
@@ -11743,7 +11743,7 @@
     "esMX": "Cosechadora Gigante",
     "jaJP": "ジャイアントスレッシャー",
     "ptBR": "Ceifador Gigante",
-    "zhCN": "巨型收割者",
+    "zhCN": "巨型砍斧",
     "ruRU": "Гигантская молотилка"
   },
   {
@@ -11777,7 +11777,7 @@
     "esMX": "Estalagmita",
     "jaJP": "鍾乳石",
     "ptBR": "Estalagmite",
-    "zhCN": "石笋",
+    "zhCN": "石笋杖",
     "ruRU": "Сталагмит"
   },
   {
@@ -11794,7 +11794,7 @@
     "esMX": "Bastón de Anciano",
     "jaJP": "エルダー スタッフ",
     "ptBR": "Cajado Ancião",
-    "zhCN": "长者法杖",
+    "zhCN": "接骨木杖",
     "ruRU": "Посох старейшины"
   },
   {
@@ -11811,7 +11811,7 @@
     "esMX": "Shillelagh",
     "jaJP": "シレラリー",
     "ptBR": "Shillelagh",
-    "zhCN": "木棍",
+    "zhCN": "橡木棍",
     "ruRU": "Шилейла"
   },
   {
@@ -11828,7 +11828,7 @@
     "esMX": "Bastón de Archón",
     "jaJP": "アーコンスタッフ",
     "ptBR": "Cajado Arconte",
-    "zhCN": "大天使法杖",
+    "zhCN": "统治者之杖",
     "ruRU": "Посох архонта"
   },
   {
@@ -11862,7 +11862,7 @@
     "esMX": "Arco de Hoja",
     "jaJP": "ブレードボウ",
     "ptBR": "Arco de Lâmina",
-    "zhCN": "刀弓",
+    "zhCN": "利刃弓",
     "ruRU": "Клинковый лук"
   },
   {
@@ -11879,7 +11879,7 @@
     "esMX": "Arco de Sombra",
     "jaJP": "シャドウボウ",
     "ptBR": "Arco das Sombras",
-    "zhCN": "影子弓",
+    "zhCN": "暗影弓",
     "ruRU": "Теневой лук"
   },
   {
@@ -11896,7 +11896,7 @@
     "esMX": "Gran Arco",
     "jaJP": "グレートボウ",
     "ptBR": "Grande Arco",
-    "zhCN": "大弓",
+    "zhCN": "重弓",
     "ruRU": "Большой лук"
   },
   {
@@ -11947,7 +11947,7 @@
     "esMX": "Arco de Guardia",
     "jaJP": "ウォードボウ",
     "ptBR": "Arco de Proteção",
-    "zhCN": "守护弓",
+    "zhCN": "防护弓",
     "ruRU": "Охранный лук"
   },
   {
@@ -11964,7 +11964,7 @@
     "esMX": "Arco Hidra",
     "jaJP": "ハイドラボウ",
     "ptBR": "Arco Hydra",
-    "zhCN": "水蛇弓",
+    "zhCN": "九头蛇弓",
     "ruRU": "Лук гидры"
   },
   {
@@ -12015,7 +12015,7 @@
     "esMX": "Ballesta Colosal",
     "jaJP": "コロッサス クロスボウ",
     "ptBR": "Besta Colossal",
-    "zhCN": "巨人十字弩",
+    "zhCN": "巨神弩",
     "ruRU": "Арбалет колосса"
   },
   {
@@ -12049,7 +12049,7 @@
     "esMX": "Orbe del Águila",
     "jaJP": "イーグルオーブ",
     "ptBR": "Orbe da Águia",
-    "zhCN": "鹰之宝珠",
+    "zhCN": "鹰眼法珠",
     "ruRU": "Орлиная сфера"
   },
   {
@@ -12066,7 +12066,7 @@
     "esMX": "Globo Sagrado",
     "jaJP": "聖なる地球",
     "ptBR": "Globo Sagrado",
-    "zhCN": "神圣球体",
+    "zhCN": "圣洁之球",
     "ruRU": "Священный шар"
   },
   {
@@ -12083,7 +12083,7 @@
     "esMX": "Orbe Apretado",
     "jaJP": "握りしめたオーブ",
     "ptBR": "Orbe Apertado",
-    "zhCN": "紧握的宝珠",
+    "zhCN": "握扣法珠",
     "ruRU": "Сцепленная сфера"
   },
   {
@@ -12100,7 +12100,7 @@
     "esMX": "Nudillos",
     "jaJP": "ナックル",
     "ptBR": "Nocauteadores",
-    "zhCN": "手指虎",
+    "zhCN": "铁指套",
     "ruRU": "Кастет"
   },
   {
@@ -12117,7 +12117,7 @@
     "esMX": "Arco de Ciervo",
     "jaJP": "スタッグボウ",
     "ptBR": "Arco de Cervo",
-    "zhCN": "鹿角弓",
+    "zhCN": "猎鹿弓",
     "ruRU": "Олений лук"
   },
   {
@@ -12134,7 +12134,7 @@
     "esMX": "Arco de Reflexión",
     "jaJP": "リフレックスボウ",
     "ptBR": "Arco Reflexo",
-    "zhCN": "反射弓",
+    "zhCN": "双曲弓",
     "ruRU": "Рефлекторный лук"
   },
   {
@@ -12151,7 +12151,7 @@
     "esMX": "Pica de Doncella",
     "jaJP": "メイデンパイク",
     "ptBR": "Lança da Donzela",
-    "zhCN": "少女长矛",
+    "zhCN": "处子长枪",
     "ruRU": "Девичья пика"
   },
   {
@@ -12168,7 +12168,7 @@
     "esMX": "Jabalina de Doncella",
     "jaJP": "メイデンジャベリン",
     "ptBR": "Lança de Donzela",
-    "zhCN": "少女标枪",
+    "zhCN": "处子标枪",
     "ruRU": "Девичий дротик"
   },
   {
@@ -12185,7 +12185,7 @@
     "esMX": "Orbe Brillante",
     "jaJP": "光るオーブ",
     "ptBR": "Orbe Brilhante",
-    "zhCN": "发光的球体",
+    "zhCN": "闪光宝珠",
     "ruRU": "Светящаяся сфера"
   },
   {
@@ -12202,7 +12202,7 @@
     "esMX": "Globo Cristalino",
     "jaJP": "クリスタルグローブ",
     "ptBR": "Globo Cristalino",
-    "zhCN": "水晶球",
+    "zhCN": "水晶之球",
     "ruRU": "Хрустальный шар"
   },
   {
@@ -12219,7 +12219,7 @@
     "esMX": "Esfera Nublada",
     "jaJP": "雲の球体",
     "ptBR": "Esfera Nublada",
-    "zhCN": "阴云球",
+    "zhCN": "云雾法球",
     "ruRU": "Облачная сфера"
   },
   {
@@ -12236,7 +12236,7 @@
     "esMX": "Bola Brillante",
     "jaJP": "スパークリングボール",
     "ptBR": "Bola Cintilante",
-    "zhCN": "闪耀的球",
+    "zhCN": "闪光之球",
     "ruRU": "Искрящийся шар"
   },
   {
@@ -12253,7 +12253,7 @@
     "esMX": "Cristal Remolino",
     "jaJP": "渦巻くクリスタル",
     "ptBR": "Cristal Giratório",
-    "zhCN": "旋转水晶",
+    "zhCN": "漩涡水晶",
     "ruRU": "Вихревой кристалл"
   },
   {
@@ -12270,7 +12270,7 @@
     "esMX": "Arco de Madera de Ceniza",
     "jaJP": "アッシュウッドボウ",
     "ptBR": "Arco de Madeira de Freixo",
-    "zhCN": "灰木弓",
+    "zhCN": "白蜡木弓",
     "ruRU": "Ясеневый лук"
   },
   {
@@ -12304,7 +12304,7 @@
     "esMX": "Lanza Ceremonial",
     "jaJP": "儀式の槍",
     "ptBR": "Lança Cerimonial",
-    "zhCN": "仪式长矛",
+    "zhCN": "仪式矛",
     "ruRU": "Церемониальное копье"
   },
   {
@@ -12321,7 +12321,7 @@
     "esMX": "Pica Ceremonial",
     "jaJP": "儀式のパイク",
     "ptBR": "Pique Cerimonial",
-    "zhCN": "仪式长矛",
+    "zhCN": "仪式长枪",
     "ruRU": "Церемониальная пика"
   },
   {
@@ -12355,7 +12355,7 @@
     "esMX": "Piedra Celestial",
     "jaJP": "天の石",
     "ptBR": "Pedra Celestial",
-    "zhCN": "天界之石",
+    "zhCN": "天界石",
     "ruRU": "Небесный камень"
   },
   {
@@ -12372,7 +12372,7 @@
     "esMX": "Orbe Eldritch",
     "jaJP": "エルドリッチオーブ",
     "ptBR": "Orbe Eldritch",
-    "zhCN": "古怪之球",
+    "zhCN": "怪异法珠",
     "ruRU": "Потусторонняя сфера"
   },
   {
@@ -12406,7 +12406,7 @@
     "esMX": "Orbe Vórtice",
     "jaJP": "ボルテックスオーブ",
     "ptBR": "Orbe Vortex",
-    "zhCN": "漩涡宝珠",
+    "zhCN": "旋云宝珠",
     "ruRU": "Вихревая сфера"
   },
   {
@@ -12423,7 +12423,7 @@
     "esMX": "Fragmento Dimensional",
     "jaJP": "次元の破片",
     "ptBR": "Fragmento Dimensional",
-    "zhCN": "维度碎片",
+    "zhCN": "次元碎片",
     "ruRU": "Пространственный осколок"
   },
   {
@@ -12440,7 +12440,7 @@
     "esMX": "Arco Matriarcal",
     "jaJP": "マトリアーカルボウ",
     "ptBR": "Arco Matriarcal",
-    "zhCN": "母系弓",
+    "zhCN": "女族长弓",
     "ruRU": "Матриархальный лук"
   },
   {
@@ -12457,7 +12457,7 @@
     "esMX": "Gran Arco de Matrona",
     "jaJP": "グランドマトロンボウ",
     "ptBR": "Arco da Grande Matrona",
-    "zhCN": "大母弓",
+    "zhCN": "仕女长之弓",
     "ruRU": "Лук великой матриархини"
   },
   {
@@ -12474,7 +12474,7 @@
     "esMX": "Lanza Matriarcal",
     "jaJP": "マトリアーカルスピア",
     "ptBR": "Lança Matriarcal",
-    "zhCN": "母系长矛",
+    "zhCN": "女族长矛",
     "ruRU": "Матриархальное копье"
   },
   {
@@ -12491,7 +12491,7 @@
     "esMX": "Pica Matriarcal",
     "jaJP": "マトリアーカルパイク",
     "ptBR": "Pique Matriarcal",
-    "zhCN": "母系长矛",
+    "zhCN": "女族长尖枪",
     "ruRU": "Матриархальная пика"
   },
   {
@@ -12508,7 +12508,7 @@
     "esMX": "Jabalina Matriarcal",
     "jaJP": "マトリアーカルジャベリン",
     "ptBR": "Javelina Matriarcal",
-    "zhCN": "母系长矛",
+    "zhCN": "女族长标枪",
     "ruRU": "Матриархальный дротик"
   },
   {
@@ -12525,7 +12525,7 @@
     "esMX": "Máscara de Halcón",
     "jaJP": "ファルコンマスク",
     "ptBR": "Máscara de Falcão",
-    "zhCN": "猎鹰面具",
+    "zhCN": "鹰隼面甲",
     "ruRU": "Соколиная маска"
   },
   {
@@ -12542,7 +12542,7 @@
     "esMX": "Casco de Halcón",
     "jaJP": "ホークヘルム",
     "ptBR": "Capacete do Falcão",
-    "zhCN": "鹰头盔",
+    "zhCN": "鹰盔",
     "ruRU": "Ястребиный шлем"
   },
   {
@@ -12576,7 +12576,7 @@
     "esMX": "Máscara Espiritual",
     "jaJP": "スピリットマスク",
     "ptBR": "Máscara Espiritual",
-    "zhCN": "灵魂面具",
+    "zhCN": "狼灵面具",
     "ruRU": "Маска духа"
   },
   {
@@ -12593,7 +12593,7 @@
     "esMX": "Capucha de Mandíbula",
     "jaJP": "顎骨の兜",
     "ptBR": "Capacete de Mandíbula",
-    "zhCN": "下颚骨帽",
+    "zhCN": "颚骨帽",
     "ruRU": "Челюстная шапка"
   },
   {
@@ -12610,7 +12610,7 @@
     "esMX": "Yelmo Diente de Sable",
     "jaJP": "牙付きのヘルム",
     "ptBR": "Capacete Denteado",
-    "zhCN": "獠牙头盔",
+    "zhCN": "牙骨盔",
     "ruRU": "Клыкастый шлем"
   },
   {
@@ -12627,7 +12627,7 @@
     "esMX": "Casco de Asalto",
     "jaJP": "アサルトヘルメット",
     "ptBR": "Capacete de Assalto",
-    "zhCN": "突击头盔",
+    "zhCN": "强攻盔",
     "ruRU": "Штурмовой шлем"
   },
   {
@@ -12644,7 +12644,7 @@
     "esMX": "Guardia Vengadora",
     "jaJP": "アヴェンジャーガード",
     "ptBR": "Guarda Vingadora",
-    "zhCN": "复仇者护卫",
+    "zhCN": "复仇者头盔",
     "ruRU": "Шлем мстителя"
   },
   {
@@ -12661,7 +12661,7 @@
     "esMX": "Escudo",
     "jaJP": "ターゲット",
     "ptBR": "Targe",
-    "zhCN": "盾牌",
+    "zhCN": "小盾",
     "ruRU": "Тарч"
   },
   {
@@ -12678,7 +12678,7 @@
     "esMX": "Rondache",
     "jaJP": "ロンダッシュ",
     "ptBR": "Rondache",
-    "zhCN": "圆盾",
+    "zhCN": "轻圆盾",
     "ruRU": "Рондаш"
   },
   {
@@ -12695,7 +12695,7 @@
     "esMX": "Escudo de Aerin",
     "jaJP": "エリンシールド",
     "ptBR": "Escudo Aerin",
-    "zhCN": "艾琳盾牌",
+    "zhCN": "艾琳盾",
     "ruRU": "Щит Эйрин"
   },
   {
@@ -12712,7 +12712,7 @@
     "esMX": "Escudo de Corona",
     "jaJP": "クラウンシールド",
     "ptBR": "Escudo de Coroa",
-    "zhCN": "皇冠盾牌",
+    "zhCN": "王冠盾",
     "ruRU": "Коронный щит"
   },
   {
@@ -12729,7 +12729,7 @@
     "esMX": "Cabeza Preservada",
     "jaJP": "保存された頭",
     "ptBR": "Cabeça Preservada",
-    "zhCN": "保存的头部",
+    "zhCN": "保存完好的头骨",
     "ruRU": "Забальзамированная голова"
   },
   {
@@ -12746,7 +12746,7 @@
     "esMX": "Cabeza de Zombie",
     "jaJP": "ゾンビの頭",
     "ptBR": "Cabeça de Zumbi",
-    "zhCN": "僵尸头",
+    "zhCN": "邪身头骨",
     "ruRU": "Голова зомби"
   },
   {
@@ -12763,7 +12763,7 @@
     "esMX": "Cabeza de Gárgola",
     "jaJP": "ガーゴイルの頭",
     "ptBR": "Cabeça de Gargólia",
-    "zhCN": "石像鬼头部",
+    "zhCN": "石像鬼头骨",
     "ruRU": "Голова горгульи"
   },
   {
@@ -12780,7 +12780,7 @@
     "esMX": "Cabeza de Demonio",
     "jaJP": "デーモンヘッド",
     "ptBR": "Cabeça de Demônio",
-    "zhCN": "恶魔头盔",
+    "zhCN": "恶魔头骨",
     "ruRU": "Голова демона"
   },
   {
@@ -12797,7 +12797,7 @@
     "esMX": "Diadema",
     "jaJP": "サークレット",
     "ptBR": "Diadema",
-    "zhCN": "饰环",
+    "zhCN": "头环",
     "ruRU": "Венец"
   },
   {
@@ -12814,7 +12814,7 @@
     "esMX": "Coronel",
     "jaJP": "コロネット",
     "ptBR": "Coroa",
-    "zhCN": "冕冠",
+    "zhCN": "头冠",
     "ruRU": "Коронет"
   },
   {
@@ -12831,7 +12831,7 @@
     "esMX": "Tiara",
     "jaJP": "ティアラ",
     "ptBR": "Tiara",
-    "zhCN": "王冠",
+    "zhCN": "冠冕",
     "ruRU": "Тиара"
   },
   {
@@ -12848,7 +12848,7 @@
     "esMX": "Shako",
     "jaJP": "シャコ",
     "ptBR": "Shako",
-    "zhCN": "沙克头盔",
+    "zhCN": "军帽",
     "ruRU": "Кивер"
   },
   {
@@ -12865,7 +12865,7 @@
     "esMX": "Cráneo de Hidra",
     "jaJP": "ハイドラスカル",
     "ptBR": "Caveira de Hidra",
-    "zhCN": "水蛇头骨",
+    "zhCN": "多头蛇颅",
     "ruRU": "Череп гидры"
   },
   {
@@ -12882,7 +12882,7 @@
     "esMX": "Armet",
     "jaJP": "アーメット",
     "ptBR": "Armet",
-    "zhCN": "头盔",
+    "zhCN": "武装盔",
     "ruRU": "Армет"
   },
   {
@@ -12899,7 +12899,7 @@
     "esMX": "Concha Gigante",
     "jaJP": "巨大な巻貝",
     "ptBR": "Concha Gigante",
-    "zhCN": "巨型海螺",
+    "zhCN": "巨贝盔",
     "ruRU": "Гигантская раковина"
   },
   {
@@ -12916,7 +12916,7 @@
     "esMX": "Yelmo con Picos",
     "jaJP": "尖塔の兜",
     "ptBR": "Capacete Espiral",
-    "zhCN": "尖顶头盔",
+    "zhCN": "塔盔",
     "ruRU": "Шпилевый шлем"
   },
   {
@@ -12933,7 +12933,7 @@
     "esMX": "Corona",
     "jaJP": "コロナ",
     "ptBR": "Coroa",
-    "zhCN": "冕冠",
+    "zhCN": "宝冠",
     "ruRU": "Корона"
   },
   {
@@ -12950,7 +12950,7 @@
     "esMX": "Cabeza de Demonio",
     "jaJP": "デーモンヘッド",
     "ptBR": "Cabeça de Demônio",
-    "zhCN": "恶魔头盔",
+    "zhCN": "恶魔面甲",
     "ruRU": "Демоническая маска"
   },
   {
@@ -12967,7 +12967,7 @@
     "esMX": "Manto del Crepúsculo",
     "jaJP": "ダスクシュラウド",
     "ptBR": "Manto do Crepúsculo",
-    "zhCN": "黄昏披风",
+    "zhCN": "灰幕寿衣",
     "ruRU": "Сумеречный саван"
   },
   {
@@ -12984,7 +12984,7 @@
     "esMX": "Piel de Wyrm",
     "jaJP": "ワームハイド",
     "ptBR": "Pele de Serpente",
-    "zhCN": "龙皮",
+    "zhCN": "龙皮甲",
     "ruRU": "Шкура змея"
   },
   {
@@ -13001,7 +13001,7 @@
     "esMX": "Caparazón de Escarabajo",
     "jaJP": "スカラベの殻",
     "ptBR": "Casca de Escaravelho",
-    "zhCN": "甲虫外壳",
+    "zhCN": "圣甲虫壳",
     "ruRU": "Панцирь скарабея"
   },
   {
@@ -13018,7 +13018,7 @@
     "esMX": "Fleece de Alambre",
     "jaJP": "ワイヤーフリース",
     "ptBR": "Fleece de Fio",
-    "zhCN": "电线羊毛",
+    "zhCN": "羊绒皮甲",
     "ruRU": "Проволочное руно"
   },
   {
@@ -13035,7 +13035,7 @@
     "esMX": "Cota de Diamante",
     "jaJP": "ダイヤモンドメイル",
     "ptBR": "Cota de Diamante",
-    "zhCN": "钻石铠甲",
+    "zhCN": "钻石甲",
     "ruRU": "Алмазная кольчуга"
   },
   {
@@ -13052,7 +13052,7 @@
     "esMX": "Cota de Malla",
     "jaJP": "ロリケイテッド メイル",
     "ptBR": "Cota de Malha",
-    "zhCN": "锁甲",
+    "zhCN": "覆铁甲",
     "ruRU": "Лорика"
   },
   {
@@ -13069,7 +13069,7 @@
     "esMX": "Tejido de Hueso",
     "jaJP": "ボーンウィーブ",
     "ptBR": "Trançado de Ossos",
-    "zhCN": "骨织",
+    "zhCN": "骨织甲",
     "ruRU": "Костяное плетение"
   },
   {
@@ -13086,7 +13086,7 @@
     "esMX": "Gran Haubert",
     "jaJP": "グレートハーベルク",
     "ptBR": "Grande Haubert",
-    "zhCN": "伟大的链甲",
+    "zhCN": "大半身甲",
     "ruRU": "Большой хауберк"
   },
   {
@@ -13103,7 +13103,7 @@
     "esMX": "Piel de Balrog",
     "jaJP": "バルログの皮",
     "ptBR": "Pele de Balrog",
-    "zhCN": "巴尔罗格皮肤",
+    "zhCN": "炎魔皮",
     "ruRU": "Шкура балрога"
   },
   {
@@ -13120,7 +13120,7 @@
     "esMX": "Placa de la Forja del Infierno",
     "jaJP": "ヘルフォージプレート",
     "ptBR": "Placa da Forja do Inferno",
-    "zhCN": "地狱锻造铠甲",
+    "zhCN": "地狱铸甲",
     "ruRU": "Латы Адской кузницы"
   },
   {
@@ -13137,7 +13137,7 @@
     "esMX": "Concha de Kraken",
     "jaJP": "クラーケンシェル",
     "ptBR": "Casco de Kraken",
-    "zhCN": "克拉肯之壳",
+    "zhCN": "深海巨妖之壳",
     "ruRU": "Панцирь кракена"
   },
   {
@@ -13154,7 +13154,7 @@
     "esMX": "Placa Laca",
     "jaJP": "漆塗りのプレート",
     "ptBR": "Placa Laca",
-    "zhCN": "漆面铠甲",
+    "zhCN": "漆甲",
     "ruRU": "Лакированные латы"
   },
   {
@@ -13171,7 +13171,7 @@
     "esMX": "Placa Sombra",
     "jaJP": "シャドウプレート",
     "ptBR": "Placa das Sombras",
-    "zhCN": "影子铠甲",
+    "zhCN": "暗影板甲",
     "ruRU": "Теневые латы"
   },
   {
@@ -13188,7 +13188,7 @@
     "esMX": "Armadura Sagrada",
     "jaJP": "聖なる鎧",
     "ptBR": "Armadura Sagrada",
-    "zhCN": "神圣盔甲",
+    "zhCN": "神圣铠甲",
     "ruRU": "Священный доспех"
   },
   {
@@ -13205,7 +13205,7 @@
     "esMX": "Placa de Archón",
     "jaJP": "アルコンプレート",
     "ptBR": "Placa de Arconte",
-    "zhCN": "大天使铠甲",
+    "zhCN": "统治者板甲",
     "ruRU": "Латы архонта"
   },
   {
@@ -13222,7 +13222,7 @@
     "esMX": "Calentador",
     "jaJP": "ヒーター",
     "ptBR": "Aquecedor",
-    "zhCN": "加热器",
+    "zhCN": "斗盾",
     "ruRU": "Треугольный щит"
   },
   {
@@ -13239,7 +13239,7 @@
     "esMX": "Luna",
     "jaJP": "ルナ",
     "ptBR": "Luna",
-    "zhCN": "露娜",
+    "zhCN": "月神盾",
     "ruRU": "Луна"
   },
   {
@@ -13256,7 +13256,7 @@
     "esMX": "Hiperión",
     "jaJP": "ハイペリオン",
     "ptBR": "Hipérion",
-    "zhCN": "超越者",
+    "zhCN": "亥伯龙盾",
     "ruRU": "Гиперион"
   },
   {
@@ -13273,7 +13273,7 @@
     "esMX": "Monarca",
     "jaJP": "モナーク",
     "ptBR": "Monarca",
-    "zhCN": "君主",
+    "zhCN": "统治者大盾",
     "ruRU": "Монарх"
   },
   {
@@ -13290,7 +13290,7 @@
     "esMX": "Aegis",
     "jaJP": "エイジス",
     "ptBR": "Aegis",
-    "zhCN": "之御",
+    "zhCN": "圣盾",
     "ruRU": "Эгида"
   },
   {
@@ -13307,7 +13307,7 @@
     "esMX": "Guardia",
     "jaJP": "守護",
     "ptBR": "Proteção",
-    "zhCN": "守护",
+    "zhCN": "守护之盾",
     "ruRU": "Оберег"
   },
   {
@@ -13324,7 +13324,7 @@
     "esMX": "Guantes de Espinas",
     "jaJP": "ブランブルミット",
     "ptBR": "Luvas de Espinhos",
-    "zhCN": "荆棘手套",
+    "zhCN": "防刺手套",
     "ruRU": "Терновые рукавицы"
   },
   {
@@ -13341,7 +13341,7 @@
     "esMX": "Guantes de Hueso de Vampiro",
     "jaJP": "バンパイアボーングローブ",
     "ptBR": "Luvas de Osso de Vampiro",
-    "zhCN": "吸血鬼骨手套",
+    "zhCN": "吸能鬼骨手套",
     "ruRU": "Костяные перчатки вампира"
   },
   {
@@ -13358,7 +13358,7 @@
     "esMX": "Brazales",
     "jaJP": "ヴァンブレース",
     "ptBR": "Braçadeiras",
-    "zhCN": "护臂",
+    "zhCN": "护臂手甲",
     "ruRU": "Наручи"
   },
   {
@@ -13375,7 +13375,7 @@
     "esMX": "Guanteletes de Crusader",
     "jaJP": "クルセイダーのグローブ",
     "ptBR": "Manoplas de Cruzado",
-    "zhCN": "十字军护手",
+    "zhCN": "圣教军护手",
     "ruRU": "Рукавицы крестоносца"
   },
   {
@@ -13392,7 +13392,7 @@
     "esMX": "Guanteletes de Ogro",
     "jaJP": "オーガのグローブ",
     "ptBR": "Manoplas de Ogro",
-    "zhCN": "巨魔护手",
+    "zhCN": "食肉魔护手",
     "ruRU": "Рукавицы огра"
   },
   {
@@ -13409,7 +13409,7 @@
     "esMX": "Botas de Piel de Serpiente",
     "jaJP": "ワームハイドブーツ",
     "ptBR": "Botas de Couro de Wyrm",
-    "zhCN": "龙皮靴",
+    "zhCN": "飞龙皮靴",
     "ruRU": "Сапоги из шкуры змея"
   },
   {
@@ -13426,7 +13426,7 @@
     "esMX": "Botas de Caparazón de Escarabajo",
     "jaJP": "スカラベシェルブーツ",
     "ptBR": "Botas de Casco de Escaravelho",
-    "zhCN": "甲虫壳靴子",
+    "zhCN": "圣甲虫壳靴",
     "ruRU": "Сапоги из панциря скарабея"
   },
   {
@@ -13443,7 +13443,7 @@
     "esMX": "Botas de Tejido Óseo",
     "jaJP": "骨織りのブーツ",
     "ptBR": "Botas de Trançado de Osso",
-    "zhCN": "骨织靴",
+    "zhCN": "白骨链靴",
     "ruRU": "Сапоги костяного плетения"
   },
   {
@@ -13460,7 +13460,7 @@
     "esMX": "Botas Espejadas",
     "jaJP": "ミラー付きブーツ",
     "ptBR": "Botas Espelhadas",
-    "zhCN": "镜面靴",
+    "zhCN": "镜化靴",
     "ruRU": "Зеркальные сапоги"
   },
   {
@@ -13477,7 +13477,7 @@
     "esMX": "Grebas de Mirmidón",
     "jaJP": "ミルミドンのグリーブ",
     "ptBR": "Grevas de Mirmidão",
-    "zhCN": "美尔米登护胫",
+    "zhCN": "侍从护胫",
     "ruRU": "Мирмидонские поножи"
   },
   {
@@ -13494,7 +13494,7 @@
     "esMX": "Cinturón de Telaraña",
     "jaJP": "スパイダーウェブサッシュ",
     "ptBR": "Cinto de Teia de Aranha",
-    "zhCN": "蜘蛛网腰带",
+    "zhCN": "蛛网饰带",
     "ruRU": "Паутинный кушак"
   },
   {
@@ -13511,7 +13511,7 @@
     "esMX": "Cinturón Colmillo de Vampiro",
     "jaJP": "ヴァンパイアファングベルト",
     "ptBR": "Cinto Dente de Vampiro",
-    "zhCN": "吸血鬼之牙腰带",
+    "zhCN": "吸能鬼牙腰带",
     "ruRU": "Пояс клыка вампира"
   },
   {
@@ -13528,7 +13528,7 @@
     "esMX": "Malla de Mithril",
     "jaJP": "ミスリルコイル",
     "ptBR": "Mola de Mithril",
-    "zhCN": "秘银卷轴",
+    "zhCN": "秘银腰带",
     "ruRU": "Мифриловый пояс"
   },
   {
@@ -13562,7 +13562,7 @@
     "esMX": "Cinturón de Coloso",
     "jaJP": "コロッサスの帯",
     "ptBR": "Cinturão do Colosso",
-    "zhCN": "巨人腰带",
+    "zhCN": "巨型护腰",
     "ruRU": "Ремень колосса"
   },
   {
@@ -13579,7 +13579,7 @@
     "esMX": "Visaje de Hueso",
     "jaJP": "ボーンビザージュ",
     "ptBR": "Visagem Óssea",
-    "zhCN": "骨面具",
+    "zhCN": "白骨面甲",
     "ruRU": "Костяной лик"
   },
   {
@@ -13596,7 +13596,7 @@
     "esMX": "Nido de Troll",
     "jaJP": "トロールの巣",
     "ptBR": "Ninho de Troll",
-    "zhCN": "巨魔巢穴",
+    "zhCN": "巨魔巢",
     "ruRU": "Гнездо тролля"
   },
   {
@@ -13613,7 +13613,7 @@
     "esMX": "Barrera de Espadas",
     "jaJP": "ブレードバリア",
     "ptBR": "Barreira de Lâminas",
-    "zhCN": "刀锋屏障",
+    "zhCN": "剑刃屏障",
     "ruRU": "Клинковый барьер"
   },
   {
@@ -13630,7 +13630,7 @@
     "esMX": "Plumas Sagradas",
     "jaJP": "聖なる羽根",
     "ptBR": "Penas Sagradas",
-    "zhCN": "神圣羽毛",
+    "zhCN": "圣羽盔",
     "ruRU": "Священные перья"
   },
   {
@@ -13647,7 +13647,7 @@
     "esMX": "Cofia de Griffon",
     "jaJP": "グリフォンヘッドドレス",
     "ptBR": "Capacete de Griffon",
-    "zhCN": "格里芬头饰",
+    "zhCN": "狮鹫头饰",
     "ruRU": "Убор грифона"
   },
   {
@@ -13664,7 +13664,7 @@
     "esMX": "Aspecto del Cazador",
     "jaJP": "ハンターの仮面",
     "ptBR": "Disfarce do Caçador",
-    "zhCN": "猎手的伪装",
+    "zhCN": "猎人伪装",
     "ruRU": "Облик охотника"
   },
   {
@@ -13681,7 +13681,7 @@
     "esMX": "Casco Alpha",
     "jaJP": "アルファヘルム",
     "ptBR": "Capacete Alpha",
-    "zhCN": "阿尔法头盔",
+    "zhCN": "头狼盔",
     "ruRU": "Шлем вожака"
   },
   {
@@ -13715,7 +13715,7 @@
     "esMX": "Visera de Mandíbula",
     "jaJP": "顎骨のバイザー",
     "ptBR": "Visor de Mandíbula",
-    "zhCN": "下颌骨面罩",
+    "zhCN": "颚骨面甲",
     "ruRU": "Челюстное забрало"
   },
   {
@@ -13732,7 +13732,7 @@
     "esMX": "Yelmo de León",
     "jaJP": "ライオンヘルム",
     "ptBR": "Capacete do Leão",
-    "zhCN": "狮子头盔",
+    "zhCN": "狮盔",
     "ruRU": "Львиный шлем"
   },
   {
@@ -13749,7 +13749,7 @@
     "esMX": "Máscara de Ira",
     "jaJP": "怒りのマスク",
     "ptBR": "Máscara da Raiva",
-    "zhCN": "怒气面具",
+    "zhCN": "盛怒面甲",
     "ruRU": "Маска ярости"
   },
   {
@@ -13783,7 +13783,7 @@
     "esMX": "Guardia del Asesino",
     "jaJP": "スレイヤーガード",
     "ptBR": "Guarda do Matador",
-    "zhCN": "屠杀者护卫",
+    "zhCN": "重煞者头盔",
     "ruRU": "Шлем убийцы"
   },
   {
@@ -13800,7 +13800,7 @@
     "esMX": "Escudo Akaran",
     "jaJP": "アカラン・ターゲ",
     "ptBR": "Akaran Targe",
-    "zhCN": "阿卡兰盾牌",
+    "zhCN": "阿卡兰小盾",
     "ruRU": "Акаранский тарч"
   },
   {
@@ -13817,7 +13817,7 @@
     "esMX": "Akaran Rondache",
     "jaJP": "アカラン・ロンダッシュ",
     "ptBR": "Akaran Rondache",
-    "zhCN": "阿卡兰圆盾",
+    "zhCN": "阿卡兰轻圆盾",
     "ruRU": "Акаранский рондаш"
   },
   {
@@ -13834,7 +13834,7 @@
     "esMX": "Escudo Protector",
     "jaJP": "プロテクターシールド",
     "ptBR": "Escudo Protetor",
-    "zhCN": "保护者之盾",
+    "zhCN": "保卫者之盾",
     "ruRU": "Щит покровителя"
   },
   {
@@ -13851,7 +13851,7 @@
     "esMX": "Escudo Dorado",
     "jaJP": "金の盾",
     "ptBR": "Escudo Dourado",
-    "zhCN": "镀金盾牌",
+    "zhCN": "镀金盾",
     "ruRU": "Позолоченный щит"
   },
   {
@@ -13868,7 +13868,7 @@
     "esMX": "Escudo Real",
     "jaJP": "ロイヤルシールド",
     "ptBR": "Escudo Real",
-    "zhCN": "皇家盾牌",
+    "zhCN": "皇家盾",
     "ruRU": "Королевский щит"
   },
   {
@@ -13885,7 +13885,7 @@
     "esMX": "Trofeo Momificado",
     "jaJP": "ミイラのトロフィー",
     "ptBR": "Troféu Mumificado",
-    "zhCN": "木乃伊奖杯",
+    "zhCN": "木乃伊法器",
     "ruRU": "Мумифицированный трофей"
   },
   {
@@ -13902,7 +13902,7 @@
     "esMX": "Trofeo de Fetiche",
     "jaJP": "フェティッシュトロフィー",
     "ptBR": "Troféu de Fetiche",
-    "zhCN": "法术奖杯",
+    "zhCN": "鬼娃法器",
     "ruRU": "Трофей фетиша"
   },
   {
@@ -13919,7 +13919,7 @@
     "esMX": "Trofeo del Sacristán",
     "jaJP": "セクストンのトロフィー",
     "ptBR": "Troféu do Sacristão",
-    "zhCN": "教区长奖杯",
+    "zhCN": "司事法器",
     "ruRU": "Трофей пономаря"
   },
   {
@@ -13936,7 +13936,7 @@
     "esMX": "Trofeo Cantor",
     "jaJP": "カントールトロフィー",
     "ptBR": "Troféu Cantor",
-    "zhCN": "坎托尔奖杯",
+    "zhCN": "领唱者法器",
     "ruRU": "Трофей певчего"
   },
   {
@@ -13953,7 +13953,7 @@
     "esMX": "Trofeo de Hierofante",
     "jaJP": "ヒエロファントトロフィー",
     "ptBR": "Troféu de Hierofante",
-    "zhCN": "大祭司奖杯",
+    "zhCN": "圣师法器",
     "ruRU": "Трофей иерофанта"
   },
   {
@@ -14021,7 +14021,7 @@
     "esMX": "Espíritu de Sangre",
     "jaJP": "ブラッドスピリット",
     "ptBR": "Espírito de Sangue",
-    "zhCN": "血之灵",
+    "zhCN": "精华之灵",
     "ruRU": "Кровавый дух"
   },
   {
@@ -14038,7 +14038,7 @@
     "esMX": "Espíritu de Sueño",
     "jaJP": "夢の精霊",
     "ptBR": "Espírito dos Sonhos",
-    "zhCN": "梦之灵",
+    "zhCN": "梦境之灵",
     "ruRU": "Дух снов"
   },
   {
@@ -14055,7 +14055,7 @@
     "esMX": "Yelmo de Carnicería",
     "jaJP": "カーネージヘルム",
     "ptBR": "Capacete da Carnificina",
-    "zhCN": "屠戮头盔",
+    "zhCN": "克害盔",
     "ruRU": "Шлем бойни"
   },
   {
@@ -14072,7 +14072,7 @@
     "esMX": "Visera de Furia",
     "jaJP": "フューリー バイザー",
     "ptBR": "Visor da Fúria",
-    "zhCN": "狂怒头盔",
+    "zhCN": "怒火面甲",
     "ruRU": "Забрало ярости"
   },
   {
@@ -14106,7 +14106,7 @@
     "esMX": "Corona del Conquistador",
     "jaJP": "征服者の冠",
     "ptBR": "Coroa do Conquistador",
-    "zhCN": "征服者之冠",
+    "zhCN": "征服者王冠",
     "ruRU": "Корона завоевателя"
   },
   {
@@ -14123,7 +14123,7 @@
     "esMX": "Corona del Guardián",
     "jaJP": "ガーディアン・クラウン",
     "ptBR": "Coroa do Guardião",
-    "zhCN": "守护者之冠",
+    "zhCN": "守护者王冠",
     "ruRU": "Корона стража"
   },
   {
@@ -14140,7 +14140,7 @@
     "esMX": "Targe Sagrada",
     "jaJP": "聖なるターゲット",
     "ptBR": "Targe Sagrada",
-    "zhCN": "神圣盾牌",
+    "zhCN": "神圣小盾",
     "ruRU": "Священный тарч"
   },
   {
@@ -14157,7 +14157,7 @@
     "esMX": "Rondache Sagrada",
     "jaJP": "聖なるロンダッシュ",
     "ptBR": "Rondache Sagrada",
-    "zhCN": "神圣圆盾",
+    "zhCN": "神圣轻圆盾",
     "ruRU": "Священный рондаш"
   },
   {
@@ -14174,7 +14174,7 @@
     "esMX": "Escudo Zakarum",
     "jaJP": "ザカルムシールド",
     "ptBR": "Escudo Zakarum",
-    "zhCN": "扎卡伦之盾",
+    "zhCN": "萨卡兰姆盾",
     "ruRU": "Щит Закарума"
   },
   {
@@ -14191,7 +14191,7 @@
     "esMX": "Escudo Vórtice",
     "jaJP": "ボルテックスシールド",
     "ptBR": "Escudo Vortex",
-    "zhCN": "漩涡盾牌",
+    "zhCN": "漩涡盾",
     "ruRU": "Вихревой щит"
   },
   {
@@ -14208,7 +14208,7 @@
     "esMX": "Cráneo de Esbirro",
     "jaJP": "ミニオン スカル",
     "ptBR": "Cráneo de Minion",
-    "zhCN": "小鬼头骨",
+    "zhCN": "爪牙颅骨",
     "ruRU": "Череп прислужника"
   },
   {
@@ -14225,7 +14225,7 @@
     "esMX": "Cráneo de Demonio del Infierno",
     "jaJP": "ヘルスパウン スカル",
     "ptBR": "Cráneo do Spawn do Inferno",
-    "zhCN": "地狱之子头骨",
+    "zhCN": "地狱魔颅骨",
     "ruRU": "Череп порождения ада"
   },
   {
@@ -14242,7 +14242,7 @@
     "esMX": "Cráneo de Supervisor",
     "jaJP": "監視者の頭蓋骨",
     "ptBR": "Cráneo do Supervisor",
-    "zhCN": "监视者头骨",
+    "zhCN": "督军颅骨",
     "ruRU": "Череп надзирателя"
   },
   {
@@ -14259,7 +14259,7 @@
     "esMX": "Cráneo de Súcubo",
     "jaJP": "サキュバスの頭骨",
     "ptBR": "Cráneo de Súcubo",
-    "zhCN": "魅魔之头骨",
+    "zhCN": "魅魔颅骨",
     "ruRU": "Череп суккуба"
   },
   {
@@ -14276,7 +14276,7 @@
     "esMX": "Cráneo de Señor de Sangre",
     "jaJP": "ブラッドロードスカル",
     "ptBR": "Cráneo do Senhor do Sangue",
-    "zhCN": "血领主头骨",
+    "zhCN": "精华领主颅骨",
     "ruRU": "Череп кровавого владыки"
   },
   {
@@ -14310,7 +14310,7 @@
     "esMX": "Hierba",
     "jaJP": "ハーブ",
     "ptBR": "Erva",
-    "zhCN": "药草",
+    "zhCN": "草药",
     "ruRU": "Трава"
   },
   {
@@ -14327,7 +14327,7 @@
     "esMX": "Amuleto Pequeño",
     "jaJP": "小さなお守り",
     "ptBR": "Amuleto Pequeno",
-    "zhCN": "小型咒符",
+    "zhCN": "小型神符",
     "ruRU": "Малый оберег"
   },
   {
@@ -14344,7 +14344,7 @@
     "esMX": "Amuleto Grande",
     "jaJP": "大きなお守り",
     "ptBR": "Amuleto Grande",
-    "zhCN": "大型咒符",
+    "zhCN": "大型神符",
     "ruRU": "Большой оберег"
   },
   {
@@ -14565,7 +14565,7 @@
     "esMX": "Coldmuerte",
     "jaJP": "コールドキル",
     "ptBR": "Morte Fria",
-    "zhCN": "冷杀",
+    "zhCN": "冰殛",
     "ruRU": "Леденящий убийца"
   },
   {
@@ -14582,7 +14582,7 @@
     "esMX": "Pupilo del Carnicero",
     "jaJP": "バトゥシャーの弟子",
     "ptBR": "Pupilo do Açougueiro",
-    "zhCN": "屠夫的徒弟",
+    "zhCN": "屠夫之瞳",
     "ruRU": "Ученик Мясника"
   },
   {
@@ -14599,7 +14599,7 @@
     "esMX": "Islastrike",
     "jaJP": "アイスストライク",
     "ptBR": "Islestroque",
-    "zhCN": "岛击",
+    "zhCN": "海岛之击",
     "ruRU": "Островной удар"
   },
   {
@@ -14633,7 +14633,7 @@
     "esMX": "Naga Guardián",
     "jaJP": "ガーディアン・ナガ",
     "ptBR": "Naga Guardião",
-    "zhCN": "那伽守护者",
+    "zhCN": "蛇神守护者",
     "ruRU": "Страж-нага"
   },
   {
@@ -14650,7 +14650,7 @@
     "esMX": "Confianza del Señor de la Guerra",
     "jaJP": "ウォーロードの信頼",
     "ptBR": "Confiança do Senhor da Guerra",
-    "zhCN": "战爵之证",
+    "zhCN": "战争领主的信赖",
     "ruRU": "Доверие полководца"
   },
   {
@@ -14667,7 +14667,7 @@
     "esMX": "Acero de Hechizo",
     "jaJP": "スペルスティール",
     "ptBR": "Spellsteel",
-    "zhCN": "钢铁魔咒",
+    "zhCN": "魔咒之钢",
     "ruRU": "Чародейская сталь"
   },
   {
@@ -14684,7 +14684,7 @@
     "esMX": "Montaraz de Tormentas",
     "jaJP": "ストームライダー",
     "ptBR": "Cavaleiro da Tempestade",
-    "zhCN": "暴风骑士",
+    "zhCN": "御雷者",
     "ruRU": "Укротитель бурь"
   },
   {
@@ -14701,7 +14701,7 @@
     "esMX": "Cuchilla Desgarradora de Huesos",
     "jaJP": "ボーンズレイヤーブレード",
     "ptBR": "Lâmina do Matador de Ossos",
-    "zhCN": "斩骨者之斧",
+    "zhCN": "碎骨者之刃",
     "ruRU": "Клинок костолома"
   },
   {
@@ -14718,7 +14718,7 @@
     "esMX": "Rama Suicida",
     "jaJP": "自殺の枝",
     "ptBR": "Ramo do Suicídio",
-    "zhCN": "自残枝桠",
+    "zhCN": "自戕树杈",
     "ruRU": "Гибельная ветвь"
   },
   {
@@ -14735,7 +14735,7 @@
     "esMX": "Brazo del Rey Leoric",
     "jaJP": "レオリック王の腕",
     "ptBR": "Braço do Rei Leoric",
-    "zhCN": "李奥瑞克王的手骨",
+    "zhCN": "李奥瑞克的臂骨",
     "ruRU": "Длань короля Леорика"
   },
   {
@@ -14752,7 +14752,7 @@
     "esMX": "Llave de Mano Negra",
     "jaJP": "ブラックハンドの鍵",
     "ptBR": "Chave da Mão Negra",
-    "zhCN": "黑手之钥",
+    "zhCN": "黑手钥匙",
     "ruRU": "Ключ Чернорука"
   },
   {
@@ -14769,7 +14769,7 @@
     "esMX": "Martillo del Clan Oscuro",
     "jaJP": "ダーククランクラッシャー",
     "ptBR": "Martelo do Clã Sombrio",
-    "zhCN": "暗族碎灭者",
+    "zhCN": "暗族粉碎者",
     "ruRU": "Крушитель темного клана"
   },
   {
@@ -14786,7 +14786,7 @@
     "esMX": "El Aspersor Fétido",
     "jaJP": "腐臭のスプリンクラー",
     "ptBR": "O Sprinkler Fétido",
-    "zhCN": "恶臭散布者",
+    "zhCN": "恶臭喷杖",
     "ruRU": "Зловонное кропило"
   },
   {
@@ -14820,7 +14820,7 @@
     "esMX": "Fleshrender",
     "jaJP": "フレッシュレンダー",
     "ptBR": "Fleshrender",
-    "zhCN": "血肉撕裂者",
+    "zhCN": "外壳撕裂者",
     "ruRU": "Плотерез"
   },
   {
@@ -14837,7 +14837,7 @@
     "esMX": "Frost Sureshrill",
     "jaJP": "シュレシュリル・フロスト",
     "ptBR": "Frost Sureshrill",
-    "zhCN": "尖啸冰霜",
+    "zhCN": "神河之霜",
     "ruRU": "Пронзительный мороз"
   },
   {
@@ -14854,7 +14854,7 @@
     "esMX": "Caída de la Luna",
     "jaJP": "ムーンフォール",
     "ptBR": "Queda da Lua",
-    "zhCN": "月落",
+    "zhCN": "月陨",
     "ruRU": "Закат луны"
   },
   {
@@ -14888,7 +14888,7 @@
     "esMX": "Tronco de Sangre",
     "jaJP": "ブラッドツリー スタンプ",
     "ptBR": "Toco da Árvore Sangrenta",
-    "zhCN": "血树残株",
+    "zhCN": "赤色木桩",
     "ruRU": "Пень кровавого дерева"
   },
   {
@@ -14905,7 +14905,7 @@
     "esMX": "El Martillo del Dolor",
     "jaJP": "痛みのハンマー",
     "ptBR": "O Martelo da Dor",
-    "zhCN": "痛苦之槌",
+    "zhCN": "苦痛木槌",
     "ruRU": "Молот боли"
   },
   {
@@ -14922,7 +14922,7 @@
     "esMX": "Carta de Sangre",
     "jaJP": "ブラッドレター",
     "ptBR": "Carta de Sangue",
-    "zhCN": "放血者",
+    "zhCN": "击破者",
     "ruRU": "Кровопускатель"
   },
   {
@@ -14939,7 +14939,7 @@
     "esMX": "Hexfuego",
     "jaJP": "ヘックスファイア",
     "ptBR": "Hexfire",
-    "zhCN": "妖火",
+    "zhCN": "妖术之火",
     "ruRU": "Ведьмин огонь"
   },
   {
@@ -14973,7 +14973,7 @@
     "esMX": "Golpeador de Cabezas",
     "jaJP": "ヘッドストライカー",
     "ptBR": "Golpe de Cabeça",
-    "zhCN": "击头者",
+    "zhCN": "斩首者",
     "ruRU": "Головорез"
   },
   {
@@ -14990,7 +14990,7 @@
     "esMX": "Portador de Plaga",
     "jaJP": "疫病の担い手",
     "ptBR": "Portador da Praga",
-    "zhCN": "疫病带原者",
+    "zhCN": "瘟疫散播者",
     "ruRU": "Разносчик чумы"
   },
   {
@@ -15007,7 +15007,7 @@
     "esMX": "Crainte Vomitar",
     "jaJP": "恐怖の嘔吐",
     "ptBR": "Crainte Vomir",
-    "zhCN": "恐惧之呕",
+    "zhCN": "恐惧喷吐",
     "ruRU": "Крент Вомир"
   },
   {
@@ -15041,7 +15041,7 @@
     "esMX": "La Cáscara Vil",
     "jaJP": "邪悪な殻",
     "ptBR": "A Casca Vilã",
-    "zhCN": "凶邪躯壳",
+    "zhCN": "邪祟之牙",
     "ruRU": "Мерзкая оболочка"
   },
   {
@@ -15058,7 +15058,7 @@
     "esMX": "Ruptura de Nubes",
     "jaJP": "クラウドクラッカ",
     "ptBR": "Rachacrânio",
-    "zhCN": "云裂",
+    "zhCN": "裂云剑",
     "ruRU": "Громобой"
   },
   {
@@ -15075,7 +15075,7 @@
     "esMX": "Caída de Muertos Llama",
     "jaJP": "死の炎",
     "ptBR": "Todesfälle Flamme",
-    "zhCN": "死落之火",
+    "zhCN": "索命之焰",
     "ruRU": "Пламя смерти"
   },
   {
@@ -15092,7 +15092,7 @@
     "esMX": "Guardia de Espada",
     "jaJP": "ソードガード",
     "ptBR": "Swordguard",
-    "zhCN": "剑卫",
+    "zhCN": "卫剑",
     "ruRU": "Щитомеч"
   },
   {
@@ -15109,7 +15109,7 @@
     "esMX": "Desgarrador de Espinas",
     "jaJP": "スピナリッパー",
     "ptBR": "Spinhastador",
-    "zhCN": "裂脊者",
+    "zhCN": "裂柱者 ",
     "ruRU": "Хребтодер"
   },
   {
@@ -15126,7 +15126,7 @@
     "esMX": "Cortador de Corazones",
     "jaJP": "ハートカーバー",
     "ptBR": "Cortador de Corações",
-    "zhCN": "刨心者",
+    "zhCN": "剜心者",
     "ruRU": "Вырезатель сердец"
   },
   {
@@ -15160,7 +15160,7 @@
     "esMX": "Pico de Tormenta",
     "jaJP": "ストームスパイク",
     "ptBR": "Pico da Tempestade",
-    "zhCN": "暴风尖刺",
+    "zhCN": "风暴匕刺",
     "ruRU": "Грозовой шип"
   },
   {
@@ -15177,7 +15177,7 @@
     "esMX": "El Empalador",
     "jaJP": "インペイラー",
     "ptBR": "O Empalador",
-    "zhCN": "刺穿者",
+    "zhCN": "洞穿者",
     "ruRU": "Пронзатель"
   },
   {
@@ -15194,7 +15194,7 @@
     "esMX": "Trampa de Kelpie",
     "jaJP": "ケルピーの罠",
     "ptBR": "Armadilha de Kelpie",
-    "zhCN": "水魔陷阱",
+    "zhCN": "水妖捕叉",
     "ruRU": "Силок келпи"
   },
   {
@@ -15245,7 +15245,7 @@
     "esMX": "Aguja de Honor",
     "jaJP": "名誉の尖塔",
     "ptBR": "Pico da Honra",
-    "zhCN": "荣耀尖塔",
+    "zhCN": "荣耀之巅",
     "ruRU": "Шпиль чести"
   },
   {
@@ -15262,7 +15262,7 @@
     "esMX": "El Raspador de Carne",
     "jaJP": "肉のスクレーパー",
     "ptBR": "O Raspa de Carne",
-    "zhCN": "刮肉者",
+    "zhCN": "刮肉长戟",
     "ruRU": "Мясорез"
   },
   {
@@ -15279,7 +15279,7 @@
     "esMX": "Cuchilla de Blackleach",
     "jaJP": "ブラックリーチブレード",
     "ptBR": "Lâmina Blackleach",
-    "zhCN": "黑蛭长刀",
+    "zhCN": "暗蚀之刃",
     "ruRU": "Клинок черной пиявки"
   },
   {
@@ -15330,7 +15330,7 @@
     "esMX": "Husoldal Evo",
     "jaJP": "ハスオルダル・エヴォ",
     "ptBR": "Husoldal Evo",
-    "zhCN": "血肉吞食者",
+    "zhCN": "皮肉吞噬者",
     "ruRU": "Хусольдаль Эво"
   },
   {
@@ -15347,7 +15347,7 @@
     "esMX": "Los Muertos Ardientes de Grim",
     "jaJP": "グリムの燃える死者",
     "ptBR": "Mortos Ardentes de Grim",
-    "zhCN": "惧焰亡灵",
+    "zhCN": "格里姆的烈焰亡灵",
     "ruRU": "Пылающий мертвец Грима"
   },
   {
@@ -15381,7 +15381,7 @@
     "esMX": "Ira Cromática",
     "jaJP": "色彩の怒り",
     "ptBR": "Ira Cromática",
-    "zhCN": "炫彩之怒",
+    "zhCN": "多彩之怒",
     "ruRU": "Радужный гнев"
   },
   {
@@ -15449,7 +15449,7 @@
     "esMX": "Kuko Shakaku",
     "jaJP": "クコシャカク",
     "ptBR": "Kuko Shakaku",
-    "zhCN": "社角久子",
+    "zhCN": "赤焰之击",
     "ruRU": "Куко Сякаку"
   },
   {
@@ -15466,7 +15466,7 @@
     "esMX": "Arco Goldstrike",
     "jaJP": "ゴールドストライクアーチ",
     "ptBR": "Arco Goldstrike",
-    "zhCN": "金击之拱",
+    "zhCN": "金击之弧",
     "ruRU": "Дуга золотого удара"
   },
   {
@@ -15483,7 +15483,7 @@
     "esMX": "Langer Briser",
     "jaJP": "ランガー・ブリザー",
     "ptBR": "Langer Briser",
-    "zhCN": "兰古布利萨",
+    "zhCN": "千步碎击",
     "ruRU": "Лангер Бризер"
   },
   {
@@ -15517,7 +15517,7 @@
     "esMX": "Buriza-Do Kyanon",
     "jaJP": "ブリザ-ド・キャノン",
     "ptBR": "Buriza-Do Kyanon",
-    "zhCN": "暴雪砲弩",
+    "zhCN": "暴雪重炮",
     "ruRU": "Буриза-До Кянон"
   },
   {
@@ -15534,7 +15534,7 @@
     "esMX": "Mirada de Vampiro",
     "jaJP": "ヴァンパイアの凝視",
     "ptBR": "Olho de Vampiro",
-    "zhCN": "吸血鬼的凝视",
+    "zhCN": "吸能鬼的凝视",
     "ruRU": "Взор вампира"
   },
   {
@@ -15551,7 +15551,7 @@
     "esMX": "Cuerda de Orejas",
     "jaJP": "耳の紐",
     "ptBR": "Cordão de Orelhas",
-    "zhCN": "长串之耳",
+    "zhCN": "缠腰耳串",
     "ruRU": "Связка ушей"
   },
   {
@@ -15568,7 +15568,7 @@
     "esMX": "Gore Rider",
     "jaJP": "ゴアライダー",
     "ptBR": "Gore Rider",
-    "zhCN": "蚀肉骑士",
+    "zhCN": "绯红骑士",
     "ruRU": "Кровавый всадник"
   },
   {
@@ -15585,7 +15585,7 @@
     "esMX": "Lava Gout",
     "jaJP": "ラバガウト",
     "ptBR": "Lava Gout",
-    "zhCN": "熔岩之痛",
+    "zhCN": "熔岩痛击",
     "ruRU": "Лавовый выплеск"
   },
   {
@@ -15619,7 +15619,7 @@
     "esMX": "Visceratuant",
     "jaJP": "ビスケラタント",
     "ptBR": "Visceratuant",
-    "zhCN": "维斯尔坦特",
+    "zhCN": "刨肠",
     "ruRU": "Потрошитель"
   },
   {
@@ -15636,7 +15636,7 @@
     "esMX": "Shaftstop",
     "jaJP": "シャフトストップ",
     "ptBR": "Shaftstop",
-    "zhCN": "箭止",
+    "zhCN": "摧锋甲",
     "ruRU": "Остановитель стрел"
   },
   {
@@ -15653,7 +15653,7 @@
     "esMX": "Piel de la Vipermagi",
     "jaJP": "バイパーマギの皮",
     "ptBR": "Pele do Vipermagi",
-    "zhCN": "蛇魔法师之皮",
+    "zhCN": "蝮蛇法妖之皮",
     "ruRU": "Кожа гадючего мага"
   },
   {
@@ -15687,7 +15687,7 @@
     "esMX": "Corona de Campesino",
     "jaJP": "農民の王冠",
     "ptBR": "Coroa do Camponês",
-    "zhCN": "农夫王冠",
+    "zhCN": "农夫兜帽",
     "ruRU": "Крестьянская корона"
   },
   {
@@ -15721,7 +15721,7 @@
     "esMX": "Magewrath",
     "jaJP": "メイジラース",
     "ptBR": "Fúria do Mago",
-    "zhCN": "巫师之怒",
+    "zhCN": "法师之怒",
     "ruRU": "Гнев мага"
   },
   {
@@ -15738,7 +15738,7 @@
     "esMX": "Asesino de Acantilados",
     "jaJP": "クリフキラー",
     "ptBR": "Cliffkiller",
-    "zhCN": "悬崖杀手",
+    "zhCN": "峭壁杀手",
     "ruRU": "Скалобой"
   },
   {
@@ -15772,7 +15772,7 @@
     "esMX": "Cortador de Cuchillas",
     "jaJP": "レイザー スイッチ",
     "ptBR": "Razorswitch",
-    "zhCN": "剃刀杖",
+    "zhCN": "剃刀飞旋",
     "ruRU": "Бритвенная розга"
   },
   {
@@ -15789,7 +15789,7 @@
     "esMX": "Ojo de Acero Frío",
     "jaJP": "コールドスチールアイ",
     "ptBR": "Olho de Aço Frio",
-    "zhCN": "冰钢之眼",
+    "zhCN": "冷钢之眼",
     "ruRU": "Холодное стальное око"
   },
   {
@@ -15823,7 +15823,7 @@
     "esMX": "Deathbit",
     "jaJP": "デスビット",
     "ptBR": "Deathbit",
-    "zhCN": "死亡尖钻",
+    "zhCN": "死亡之吻",
     "ruRU": "Смертельный укус"
   },
   {
@@ -15840,7 +15840,7 @@
     "esMX": "Warshrike",
     "jaJP": "ウォーシャイク",
     "ptBR": "Warshrike",
-    "zhCN": "战争之鸟",
+    "zhCN": "战争伯劳鸟",
     "ruRU": "Боевой сорокопут"
   },
   {
@@ -15857,7 +15857,7 @@
     "esMX": "Sifón de Tripas",
     "jaJP": "ガットサイフォン",
     "ptBR": "Sifão de Intestinos",
-    "zhCN": "内脏吸管",
+    "zhCN": "碎胆",
     "ruRU": "Потрохосос"
   },
   {
@@ -15874,7 +15874,7 @@
     "esMX": "Filo de la Navaja",
     "jaJP": "レイザーズ・エッジ",
     "ptBR": "A Lâmina Afiada",
-    "zhCN": "剃刀锐斧",
+    "zhCN": "剃刀之锋",
     "ruRU": "Лезвие бритвы"
   },
   {
@@ -15891,7 +15891,7 @@
     "esMX": "Extremidad Demoníaca",
     "jaJP": "デーモンリム",
     "ptBR": "Membro Demoníaco",
-    "zhCN": "恶魔肢体",
+    "zhCN": "恶魔断肢",
     "ruRU": "Длань демона"
   },
   {
@@ -15908,7 +15908,7 @@
     "esMX": "Sombra de Acero",
     "jaJP": "スティールシェード",
     "ptBR": "Sombra de Aço",
-    "zhCN": "钢影",
+    "zhCN": "钢罩",
     "ruRU": "Стальная тень"
   },
   {
@@ -15925,7 +15925,7 @@
     "esMX": "Receptor de Tumbas",
     "jaJP": "トゥームリーバー",
     "ptBR": "Reaver da Tumba",
-    "zhCN": "盗墓者",
+    "zhCN": "墓穴劫掠者",
     "ruRU": "Разоритель гробниц"
   },
   {
@@ -15942,7 +15942,7 @@
     "esMX": "El Redentor",
     "jaJP": "贖い手",
     "ptBR": "O Redentor",
-    "zhCN": "忏悔者",
+    "zhCN": "救赎者",
     "ruRU": "Искупитель"
   },
   {
@@ -15959,7 +15959,7 @@
     "esMX": "Bonehew",
     "jaJP": "ボーンヒュー",
     "ptBR": "Bonehew",
-    "zhCN": "破骨",
+    "zhCN": "斩骨",
     "ruRU": "Косторуб"
   },
   {
@@ -16010,7 +16010,7 @@
     "esMX": "Aguja de Arioc",
     "jaJP": "アリオクの針",
     "ptBR": "Agulha de Arioc",
-    "zhCN": "爱理欧克之针",
+    "zhCN": "艾里欧克之针",
     "ruRU": "Игла Ариока"
   },
   {
@@ -16078,7 +16078,7 @@
     "esMX": "Cortador de Muerte",
     "jaJP": "死の切断者",
     "ptBR": "Cortador da Morte",
-    "zhCN": "死亡劈斧",
+    "zhCN": "死亡切肉斧",
     "ruRU": "Смертоносный тесак"
   },
   {
@@ -16095,7 +16095,7 @@
     "esMX": "Justicia del Verdugo",
     "jaJP": "処刑人の正義",
     "ptBR": "Justiça do Executor",
-    "zhCN": "刽子手的裁决",
+    "zhCN": "行刑者的裁决",
     "ruRU": "Правосудие палача"
   },
   {
@@ -16129,7 +16129,7 @@
     "esMX": "Proyector de Luz",
     "jaJP": "ウィスププロジェクター",
     "ptBR": "Projetor de Vaga-lume",
-    "zhCN": "鬼火投射者",
+    "zhCN": "鬼火投影",
     "ruRU": "Проектор огонька"
   },
   {
@@ -16146,7 +16146,7 @@
     "esMX": "Mordisco de Gárgola",
     "jaJP": "ガーゴイルの噛みつき",
     "ptBR": "Mordida de Gárgula",
-    "zhCN": "石像鬼之噬",
+    "zhCN": "石像鬼之牙",
     "ruRU": "Укус горгульи"
   },
   {
@@ -16180,7 +16180,7 @@
     "esMX": "La Lección de Mang Song",
     "jaJP": "マン・ソンの教え",
     "ptBR": "A Lição de Mang Song",
-    "zhCN": "曼宋的教诲",
+    "zhCN": "宋满的教训",
     "ruRU": "Урок Манг Сонга"
   },
   {
@@ -16197,7 +16197,7 @@
     "esMX": "Tenedor de Víbora",
     "jaJP": "バイパーフォーク",
     "ptBR": "Garfo da Víbora",
-    "zhCN": "蛇魔叉",
+    "zhCN": "蛇信长枪",
     "ruRU": "Гадючьи вилы"
   },
   {
@@ -16214,7 +16214,7 @@
     "esMX": "Filo de Cuerno Demoníaco",
     "jaJP": "デーモンホーンの刃",
     "ptBR": "Lâmina do Chifre Demoníaco",
-    "zhCN": "恶魔角尖",
+    "zhCN": "恶魔角锋",
     "ruRU": "Грань рога демона"
   },
   {
@@ -16248,7 +16248,7 @@
     "esMX": "Guardían del Espíritu",
     "jaJP": "スピリットキーパー",
     "ptBR": "Guardião do Espírito",
-    "zhCN": "魂灵守卫者",
+    "zhCN": "灵体守护者",
     "ruRU": "Хранитель духа"
   },
   {
@@ -16265,7 +16265,7 @@
     "esMX": "Hellrack",
     "jaJP": "ヘルラック",
     "ptBR": "Hellrack",
-    "zhCN": "地狱刑具",
+    "zhCN": "地狱刑器",
     "ruRU": "Адская дыба"
   },
   {
@@ -16316,7 +16316,7 @@
     "esMX": "Llamafantasma",
     "jaJP": "ゴーストフレイム",
     "ptBR": "Chama Fantasma",
-    "zhCN": "鬼火",
+    "zhCN": "魂焰",
     "ruRU": "Призрачное пламя"
   },
   {
@@ -16333,7 +16333,7 @@
     "esMX": "Asesino de Sombras",
     "jaJP": "シャドウキラー",
     "ptBR": "Assassino das Sombras",
-    "zhCN": "影杀者",
+    "zhCN": "影弑",
     "ruRU": "Убийца теней"
   },
   {
@@ -16367,7 +16367,7 @@
     "esMX": "Martillo de Viento",
     "jaJP": "ウィンドハンマー",
     "ptBR": "Martelo do Vento",
-    "zhCN": "风之锤",
+    "zhCN": "风锤",
     "ruRU": "Молот ветров"
   },
   {
@@ -16384,7 +16384,7 @@
     "esMX": "Golpe de Trueno",
     "jaJP": "雷撃",
     "ptBR": "Golpe do Trovão",
-    "zhCN": "雷霆之击",
+    "zhCN": "雷击",
     "ruRU": "Удар грома"
   },
   {
@@ -16401,7 +16401,7 @@
     "esMX": "Arco del Demonio",
     "jaJP": "悪魔のアーチ",
     "ptBR": "Arco do Demônio",
-    "zhCN": "恶魔之拱",
+    "zhCN": "恶魔扑击",
     "ruRU": "Арка демона"
   },
   {
@@ -16418,7 +16418,7 @@
     "esMX": "El Especulador",
     "jaJP": "スカルパー",
     "ptBR": "O Especulador",
-    "zhCN": "头皮剥斧",
+    "zhCN": "头皮剥离者",
     "ruRU": "Скальпирователь"
   },
   {
@@ -16435,7 +16435,7 @@
     "esMX": "Luna de Sangre",
     "jaJP": "ブラッドムーン",
     "ptBR": "Lua de Sangue",
-    "zhCN": "血月",
+    "zhCN": "赤月",
     "ruRU": "Кровавая луна"
   },
   {
@@ -16452,7 +16452,7 @@
     "esMX": "Asesino de Djinn",
     "jaJP": "ジンの Slayer",
     "ptBR": "Matador de Djinn",
-    "zhCN": "巨灵杀手",
+    "zhCN": "邪灵斩",
     "ruRU": "Убийца джиннов"
   },
   {
@@ -16469,7 +16469,7 @@
     "esMX": "Pico de Grúa",
     "jaJP": "クランビーク",
     "ptBR": "Bico de Garça",
-    "zhCN": "鹤嘴",
+    "zhCN": "鹤嘴锄",
     "ruRU": "Журавлиный клюв"
   },
   {
@@ -16520,7 +16520,7 @@
     "esMX": "Paz de la Naturaleza",
     "jaJP": "自然の平和",
     "ptBR": "Paz da Natureza",
-    "zhCN": "自然祥和",
+    "zhCN": "大自然的安宁",
     "ruRU": "Покой природы"
   },
   {
@@ -16537,7 +16537,7 @@
     "esMX": "Himno de los Serafines",
     "jaJP": "セラフの賛歌",
     "ptBR": "Hino do Serafim",
-    "zhCN": "炽天使之韵",
+    "zhCN": "炽天使的圣歌",
     "ruRU": "Гимн серафима"
   },
   {
@@ -16554,7 +16554,7 @@
     "esMX": "Desgarrador de Carne",
     "jaJP": "フレッシュリッパー",
     "ptBR": "Rasga-Carne",
-    "zhCN": "裂肉者",
+    "zhCN": "外壳割裂者",
     "ruRU": "Потрошитель плоти"
   },
   {
@@ -16588,7 +16588,7 @@
     "esMX": "El Aplastador de Nord",
     "jaJP": "ノードのテンダライザー",
     "ptBR": "Amaciador de Nord",
-    "zhCN": "北地肉锤",
+    "zhCN": "北方人的碎肉棒",
     "ruRU": "Отбивной молот Норда"
   },
   {
@@ -16622,7 +16622,7 @@
     "esMX": "Mordida de Cerberus",
     "jaJP": "ケルベロスの噛みつき",
     "ptBR": "Mordida do Cérbero",
-    "zhCN": "地狱犬之咬",
+    "zhCN": "冥犬的撕咬",
     "ruRU": "Укус Цербера"
   },
   {
@@ -16639,7 +16639,7 @@
     "esMX": "Excalibur",
     "jaJP": "エクスカリバー",
     "ptBR": "Excalibur",
-    "zhCN": "石中剑",
+    "zhCN": "王者之剑",
     "ruRU": "Экскалибур"
   },
   {
@@ -16673,7 +16673,7 @@
     "esMX": "Carga de la Cuervo Sangriento",
     "jaJP": "ブラッドレイヴンの突撃",
     "ptBR": "Carga da Corvo Sangrento",
-    "zhCN": "血鸦之击",
+    "zhCN": "血鸦的冲锋",
     "ruRU": "Натиск Кровавого Ворона"
   },
   {
@@ -16690,7 +16690,7 @@
     "esMX": "Vuelo de Espectro",
     "jaJP": "レイスの飛翔",
     "ptBR": "Voo do Espectro",
-    "zhCN": "死灵夜翔",
+    "zhCN": "怨灵飞行",
     "ruRU": "Полет призрака"
   },
   {
@@ -16707,7 +16707,7 @@
     "esMX": "La Mirada de Medusa",
     "jaJP": "メデューサの視線",
     "ptBR": "Olhar da Medusa",
-    "zhCN": "梅杜莎的凝视",
+    "zhCN": "美杜莎的凝视",
     "ruRU": "Взор Медузы"
   },
   {
@@ -16724,7 +16724,7 @@
     "esMX": "Detenepiedra",
     "jaJP": "ロックストッパー",
     "ptBR": "Pedra Parada",
-    "zhCN": "石御",
+    "zhCN": "磐石头盔",
     "ruRU": "Камнеотбойник"
   },
   {
@@ -16741,7 +16741,7 @@
     "esMX": "Cráneo Robado",
     "jaJP": "スティールスカル",
     "ptBR": "Caveira Ladrão",
-    "zhCN": "盗窃颅盔",
+    "zhCN": "偷取颅盔",
     "ruRU": "Похититель черепов"
   },
   {
@@ -16758,7 +16758,7 @@
     "esMX": "Yelmo de Vista Oscura",
     "jaJP": "ダークサイトヘルム",
     "ptBR": "Capacete da Visão Sombria",
-    "zhCN": "暗视之盔",
+    "zhCN": "暗视头盔",
     "ruRU": "Шлем темного взора"
   },
   {
@@ -16792,7 +16792,7 @@
     "esMX": "Cara de Blackhorn",
     "jaJP": "ブラックホーンの顔",
     "ptBR": "Face de Blackhorn",
-    "zhCN": "黑荆角面具",
+    "zhCN": "黑牛角面甲",
     "ruRU": "Лик Чернорога"
   },
   {
@@ -16809,7 +16809,7 @@
     "esMX": "El Sudario Espiritual",
     "jaJP": "スピリットシュラウド",
     "ptBR": "O Manto Espiritual",
-    "zhCN": "灵魂帷幕",
+    "zhCN": "覆灵裹身布",
     "ruRU": "Саван духа"
   },
   {
@@ -16826,7 +16826,7 @@
     "esMX": "Piel de Hierro",
     "jaJP": "アイアンペルト",
     "ptBR": "Pelagem de Ferro",
-    "zhCN": "钢铁兽皮",
+    "zhCN": "铁皮",
     "ruRU": "Железная шкура"
   },
   {
@@ -16860,7 +16860,7 @@
     "esMX": "Caw de Cuervo",
     "jaJP": "カラスの鳴き声",
     "ptBR": "Caw de Corvo",
-    "zhCN": "鸦啼",
+    "zhCN": "鸦鸣",
     "ruRU": "Воронье карканье"
   },
   {
@@ -16877,7 +16877,7 @@
     "esMX": "La Concha de Duriel",
     "jaJP": "デュリエルの殻",
     "ptBR": "Casco de Duriel",
-    "zhCN": "都瑞尔之壳",
+    "zhCN": "督瑞尔之壳",
     "ruRU": "Панцирь Дюриэля"
   },
   {
@@ -16894,7 +16894,7 @@
     "esMX": "Ira de Skullder",
     "jaJP": "スカルダーの怒り",
     "ptBR": "Ira de Skullder",
-    "zhCN": "斯寇德的愤怒",
+    "zhCN": "诗寇蒂的愤怒",
     "ruRU": "Гнев Скалдера"
   },
   {
@@ -16928,7 +16928,7 @@
     "esMX": "Lamento de Atma",
     "jaJP": "アトマの嘆き",
     "ptBR": "Lamento de Atma",
-    "zhCN": "亚特玛的哭喊",
+    "zhCN": "阿特玛的哭喊",
     "ruRU": "Стон Атмы"
   },
   {
@@ -16945,7 +16945,7 @@
     "esMX": "Hades Negro",
     "jaJP": "黒いハデス",
     "ptBR": "Hades Negro",
-    "zhCN": "黑色黑帝斯",
+    "zhCN": "黑色冥王",
     "ruRU": "Черный Аид"
   },
   {
@@ -16962,7 +16962,7 @@
     "esMX": "Lamento de los Muertos",
     "jaJP": "コープスモーン",
     "ptBR": "Lamento do Cadáver",
-    "zhCN": "尸恸",
+    "zhCN": "遗体哀悼",
     "ruRU": "Скорбь по павшим"
   },
   {
@@ -16996,7 +16996,7 @@
     "esMX": "Reprensión de Tiamat",
     "jaJP": "ティアマトの叱責",
     "ptBR": "Repreensão de Tiamat",
-    "zhCN": "魔龙的非难",
+    "zhCN": "魔龙的斥责",
     "ruRU": "Отпор Тиамат"
   },
   {
@@ -17013,7 +17013,7 @@
     "esMX": "La Esfera de Radament",
     "jaJP": "ラダメントの球体",
     "ptBR": "Esfera de Radament",
-    "zhCN": "罗达门特的领域",
+    "zhCN": "罗达门特的领地",
     "ruRU": "Сфера Радамента"
   },
   {
@@ -17030,7 +17030,7 @@
     "esMX": "Palma Sepulcral",
     "jaJP": "グレイブパーム",
     "ptBR": "Palma da Sepultura",
-    "zhCN": "墓穴手掌",
+    "zhCN": "盗墓手套",
     "ruRU": "Могильная длань"
   },
   {
@@ -17047,7 +17047,7 @@
     "esMX": "Piel de Ghoul",
     "jaJP": "グールハイド",
     "ptBR": "Pele de Ghoul",
-    "zhCN": "食尸鬼之皮",
+    "zhCN": "食腐鬼皮",
     "ruRU": "Шкура вурдалака"
   },
   {
@@ -17115,7 +17115,7 @@
     "esMX": "Tejido de Seda",
     "jaJP": "シルクウェーブ",
     "ptBR": "Teia de Seda",
-    "zhCN": "纱织",
+    "zhCN": "丝织靴",
     "ruRU": "Шелковое плетение"
   },
   {
@@ -17183,7 +17183,7 @@
     "esMX": "Choque de Nieve",
     "jaJP": "スノークラッシュ",
     "ptBR": "Choque de Neve",
-    "zhCN": "冰雪交织",
+    "zhCN": "冰雪之击",
     "ruRU": "Снежная схватка"
   },
   {
@@ -17251,7 +17251,7 @@
     "esMX": "Pilar de Acero",
     "jaJP": "鋼の柱",
     "ptBR": "Pilar de Aço",
-    "zhCN": "钢铁之柱",
+    "zhCN": "钢铁支柱",
     "ruRU": "Стальной столп"
   },
   {
@@ -17285,7 +17285,7 @@
     "esMX": "Corona de las Edades",
     "jaJP": "時代の王冠",
     "ptBR": "Coroa das Eras",
-    "zhCN": "岁月之冠",
+    "zhCN": "年纪之冠",
     "ruRU": "Корона веков"
   },
   {
@@ -17302,7 +17302,7 @@
     "esMX": "El Rostro de Andariel",
     "jaJP": "アンダリエルの顔",
     "ptBR": "Visage de Andariel",
-    "zhCN": "安达莉尔的面貌",
+    "zhCN": "安达莉尔的仪容",
     "ruRU": "Лик Андариэль"
   },
   {
@@ -17370,7 +17370,7 @@
     "esMX": "Ravenlore",
     "jaJP": "レイヴンロア",
     "ptBR": "Ravenlore",
-    "zhCN": "掠鸦之王",
+    "zhCN": "乌鸦的智慧",
     "ruRU": "Знание ворона"
   },
   {
@@ -17387,7 +17387,7 @@
     "esMX": "Sombra de Huesos",
     "jaJP": "ボーンズシェード",
     "ptBR": "Sombra Óssea",
-    "zhCN": "骸骨阴影",
+    "zhCN": "白骨阴魂",
     "ruRU": "Костяная тень"
   },
   {
@@ -17404,7 +17404,7 @@
     "esMX": "Llama de aliento",
     "jaJP": "フレイムベロー",
     "ptBR": "Sopro de Chamas",
-    "zhCN": "火嚎",
+    "zhCN": "怒焰咆哮",
     "ruRU": "Рев пламени"
   },
   {
@@ -17421,7 +17421,7 @@
     "esMX": "El Abismo de la Muerte",
     "jaJP": "死の深淵",
     "ptBR": "Profundidade da Morte",
-    "zhCN": "死亡深度",
+    "zhCN": "死亡深渊",
     "ruRU": "Глубина смерти"
   },
   {
@@ -17455,7 +17455,7 @@
     "esMX": "Guardia Espiritual",
     "jaJP": "スピリット・ウォード",
     "ptBR": "Sentinela Espiritual",
-    "zhCN": "魂系结界",
+    "zhCN": "灵体守护",
     "ruRU": "Оберег духа"
   },
   {
@@ -17489,7 +17489,7 @@
     "esMX": "La Fortuna de Gheed",
     "jaJP": "ギードの運命",
     "ptBR": "A Fortuna de Gheed",
-    "zhCN": "基德的财运",
+    "zhCN": "基德的好运",
     "ruRU": "Удача Гида"
   },
   {
@@ -17506,7 +17506,7 @@
     "esMX": "Látigo de Tormenta",
     "jaJP": "ストームラッシュ",
     "ptBR": "Lança Tempestuosa",
-    "zhCN": "暴风之鞭",
+    "zhCN": "风暴之鞭",
     "ruRU": "Грозовая плеть"
   },
   {
@@ -17523,7 +17523,7 @@
     "esMX": "El Reinado de Halaberd",
     "jaJP": "ハラバードの支配",
     "ptBR": "Reinado de Halaberd",
-    "zhCN": "海拉柏德的国度",
+    "zhCN": "死亡女神的统治",
     "ruRU": "Правление Халаберда"
   },
   {
@@ -17574,7 +17574,7 @@
     "esMX": "Viento Gélido",
     "jaJP": "フロストウィンド",
     "ptBR": "Vento Gélido",
-    "zhCN": "霜风",
+    "zhCN": "冰霜之风",
     "ruRU": "Морозный ветер"
   },
   {
@@ -17591,7 +17591,7 @@
     "esMX": "Poder del Templario",
     "jaJP": "テンプラーの力",
     "ptBR": "Poder do Templário",
-    "zhCN": "圣堂骑士之力",
+    "zhCN": "圣殿骑士之力",
     "ruRU": "Мощь храмовника"
   },
   {
@@ -17608,7 +17608,7 @@
     "esMX": "El Temperamento de Eschuta",
     "jaJP": "エシュタの気性",
     "ptBR": "Temperança de Eschuta",
-    "zhCN": "艾斯屈塔的愤怒",
+    "zhCN": "艾丝屈塔的脾气",
     "ruRU": "Нрав Эшуты"
   },
   {
@@ -17693,7 +17693,7 @@
     "esMX": "Malla Arácnida",
     "jaJP": "クモのメッシュ",
     "ptBR": "Rede Aracnídea",
-    "zhCN": "蜘蛛之网",
+    "zhCN": "蜘蛛网纹",
     "ruRU": "Паучья сеть"
   },
   {
@@ -17710,7 +17710,7 @@
     "esMX": "La Espiral de Nosferatu",
     "jaJP": "ノスフェラトゥのコイル",
     "ptBR": "Cobra de Nosferatu",
-    "zhCN": "吸血鬼王之圈",
+    "zhCN": "吸能圣王之圈",
     "ruRU": "Кольцо Носферату"
   },
   {
@@ -17727,7 +17727,7 @@
     "esMX": "Cinturón Sano de Verdungo",
     "jaJP": "ヴァーデンゴの心温まる帯",
     "ptBR": "Cinto Sadio de Verdungo",
-    "zhCN": "伐顿戈的强韧腰索",
+    "zhCN": "行刑者的绞首绳",
     "ruRU": "Крепкий шнур Вердунго"
   },
   {
@@ -17761,7 +17761,7 @@
     "esMX": "Cráneo Gigante",
     "jaJP": "ジャイアントスカル",
     "ptBR": "Cráneo Gigante",
-    "zhCN": "巨大颅骨",
+    "zhCN": "巨型颅骨",
     "ruRU": "Гигантский череп"
   },
   {
@@ -17778,7 +17778,7 @@
     "esMX": "El Escudo de Hierro de Astreon",
     "jaJP": "アストレオンの鉄の守り",
     "ptBR": "A Armadura de Ferro de Astreon",
-    "zhCN": "爱斯特龙的铁卫",
+    "zhCN": "阿斯特隆的陨铁杖",
     "ruRU": "Железный оберег Астреона"
   },
   {
@@ -17795,7 +17795,7 @@
     "esMX": "Oportunidad del Saraceno",
     "jaJP": "サラセンのチャンス",
     "ptBR": "Chance do Saraceno",
-    "zhCN": "萨拉森的机会",
+    "zhCN": "撒拉森的胜机",
     "ruRU": "Шанс сарацина"
   },
   {
@@ -17863,7 +17863,7 @@
     "esMX": "Escarabajo de Atma",
     "jaJP": "アトマのスカラベ",
     "ptBR": "Escaravelho de Atma",
-    "zhCN": "亚特玛的圣甲虫",
+    "zhCN": "阿特玛的圣甲虫",
     "ruRU": "Скарабей Атмы"
   },
   {
@@ -17880,7 +17880,7 @@
     "esMX": "El Caleidoscopio de Mara",
     "jaJP": "マラの万華鏡",
     "ptBR": "Kaleidoscópio de Mara",
-    "zhCN": "马拉的万花筒",
+    "zhCN": "玛拉的万花筒",
     "ruRU": "Калейдоскоп Мары"
   },
   {
@@ -17948,7 +17948,7 @@
     "esMX": "Anillos",
     "jaJP": "リング",
     "ptBR": "Anéis",
-    "zhCN": "指环",
+    "zhCN": "戒指",
     "ruRU": "Кольца"
   },
   {
@@ -18016,7 +18016,7 @@
     "esMX": "Togas de Ormus",
     "jaJP": "オルマスのローブ",
     "ptBR": "Roupas de Ormus",
-    "zhCN": "奥玛斯之袍",
+    "zhCN": "奥玛斯的法袍",
     "ruRU": "Одеяния Ормуса"
   },
   {
@@ -18050,7 +18050,7 @@
     "esMX": "La Maldición del Gladiador",
     "jaJP": "グラディエーターの呪い",
     "ptBR": "A Maldição do Gladiador",
-    "zhCN": "斗士之祸",
+    "zhCN": "角斗士的祸根",
     "ruRU": "Погибель гладиатора"
   },
   {
@@ -18101,7 +18101,7 @@
     "esMX": "Lanza Guardián",
     "jaJP": "ランスガード",
     "ptBR": "Lança Guardião",
-    "zhCN": "长枪守卫",
+    "zhCN": "长枪卫士",
     "ruRU": "Защита от копья"
   },
   {
@@ -18118,7 +18118,7 @@
     "esMX": "Santuario de Gerke",
     "jaJP": "ゲルケの聖域",
     "ptBR": "Santuário de Gerke",
-    "zhCN": "基尔克的圣堂",
+    "zhCN": "基尔克的避难地",
     "ruRU": "Убежище Герке"
   },
   {
@@ -18135,7 +18135,7 @@
     "esMX": "Círculo Bendecido de Moser",
     "jaJP": "モーザーの祝福された円",
     "ptBR": "Círculo Abençoado de Moser",
-    "zhCN": "摩瑟的祝福之圆",
+    "zhCN": "摩西尔的神圣圆环",
     "ruRU": "Благословенный круг Мозера"
   },
   {
@@ -18152,7 +18152,7 @@
     "esMX": "La Sabiduría de Que-Hegan",
     "jaJP": "ケ・ヘガンの知恵",
     "ptBR": "Sabedoria de Que-Hegan",
-    "zhCN": "教宗的智慧",
+    "zhCN": "魁黑刚的智慧",
     "ruRU": "Мудрость Кве-Хегана"
   },
   {
@@ -18186,7 +18186,7 @@
     "esMX": "Piel del Desollado",
     "jaJP": "剥ぎ取られた者の皮",
     "ptBR": "Pele do Despedaçado",
-    "zhCN": "剥皮者之皮",
+    "zhCN": "剥离者之皮",
     "ruRU": "Кожа освежеванного"
   },
   {
@@ -18237,7 +18237,7 @@
     "esMX": "Cuerno de Águila",
     "jaJP": "イーグルホーン",
     "ptBR": "Eaglehorn",
-    "zhCN": "鹰角弓",
+    "zhCN": "鹰之号角",
     "ruRU": "Орлиный рог"
   },
   {
@@ -18254,7 +18254,7 @@
     "esMX": "Gimmershred",
     "jaJP": "ギマースレッド",
     "ptBR": "Gimmershred",
-    "zhCN": "吉默削斧",
+    "zhCN": "寒铁飞刃",
     "ruRU": "Мерцающий осколок"
   },
   {
@@ -18271,7 +18271,7 @@
     "esMX": "Cazadora de Viudas",
     "jaJP": "ウィドウメイカー",
     "ptBR": "Viúva Negra",
-    "zhCN": "绝命",
+    "zhCN": "寡妇制造者",
     "ruRU": "Вдоводел"
   },
   {
@@ -18288,7 +18288,7 @@
     "esMX": "Torres de Tormenta",
     "jaJP": "ストームスパイア",
     "ptBR": "Pico da Tempestade",
-    "zhCN": "暴风尖塔",
+    "zhCN": "风暴穹窿",
     "ruRU": "Грозовой шпиль"
   },
   {
@@ -18305,7 +18305,7 @@
     "esMX": "El Rompecabezas de Naj",
     "jaJP": "ナジのパズラー",
     "ptBR": "Enigma de Naj",
-    "zhCN": "娜吉的解谜杖",
+    "zhCN": "诺吉的解密棒",
     "ruRU": "Загадка Наджа"
   },
   {
@@ -18322,7 +18322,7 @@
     "esMX": "Bisel Etéreo",
     "jaJP": "エセリアルエッジ",
     "ptBR": "Aresta Etérea",
-    "zhCN": "无形之刃",
+    "zhCN": "无形之锋",
     "ruRU": "Бесплотная грань"
   },
   {
@@ -18356,7 +18356,7 @@
     "esMX": "El Abuelo",
     "jaJP": "祖父",
     "ptBR": "O Avô",
-    "zhCN": "高祖",
+    "zhCN": "祖父",
     "ruRU": "Праотец"
   },
   {
@@ -18390,7 +18390,7 @@
     "esMX": "El Poder de Tyrael",
     "jaJP": "ティラエルの力",
     "ptBR": "Poder de Tyrael",
-    "zhCN": "泰瑞尔之力",
+    "zhCN": "泰瑞尔的力量",
     "ruRU": "Мощь Тираэля"
   },
   {
@@ -18424,7 +18424,7 @@
     "esMX": "El Rompecráneos",
     "jaJP": "クラニウムバッシャー",
     "ptBR": "O Esmagador de Crânios",
-    "zhCN": "碎脑锤",
+    "zhCN": "碎颅",
     "ruRU": "Череполом"
   },
   {
@@ -18441,7 +18441,7 @@
     "esMX": "Martillo de Schaefer",
     "jaJP": "シャフェルのハンマー",
     "ptBR": "Martelo de Schaefer",
-    "zhCN": "史恰佛之锤",
+    "zhCN": "舍费尔之锤",
     "ruRU": "Молот Шефера"
   },
   {
@@ -18458,7 +18458,7 @@
     "esMX": "La Estrella de Baranar",
     "jaJP": "バラナールの星",
     "ptBR": "Estrela de Baranar",
-    "zhCN": "巴拉那之星",
+    "zhCN": "巴拉纳之星",
     "ruRU": "Звезда Баранара"
   },
   {
@@ -18475,7 +18475,7 @@
     "esMX": "La Red de la Muerte",
     "jaJP": "死の網",
     "ptBR": "Teia da Morte",
-    "zhCN": "死亡之网",
+    "zhCN": "死亡迷网",
     "ruRU": "Паутина смерти"
   },
   {
@@ -18492,7 +18492,7 @@
     "esMX": "Reaver de Messerschmidt",
     "jaJP": "メッサーシュミットのリーバー",
     "ptBR": "Reaver de Messerschmidt",
-    "zhCN": "梅希斯密特之劫掠者",
+    "zhCN": "梅塞施密特的劫掠者",
     "ruRU": "Разоритель Мессершмидта"
   },
   {
@@ -18509,7 +18509,7 @@
     "esMX": "Cazador del Infierno",
     "jaJP": "ヘルスレイヤー",
     "ptBR": "Matador do Inferno",
-    "zhCN": "地狱杀戮者",
+    "zhCN": "地狱重煞者",
     "ruRU": "Истребитель ада"
   },
   {
@@ -18543,7 +18543,7 @@
     "esMX": "El Atlanteano",
     "jaJP": "アトランティス人",
     "ptBR": "O Atlanteano",
-    "zhCN": "亚特兰提恩",
+    "zhCN": "亚特兰蒂斯剑",
     "ruRU": "Атлант"
   },
   {
@@ -18560,7 +18560,7 @@
     "esMX": "Vórtice de Baezil",
     "jaJP": "バエジルの渦",
     "ptBR": "Vórtice de Baezil",
-    "zhCN": "贝西尔的漩涡",
+    "zhCN": "贝希尔的漩涡",
     "ruRU": "Вихрь Бейзила"
   },
   {
@@ -18577,7 +18577,7 @@
     "esMX": "La Mano de Zakarum",
     "jaJP": "ザカラムの手",
     "ptBR": "Mão de Zakarum",
-    "zhCN": "撒卡兰姆之手",
+    "zhCN": "萨卡兰姆之手",
     "ruRU": "Длань Закарума"
   },
   {
@@ -18594,7 +18594,7 @@
     "esMX": "Fragmento de Carin",
     "jaJP": "カリンの破片",
     "ptBR": "Fragmento de Carin",
-    "zhCN": "凯林碎片",
+    "zhCN": "石冢碎片",
     "ruRU": "Осколок Карина"
   },
   {
@@ -18611,7 +18611,7 @@
     "esMX": "El Minotauro",
     "jaJP": "ミノタウロス",
     "ptBR": "O Minotauro",
-    "zhCN": "牛头怪",
+    "zhCN": "牛魔斧",
     "ruRU": "Минотавр"
   },
   {
@@ -18645,7 +18645,7 @@
     "esMX": "El Objetivo de Lycander",
     "jaJP": "ライカンダーの狙い",
     "ptBR": "A Mira de Lycander",
-    "zhCN": "莱坎德的准头",
+    "zhCN": "莱姗德的远击",
     "ruRU": "Прицел Ликандера"
   },
   {
@@ -18662,7 +18662,7 @@
     "esMX": "Anhilus",
     "jaJP": "アニヒルス",
     "ptBR": "Annihilus",
-    "zhCN": "灭绝",
+    "zhCN": "毁灭",
     "ruRU": "Аннигилус"
   },
   {
@@ -18679,7 +18679,7 @@
     "esMX": "Cara de Arreat",
     "jaJP": "アレアットの顔",
     "ptBR": "Face de Arreat",
-    "zhCN": "亚瑞特的面容",
+    "zhCN": "亚瑞特之貌",
     "ruRU": "Лик Арреата"
   },
   {
@@ -18713,7 +18713,7 @@
     "esMX": "El Óculo",
     "jaJP": "オキュラス",
     "ptBR": "O Óculus",
-    "zhCN": "核瞳",
+    "zhCN": "海妖之瞳",
     "ruRU": "Окулус"
   },
   {
@@ -18764,7 +18764,7 @@
     "esMX": "Manos Hacha",
     "jaJP": "ハチェットハンズ",
     "ptBR": "Mãos de Machadinha",
-    "zhCN": "斧手",
+    "zhCN": "斧刃拳套",
     "ruRU": "Топоры-когти"
   },
   {
@@ -18781,7 +18781,7 @@
     "esMX": "Específico de clase",
     "jaJP": "クラス固有",
     "ptBR": "Específico da classe",
-    "zhCN": "限定职业",
+    "zhCN": "职业限定",
     "ruRU": "Классовые предметы"
   },
   {
@@ -18798,7 +18798,7 @@
     "esMX": "Anya Congelada",
     "jaJP": "凍ったアーニャ",
     "ptBR": "Anya Congelada",
-    "zhCN": "冰冻的安亚",
+    "zhCN": "被冰冻的安雅",
     "ruRU": "Замороженная Аня"
   },
   {
@@ -18832,7 +18832,7 @@
     "esMX": "Flanco de Lycander",
     "jaJP": "ライカンダーの側面",
     "ptBR": "Flanco de Lycander",
-    "zhCN": "莱坎德的侧翼",
+    "zhCN": "莱姗德的侧击",
     "ruRU": "Фланг Ликандера"
   },
   {
@@ -18849,7 +18849,7 @@
     "esMX": "Anillo Constrictor",
     "jaJP": "収縮の指輪",
     "ptBR": "Anel Constritor",
-    "zhCN": "束缚之戒",
+    "zhCN": "紧缩之戒",
     "ruRU": "Сжимающее кольцо"
   },
   {
@@ -18866,7 +18866,7 @@
     "esMX": "El Desgarro de Ginther",
     "jaJP": "ギンターの裂け目",
     "ptBR": "Fenda de Ginther",
-    "zhCN": "金瑟的裂隙",
+    "zhCN": "金瑟的破空之痕",
     "ruRU": "Разлом Гинтера"
   },
   {
@@ -18883,7 +18883,7 @@
     "esMX": "Placa de Luz de Naj",
     "jaJP": "ナジの光のプレート",
     "ptBR": "Placa de Luz de Naj",
-    "zhCN": "娜吉的轻铠",
+    "zhCN": "诺吉的轻铠甲",
     "ruRU": "Легкие латы Наджа"
   },
   {
@@ -18917,7 +18917,7 @@
     "esMX": "Apéndices Enfurecidos",
     "jaJP": "腐敗した付属肢",
     "ptBR": "Apêndices Podres",
-    "zhCN": "腐溃触手",
+    "zhCN": "溃脓附肢",
     "ruRU": "Гноящиеся отростки"
   },
   {
@@ -19377,7 +19377,7 @@
     "jaJP": "ソーサレス",
     "ptBR": "Maga",
     "ruRU": "Волшебница",
-    "zhCN": "女法师"
+    "zhCN": "巫师"
   },
   {
     "id": 27727,
@@ -19394,7 +19394,7 @@
     "jaJP": "チャーム",
     "ptBR": "Patuás",
     "ruRU": "Обереги",
-    "zhCN": "护身符"
+    "zhCN": "神符"
   },
   {
     "id": 27728,
@@ -19411,7 +19411,7 @@
     "jaJP": "アミュレット",
     "ptBR": "Amuletos",
     "ruRU": "Амулеты",
-    "zhCN": "项链"
+    "zhCN": "护符"
   },
   {
     "id": 27729,
@@ -19428,7 +19428,7 @@
     "jaJP": "指輪",
     "ptBR": "Anéis",
     "ruRU": "Кольца",
-    "zhCN": "指环"
+    "zhCN": "戒指"
   },
   {
     "id": 27730,
@@ -19530,7 +19530,7 @@
     "jaJP": "ウーバー報酬",
     "ptBR": "Uber Recompensas",
     "ruRU": "Убер-награды",
-    "zhCN": "超级首领奖励"
+    "zhCN": "超级奖励"
   },
   {
     "id": 27736,
@@ -19547,7 +19547,7 @@
     "jaJP": "ウーバー素材",
     "ptBR": "Uber Materiais",
     "ruRU": "Убер-материалы",
-    "zhCN": "超级首领材料"
+    "zhCN": "超级材料"
   },
   {
     "id": 27737,
@@ -19717,7 +19717,7 @@
     "jaJP": "甲冑",
     "ptBR": "Proteção Corporal",
     "ruRU": "Нательная броня",
-    "zhCN": "盔甲"
+    "zhCN": "身体护甲"
   },
   {
     "id": 27832,
@@ -19818,7 +19818,7 @@
     "esMX": "Moe",
     "jaJP": "モエ",
     "ptBR": "Moe",
-    "zhCN": "莫",
+    "zhCN": "莫伊",
     "ruRU": "Моэ"
   },
   {
@@ -25683,7 +25683,7 @@
     "esMX": "El Tacón de Hierro de Hsarus",
     "jaJP": "ハザラスの鉄のかかと",
     "ptBR": "Calcanhar de Ferro de Hsarus",
-    "zhCN": "哈萨鲁的铁跟",
+    "zhCN": "萨鲁斯的铁踵",
     "ruRU": "Железная пята Хсаруса"
   },
   {
@@ -25700,7 +25700,7 @@
     "esMX": "El Puño de Hierro de Hsarus",
     "jaJP": "ハザラスの鉄の拳",
     "ptBR": "Punho de Ferro de Hsarus",
-    "zhCN": "哈萨鲁的铁拳",
+    "zhCN": "萨鲁斯的铁拳",
     "ruRU": "Железный кулак Хсаруса"
   },
   {
@@ -52832,7 +52832,7 @@
     "esMX": "Azurewrath",
     "jaJP": "アズールラズの怒り",
     "ptBR": "Fúria Azul",
-    "zhCN": "湛蓝之怒",
+    "zhCN": "碧蓝怒火",
     "ruRU": "Лазурная ярость"
   },
   {
@@ -54260,7 +54260,7 @@
     "esMX": "Heraldo de Zakarum",
     "jaJP": "ザカラムの使者",
     "ptBR": "Arauto de Zakarum",
-    "zhCN": "扎卡鲁姆使者",
+    "zhCN": "萨卡兰姆的使者",
     "ruRU": "Вестник Закарума"
   },
   {
@@ -54277,7 +54277,7 @@
     "esMX": "Mane de Jalal",
     "jaJP": "ジャラールのたてがみ",
     "ptBR": "Juba de Jalal",
-    "zhCN": "加尔的鬃毛",
+    "zhCN": "狼王之鬃",
     "ruRU": "Грива Джалала"
   },
   {
@@ -56606,7 +56606,7 @@
     "esMX": "Esfera Ahumada",
     "jaJP": "煙の球",
     "ptBR": "Esfera Defumada",
-    "zhCN": "烟熏球",
+    "zhCN": "烟熏法球",
     "ruRU": "Дымчатая сфера"
   },
   {
@@ -56623,7 +56623,7 @@
     "esMX": "Lanza de Doncella",
     "jaJP": "メイデン・スピア",
     "ptBR": "Lança da Donzela",
-    "zhCN": "少女之矛",
+    "zhCN": "处子长矛",
     "ruRU": "Девичье копье"
   },
   {
@@ -56640,7 +56640,7 @@
     "esMX": "Cuernos",
     "jaJP": "角",
     "ptBR": "Chifres",
-    "zhCN": "鹿角",
+    "zhCN": "鹿角盔",
     "ruRU": "Оленьи рога"
   },
   {
@@ -56657,7 +56657,7 @@
     "esMX": "Yelmo Cornudo",
     "jaJP": "角付きヘルム",
     "ptBR": "Capacete Cornudo",
-    "zhCN": "角盔",
+    "zhCN": "长角盔",
     "ruRU": "Рогатый шлем"
   },
   {
@@ -56674,7 +56674,7 @@
     "esMX": "Escudo Heráldico",
     "jaJP": "紋章の盾",
     "ptBR": "Escudo Heráldico",
-    "zhCN": "纹章盾牌",
+    "zhCN": "纹章盾",
     "ruRU": "Гербовый щит"
   },
   {
@@ -56691,7 +56691,7 @@
     "esMX": "Cabeza del Desenredador",
     "jaJP": "解き放たれた者の頭",
     "ptBR": "Cabeça do Desvendador",
-    "zhCN": "解缠者之头",
+    "zhCN": "剖壳者头骨",
     "ruRU": "Голова разлагателя"
   },
   {
@@ -56725,7 +56725,7 @@
     "esMX": "Gran Amuleto",
     "jaJP": "グランドチャーム",
     "ptBR": "Grande Amuleto",
-    "zhCN": "特大咒符",
+    "zhCN": "巨型神符",
     "ruRU": "Великий оберег"
   },
   {
@@ -56980,7 +56980,7 @@
     "esMX": "El Cortador de Garganta de Bartuc",
     "jaJP": "バルトクの切り裂き屋",
     "ptBR": "Corta-Garganta de Bartuc",
-    "zhCN": "霸图克的割喉爪",
+    "zhCN": "巴图克的割喉爪",
     "ruRU": "Головорез Бартука"
   },
   {
@@ -58307,7 +58307,7 @@
     "jaJP": "オパールヴェイン",
     "ptBR": "Veia de Opala",
     "ruRU": "Опаловая жила",
-    "zhCN": "欧泊之脉"
+    "zhCN": "蛋白石脉"
   },
   {
     "id": 28210,
@@ -59785,7 +59785,7 @@
     "esMX": "Ropajes del azote",
     "jaJP": "ベインの衣",
     "ptBR": "Vestes da Ruína",
-    "zhCN": "祸根外衣",
+    "zhCN": "祸殃法衣",
     "ruRU": "Одеяния Погибели"
   },
   {
@@ -59904,7 +59904,7 @@
     "esMX": "Jurador del azote",
     "jaJP": "ベインの誓いし者",
     "ptBR": "Criador de Juramentos da Ruína",
-    "zhCN": "祸根立誓者",
+    "zhCN": "祸殃立誓者",
     "ruRU": "Творец клятв Погибели"
   },
   {
@@ -59921,7 +59921,7 @@
     "esMX": "Piel del espectro del azote",
     "jaJP": "ベインのレイススキン",
     "ptBR": "Pele del Espectro da Ruína",
-    "zhCN": "祸根幽灵之皮",
+    "zhCN": "祸殃怨魂之肤",
     "ruRU": "Призрачная кожа Погибели"
   },
   {
@@ -59938,7 +59938,7 @@
     "esMX": "Autoridad del azote",
     "jaJP": "ベインの権威",
     "ptBR": "Autoridade da Ruína",
-    "zhCN": "祸根威权",
+    "zhCN": "祸殃权柄",
     "ruRU": "Власть Погибели"
   },
   {

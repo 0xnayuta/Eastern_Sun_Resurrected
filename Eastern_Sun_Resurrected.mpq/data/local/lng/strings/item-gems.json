@@ -14,7 +14,7 @@
     "jaJP": "ヘルム: 力を追加\nシールド: シールドの防御力を追加\n武器: 攻撃評価を追加\n",
     "ptBR": "Elmo: adiciona à força  \nEscudo: adiciona à defesa do escudo  \nArma: adiciona à classificação de ataque\n",
     "ruRU": "Шлем: повышает силу\nЩит: повышает защиту щита\nОружие: повышает рейтинг атаки\n",
-    "zhCN": "头盔：提高力量\n盾牌：提高盾牌的防御\n武器：提高准确率\n"
+    "zhCN": "头盔: 增加力量\n盾牌: 增加盾牌的防御值\n武器: 增加命中值"
   },
   {
     "id": 3633,
@@ -31,7 +31,7 @@
     "jaJP": "ヘルム: 最大マナを増加させる  \nシールド: 冷気耐性を追加する  \n武器: 攻撃に冷気ダメージを追加する\n",
     "ptBR": "Elmo: adiciona à mana máxima  \nEscudo: adiciona resistência ao frio  \nArma: adiciona dano de frio ao ataque\n",
     "ruRU": "Шлем: повышает максимум маны\nЩит: повышает сопротивление холоду\nОружие: добавляет к атаке урон от холода\n",
-    "zhCN": "头盔：提高法力上限\n护盾：提高冰寒抗性\n武器：攻击附加冰寒伤害\n"
+    "zhCN": "头盔: 增加最大法力\n盾牌: 增加冰霜抗性\n武器: 增加攻击时的冰霜伤害"
   },
   {
     "id": 3634,
@@ -48,7 +48,7 @@
     "jaJP": "ヘルム: dexterityを追加\nシールド: 毒に対する抵抗を追加\n武器: 攻撃に毒ダメージを追加\n",
     "ptBR": "Elmo: adiciona à destreza  \nEscudo: adiciona resistência a veneno  \nArma: adiciona dano de veneno ao ataque\n",
     "ruRU": "Шлем: повышает ловкость\nЩит: повышает сопротивление яду\nОружие: добавляет к атаке урон от яда\n",
-    "zhCN": "头盔：提高敏捷\n护盾：提高毒素抗性\n武器：攻击附加毒素伤害\n"
+    "zhCN": "头盔: 增加敏捷\n盾牌: 增加毒素抗性\n武器: 增加攻击时的毒素伤害"
   },
   {
     "id": 3635,
@@ -65,7 +65,7 @@
     "jaJP": "ヘルム: 最大ライフを増加させる  \nシールド: 火に対する抵抗を増加させる  \n武器: 攻撃に火のダメージを追加する\n",
     "ptBR": "Elmo: adiciona à vida máxima  \nEscudo: adiciona resistência ao fogo  \nArma: adiciona dano de fogo ao ataque\n",
     "ruRU": "Шлем: повышает максимум здоровья\nЩит: повышает сопротивление огню\nОружие: добавляет к атаке урон от огня\n",
-    "zhCN": "头盔：提高生命上限\n护盾：提高火焰抗性\n武器：攻击附加火焰伤害\n"
+    "zhCN": "头盔: 增加最大生命\n盾牌: 增加火焰抗性\n武器: 增加攻击时的火焰伤害"
   },
   {
     "id": 3636,
@@ -82,7 +82,7 @@
     "jaJP": "ヘルム: 攻撃評価を追加\nシールド: すべての耐性を追加\n武器: アンデッドに対するダメージを追加\n",
     "ptBR": "Elmo: adiciona à classificação de ataque  \nEscudo: adiciona a todas as resistências  \nArma: adiciona dano contra mortos-vivos\n",
     "ruRU": "Шлем: повышает рейтинг атаки\nЩит: повышает сопротивление всем видам урона\nОружие: повышает урон по нежити\n",
-    "zhCN": "头盔：提高准确率\n护盾：提高所有抗性\n武器：提高对不死怪物的伤害\n"
+    "zhCN": "头盔: 增加命中值\n盾牌: 增加所有抗性\n武器: 增加对亡灵的伤害"
   },
   {
     "id": 3637,
@@ -99,7 +99,7 @@
     "jaJP": "ヘルム: 魔法アイテムを見つける確率を上昇させる  \nシールド: 雷に対する抵抗を追加  \n武器: 攻撃に雷ダメージを追加\n",
     "ptBR": "Capacete: aumenta a chance de encontrar itens mágicos  \nEscudo: adiciona resistência a relâmpagos  \nArma: adiciona dano de relâmpago ao ataque\n",
     "ruRU": "Шлем: повышает вероятность найти магический предмет\nЩит: повышает сопротивление молнии\nОружие: добавляет к атаке урон от молнии\n",
-    "zhCN": "头盔：提高魔法物品寻获机率\n护盾：提高电击抗性\n武器：攻击附加电击伤害\n"
+    "zhCN": "头盔: 增加找到魔法物品几率\n盾牌: 增加闪电抗性\n武器: 增加攻击时的闪电伤害"
   },
   {
     "id": 3638,
@@ -116,7 +116,7 @@
     "jaJP": "ヘルム: マナとライフの再生を追加  \nシールド: 攻撃者がダメージを受けるを追加  \n武器: 攻撃にマナとライフの吸収を追加\n",
     "ptBR": "Elmo: adiciona regeneração de mana e vida  \nEscudo: adiciona dano ao atacante  \nArma: adiciona roubo de mana e vida ao ataque\n",
     "ruRU": "Шлем: ускоряет восполнение здоровья и маны\nЩит: наносит урон атакующему\nОружие: добавляет к атаке похищение здоровья и маны\n",
-    "zhCN": "头盔：提高法力和生命恢复率\n护盾：提高攻击者反伤\n武器：攻击附加法力和生命窃取\n"
+    "zhCN": "头盔: 增加法力和生命回复\n盾牌: 增加攻击者受到的伤害\n武器: 增加攻击时偷取的法力和生命"
   },
   {
     "id": 4019,
@@ -149,7 +149,7 @@
     "plPL": "ÿc8Hełmy, Buty:ÿc0",
     "ptBR": "ÿc8Capacetes, Botas:ÿc0",
     "ruRU": "ÿc8Шлемы, ботинки:ÿc0",
-    "zhCN": "ÿc8头盔，靴子：ÿc0",
+    "zhCN": "ÿc8头盔，靴子:ÿc0",
     "zhTW": "ÿc8頭盔，靴子：ÿc0"
   },
   {
@@ -166,7 +166,7 @@
     "plPL": "ÿc8Tarcze, Zbroje, Pasy:ÿc0",
     "ptBR": "ÿc8Escudos, Armaduras, Cintos:ÿc0",
     "ruRU": "ÿc8Щиты, доспехи, пояса:ÿc0",
-    "zhCN": "ÿc8盾牌、盔甲、腰带：ÿc0",
+    "zhCN": "ÿc8盾牌、盔甲、腰带:ÿc0",
     "zhTW": "ÿc8盾牌、盔甲、腰帶：ÿc0"
   },
   {
@@ -183,7 +183,7 @@
     "plPL": "ÿc8Broń, Rękawice, Kołczany:ÿc0",
     "ptBR": "ÿc8Armas, Luvas, Aljavas:ÿc0",
     "ruRU": "ÿc8Оружие, перчатки, колчаны:ÿc0",
-    "zhCN": "ÿc8武器、手套、箭袋：ÿc0",
+    "zhCN": "ÿc8武器、手套、箭袋:ÿc0",
     "zhTW": "ÿc8武器、手套、箭袋：ÿc0"
   },
   {
@@ -200,7 +200,7 @@
     "plPL": "ÿc8Pierścienie, Amulety, Urok:ÿc0",
     "ptBR": "ÿc8Anéis, Amuletos, Talismãs:ÿc0",
     "ruRU": "ÿc8Кольца, амулеты, обереги:ÿc0",
-    "zhCN": "ÿc8戒指、护身符、咒符：ÿc0",
+    "zhCN": "ÿc8戒指、护身符、咒符:ÿc0",
     "zhTW": "ÿc8戒指、項鍊、護符：ÿc0"
   },
   {
@@ -218,7 +218,7 @@
     "jaJP": "力を追加",
     "ptBR": "Adiciona à Força",
     "ruRU": "Повышает силу",
-    "zhCN": "提高力量"
+    "zhCN": "增加力量"
   },
   {
     "id": 21266,
@@ -235,7 +235,7 @@
     "jaJP": "防御力を追加",
     "ptBR": "Adiciona à Defesa",
     "ruRU": "Повышает защиту",
-    "zhCN": "提高防御"
+    "zhCN": "增加防御"
   },
   {
     "id": 21267,
@@ -252,7 +252,7 @@
     "jaJP": "攻撃評価を追加",
     "ptBR": "Adiciona à Classificação de Ataque",
     "ruRU": "Повышает рейтинг атаки",
-    "zhCN": "提高准确率"
+    "zhCN": "增加命中值"
   },
   {
     "id": 21268,
@@ -269,7 +269,7 @@
     "jaJP": "最大マナを追加",
     "ptBR": "Adiciona à Mana Máxima",
     "ruRU": "Повышает максимум маны",
-    "zhCN": "提高法力上限"
+    "zhCN": "增加最大法力"
   },
   {
     "id": 21269,
@@ -286,7 +286,7 @@
     "jaJP": "冷気耐性を追加",
     "ptBR": "Adiciona Resistência ao Frio",
     "ruRU": "Повышает сопротивление холоду",
-    "zhCN": "提高冰寒抗性"
+    "zhCN": "增加冰霜抗性"
   },
   {
     "id": 21270,
@@ -303,7 +303,7 @@
     "jaJP": "攻撃に冷気ダメージを追加",
     "ptBR": "Adiciona Dano Frio ao Ataque",
     "ruRU": "Добавляет к атаке урон от холода",
-    "zhCN": "攻击附加冰寒伤害"
+    "zhCN": "增加攻击时的冰霜伤害"
   },
   {
     "id": 21271,
@@ -320,7 +320,7 @@
     "jaJP": "敏捷度が増加する",
     "ptBR": "Adiciona à Destreza",
     "ruRU": "Повышает ловкость",
-    "zhCN": "提高敏捷"
+    "zhCN": "增加敏捷"
   },
   {
     "id": 21272,
@@ -337,7 +337,7 @@
     "jaJP": "毒に対する抵抗を追加",
     "ptBR": "Adiciona Resistência a Veneno",
     "ruRU": "Повышает сопротивление яду",
-    "zhCN": "提高毒素抗性"
+    "zhCN": "增加毒素抗性"
   },
   {
     "id": 21273,
@@ -354,7 +354,7 @@
     "jaJP": "攻撃に毒ダメージを追加",
     "ptBR": "Adiciona Dano de Veneno ao Ataque",
     "ruRU": "Добавляет к атаке урон от яда",
-    "zhCN": "攻击附加毒素伤害"
+    "zhCN": "增加攻击时的毒素伤害"
   },
   {
     "id": 21274,
@@ -371,7 +371,7 @@
     "jaJP": "最大ライフを追加",
     "ptBR": "Adiciona à Vida Máxima",
     "ruRU": "Повышает максимум здоровья",
-    "zhCN": "提高生命上限"
+    "zhCN": "增加最大生命"
   },
   {
     "id": 21275,
@@ -388,7 +388,7 @@
     "jaJP": "火に対する抵抗を追加",
     "ptBR": "Adiciona Resistência ao Fogo",
     "ruRU": "Повышает сопротивление огню",
-    "zhCN": "提高火焰抗性"
+    "zhCN": "增加火焰抗性"
   },
   {
     "id": 21276,
@@ -405,7 +405,7 @@
     "jaJP": "攻撃に火属性ダメージを追加",
     "ptBR": "Adiciona Dano de Fogo ao Ataque",
     "ruRU": "Добавляет к атаке урон от огня",
-    "zhCN": "攻击附加火焰伤害"
+    "zhCN": "增加攻击时的火焰伤害"
   },
   {
     "id": 21277,
@@ -422,7 +422,7 @@
     "jaJP": "攻撃命中率を追加",
     "ptBR": "Adiciona à Classificação de Ataque",
     "ruRU": "Повышает рейтинг атаки",
-    "zhCN": "提高准确率"
+    "zhCN": "增加命中值"
   },
   {
     "id": 21278,
@@ -439,7 +439,7 @@
     "jaJP": "全ての抵抗に加算",
     "ptBR": "Adiciona a Todas as Resistências",
     "ruRU": "Повышает сопротивление всем видам урона",
-    "zhCN": "提高所有抗性"
+    "zhCN": "增加所有抗性"
   },
   {
     "id": 21279,
@@ -456,7 +456,7 @@
     "jaJP": "アンデッドに対するダメージを追加",
     "ptBR": "Adiciona Dano contra Mortos-Vivos",
     "ruRU": "Повышает урон по нежити",
-    "zhCN": "提高对不死怪物的伤害"
+    "zhCN": "增加对亡灵的伤害"
   },
   {
     "id": 21280,
@@ -473,7 +473,7 @@
     "jaJP": "魔法アイテム発見のチャンスを追加",
     "ptBR": "Adiciona à Chance de Encontrar Itens Mágicos",
     "ruRU": "Повышает вероятность найти магический предмет",
-    "zhCN": "提高魔法物品寻获机率"
+    "zhCN": "增加找到魔法物品几率"
   },
   {
     "id": 21281,
@@ -490,7 +490,7 @@
     "jaJP": "雷に対する抵抗を追加",
     "ptBR": "Adiciona Resistência a Raio",
     "ruRU": "Повышает сопротивление молнии",
-    "zhCN": "提高电击抗性"
+    "zhCN": "增加闪电抗性"
   },
   {
     "id": 21282,
@@ -507,7 +507,7 @@
     "jaJP": "攻撃に雷のダメージを追加",
     "ptBR": "Adiciona Dano de Raio ao Ataque",
     "ruRU": "Добавляет к атаке урон от молнии",
-    "zhCN": "攻击附加电击伤害"
+    "zhCN": "增加攻击时的闪电伤害"
   },
   {
     "id": 21283,
@@ -524,7 +524,7 @@
     "jaJP": "マナとライフの再生を追加",
     "ptBR": "Adiciona Regeneração de Mana e Vida",
     "ruRU": "Ускоряет восполнение здоровья и маны",
-    "zhCN": "提高法力和生命恢复率"
+    "zhCN": "增加法力和生命回复"
   },
   {
     "id": 21284,
@@ -541,7 +541,7 @@
     "jaJP": "攻撃者がダメージを受ける追加",
     "ptBR": "Adiciona Dano ao Atacante",
     "ruRU": "Наносит урон атакующему",
-    "zhCN": "提高攻击者反伤"
+    "zhCN": "增加攻击者受到的伤害"
   },
   {
     "id": 21285,
@@ -558,7 +558,7 @@
     "jaJP": "攻撃にマナとライフ吸収を追加",
     "ptBR": "Adiciona Roubo de Mana e Vida ao Ataque",
     "ruRU": "Добавляет к атаке похищение здоровья и маны",
-    "zhCN": "攻击附加法力和生命窃取"
+    "zhCN": "增加攻击时偷取的法力和生命"
   },
   {
     "id": 62030,

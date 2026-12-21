@@ -13,7 +13,7 @@
         "plPL": "Przedmiot nie może być tutaj wymieniany.",
         "ptBR": "O item não pode ser negociado aqui.",
         "ruRU": "Предмет нельзя обменять здесь.",
-        "zhCN": "无法在此交易这项物品。",
+        "zhCN": "此处无法交易物品。",
         "zhTW": "物品無法在此交易。"
     },
     {
@@ -30,7 +30,7 @@
         "plPL": "Wkładka (%i)",
         "ptBR": "Ensocketado (%i)",
         "ruRU": "Гнезд: %i",
-        "zhCN": "镶孔(%i)",
+        "zhCN": "镶孔 (%i)",
         "zhTW": "插槽 (%i)"
     },
     {
@@ -47,7 +47,7 @@
         "plPL": "Wymagania nie spełnione",
         "ptBR": "Requisitos não atendidos",
         "ruRU": "Требования не выполнены",
-        "zhCN": "不符合需求",
+        "zhCN": "未满足条件",
         "zhTW": "要求未達成"
     },
     {
@@ -64,7 +64,7 @@
         "plPL": "Nieidentyfikowany",
         "ptBR": "Não Identificado",
         "ruRU": "Неопознано",
-        "zhCN": "尚未鉴定",
+        "zhCN": "未辨识",
         "zhTW": "未識別"
     },
     {
@@ -81,7 +81,7 @@
         "plPL": "Naładowania:",
         "ptBR": "Cargas:",
         "ruRU": "Зарядов:",
-        "zhCN": "使用次数：",
+        "zhCN": "充能:",
         "zhTW": "充能："
     },
     {
@@ -115,7 +115,7 @@
         "plPL": "Wymagana Siła: %d",
         "ptBR": "Força Requerida: %d",
         "ruRU": "Требуемая сила: %d",
-        "zhCN": "需要力量：%d",
+        "zhCN": "需要力量: %d",
         "zhTW": "所需力量: %d"
     },
     {
@@ -132,7 +132,7 @@
         "plPL": "Wymagana Zręczność: %d",
         "ptBR": "Destreza Requerida: %d",
         "ruRU": "Требуемая ловкость: %d",
-        "zhCN": "需要敏捷：%d",
+        "zhCN": "需要敏捷: %d",
         "zhTW": "所需敏捷: %d"
     },
     {
@@ -149,7 +149,7 @@
         "plPL": "Obrażenia:",
         "ptBR": "Dano:",
         "ruRU": "Урон:",
-        "zhCN": "伤害：",
+        "zhCN": "伤害:",
         "zhTW": "傷害："
     },
     {
@@ -166,7 +166,7 @@
         "plPL": "Obrona: %d",
         "ptBR": "Defesa: %d",
         "ruRU": "Защита: %d",
-        "zhCN": "防御：%d",
+        "zhCN": "防御: %d",
         "zhTW": "防禦: %d"
     },
     {
@@ -183,7 +183,7 @@
         "plPL": "Ilość: %d z %d",
         "ptBR": "Quantidade: %d de %d",
         "ruRU": "Количество: %d из %d",
-        "zhCN": "数量：%d / %d",
+        "zhCN": "数量: %d/%d",
         "zhTW": "數量：%d 的 %d"
     },
     {
@@ -234,7 +234,7 @@
         "plPL": "Obrażenia jednoręczne: %d do %d",
         "ptBR": "Dano com uma Mão: %d a %d",
         "ruRU": "Одноручный урон: %d–%d",
-        "zhCN": "单手伤害：%d - %d 点",
+        "zhCN": "单手伤害: %d - %d",
         "zhTW": "單手傷害：%d 到 %d"
     },
     {
@@ -251,7 +251,7 @@
         "plPL": "Obrażenia dwuręczne: %d do %d",
         "ptBR": "Dano de Duas Mãos: %d a %d",
         "ruRU": "Двуручный урон: %d–%d",
-        "zhCN": "双手伤害：%d - %d 点",
+        "zhCN": "双手伤害: %d - %d",
         "zhTW": "雙手傷害：%d 到 %d"
     },
     {
@@ -268,7 +268,7 @@
         "plPL": "Zadawane obrażenia rzutem: %d",
         "ptBR": "Dano de Arremesso: %d",
         "ruRU": "Урон при метании: %d",
-        "zhCN": "投掷伤害：%d 点",
+        "zhCN": "投掷伤害: %d",
         "zhTW": "投擲傷害：%d"
     },
     {
@@ -285,7 +285,7 @@
         "plPL": "Obrażenia od Uderzenia: %d do %d",
         "ptBR": "Dano de Golpe: %d a %d",
         "ruRU": "Урон от Возмездия: %d–%d",
-        "zhCN": "重击伤害：%d - %d 点",
+        "zhCN": "盾击伤害: %d - %d",
         "zhTW": "擊打傷害：%d 到 %d"
     },
     {
@@ -302,7 +302,7 @@
         "plPL": "Wymagany poziom: %d",
         "ptBR": "Nível Requerido: %d",
         "ruRU": "Требуемый уровень: %d",
-        "zhCN": "需要等级：%d",
+        "zhCN": "需要等级: %d",
         "zhTW": "所需等级：%d"
     },
     {
@@ -336,7 +336,7 @@
         "plPL": "Leczy %+d%% Życia i Many",
         "ptBR": "Cura %+d%% Vida e Mana",
         "ruRU": "Восстанавливает %+d%% здоровья и маны",
-        "zhCN": "恢复 %+d%% 的生命和法力",
+        "zhCN": "治愈 %+d%% 生命和法力",
         "zhTW": "治療 %+d%% 生命和魔法值"
     },
     {
@@ -370,7 +370,7 @@
         "plPL": "%+d do Zręczności",
         "ptBR": "%+d para Destreza",
         "ruRU": "%+d к ловкости",
-        "zhCN": "%+d 以敏捷",
+        "zhCN": "%+d 敏捷",
         "zhTW": "%+d 以敏捷"
     },
     {
@@ -387,7 +387,7 @@
         "plPL": "%+d do Witalności",
         "ptBR": "%+d para Vitalidade",
         "ruRU": "%+d к живучести",
-        "zhCN": "%+d 生命值",
+        "zhCN": "%+d 活力",
         "zhTW": "%+d 生命力"
     },
     {
@@ -404,7 +404,7 @@
         "plPL": "%+d do Energii",
         "ptBR": "%+d para Energia",
         "ruRU": "%+d к энергии",
-        "zhCN": "%+d 生命值",
+        "zhCN": "%+d 能量",
         "zhTW": "%+d 於能量"
     },
     {
@@ -421,7 +421,7 @@
         "plPL": "%+d do Many",
         "ptBR": "%+d para Mana",
         "ruRU": "%+d к мане",
-        "zhCN": "%+d 生命值",
+        "zhCN": "%+d 法力",
         "zhTW": "%+d 生命法力"
     },
     {
@@ -438,7 +438,7 @@
         "plPL": "%+d do Maksymalnych Obrażeń w Atakach",
         "ptBR": "%+d de Dano Máximo em Ataques",
         "ruRU": "%+d к максимальному урону атак",
-        "zhCN": "%+d 对攻击的最大伤害",
+        "zhCN": "攻击附加 %+d 最大伤害",
         "zhTW": "%+d 最高傷害提升至攻擊"
     },
     {
@@ -455,7 +455,7 @@
         "plPL": "%+d do Minimalnych Obrażeń w Atakach",
         "ptBR": "%+d de Dano Mínimo em Ataques",
         "ruRU": "%+d к минимальному урону атак",
-        "zhCN": "%+d 最小攻击伤害",
+        "zhCN": "攻击附加 %+d 最小伤害",
         "zhTW": "%+d 至攻擊的最小傷害"
     },
     {
@@ -472,7 +472,7 @@
         "plPL": "%+d do Oceny Ataku",
         "ptBR": "%+d para Classificação de Ataque",
         "ruRU": "%+d к рейтингу атаки",
-        "zhCN": "%+d 攻击评级提升",
+        "zhCN": "%+d 命中值",
         "zhTW": "%+d 攻擊評價"
     },
     {
@@ -523,7 +523,7 @@
         "plPL": "Odporność na zimno %+d%%",
         "ptBR": "Resistência ao Frio %+d%%",
         "ruRU": "Сопротивление холоду %+d%%",
-        "zhCN": "冰冷抗性 %+d%%",
+        "zhCN": "冰霜抗性 %+d%%",
         "zhTW": "冰冷抗性 %+d%%"
     },
     {
@@ -591,7 +591,7 @@
         "plPL": "%+d do Maksymalnych Obrażeń Ognia w Atakach",
         "ptBR": "%+d de Dano Fogo Máximo em Ataques",
         "ruRU": "%+d к максимальному урону огнем от атак",
-        "zhCN": "%+d 最高火焰伤害加成至攻击",
+        "zhCN": "攻击附加 %+d 最高火焰伤害",
         "zhTW": "%+d 最高火焰傷害加成於攻擊"
     },
     {
@@ -608,7 +608,7 @@
         "plPL": "%+d do minimalnych obrażeń od ognia w atakach",
         "ptBR": "%+d de Dano Fogo Mínimo em Ataques",
         "ruRU": "%+d к минимальному урону огнем от атак",
-        "zhCN": "%+d 最小火焰伤害加成至攻击",
+        "zhCN": "攻击附加 %+d 最小火焰伤害",
         "zhTW": "%+d 最低火焰傷害對攻擊"
     },
     {
@@ -625,7 +625,7 @@
         "plPL": "%+d do Maksymalnych Obrażeń Ognia w Atakach",
         "ptBR": "%+d de Dano Máximo de Raio em Ataques",
         "ruRU": "%+d к максимальному урону молнией от атак",
-        "zhCN": "%+d 最大闪电伤害加成至攻击",
+        "zhCN": "攻击附加 %+d 最大闪电伤害",
         "zhTW": "%+d 最高閃電傷害加成至攻擊"
     },
     {
@@ -642,7 +642,7 @@
         "plPL": "%+d do minimalnych obrażeń błyskawicznych od ataków",
         "ptBR": "%+d de Dano Mínimo de Raio em Ataques",
         "ruRU": "%+d к минимальному урону молнией от атак",
-        "zhCN": "%+d 对攻击的最小闪电伤害",
+        "zhCN": "攻击附加 %+d 最小闪电伤害",
         "zhTW": "%+d 最小閃電傷害於攻擊"
     },
     {
@@ -659,7 +659,7 @@
         "plPL": "%+d do Maksymalnych Obrażenia Zimnych na Ataki",
         "ptBR": "%+d de Dano Frio Máximo em Ataques",
         "ruRU": "%+d к максимальному урону холодом от атак",
-        "zhCN": "%+d 最大冰冷伤害加成至攻击",
+        "zhCN": "攻击附加 %+d 最大冰霜伤害",
         "zhTW": "%+d 最高冰冷傷害加成於攻擊"
     },
     {
@@ -676,7 +676,7 @@
         "plPL": "%+d do minimalnych obrażeń zimna od ataków",
         "ptBR": "%+d de Dano Frio Mínimo em Ataques",
         "ruRU": "%+d к минимальному урону холодом от атак",
-        "zhCN": "%+d 最小冰冷伤害加成至攻击",
+        "zhCN": "攻击附加 %+d 最小冰霜伤害",
         "zhTW": "%+d 至攻擊的最小冰冷傷害"
     },
     {
@@ -710,7 +710,7 @@
         "plPL": "Atakujący otrzymuje obrażenia w wysokości %d",
         "ptBR": "Atacante Recebe Dano de %d",
         "ruRU": "Атакующий получает %d ед. урона",
-        "zhCN": "攻击者反伤：%d",
+        "zhCN": "攻击者受到 %d 点伤害",
         "zhTW": "攻擊者承受 %d 傷害"
     },
     {
@@ -744,7 +744,7 @@
         "plPL": "Zwiększa Maksymalne Życie %+d%%",
         "ptBR": "Aumenta a Vida Máxima %+d%%",
         "ruRU": "Увеличение максимального здоровья на %+d%%",
-        "zhCN": "增加最大生命 %+d%%",
+        "zhCN": "%+d%% 生命最大值",
         "zhTW": "增加最大生命 %+d%%"
     },
     {
@@ -761,7 +761,7 @@
         "plPL": "Zwiększa Maksymalną Manę %+d%%",
         "ptBR": "Aumenta o Máximo de Mana %+d%%",
         "ruRU": "Увеличение максимальной маны на %+d%%",
-        "zhCN": "增加最大魔法值 %+d%%",
+        "zhCN": "%+d%% 法力最大值",
         "zhTW": "增加最大法力 %+d%%"
     },
     {
@@ -778,7 +778,7 @@
         "plPL": "Zwiększa maksymalną trwałość %+d%%",
         "ptBR": "Aumentar Durabilidade Máxima %+d%%",
         "ruRU": "Увеличение максимальной прочности на %+d%%",
-        "zhCN": "增加最大耐久度 %+d%%",
+        "zhCN": "%+d%% 最大耐久度",
         "zhTW": "增加最大耐久度 %+d%%"
     },
     {
@@ -795,7 +795,7 @@
         "plPL": "%+d%% Zwiększone Maksymalne Obrażenia",
         "ptBR": "%+d%% Dano Máximo Aprimorado",
         "ruRU": "%+d%% к максимальному урону",
-        "zhCN": "%+d%% 增强最大伤害",
+        "zhCN": "%+d%% 强化最大伤害",
         "zhTW": "%+d%% 提升最大傷害"
     },
     {
@@ -812,7 +812,7 @@
         "plPL": "%+d%% Zwiększone Minimalne Obrażenia",
         "ptBR": "%+d%% Dano Mínimo Aprimorado",
         "ruRU": "%+d%% к минимальному урону",
-        "zhCN": "%+d%% 增强最低伤害",
+        "zhCN": "%+d%% 强化最小伤害",
         "zhTW": "%+d%% 提升最小傷害"
     },
     {
@@ -829,7 +829,7 @@
         "plPL": "Odnów Życie %+d",
         "ptBR": "Repor Vida %+d",
         "ruRU": "Восполнение здоровья %+d",
-        "zhCN": "恢复生命 %+d",
+        "zhCN": "补充生命 %+d",
         "zhTW": "恢復生命 %+d"
     },
     {
@@ -846,7 +846,7 @@
         "plPL": "Zredukowane obrażenia magiczne o %d",
         "ptBR": "Dano Mágico Reduzido em %d",
         "ruRU": "Магический урон снижен на %d",
-        "zhCN": "魔法伤害减少 %d",
+        "zhCN": "魔法伤害降低 %d",
         "zhTW": "魔法傷害減少 %d"
     },
     {
@@ -863,7 +863,7 @@
         "plPL": "Zredukowane obrażenia o %d",
         "ptBR": "Dano Reduzido em %d",
         "ruRU": "Урон снижен на %d",
-        "zhCN": "减少的伤害 %d",
+        "zhCN": "伤害降低 %d",
         "zhTW": "減少傷害 %d"
     },
     {
@@ -880,7 +880,7 @@
         "plPL": "%+d%% Zwiększona Obrona",
         "ptBR": "%+d%% Defesa Aprimorada",
         "ruRU": "%+d%% к защите",
-        "zhCN": "%+d%% 提升防御",
+        "zhCN": "%+d%% 强化防御",
         "zhTW": "%+d%% 增強防禦"
     },
     {
@@ -897,7 +897,7 @@
         "plPL": "Odwodnienie Życia %d",
         "ptBR": "Drenar Vida %d",
         "ruRU": "Истощение здоровья %d",
-        "zhCN": "吸取生命 %d",
+        "zhCN": "抽取生命 %d",
         "zhTW": "吸取生命 %d"
     },
     {
@@ -948,7 +948,7 @@
         "plPL": "%+d do poziomów umiejętności Amazonki",
         "ptBR": "%+d para Níveis de Habilidade da Amazona",
         "ruRU": "%+d к уровню умений амазонки",
-        "zhCN": "%+d 到亚马逊技能等级",
+        "zhCN": "%+d 亚马逊技能等级",
         "zhTW": "%+d 亞馬遜技能等級"
     },
     {
@@ -965,7 +965,7 @@
         "plPL": "%+d do poziomów umiejętności Paladyna",
         "ptBR": "%+d para Níveis de Habilidade do Paladino",
         "ruRU": "%+d к уровню умений паладина",
-        "zhCN": "%+d 到 圣骑士技能等级",
+        "zhCN": "%+d 圣骑士技能等级",
         "zhTW": "%+d 到 聖騎士技能等級"
     },
     {
@@ -982,7 +982,7 @@
         "plPL": "%+d do poziomów umiejętności Nekromanty",
         "ptBR": "%+d para Níveis de Habilidade de Necromante",
         "ruRU": "%+d к уровню умений некроманта",
-        "zhCN": "%+d 到死灵法师技能等级",
+        "zhCN": "%+d 死灵法师技能等级",
         "zhTW": "%+d 到死靈法師技能等級"
     },
     {
@@ -999,7 +999,7 @@
         "plPL": "%+d do poziomów umiejętności Czarodziejki",
         "ptBR": "%+d para Níveis de Habilidade da Feiticeira",
         "ruRU": "%+d к уровню умений волшебницы",
-        "zhCN": "%+d 到女巫技能等级",
+        "zhCN": "%+d 巫师技能等级",
         "zhTW": "%+d 到女巫技能等級"
     },
     {
@@ -1016,7 +1016,7 @@
         "plPL": "%+d do poziomów umiejętności Barbarzyńcy",
         "ptBR": "%+d para Níveis de Habilidade de Bárbaro",
         "ruRU": "%+d к уровню умений варвара",
-        "zhCN": "%+d 到野蛮人技能等级",
+        "zhCN": "%+d 野蛮人技能等级",
         "zhTW": "%+d 到野蠻人技能等級"
     },
     {
@@ -1033,7 +1033,7 @@
         "plPL": "%+d do Promienia Światła",
         "ptBR": "%+d ao Raio de Luz",
         "ruRU": "%+d к радиусу света",
-        "zhCN": "%+d 的光照半径",
+        "zhCN": "%+d 照亮范围",
         "zhTW": "%+d 的光照半徑"
     },
     {
@@ -1050,7 +1050,7 @@
         "plPL": "%+d%% Zwiększona Szansa na Blokowanie",
         "ptBR": "%+d%% Aumento da Chance de Bloqueio",
         "ruRU": "%+d%% к вероятности блока",
-        "zhCN": "%+d%% 增加格挡几率",
+        "zhCN": "%+d%% 格挡几率提高",
         "zhTW": "%+d%% 增加格擋機率"
     },
     {
@@ -1084,7 +1084,7 @@
         "plPL": "Atakujący otrzymuje obrażenia od błyskawic w wysokości %d",
         "ptBR": "Atacante Recebe Dano de Raio de %d",
         "ruRU": "Атакующий получает %d ед. урона молнией",
-        "zhCN": "攻击者受到 %d 点电击伤害",
+        "zhCN": "攻击者受到 %d 点闪电伤害",
         "zhTW": "攻擊者承受 %d 點閃電傷害"
     },
     {
@@ -1101,7 +1101,7 @@
         "plPL": "%+d do Wszystkich Umiejętności",
         "ptBR": "%+d para Todas as Habilidades",
         "ruRU": "%+d ко всем умениям",
-        "zhCN": "%+d 所有技能加成",
+        "zhCN": "%+d 所有技能",
         "zhTW": "%+d 到所有技能"
     },
     {
@@ -1135,7 +1135,7 @@
         "plPL": "%+d%% Szansa na Otwarte Rany",
         "ptBR": "%+d%% Chance de Feridas Abertas",
         "ruRU": "%+d%% шанс нанести открытые раны",
-        "zhCN": "%+d%% 造成开放伤口的几率",
+        "zhCN": "%+d%% 几率造成开创性伤口",
         "zhTW": "%+d%% 開放傷口機率"
     },
     {
@@ -1152,7 +1152,7 @@
         "plPL": "Czas trwania trucizny zmniejszony o %+d%%",
         "ptBR": "Duração do Veneno Reduzida em %+d%%",
         "ruRU": "Длительность отравления снижена на %+d%%",
-        "zhCN": "毒素持续时间减少 %+d%%",
+        "zhCN": "中毒时间缩短 %+d%%",
         "zhTW": "毒素持續時間減少 %+d%%"
     },
     {
@@ -1169,7 +1169,7 @@
         "plPL": "Leczenie Wytrzymałości Plus %+d%%",
         "ptBR": "Cura de Estamina Mais %+d%%",
         "ruRU": "Восстановление выносливости %+d%%",
-        "zhCN": "恢复耐力加成 %+d%%",
+        "zhCN": "治愈耐力外加 %+d%%",
         "zhTW": "治療耐力加成 %+d%%"
     },
     {
@@ -1186,7 +1186,7 @@
         "plPL": "%+d%% Obrażenia Zamiast Many",
         "ptBR": "%+d%% Dano Recebido Vai Para Mana",
         "ruRU": "%+d%% получаемого урона переходит в ману",
-        "zhCN": "%+d%% 伤害转化为法力",
+        "zhCN": "%+d%% 受到的伤害转换为法力",
         "zhTW": "%+d%% 受到的傷害轉換為法力"
     },
     {
@@ -1220,7 +1220,7 @@
         "plPL": "Zapobiega Leczeniu Potworów",
         "ptBR": "Impedir Cura de Monstros",
         "ruRU": "Предотвращение исцеления монстров",
-        "zhCN": "防止怪物恢复",
+        "zhCN": "防止怪物治愈",
         "zhTW": "防止怪物治療"
     },
     {
@@ -1237,7 +1237,7 @@
         "plPL": "Połowa Czasu Zamarznięcia",
         "ptBR": "Duração de Congelamento Reduzida pela Metade",
         "ruRU": "Время заморозки сокращено вдвое",
-        "zhCN": "减半冰冻持续时间",
+        "zhCN": "冻结时间减半",
         "zhTW": "減半冰凍持續時間"
     },
     {
@@ -1254,7 +1254,7 @@
         "plPL": "%d do Obrony Potwora na Trafienie",
         "ptBR": "%d de Defesa de Monstro Por Acerto",
         "ruRU": "%d к защите монстра за удар",
-        "zhCN": "击中使怪物防御 %d",
+        "zhCN": "%d 每一击降低的怪物防御",
         "zhTW": "每次命中對怪物防禦 %d 造成影響"
     },
     {
@@ -1288,7 +1288,7 @@
         "plPL": "%+d%% obrażeń do Nieumarłych",
         "ptBR": "%+d%% Dano a Mortos-vivos",
         "ruRU": "%+d%% к урону по нежити",
-        "zhCN": "%+d%% 对不死生物的伤害",
+        "zhCN": "%+d%% 对亡灵的伤害",
         "zhTW": "%+d%% 對不死生物的傷害"
     },
     {
@@ -1305,7 +1305,7 @@
         "plPL": "Regeneracja Many %+d%%",
         "ptBR": "Regenerar Mana %+d%%",
         "ruRU": "Восстановление маны %+d%%",
-        "zhCN": "恢复法力 %+d%%",
+        "zhCN": "%+d%% 法力回复",
         "zhTW": "法力再生 %+d%%"
     },
     {
@@ -1322,7 +1322,7 @@
         "plPL": "%+d do Maksymalnych Obrażeń Od Trucizny w Atakach",
         "ptBR": "%+d de Dano Máximo de Veneno em Ataques",
         "ruRU": "%+d к максимальному урону ядом от атак",
-        "zhCN": "%+d 最大毒素伤害加成于攻击",
+        "zhCN": "攻击附加 %+d 最大毒素伤害",
         "zhTW": "%+d 於攻擊的最大毒素傷害"
     },
     {
@@ -1339,7 +1339,7 @@
         "plPL": "%+d do Minimalnych Obrażeń Odtrutnych w Atakach",
         "ptBR": "%+d de Dano Mínimo de Veneno em Ataques",
         "ruRU": "%+d к минимальному урону ядом от атак",
-        "zhCN": "%+d 最小毒素伤害加成至攻击",
+        "zhCN": "攻击附加 %+d 最小毒素伤害",
         "zhTW": "%+d 至攻擊的最小毒素傷害"
     },
     {
@@ -1356,7 +1356,7 @@
         "plPL": "%+d do Oceny Ataku przeciwko Demonów",
         "ptBR": "%+d para Classificação de Ataque contra Demônios",
         "ruRU": "%+d к рейтингу атаки против демонов",
-        "zhCN": "对恶魔的攻击评级 %+d",
+        "zhCN": "%+d 对恶魔的命中值",
         "zhTW": "%+d 對惡魔的攻擊評價提升"
     },
     {
@@ -1373,7 +1373,7 @@
         "plPL": "%+d do Oceny Ataku przeciwko Nieumarłym",
         "ptBR": "%+d para Classificação de Ataque contra Mortos-Vivos",
         "ruRU": "%+d к рейтингу атаки против нежити",
-        "zhCN": "对不死生物的攻击评级 %+d",
+        "zhCN": "%+d 对亡灵的命中值",
         "zhTW": "%+d 對不死生物的攻擊評價提升"
     },
     {
@@ -1390,7 +1390,7 @@
         "plPL": "%+d%% Zwiększona Prędkość Ataku",
         "ptBR": "%+d%% Aumento de Velocidade de Ataque",
         "ruRU": "%+d%% к скорости атаки",
-        "zhCN": "%+d%% 提升攻击速度",
+        "zhCN": "%+d%% 提高攻击速度",
         "zhTW": "%+d%% 提升攻擊速度"
     },
     {
@@ -1407,7 +1407,7 @@
         "plPL": "%+d%% Szybszy Powrót po Trafieniu",
         "ptBR": "%+d%% Recuperação de Acerto Mais Rápida",
         "ruRU": "%+d%% к ускоренному восстановлению от удара",
-        "zhCN": "%+d%% 更快的击中恢复",
+        "zhCN": "%+d%% 更快速打击回复",
         "zhTW": "%+d%% 更快的擊中恢復"
     },
     {
@@ -1424,7 +1424,7 @@
         "plPL": "%+d%% Szybszy Bieg/Chód",
         "ptBR": "%+d%% Mais Rápido Correr/Caminhar",
         "ruRU": "%+d%% к скорости бега/ходьбы",
-        "zhCN": "%+d%% 更快的奔跑/行走",
+        "zhCN": "%+d%% 更快速跑步/步行",
         "zhTW": "%+d%% 更快的跑步/行走"
     },
     {
@@ -1441,7 +1441,7 @@
         "plPL": "%+d%% Szybszy Wskaźnik Rzucania",
         "ptBR": "%+d%% Taxa de Lançamento Mais Rápida",
         "ruRU": "%+d%% к скорости применения умений",
-        "zhCN": "%+d%% 更快施法速度",
+        "zhCN": "%+d%% 更快速施法",
         "zhTW": "%+d%% 更快施法速度"
     },
     {
@@ -1458,7 +1458,7 @@
         "plPL": "%+d%% Szybkość Blokowania",
         "ptBR": "%+d%% Taxa de Bloqueio Mais Rápida",
         "ruRU": "%+d%% к скорости блока",
-        "zhCN": "%+d%% 更快的格挡率",
+        "zhCN": "%+d%% 更快速格挡",
         "zhTW": "%+d%% 更快的格擋率"
     },
     {
@@ -1509,7 +1509,7 @@
         "plPL": "%+d%% Szansa na Zmiażdżenie Ciosu",
         "ptBR": "%+d%% Chance de Golpe Destruidor",
         "ruRU": "%+d%% шанс нанести сокрушительный удар",
-        "zhCN": "%+d%% 击碎打击几率",
+        "zhCN": "%+d%% 几率粉碎打击",
         "zhTW": "%+d%% 機率造成粉碎打擊"
     },
     {
@@ -1526,7 +1526,7 @@
         "plPL": "%+d Obrażenia z Kopnięcia",
         "ptBR": "%+d Dano de Chute",
         "ruRU": "%+d к урону от удара ногой",
-        "zhCN": "%+d 踢击伤害",
+        "zhCN": "%+d 脚踢伤害",
         "zhTW": "%+d 踢擊傷害"
     },
     {
@@ -1543,7 +1543,7 @@
         "plPL": "%+d do Many po każdym zabójstwie",
         "ptBR": "%+d de Mana após cada Morte",
         "ruRU": "%+d к мане после каждого убийства",
-        "zhCN": "每次击杀后 %+d 点法力",
+        "zhCN": "%+d 每次消灭恢复的法力",
         "zhTW": "每次擊殺後 %+d 生命法力"
     },
     {
@@ -1560,7 +1560,7 @@
         "plPL": "Odbicie Ognia %+d%%",
         "ptBR": "Absorção de Fogo %+d%%",
         "ruRU": "Поглощение огня %+d%%",
-        "zhCN": "火焰吸收 %+d%%",
+        "zhCN": "火焰伤害吸收 %+d%%",
         "zhTW": "火焰吸收 %+d%%"
     },
     {
@@ -1577,7 +1577,7 @@
         "plPL": "%+d Wchłanianie Ognia",
         "ptBR": "%+d Absorção de Fogo",
         "ruRU": "%+d к поглощению огня",
-        "zhCN": "%+d 火焰吸收",
+        "zhCN": "%+d 火焰伤害吸收",
         "zhTW": "%+d 火焰吸收"
     },
     {
@@ -1594,7 +1594,7 @@
         "plPL": "Pochłanianie błyskawic %+d%%",
         "ptBR": "Absorção de Raio %+d%%",
         "ruRU": "Поглощение молнии %+d%%",
-        "zhCN": "闪电吸收 %+d%%",
+        "zhCN": "闪电伤害吸收 %+d%%",
         "zhTW": "閃電吸收 %+d%%"
     },
     {
@@ -1611,7 +1611,7 @@
         "plPL": "%+d Wchłanianie Błyskawic",
         "ptBR": "%+d Absorção de Raio",
         "ruRU": "%+d к поглощению молнии",
-        "zhCN": "%+d 闪电吸收",
+        "zhCN": "%+d 闪电伤害吸收",
         "zhTW": "%+d 電擊吸收"
     },
     {
@@ -1628,7 +1628,7 @@
         "plPL": "Magiczna Absorpcja %+d%%",
         "ptBR": "Absorção Mágica %+d%%",
         "ruRU": "Поглощение магии %+d%%",
-        "zhCN": "魔法吸收 %+d%%",
+        "zhCN": "魔法伤害吸收 %+d%%",
         "zhTW": "魔法吸收 %+d%%"
     },
     {
@@ -1645,7 +1645,7 @@
         "plPL": "%+d Absorpcja Magii",
         "ptBR": "%+d Absorção Mágica",
         "ruRU": "%+d к поглощению магии",
-        "zhCN": "%+d 魔法吸收",
+        "zhCN": "%+d 魔法伤害吸收",
         "zhTW": "%+d 魔法吸收"
     },
     {
@@ -1662,7 +1662,7 @@
         "plPL": "Zimna Absorpcja %+d%%",
         "ptBR": "Absorção de Frio %+d%%",
         "ruRU": "Поглощение холода %+d%%",
-        "zhCN": "冰冷吸收 %+d%%",
+        "zhCN": "冰霜伤害吸收 %+d%%",
         "zhTW": "冰冷吸收 %+d%%"
     },
     {
@@ -1679,7 +1679,7 @@
         "plPL": "%+d Wchłanianie Zimna",
         "ptBR": "%+d Absorção de Frio",
         "ruRU": "%+d к поглощению холода",
-        "zhCN": "%+d 冰冷吸收",
+        "zhCN": "%+d 冰霜伤害吸收",
         "zhTW": "%+d 冷卻吸收"
     },
     {
@@ -1713,7 +1713,7 @@
         "plPL": "%+d%% Śmiertelny Cios",
         "ptBR": "%+d%% Golpe Mortal",
         "ruRU": "%+d%% шанс нанести смертельный удар",
-        "zhCN": "%+d%% 致命一击",
+        "zhCN": "%+d%% 致死打击",
         "zhTW": "%+d%% 致命一擊"
     },
     {
@@ -1730,7 +1730,7 @@
         "plPL": "%+d%% do Maksymalnego Ognistego Oporu",
         "ptBR": "%+d%% de Resistência ao Fogo Máxima",
         "ruRU": "%+d%% к максимальному сопротивлению огню",
-        "zhCN": "%+d%% 最大火焰抗性",
+        "zhCN": "%+d%% 火焰抗性上限",
         "zhTW": "%+d%% 最高火焰抗性"
     },
     {
@@ -1747,7 +1747,7 @@
         "plPL": "%+d%% do Maksymalnego Oporu na Zimno",
         "ptBR": "%+d%% de Resistência ao Frio Máxima",
         "ruRU": "%+d%% к максимальному сопротивлению холоду",
-        "zhCN": "%+d%% 最大冰冷抗性",
+        "zhCN": "%+d%% 冰霜抗性上限",
         "zhTW": "%+d%% 冷抗上限"
     },
     {
@@ -1764,7 +1764,7 @@
         "plPL": "%+d%% do Maksymalnego Oporu na Pioruny",
         "ptBR": "%+d%% de Resistência Máxima a Raio",
         "ruRU": "%+d%% к максимальному сопротивлению молнии",
-        "zhCN": "%+d%% 最大闪电抗性",
+        "zhCN": "%+d%% 闪电抗性上限",
         "zhTW": "%+d%% 最高閃電抗性"
     },
     {
@@ -1781,7 +1781,7 @@
         "plPL": "%+d%% do Maksymalnego Odporu na Magię",
         "ptBR": "%+d%% de Resistência Mágica Máxima",
         "ruRU": "%+d%% к максимальному сопротивлению магии",
-        "zhCN": "%+d%% 最大魔法抗性",
+        "zhCN": "%+d%% 魔法抗性上限",
         "zhTW": "%+d%% 最高魔法抗性"
     },
     {
@@ -1798,7 +1798,7 @@
         "plPL": "%+d%% do Maksymalnego Oporu na Trucizny",
         "ptBR": "%+d%% de Resistência Máxima a Veneno",
         "ruRU": "%+d%% к максимальному сопротивлению яду",
-        "zhCN": "%+d%% 最大毒素抗性",
+        "zhCN": "%+d%% 毒素抗性上限",
         "zhTW": "%+d%% 最高毒素抗性"
     },
     {
@@ -1815,7 +1815,7 @@
         "plPL": "Nie można zamarznąć",
         "ptBR": "Não Pode Ser Congelado",
         "ruRU": "Нельзя заморозить",
-        "zhCN": "无法被冰冻",
+        "zhCN": "无法被冻结",
         "zhTW": "無法被冰凍"
     },
     {
@@ -1832,7 +1832,7 @@
         "plPL": "%+d Obrona przeciwko pociskom",
         "ptBR": "%+d Defesa contra Projetéis",
         "ruRU": "%+d к защите от снарядов",
-        "zhCN": "%+d 对远程防御",
+        "zhCN": "%+d 远程防御",
         "zhTW": "%+d 對飛彈的防禦力"
     },
     {
@@ -1849,7 +1849,7 @@
         "plPL": "%+d Obrona przeciwko walkom wręcz",
         "ptBR": "%+d Defesa contra Combate Corpo a Corpo",
         "ruRU": "%+d к защите в ближнем бою",
-        "zhCN": "%+d 对近战防御",
+        "zhCN": "%+d 近战防御",
         "zhTW": "%+d 近戰防禦"
     },
     {
@@ -1866,7 +1866,7 @@
         "plPL": "%+d Życia po każdym zabiciu Demona",
         "ptBR": "%+d Vida após cada Morte de Demônio",
         "ruRU": "%+d к здоровью после каждого убийства демона",
-        "zhCN": "每击杀一个恶魔后恢复 %+d 生命",
+        "zhCN": "%+d 每次消灭恶魔恢复的生命",
         "zhTW": "每擊殺一隻惡魔後恢復 %+d 生命"
     },
     {
@@ -1883,7 +1883,7 @@
         "plPL": "%+d%% Atak Przeszywający",
         "ptBR": "%+d%% Ataque Perfurante",
         "ruRU": "%+d%% шанс пронзающей атаки",
-        "zhCN": "%+d%% 穿透攻击",
+        "zhCN": "%+d%% 穿刺攻击",
         "zhTW": "%+d%% 穿透攻擊"
     },
     {
@@ -1900,7 +1900,7 @@
         "plPL": "Strzały Magiczne",
         "ptBR": "Dispara Flechas Mágicas",
         "ruRU": "Выпускает магические стрелы",
-        "zhCN": "射出魔法箭矢",
+        "zhCN": "射出魔法箭",
         "zhTW": "發射魔法箭"
     },
     {
@@ -1917,7 +1917,7 @@
         "plPL": "Wystrzeliwuje Eksplodujące Strzały lub Bełty",
         "ptBR": "Dispara Flechas ou Virolas Explosivas",
         "ruRU": "Выпускает взрывные стрелы или болты",
-        "zhCN": "射出爆炸的弓矢或弩箭",
+        "zhCN": "射出爆炸箭或弩矢",
         "zhTW": "發射爆炸箭或箭矢"
     },
     {
@@ -1934,7 +1934,7 @@
         "plPL": "Szybki Cios",
         "ptBR": "Golpe Rápido",
         "ruRU": "Быстрый удар",
-        "zhCN": "快速攻击",
+        "zhCN": "快速打击",
         "zhTW": "快速打擊"
     },
     {
@@ -1951,7 +1951,7 @@
         "plPL": "Klasa Maczugi - %s",
         "ptBR": "Classe de Maça - %s",
         "ruRU": "Класс: булавы — %s",
-        "zhCN": "钉锤类武器 - %s",
+        "zhCN": "锤类 - %s",
         "zhTW": "錘類 - %s"
     },
     {
@@ -1968,7 +1968,7 @@
         "plPL": "Klasa Topora - %s",
         "ptBR": "Classe de Machado - %s",
         "ruRU": "Класс: топоры — %s",
-        "zhCN": "斧头类武器 - %s",
+        "zhCN": "斧类 - %s",
         "zhTW": "斧類 - %s"
     },
     {
@@ -1985,7 +1985,7 @@
         "plPL": "Klasa Mieczy - %s",
         "ptBR": "Classe de Espada - %s",
         "ruRU": "Класс: мечи — %s",
-        "zhCN": "刀剑类武器 - %s",
+        "zhCN": "剑类 - %s",
         "zhTW": "劍類 - %s"
     },
     {
@@ -2002,7 +2002,7 @@
         "plPL": "Klasa Sztyletu - %s",
         "ptBR": "Classe de Adaga - %s",
         "ruRU": "Класс: кинжалы — %s",
-        "zhCN": "匕首类武器 - %s",
+        "zhCN": "匕首类 - %s",
         "zhTW": "匕首類 - %s"
     },
     {
@@ -2019,7 +2019,7 @@
         "plPL": "Klasa Włóczni - %s",
         "ptBR": "Classe de Lança - %s",
         "ruRU": "Класс: дротики — %s",
-        "zhCN": "标枪类武器 - %s",
+        "zhCN": "标枪类 - %s",
         "zhTW": "標槍類 - %s"
     },
     {
@@ -2036,7 +2036,7 @@
         "plPL": "Klasa Włóczni - %s",
         "ptBR": "Classe de Lança - %s",
         "ruRU": "Класс: копья — %s",
-        "zhCN": "长矛类武器 - %s",
+        "zhCN": "矛类 - %s",
         "zhTW": "矛類 - %s"
     },
     {
@@ -2053,7 +2053,7 @@
         "plPL": "Klasa Łuku - %s",
         "ptBR": "Classe de Arco - %s",
         "ruRU": "Класс: луки — %s",
-        "zhCN": "弓类武器 - %s",
+        "zhCN": "弓类 - %s",
         "zhTW": "弓類 - %s"
     },
     {
@@ -2070,7 +2070,7 @@
         "plPL": "Klasa Kija - %s",
         "ptBR": "Classe de Cajado - %s",
         "ruRU": "Класс: посохи — %s",
-        "zhCN": "法杖类武器 - %s",
+        "zhCN": "法杖类 - %s",
         "zhTW": "法杖類別 - %s"
     },
     {
@@ -2087,7 +2087,7 @@
         "plPL": "Klasa Włóczni - %s",
         "ptBR": "Classe de Arma de Haste - %s",
         "ruRU": "Класс: древковое оружие — %s",
-        "zhCN": "长柄类武器 - %s",
+        "zhCN": "长柄类 - %s",
         "zhTW": "長柄武器類別 - %s"
     },
     {
@@ -2104,7 +2104,7 @@
         "plPL": "Klasa Kuszy - %s",
         "ptBR": "Classe de Balestra - %s",
         "ruRU": "Класс: арбалеты — %s",
-        "zhCN": "弩类武器 - %s",
+        "zhCN": "弩类 - %s",
         "zhTW": "弩類 - %s"
     },
     {
@@ -2121,7 +2121,7 @@
         "plPL": "Najszybsza Prędkość Ataku",
         "ptBR": "Velocidade de Ataque Mais Rápida",
         "ruRU": "Наивысшая скорость атаки",
-        "zhCN": "最快的攻击速度",
+        "zhCN": "攻击速度 - 最快",
         "zhTW": "最快攻擊速度"
     },
     {
@@ -2138,7 +2138,7 @@
         "plPL": "Bardzo szybka prędkość ataku",
         "ptBR": "Muito Rápida Velocidade de Ataque",
         "ruRU": "Очень высокая скорость атаки",
-        "zhCN": "极快的攻击速度",
+        "zhCN": "攻击速度 - 非常快",
         "zhTW": "非常快速的攻擊速度"
     },
     {
@@ -2155,7 +2155,7 @@
         "plPL": "Szybka Prędkość Ataku",
         "ptBR": "Velocidade de Ataque Rápida",
         "ruRU": "Высокая скорость атаки",
-        "zhCN": "快速的攻击速度",
+        "zhCN": "攻击速度 - 快速",
         "zhTW": "快速攻擊速度"
     },
     {
@@ -2172,7 +2172,7 @@
         "plPL": "Normalna Prędkość Ataku",
         "ptBR": "Velocidade de Ataque Normal",
         "ruRU": "Обычная скорость атаки",
-        "zhCN": "一般的攻击速度",
+        "zhCN": "攻击速度 - 正常",
         "zhTW": "正常攻擊速度"
     },
     {
@@ -2189,7 +2189,7 @@
         "plPL": "Wolny czas ataku",
         "ptBR": "Velocidade de Ataque Lenta",
         "ruRU": "Низкая скорость атаки",
-        "zhCN": "缓慢的攻击速度",
+        "zhCN": "攻击速度 - 慢速",
         "zhTW": "緩慢攻擊速度"
     },
     {
@@ -2206,7 +2206,7 @@
         "plPL": "Bardzo wolna prędkość ataku",
         "ptBR": "Velocidade de Ataque Muito Lenta",
         "ruRU": "Очень низкая скорость атаки",
-        "zhCN": "极慢的攻击速度",
+        "zhCN": "攻击速度 - 非常慢",
         "zhTW": "非常緩慢的攻擊速度"
     },
     {
@@ -2223,7 +2223,7 @@
         "plPL": "Najwolniejsza prędkość ataku",
         "ptBR": "Velocidade de Ataque Mais Lenta",
         "ruRU": "Наименьшая скорость атаки",
-        "zhCN": "最慢的攻击速度",
+        "zhCN": "攻击速度 - 最慢",
         "zhTW": "最慢攻擊速度"
     },
     {
@@ -2257,7 +2257,7 @@
         "plPL": "%+d%% Wolniejsza Utrata Wytrzymałości",
         "ptBR": "%+d%% Drenagem de Estamina Mais Lenta",
         "ruRU": "Расход выносливости замедлен на %+d%%",
-        "zhCN": "精力消耗减缓 %+d%%",
+        "zhCN": "%+d%% 降低耐力消耗",
         "zhTW": "%+d%% 減緩耐力消耗"
     },
     {
@@ -2274,7 +2274,7 @@
         "plPL": "%+d%% Zwiększone obrażenia",
         "ptBR": "%+d%% Dano Aprimorado",
         "ruRU": "%+d%% к урону",
-        "zhCN": "%+d%% 增强伤害",
+        "zhCN": "%+d%% 强化伤害",
         "zhTW": "%+d%% 增強傷害"
     },
     {
@@ -2291,7 +2291,7 @@
         "plPL": "Wszystkie Oporności %+d",
         "ptBR": "Todas as Resistências %+d",
         "ruRU": "Все сопротивления %+d",
-        "zhCN": "所有抗性 %+d",
+        "zhCN": "%+d 所有抗性",
         "zhTW": "所有抗性 %+d"
     },
     {
@@ -2308,7 +2308,7 @@
         "plPL": "%+d do Wszystkich Poziomów Umiejętności",
         "ptBR": "%+d para Todos os Níveis de Habilidade",
         "ruRU": "%+d ко всем умениям",
-        "zhCN": "%+d 到所有技能等级",
+        "zhCN": "%+d 所有技能等级",
         "zhTW": "%+d 到所有技能級別"
     },
     {
@@ -2342,7 +2342,7 @@
         "plPL": "Dodaje %d-%d obrażeń Ognia do Ataków",
         "ptBR": "Adiciona %d-%d de Dano Fogo aos Ataques",
         "ruRU": "Добавляет %d–%d ед. урона огнем к атакам",
-        "zhCN": "增加 %d-%d 火焰伤害到攻击中",
+        "zhCN": "攻击附加 %d-%d 火焰伤害",
         "zhTW": "對攻擊增加 %d-%d 火焰傷害"
     },
     {
@@ -2359,7 +2359,7 @@
         "plPL": "%+d obrażeń zimna",
         "ptBR": "%+d dano de frio",
         "ruRU": "%+d к урону холодом",
-        "zhCN": "%+d 冰冷伤害",
+        "zhCN": "%+d 冰霜伤害",
         "zhTW": "%+d 冰冷傷害"
     },
     {
@@ -2376,7 +2376,7 @@
         "plPL": "Dodaje %d-%d obrażeń zimnych do ataków",
         "ptBR": "Adiciona %d-%d de Dano Frio aos Ataques",
         "ruRU": "Добавляет %d–%d ед. урона холодом к атакам",
-        "zhCN": "对攻击增加 %d-%d 冰冷伤害",
+        "zhCN": "攻击附加 %d-%d 冰霜伤害",
         "zhTW": "對攻擊增加 %d-%d 冷傷害"
     },
     {
@@ -2410,7 +2410,7 @@
         "plPL": "Dodaje %d-%d obrażeń Odporności na Pioruny do Ataków",
         "ptBR": "Adiciona %d-%d Dano de Raio aos Ataques",
         "ruRU": "Добавляет %d–%d ед. урона молнией к атакам",
-        "zhCN": "增加 %d-%d 点闪电伤害到攻击中",
+        "zhCN": "攻击附加 %d-%d 闪电伤害",
         "zhTW": "對攻擊增加 %d-%d 電擊傷害"
     },
     {
@@ -2427,7 +2427,7 @@
         "plPL": "%+d Magii Obrażenia do Ataków",
         "ptBR": "%+d Dano Mágico em Ataques",
         "ruRU": "%+d к магическому урону атак",
-        "zhCN": "%+d 攻击魔法伤害",
+        "zhCN": "攻击附加 %+d 魔法伤害",
         "zhTW": "%+d 攻擊魔法傷害"
     },
     {
@@ -2444,7 +2444,7 @@
         "plPL": "Dodaje %d-%d obrażeń magicznych do ataków",
         "ptBR": "Adiciona %d-%d Dano Mágico aos Ataques",
         "ruRU": "Добавляет %d–%d ед. магического урона к атакам",
-        "zhCN": "增加 %d-%d 魔法伤害到攻击中",
+        "zhCN": "攻击附加 %d-%d 魔法伤害",
         "zhTW": "對攻擊增加 %d-%d 魔法傷害"
     },
     {
@@ -2461,7 +2461,7 @@
         "plPL": "%+d obrażeń od trucizny do ataków przez %d sekund",
         "ptBR": "%+d dano de veneno em ataques por %d segundos",
         "ruRU": "%+d к урону ядом от атак за %d сек.",
-        "zhCN": "%+d 毒素伤害对攻击持续 %d 秒",
+        "zhCN": "%+d 毒素伤害，持续%d秒",
         "zhTW": "%+d 毒素傷害對攻擊在 %d 秒內"
     },
     {
@@ -2478,7 +2478,7 @@
         "plPL": "Dodaje %d-%d obrażeń Odurzenia do Ataków przez %d sekund",
         "ptBR": "Adiciona %d-%d Dano de Veneno aos Ataques por %d segundos",
         "ruRU": "Добавляет %d–%d ед. урона ядом к атакам за %d сек.",
-        "zhCN": "在 %d 秒内为攻击增加 %d-%d 毒素伤害",
+        "zhCN": "攻击附加 %d-%d 毒素伤害，持续 %d 秒",
         "zhTW": "對攻擊增加 %d-%d 毒素傷害，持續 %d 秒"
     },
     {
@@ -2495,7 +2495,7 @@
         "plPL": "%+d Obrażenia do Ataków",
         "ptBR": "%+d Dano a Ataques",
         "ruRU": "%+d к урону атак",
-        "zhCN": "%+d 攻击伤害",
+        "zhCN": "攻击附加 %+d 伤害",
         "zhTW": "%+d 攻擊傷害"
     },
     {
@@ -2512,7 +2512,7 @@
         "plPL": "Dodaje %d-%d obrażeń do ataków",
         "ptBR": "Adiciona %d-%d Dano aos Ataques",
         "ruRU": "Добавляет %d–%d ед. урона к атакам",
-        "zhCN": "对攻击增加 %d-%d 伤害",
+        "zhCN": "攻击附加 %d-%d 伤害",
         "zhTW": "對攻擊增加 %d-%d 傷害"
     },
     {
@@ -2546,7 +2546,7 @@
         "plPL": "%+d do Umiejętności Włóczni i Oszczepów",
         "ptBR": "%+d para Habilidades de Javelina e Lança",
         "ruRU": "%+d к ветке 'Копья и дротики'",
-        "zhCN": "%+d 到标枪和长矛技能",
+        "zhCN": "%+d 标枪和长矛技能",
         "zhTW": "%+d 於標槍和長矛技能"
     },
     {
@@ -2563,7 +2563,7 @@
         "plPL": "%+d do Umiejętności Pasywnych i Magicznych",
         "ptBR": "%+d para Habilidades Passivas e Mágicas",
         "ruRU": "%+d к ветке 'Пассивные и магические умения'",
-        "zhCN": "%+d 对被动和魔法技能的加成",
+        "zhCN": "%+d 被动和魔法技能",
         "zhTW": "%+d 至被動與魔法技能"
     },
     {
@@ -2580,7 +2580,7 @@
         "plPL": "%+d do Umiejętności Łuków i Kusz",
         "ptBR": "%+d para Habilidades de Arco e Besta",
         "ruRU": "%+d к ветке 'Луки и арбалеты'",
-        "zhCN": "%+d 对弓和弩技能",
+        "zhCN": "%+d 弓和弩技能",
         "zhTW": "%+d 於弓和弩技能"
     },
     {
@@ -2597,7 +2597,7 @@
         "plPL": "%+d do Aur Obronnych",
         "ptBR": "%+d para Auras Defensivas",
         "ruRU": "%+d к ветке 'Защитные ауры'",
-        "zhCN": "%+d 对防御光环",
+        "zhCN": "%+d 防御光环",
         "zhTW": "%+d 到防禦光環"
     },
     {
@@ -2614,7 +2614,7 @@
         "plPL": "%+d do Aur Ofensywnych",
         "ptBR": "%+d para Auras Ofensivas",
         "ruRU": "%+d к ветке 'Боевые ауры'",
-        "zhCN": "%+d 对攻击光环",
+        "zhCN": "%+d 攻击光环",
         "zhTW": "%+d 到攻擊光環"
     },
     {
@@ -2631,7 +2631,7 @@
         "plPL": "%+d do Umiejętności Walki",
         "ptBR": "%+d para Habilidades de Combate",
         "ruRU": "%+d к ветке 'Боевые умения'",
-        "zhCN": "%+d 近战技能",
+        "zhCN": "%+d 战斗技能",
         "zhTW": "%+d 於戰鬥技能"
     },
     {
@@ -2648,7 +2648,7 @@
         "plPL": "%+d do Umiejętności Zatrucia i Kości",
         "ptBR": "%+d para Habilidades de Veneno e Osso",
         "ruRU": "%+d к ветке 'Яд и кости'",
-        "zhCN": "%+d 毒素与骨骼技能",
+        "zhCN": "%+d 毒素和白骨术",
         "zhTW": "%+d 於毒與骨骸技能"
     },
     {
@@ -2665,7 +2665,7 @@
         "plPL": "%+d do Klątw",
         "ptBR": "%+d para Maldições",
         "ruRU": "%+d к ветке 'Проклятия'",
-        "zhCN": "%+d 到诅咒",
+        "zhCN": "%+d 诅咒术",
         "zhTW": "%+d 到詛咒"
     },
     {
@@ -2682,7 +2682,7 @@
         "plPL": "%+d do Wojennych Krzyków",
         "ptBR": "%+d para Gritos de Guerra",
         "ruRU": "%+d к ветке 'Боевые кличи'",
-        "zhCN": "%+d 召唤技能",
+        "zhCN": "%+d 呐喊技能",
         "zhTW": "%+d 到戰吼"
     },
     {
@@ -2699,7 +2699,7 @@
         "plPL": "%+d do Umiejętności Walki",
         "ptBR": "%+d para Habilidades de Combate",
         "ruRU": "%+d к ветке 'Боевые умения'",
-        "zhCN": "%+d 近战技能",
+        "zhCN": "%+d 战斗技能",
         "zhTW": "%+d 於戰鬥技能"
     },
     {
@@ -2716,7 +2716,7 @@
         "plPL": "%+d do Mistrzostw",
         "ptBR": "%+d para Maestrias",
         "ruRU": "%+d к ветке 'Мастерство'",
-        "zhCN": "%+d 到 精通",
+        "zhCN": "%+d 精通类技能",
         "zhTW": "%+d 到精通"
     },
     {
@@ -2733,7 +2733,7 @@
         "plPL": "%+d do Umiejętności Zimowych",
         "ptBR": "%+d para Habilidades de Frio",
         "ruRU": "%+d к ветке 'Умения холода'",
-        "zhCN": "%+d 冰霜技能",
+        "zhCN": "%+d 冰系法术",
         "zhTW": "%+d 冷卻技能"
     },
     {
@@ -2750,7 +2750,7 @@
         "plPL": "%+d do Umiejętności Ognia",
         "ptBR": "%+d para Habilidades de Raio",
         "ruRU": "%+d к ветке 'Умения молнии'",
-        "zhCN": "%+d 以增强雷电技能",
+        "zhCN": "%+d 雷系法术",
         "zhTW": "%+d 於雷電技能"
     },
     {
@@ -2767,7 +2767,7 @@
         "plPL": "%+d do Umiejętności Ognia",
         "ptBR": "%+d para Habilidades de Fogo",
         "ruRU": "%+d к ветке 'Умения огня'",
-        "zhCN": "%+d 火焰技能",
+        "zhCN": "%+d 火系法术",
         "zhTW": "%+d 火焰技能"
     },
     {
@@ -2784,7 +2784,7 @@
         "plPL": "%+d do Umiejętności Przywoływania",
         "ptBR": "%+d para Habilidades de Invocação",
         "ruRU": "%+d к ветке 'Умения призыва'",
-        "zhCN": "%+d 到召唤技能",
+        "zhCN": "%+d 召唤技能",
         "zhTW": "%+d 召喚技能"
     },
     {
@@ -2818,7 +2818,7 @@
         "plPL": "%+d do Umiejętności Żywiołowych",
         "ptBR": "%+d para Habilidades Elementais",
         "ruRU": "%+d к ветке 'Умения стихий'",
-        "zhCN": "%+d 到元素技能",
+        "zhCN": "%+d 元素技能",
         "zhTW": "%+d 到元素技能"
     },
     {
@@ -2835,7 +2835,7 @@
         "plPL": "%+d do Pułapek",
         "ptBR": "%+d para Armadilhas",
         "ruRU": "%+d к ветке 'Ловушки'",
-        "zhCN": "%+d 到陷阱",
+        "zhCN": "%+d 陷阱",
         "zhTW": "%+d 於陷阱"
     },
     {
@@ -2852,7 +2852,7 @@
         "plPL": "%+d do Dyscyplin Cienia",
         "ptBR": "%+d para Disciplinas das Sombras",
         "ruRU": "%+d к ветке 'Теневые искусства'",
-        "zhCN": "%+d 到影子技能",
+        "zhCN": "%+d 影身训练",
         "zhTW": "%+d 影子技藝"
     },
     {
@@ -2869,7 +2869,7 @@
         "plPL": "%+d do Sztuk Walki",
         "ptBR": "%+d para Artes Marciais",
         "ruRU": "%+d к ветке 'Боевые искусства'",
-        "zhCN": "%+d 到武术",
+        "zhCN": "%+d 武学技艺",
         "zhTW": "%+d 於武術"
     },
     {
@@ -2886,7 +2886,7 @@
         "plPL": "(Tylko Amazonka)",
         "ptBR": "(Apenas Amazon)",
         "ruRU": "(Только для амазонок)",
-        "zhCN": "(只限亚马逊)",
+        "zhCN": "(仅限亚马逊)",
         "zhTW": "（亞馬遜專用）"
     },
     {
@@ -2903,7 +2903,7 @@
         "plPL": "(Tylko dla Czarodziejki)",
         "ptBR": "(Somente para Feiticeira)",
         "ruRU": "(Только для волшебниц)",
-        "zhCN": "（仅限女巫）",
+        "zhCN": "(仅限巫师)",
         "zhTW": "（只有女巫）"
     },
     {
@@ -2920,7 +2920,7 @@
         "plPL": "(Tylko dla Nekromanty)",
         "ptBR": "(Somente Necromante)",
         "ruRU": "(Только для некромантов)",
-        "zhCN": "(只限死灵法师)",
+        "zhCN": "(仅限死灵法师)",
         "zhTW": "（只限死靈法師）"
     },
     {
@@ -2937,7 +2937,7 @@
         "plPL": "(Tylko dla Paladyna)",
         "ptBR": "(Somente Paladino)",
         "ruRU": "(Только для паладинов)",
-        "zhCN": "(只限圣骑士)",
+        "zhCN": "(仅限圣骑士)",
         "zhTW": "（僧侶專用）"
     },
     {
@@ -2954,7 +2954,7 @@
         "plPL": "(Tylko dla Barbarzyńcy)",
         "ptBR": "(Apenas para Bárbaro)",
         "ruRU": "(Только для варваров)",
-        "zhCN": "(只限野蛮人)",
+        "zhCN": "(仅限野蛮人)",
         "zhTW": "（僅限野蠻人）"
     },
     {
@@ -2971,7 +2971,7 @@
         "plPL": "(Tylko dla Druida)",
         "ptBR": "(Apenas Druida)",
         "ruRU": "(Только для друидов)",
-        "zhCN": "(只限德鲁伊)",
+        "zhCN": "(仅限德鲁伊)",
         "zhTW": "（僧侶專用）"
     },
     {
@@ -2988,7 +2988,7 @@
         "plPL": "(Tylko dla Zabójcy)",
         "ptBR": "(Somente para Assassina)",
         "ruRU": "(Только для ассасинов)",
-        "zhCN": "(只限刺客)",
+        "zhCN": "(仅限猎法者)",
         "zhTW": "（僧侶專用）"
     },
     {
@@ -3022,7 +3022,7 @@
         "plPL": "Poziom %d %s Aura po wyposażeniu",
         "ptBR": "Aura de Nível %d %s Quando Equipado",
         "ruRU": "Аура %d-го ур. '%s' при экипировке",
-        "zhCN": "装备时获得等级 %d 的 %s 光环",
+        "zhCN": "装备时获得%d级%s光环",
         "zhTW": "裝備時提供 %d 級 %s 光環"
     },
     {
@@ -3056,7 +3056,7 @@
         "plPL": "%+d%% do Zdobytego Doświadczenia",
         "ptBR": "%+d%% de Experiência Ganha",
         "ruRU": "%+d%% к получаемому опыту",
-        "zhCN": "%+d%% 经验获得提升",
+        "zhCN": "%+d%% 获得的经验",
         "zhTW": "%+d%% 獲得經驗值"
     },
     {
@@ -3073,7 +3073,7 @@
         "plPL": "%+d Życia po każdym zabójstwie",
         "ptBR": "%+d Vida após cada Morte",
         "ruRU": "%+d к здоровью после каждого убийства",
-        "zhCN": "每次击杀后 %+d 生命",
+        "zhCN": "%+d 每次消灭恢复的生命",
         "zhTW": "每次擊殺後 %+d 生命"
     },
     {
@@ -3090,7 +3090,7 @@
         "plPL": "Obniża wszystkie ceny u sprzedawców o %+d%%",
         "ptBR": "Reduz todos os preços dos vendedores em %+d%%",
         "ruRU": "Снижает цены у всех торговцев на %+d%%",
-        "zhCN": "减少所有商人价格 %+d%%",
+        "zhCN": "所有商人的收费减少 %+d%%",
         "zhTW": "降低所有商人價格 %+d%%"
     },
     {
@@ -3107,7 +3107,7 @@
         "plPL": "Zabite potwory spoczywają w pokoju",
         "ptBR": "Monstros Mortos Descansem em Paz",
         "ruRU": "Убитые монстры обретают покой",
-        "zhCN": "杀死的怪物就此安息",
+        "zhCN": "消灭的怪物就此安息",
         "zhTW": "被殺的怪物安息吧"
     },
     {
@@ -3124,7 +3124,7 @@
         "plPL": "%+d%% do Oceny Ataku przeciwko",
         "ptBR": "%+d%% para Classificação de Ataque contra",
         "ruRU": "%+d%% к рейтингу атаки против",
-        "zhCN": "%+d%% 攻击评级对抗",
+        "zhCN": "%+d%% 提高命中值, 对",
         "zhTW": "%+d%% 攻擊評價對於"
     },
     {
@@ -3141,7 +3141,7 @@
         "plPL": "%+d%% do obrażeń przeciwko",
         "ptBR": "%+d%% de Dano contra",
         "ruRU": "%+d%% к урону против",
-        "zhCN": "%+d%% 对于伤害",
+        "zhCN": "%+d%% 提高伤害, 对",
         "zhTW": "%+d%% 對於傷害"
     },
     {
@@ -3158,7 +3158,7 @@
         "plPL": "%0%% Reanimuj jako: %1",
         "ptBR": "%0%% Reanimar como: %1",
         "ruRU": "%0%% шанс воскресить в виде: %1",
-        "zhCN": "%0%% 机率将目标复生为：%1",
+        "zhCN": "%0%% 复活：%1",
         "zhTW": "%0%% 重新復活為: %1"
     },
     {
@@ -3175,7 +3175,7 @@
         "plPL": "-%d%% do odporności na zimno wrogów",
         "ptBR": "-%d%% de Resistência ao Frio do Inimigo",
         "ruRU": "-%d%% к сопротивлению холоду у врагов",
-        "zhCN": "-%d%% 对敌人冰冷抗性",
+        "zhCN": "-%d%% 敌人的冰霜抗性",
         "zhTW": "-%d%% 對敵人冰冷抗性"
     },
     {
@@ -3192,7 +3192,7 @@
         "plPL": "-%d%% do Oporu Ognia Wroga",
         "ptBR": "-%d%% de Resistência ao Fogo do Inimigo",
         "ruRU": "-%d%% к сопротивлению огню у врагов",
-        "zhCN": "-%d%% 对敌人火焰抗性",
+        "zhCN": "-%d%% 敌人的火焰抗性",
         "zhTW": "-%d%% 對敵人火焰抗性"
     },
     {
@@ -3209,7 +3209,7 @@
         "plPL": "-%d%% do Oporności na Pioruny Wroga",
         "ptBR": "-%d%% de Resistência à Raio do Inimigo",
         "ruRU": "-%d%% к сопротивлению молнии у врагов",
-        "zhCN": "-%d%% 对敌人闪电抗性",
+        "zhCN": "-%d%% 敌人的闪电抗性",
         "zhTW": "-%d%% 對敵人閃電抗性"
     },
     {
@@ -3226,7 +3226,7 @@
         "plPL": "-%d%% do Odporności na Truciznę Wroga",
         "ptBR": "-%d%% de Resistência a Veneno do Inimigo",
         "ruRU": "-%d%% к сопротивлению яду у врагов",
-        "zhCN": "-%d%% 对敌人毒素抗性",
+        "zhCN": "-%d%% 敌人的毒素抗性",
         "zhTW": "-%d%% 對敵人毒素抗性"
     },
     {
@@ -3243,7 +3243,7 @@
         "plPL": "%+d%% do obrażeń od zaklęć ognia",
         "ptBR": "%+d%% de Dano de Feitiço de Fogo",
         "ruRU": "%+d%% к урону заклинаний огня",
-        "zhCN": "%+d%% 火焰法术伤害",
+        "zhCN": "%+d%% 火焰技能伤害",
         "zhTW": "%+d%% 火焰法術傷害"
     },
     {
@@ -3260,7 +3260,7 @@
         "plPL": "%+d%% do obrażeń od zaklęć zimnych",
         "ptBR": "%+d%% de Dano de Feitiço de Frio",
         "ruRU": "%+d%% к урону заклинаний холода",
-        "zhCN": "%+d%% 冰冷法术伤害",
+        "zhCN": "%+d%% 冰霜技能伤害",
         "zhTW": "%+d%% 冷卻法術傷害"
     },
     {
@@ -3277,7 +3277,7 @@
         "plPL": "%+d%% do obrażeń od zaklęć błyskawicznych",
         "ptBR": "%+d%% de Dano de Feitiço de Relâmpago",
         "ruRU": "%+d%% к урону заклинаний молнии",
-        "zhCN": "%+d%% 对闪电法术伤害",
+        "zhCN": "%+d%% 闪电技能伤害",
         "zhTW": "%+d%% 於雷電法術傷害"
     },
     {
@@ -3294,7 +3294,7 @@
         "plPL": "%+d%% do obrażeń od zaklęć trucizny",
         "ptBR": "%+d%% de Dano de Feitiço de Veneno",
         "ruRU": "%+d%% к урону заклинаний яда",
-        "zhCN": "%+d%% 毒法术伤害",
+        "zhCN": "%+d%% 毒素技能伤害",
         "zhTW": "%+d%% 毒法術傷害"
     },
     {
@@ -3311,7 +3311,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s Kiedy Umierasz",
         "ptBR": "%d%% Chance de Lançar Nível %d %s Quando Você Morrer",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при смерти",
-        "zhCN": "当你死亡时有 %d%% 机率施展等级 %d %s",
+        "zhCN": "%d%% 几率在死亡时施放%d级%s",
         "zhTW": "%d%% 機率在你死亡時施放等級 %d %s"
     },
     {
@@ -3328,7 +3328,7 @@
         "plPL": "%d%% szans na rzucenie poziomu %d %s przy awansie na wyższy poziom",
         "ptBR": "%d%% Chance de Lançar Nível %d %s ao subir de Nível",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при повышении уровня",
-        "zhCN": "当你升级时有 %d%% 机率施展等级 %d %s",
+        "zhCN": "%d%% 几率在升级时施放%d级%s",
         "zhTW": "%d%% 機率在升級時施放等級 %d %s"
     },
     {
@@ -3345,7 +3345,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s, gdy Zabijesz Wroga",
         "ptBR": "%d%% Chance to Cast Level %d %s ao Matar um Inimigo",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при убийстве врага",
-        "zhCN": "当你杀敌时有 %d%% 机率施展等级 %d %s",
+        "zhCN": "%d%% 几率在消灭一名敌人时施放%d级%s",
         "zhTW": "%d%% 機率在你擊殺敵人時施放等級 %d %s"
     },
     {
@@ -3362,7 +3362,7 @@
         "plPL": "+%d do Umiejętności Przywołania",
         "ptBR": "+%d para Habilidades de Invocação",
         "ruRU": "+%d к ветке 'Умения призыва'",
-        "zhCN": "+%d 召唤技能",
+        "zhCN": "+%d 召唤术",
         "zhTW": "+%d 召喚技能"
     },
     {
@@ -3379,7 +3379,7 @@
         "plPL": "Szansa na Blok: %+d%%",
         "ptBR": "Chance de Bloqueio: %+d%%",
         "ruRU": "Вероятность блока: %+d%%",
-        "zhCN": "格挡机率：%+d%%",
+        "zhCN": "格挡几率: %+d%%",
         "zhTW": "格擋機率：%+d%%"
     },
     {
@@ -3396,7 +3396,7 @@
         "plPL": "%+d%% Dodatkowe Złoto z Potworów",
         "ptBR": "%+d%% Ouro Extra de Monstros",
         "ruRU": "%+d%% к золоту, получаемому с монстров",
-        "zhCN": "%+d%% 从怪物身上获得额外金币",
+        "zhCN": "%+d%% 怪物额外掉落金币",
         "zhTW": "%+d%% 從怪物獲得的額外金幣"
     },
     {
@@ -3413,7 +3413,7 @@
         "plPL": "%+d%% Lepsza szansa na zdobycie magicznych przedmiotów",
         "ptBR": "%+d%% Chance de Conseguir Itens Mágicos Melhorada",
         "ruRU": "%+d%% к вероятности найти магические предметы",
-        "zhCN": "%+d%% 更好的获得魔法物品的机会",
+        "zhCN": "%+d%% 额外几率获得魔法物品",
         "zhTW": "%+d%% 獲得魔法物品的機率提升"
     },
     {
@@ -3430,7 +3430,7 @@
         "plPL": "Zadaje obrażenia, które powodują ucieczkę potwora %+d%%",
         "ptBR": "Acerto Faz o Monstro Fugir %+d%%",
         "ruRU": "Монстр обращается в бегство при ударе (%+d%%)",
-        "zhCN": "击中使怪物逃跑 %+d%%",
+        "zhCN": "%+d%% 几率命中使怪物逃跑",
         "zhTW": "擊中使怪物逃跑 %+d%%"
     },
     {
@@ -3447,7 +3447,7 @@
         "plPL": "%+d%% Bonus do Oceny Ataku",
         "ptBR": "%+d%% Bônus para Classificação de Ataque",
         "ruRU": "%+d%% к рейтингу атаки",
-        "zhCN": "%+d%% 攻击评级加成",
+        "zhCN": "%+d%% 加成命中值",
         "zhTW": "%+d%% 攻擊評價加成"
     },
     {
@@ -3464,7 +3464,7 @@
         "plPL": "Spowalnia cel o %+d%%",
         "ptBR": "Diminui a Velocidade do Alvo em %+d%%",
         "ruRU": "Замедляет цель на %+d%%",
-        "zhCN": "减缓目标 %+d%%",
+        "zhCN": "使目标减速 %+d%%",
         "zhTW": "減緩目標 %+d%%"
     },
     {
@@ -3481,7 +3481,7 @@
         "plPL": "Uderzenie oślepia cel",
         "ptBR": "Acerto Cega o Alvo",
         "ruRU": "Удар ослепляет цель",
-        "zhCN": "击晕目标",
+        "zhCN": "命中可致盲目标",
         "zhTW": "擊中使目標失明"
     },
     {
@@ -3498,7 +3498,7 @@
         "plPL": "Może być włożony do przedmiotów z gniazdami",
         "ptBR": "Pode ser Inserido em Itens Socketados",
         "ruRU": "Можно вставить в предметы с гнездами",
-        "zhCN": "可以放入有镶孔的物品",
+        "zhCN": "可以被插入有镶孔的物品中",
         "zhTW": "可以插入到有插槽的物品中"
     },
     {
@@ -3515,7 +3515,7 @@
         "plPL": "(W oparciu o poziom postaci)",
         "ptBR": "(Baseado no Nível do Personagem)",
         "ruRU": "(зависит от уровня персонажа)",
-        "zhCN": "(依角色等级而定)",
+        "zhCN": "(基于角色等级)",
         "zhTW": "（基於角色等級）"
     },
     {
@@ -3532,7 +3532,7 @@
         "plPL": "%+d do poziomów umiejętności Zabójcy",
         "ptBR": "%+d para Níveis de Habilidade de Assassina",
         "ruRU": "%+d к уровню умений ассасина",
-        "zhCN": "%+d 到刺客技能等级",
+        "zhCN": "%+d 猎法者技能等级",
         "zhTW": "%+d 到刺客技能等級"
     },
     {
@@ -3549,7 +3549,7 @@
         "plPL": "Token of Absolution",
         "ptBR": "Token de Absolvição",
         "ruRU": "Знак прощения",
-        "zhCN": "赦免徽章",
+        "zhCN": "赦免之证",
         "zhTW": "贖罪符"
     },
     {
@@ -3583,7 +3583,7 @@
         "plPL": "Eliksir Malah",
         "ptBR": "Poção de Malah",
         "ruRU": "Зелье Малы",
-        "zhCN": "玛拉的药水",
+        "zhCN": "马拉的药水",
         "zhTW": "馬拉的藥水"
     },
     {
@@ -3600,7 +3600,7 @@
         "plPL": "%+d do poziomów umiejętności Druida",
         "ptBR": "%+d para Níveis de Habilidade do Druida",
         "ruRU": "%+d к уровню умений друида",
-        "zhCN": "%+d 到德鲁伊技能等级",
+        "zhCN": "%+d 德鲁伊技能等级",
         "zhTW": "%+d 到德魯伊技能等級"
     },
     {
@@ -3617,7 +3617,7 @@
         "plPL": "Zwiększony rozmiar stosu",
         "ptBR": "Tamanho de Pilha Aumentado",
         "ruRU": "Увеличенный размер стопки",
-        "zhCN": "堆叠数量提高",
+        "zhCN": "增加堆叠数量",
         "zhTW": "增加堆疊大小"
     },
     {
@@ -3634,7 +3634,7 @@
         "plPL": "Niezniszczalny",
         "ptBR": "Indestrutível",
         "ruRU": "Неразрушимый",
-        "zhCN": "永不毁损",
+        "zhCN": "不可摧毁",
         "zhTW": "不可摧毀"
     },
     {
@@ -3651,7 +3651,7 @@
         "plPL": "Naprawia %d trwałości na sekundę",
         "ptBR": "Repara %d durabilidade por segundo",
         "ruRU": "Восстанавливает %d ед. прочности в секунду",
-        "zhCN": "每秒修复 %d 耐久度",
+        "zhCN": "每秒修复 %d 点耐久度",
         "zhTW": "每秒修復 %d 耐久度"
     },
     {
@@ -3668,7 +3668,7 @@
         "plPL": "Naprawia %d trwałości w %d sekund.",
         "ptBR": "Repara %d durabilidade em %d segundos",
         "ruRU": "Восстанавливает %d ед. прочности за %d сек.",
-        "zhCN": "修复 %d 点耐久度，需 %d 秒",
+        "zhCN": "每 %1 秒修复 %0 点耐久度",
         "zhTW": "在 %d 秒內修復 %d 耐久度"
     },
     {
@@ -3685,7 +3685,7 @@
         "plPL": "Uzupełnia ilość",
         "ptBR": "Reabastece quantidade",
         "ruRU": "Восполняет количество",
-        "zhCN": "回复数量",
+        "zhCN": "补充数量",
         "zhTW": "補充數量"
     },
     {
@@ -3702,7 +3702,7 @@
         "plPL": "Poziom %d %s (%d/%d Naładowań)",
         "ptBR": "Nível %d %s (%d/%d Cargas)",
         "ruRU": "Ур. %d: %s (%d/%d зарядов)",
-        "zhCN": "等级 %d %s(%d/%d 次)",
+        "zhCN": "%d级%s (%d/%d 次充能)",
         "zhTW": "等級 %d %s (%d/%d 次數)"
     },
     {
@@ -3719,7 +3719,7 @@
         "plPL": "Klasa Szponów - %s",
         "ptBR": "Classe de Garras - %s",
         "ruRU": "Класс: когти — %s",
-        "zhCN": "爪类武器 - %s",
+        "zhCN": "利爪类 - %s",
         "zhTW": "爪類 - %s"
     },
     {
@@ -3736,7 +3736,7 @@
         "plPL": "Klasa Orb - %s",
         "ptBR": "Classe de Orbe - %s",
         "ruRU": "Класс: сферы — %s",
-        "zhCN": "法珠类武器 - %s",
+        "zhCN": "法球类- %s",
         "zhTW": "法球類別 - %s"
     },
     {
@@ -3770,7 +3770,7 @@
         "plPL": "Obrażenia od kopnięcia: %d-%d",
         "ptBR": "Dano de chute: %d a %d",
         "ruRU": "Урон от удара ногой: %d–%d",
-        "zhCN": "踢击伤害：%d - %d 点",
+        "zhCN": "脚踢伤害: %d - %d",
         "zhTW": "踢擊傷害：%d - %d 點"
     },
     {
@@ -3804,7 +3804,7 @@
         "plPL": "Może być włożony do przedmiotów z gniazdami",
         "ptBR": "Pode ser Inserido em Itens Socketados",
         "ruRU": "Можно вставить в предметы с гнездами",
-        "zhCN": "可以放入有镶孔的物品",
+        "zhCN": "可以被插入有镶孔的物品中",
         "zhTW": "可以插入到有插槽的物品中"
     },
     {
@@ -3821,7 +3821,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при атаке в ближнем бою",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "%d%% 几率在攻击时施放%d级%s",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -3838,7 +3838,7 @@
         "plPL": "%d%% szans na rzucenie poziomu %d %s przy trafieniu",
         "ptBR": "%d%% Chance de Lançar Nível %d %s ao Atacar",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при ударе",
-        "zhCN": "击中时有 %d%% 机率施展等级 %d %s",
+        "zhCN": "%d%% 几率在击中时施放%d级%s",
         "zhTW": "%d%% 機率在攻擊時施放等級 %d %s"
     },
     {
@@ -3855,7 +3855,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s po Uderzeniu",
         "ptBR": "%d%% Chance to Cast Level %d %s ao Ser Atacado",
         "ruRU": "%d%% шанс применить умение %d-го ур. '%s' при получении удара",
-        "zhCN": "被击中时有 %d%% 机率施展等级 %d %s",
+        "zhCN": "%d%% 几率在被击中时施放%d级%s",
         "zhTW": "%d%% 機率在受到攻擊時施放等級 %d %s"
     },
     {
@@ -3889,7 +3889,7 @@
         "plPL": "Eteryczny (Nie można naprawić)",
         "ptBR": "Etéreo (Não Pode Ser Reparado)",
         "ruRU": "Эфирный (нельзя починить)",
-        "zhCN": "无形(无法修复)",
+        "zhCN": "无形的 (无法修复)",
         "zhTW": "虛無的（無法修復）"
     },
     {
@@ -3906,7 +3906,7 @@
         "plPL": "Ten przedmiot nie może być naprawiony.",
         "ptBR": "Este item não pode ser reparado.",
         "ruRU": "Этот предмет нельзя починить.",
-        "zhCN": "这项物品无法修复。",
+        "zhCN": "此物品无法被修复。",
         "zhTW": "此物品無法修理。"
     },
     {
@@ -3957,7 +3957,7 @@
         "plPL": "Eteryczny (Nie można naprawić), Włożony (%i)",
         "ptBR": "Etereo (Não Pode Ser Reparado), Encaixotado (%i)",
         "ruRU": "Эфирный (нельзя починить), гнезд: %i",
-        "zhCN": "无形(无法修复)，镶孔(%i)",
+        "zhCN": "无形的 (无法修复), 镶孔 (%i)",
         "zhTW": "虛無 (無法修復)，鑲嵌 (%i)"
     },
     {
@@ -3974,7 +3974,7 @@
         "plPL": "Zadawane obrażenia rzutem: %d do %d",
         "ptBR": "Dano de Lançamento: %d a %d",
         "ruRU": "Урон при метании: %d–%d",
-        "zhCN": "投掷伤害：%d - %d 点",
+        "zhCN": "投掷伤害: %d - %d",
         "zhTW": "投擲傷害：%d 到 %d"
     },
     {
@@ -3991,7 +3991,7 @@
         "plPL": "Zatrzymaj to, aby rozmrozić Anyę",
         "ptBR": "Mantenha-a para descongelar Anya",
         "ruRU": "Сохраните, чтобы разморозить Аню",
-        "zhCN": "融化安亚身上的冰雪",
+        "zhCN": "留着它来解救安雅",
         "zhTW": "保持它以解凍 Anya"
     },
     {
@@ -4008,7 +4008,7 @@
         "plPL": "Spersonalizowany",
         "ptBR": "Personalizado",
         "ruRU": "Персонализированный",
-        "zhCN": "冠上名字",
+        "zhCN": "个性化",
         "zhTW": "個人化"
     },
     {
@@ -4264,7 +4264,7 @@
         "jaJP": "敵の物理耐性 -%d%%",
         "ptBR": "-%d%% à resistência física do inimigo",
         "ruRU": "-%d%% к сопротивлению физическому урону врага",
-        "zhCN": "-%d%% 敌人物理抗性"
+        "zhCN": "-%d%% 敌人物理伤害抗性"
     },
     {
         "id": 27888,
@@ -4383,7 +4383,7 @@
         "jaJP": "ランダムなクラスのスキルレベル向上（%+d）",
         "ptBR": "%+d para os níveis de habilidade de uma classe aleatória",
         "ruRU": "%+d к уровням умений случайного класса",
-        "zhCN": "%+d 随机职业技能等级"
+        "zhCN": "+%d 随机职业技能等级"
     },
     {
         "id": 28015,
@@ -13937,7 +13937,7 @@
         "jaJP": "ライフとマナを25%%回復",
         "ptBR": "Cura 25%% da Vida e do Mana",
         "ruRU": "Восстанавливает 25%% здоровья и маны",
-        "zhCN": "恢复25%%生命和魔法值"
+        "zhCN": "恢复 25%% 生命和法力"
     },
     {
         "id": 30455,
@@ -13954,7 +13954,7 @@
         "jaJP": "ライフとマナを50%%回復する",
         "ptBR": "Cura 50%% da Vida e do Mana",
         "ruRU": "Восстанавливает 50%% здоровья и маны",
-        "zhCN": "恢复 50%% 生命值和魔法值"
+        "zhCN": "恢复 50% 生命和法力"
     },
     {
         "id": 30456,
@@ -19495,7 +19495,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d ко всем характеристикам на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d 所有属性",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19512,7 +19512,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d ко всем умениям на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d 所有技能",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19529,7 +19529,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает -%d%% к защите цели и прохождение сквозь врагов на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 -%d%% 目标防御并进入相位状态",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19546,7 +19546,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% ко всем максимальным сопротивлениям на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 所有最大抗性",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19563,7 +19563,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к урону на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 强化伤害",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19580,7 +19580,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к получаемому опыту на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 获得经验",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19597,7 +19597,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% ко всем скоростям на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 所有速度",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19614,7 +19614,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к поиску золота и магических предметов на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 掉宝率与金币获取量",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19631,7 +19631,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к похищению здоровья и маны на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 生命与法力偷取",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19648,7 +19648,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к критическому урону на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 暴击伤害",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19665,7 +19665,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к уклонению на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 闪避",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19682,7 +19682,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к сопротивлению проклятиям и сокращению длительности яда на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 诅咒抗性与毒素持续时间缩短",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19699,7 +19699,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к урону заклинаний на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 法术伤害",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19716,7 +19716,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к силе и сокрушительному удару на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 力量与粉碎打击加成",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19733,7 +19733,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к ловкости и смертельному удару на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 敏捷与致死打击加成",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19750,7 +19750,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к живучести и общей защите на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 活力与总防御加成",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -19767,7 +19767,7 @@
         "plPL": "%+d%% Skuteczność mikstur użytkowych",
         "ptBR": "%+d%% Eficiência de poções de utilidade",
         "ruRU": "Дает +%d%% к энергии и сокращению перезарядки умений на 45 сек.",
-        "zhCN": "%+d%% 辅助药水效果",
+        "zhCN": "45 秒内 +%d%% 能量与技能冷却缩减加成",
         "zhTW": "%+d%% 輔助藥水效果"
     },
     {
@@ -23355,7 +23355,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "%+d к числу топоров 'Шквала топориков'",
-        "zhCN": "ÿc@圣化 (饰品)"
+        "zhCN": "%+d 飞斧乱舞之斧"
     },
     {
         "id": 30988,
@@ -23372,7 +23372,7 @@
         "jaJP": "ÿc@聖別された (装飾品)",
         "ptBR": "ÿc@Santificado (Joias)",
         "ruRU": "%+d%% к общему шансу пронзания",
-        "zhCN": "ÿc@圣化 (饰品)"
+        "zhCN": "%+d%% 总穿透几率"
     },
     {
         "id": 30989,
@@ -25411,7 +25411,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "ÿc@持续伤害效果不会绕过能量护盾",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -25428,7 +25428,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "每 8% 穿透获得 1% 速度\n每 8% 穿透获得 2% 冰霜法术伤害和 1% 投射物速度",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -25445,7 +25445,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "击中时使敌人的冰霜抗性和基础移动速度降低 1%，持续 2 秒，最多降低 50%",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -25462,7 +25462,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "击中时使敌人的魔法抗性和基础移动速度降低 1%，持续 2 秒，最多降低 50%",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -25479,7 +25479,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "站立不动且不攻击时，每秒获得 30% 总加成伤害，最多 60%。\n移动或攻击时，每秒消耗 30%，最低降至 -30%",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -25496,7 +25496,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "近战攻击时有 25% 几率从背后释放 5 支长矛，每支造成 100% 武器伤害",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -25513,7 +25513,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "每第五次攻击造成 100% 暴击伤害且必定命中",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -25530,7 +25530,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "最多叠加 20 层\n近战攻击时获得 3% 总攻击伤害，持续 1.4 秒",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -25547,7 +25547,7 @@
         "plPL": "%d%% Szansa na Rzucenie Poziomu %d %s przy Ataku Melee",
         "ptBR": "%d%% Chance de Lançar Nível %d %s em Ataque Corpo a Corpo",
         "ruRU": "%d%% Шанс на применение Заклинания Уровня %d %s при М melee Атаке",
-        "zhCN": "有 %d%% 机率在近战攻击时施放 %d 级的 %s",
+        "zhCN": "你击中的生命低于 10% 的敌人会立即死亡\n击杀敌人时获得 5% 致死打击和 25% 强化伤害，持续 3 秒\n最多叠加 20 层",
         "zhTW": "%d%% 機率在近戰攻擊時施放等級 %d %s"
     },
     {
@@ -25581,7 +25581,7 @@
         "plPL": "%+d%% do Maksymalnego Odporu na Magię",
         "ptBR": "%+d%% de Resistência Mágica Máxima",
         "ruRU": "%+d%% к максимальному сопротивлению магии",
-        "zhCN": "%+d%% 最大魔法抗性",
+        "zhCN": "此物品只能装备一件",
         "zhTW": "%+d%% 最高魔法抗性"
     }
 ]
