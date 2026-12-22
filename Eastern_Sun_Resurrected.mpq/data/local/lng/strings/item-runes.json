@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": 10902,
     "Key": "r16",
@@ -7986,7 +7986,7 @@
     "plPL": "ÿc4Runa",
     "ptBR": "ÿc4A Runa",
     "ruRU": "ÿc4Руна Те",
-    "zhCN": "ÿc4特符文",
+    "zhCN": "ÿc4特 符文",
     "zhTW": "ÿc4特魯恩"
   },
   {
@@ -8037,7 +8037,7 @@
     "plPL": "ÿc4Runa Mu",
     "ptBR": "ÿc4Runa Mu",
     "ruRU": "ÿc4Руна Му",
-    "zhCN": "ÿc4穆符文",
+    "zhCN": "ÿc4穆 符文",
     "zhTW": "ÿc4穆符文"
   },
   {
@@ -8071,7 +8071,7 @@
     "plPL": "ÿc4Re Runy",
     "ptBR": "ÿc4Rune Re",
     "ruRU": "ÿc4Руна Ре",
-    "zhCN": "ÿc4雷符文",
+    "zhCN": "ÿc4雷 符文",
     "zhTW": "ÿc4瑞符"
   },
   {
@@ -8122,7 +8122,7 @@
     "plPL": "ÿc;Rune Wo",
     "ptBR": "ÿc;Rune Wo",
     "ruRU": "ÿc;Руна Во",
-    "zhCN": "ÿc;沃符文",
+    "zhCN": "ÿc;沃 符文",
     "zhTW": "ÿc;沃符文"
   },
   {
@@ -8735,7 +8735,7 @@
     "jaJP": "ÿcN地のルーン",
     "ptBR": "ÿcNRuna da Terra",
     "ruRU": "ÿcNРуна Земли",
-    "zhCN": "ÿcN土之符文"
+    "zhCN": "ÿcN土符文"
   },
   {
     "id": 46788,
@@ -8837,7 +8837,7 @@
     "jaJP": "ÿcN天のルーン",
     "ptBR": "ÿcNRuna do Paraíso",
     "ruRU": "ÿcNРуна Неба",
-    "zhCN": "ÿcN天之符文"
+    "zhCN": "ÿcN天符文"
   },
   {
     "id": 46795,
@@ -8854,7 +8854,7 @@
     "jaJP": "ÿcN神のルーン",
     "ptBR": "ÿcNRuna de Deus",
     "ruRU": "ÿcNРуна Бога",
-    "zhCN": "ÿcN神之符文"
+    "zhCN": "ÿcN神符文"
   },
   {
     "id": 40024,

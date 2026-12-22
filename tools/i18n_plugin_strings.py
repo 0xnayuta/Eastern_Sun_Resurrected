@@ -193,39 +193,28 @@ def main() -> int:
             e["Key"]: e
             for e in json.loads(args.plugin_strings.read_text(encoding="utf-8-sig"))
         }
-    entries = build_entries(cfg, en, zh, ids, plugin)
+    names = result_names(cfg, en, zh)
+    keys = sorted(set(names) | set(TEMPLATES))
 
-    # Existing Keys already present in the target must not be duplicated.
-    existing_keys = {
-        e.get("Key")
-        for e in json.loads(TARGET.read_text(encoding="utf-8-sig"))
-    }
-    clash = sorted({e["Key"] for e in entries} & existing_keys)
-    if clash:
-        raise SystemExit(f"keys already exist in {TARGET.name}: {clash[:10]}")
+    # Re-runnable: entries written by an earlier run are replaced, not duplicated.
+    target = json.loads(TARGET.read_text(encoding="utf-8-sig"))
+    replaced = [e for e in target if e.get("Key") in keys]
+    kept = [e for e in target if e.get("Key") not in keys]
+    dropped_ids = {e["id"] for e in replaced if isinstance(e.get("id"), int)}
+    entries = build_entries(cfg, en, zh, ids - dropped_ids, plugin)
+    entries = kept + entries
 
-    text = TARGET.read_text(encoding="utf-8-sig")
-    body = text.rstrip()
-    if not body.endswith("]"):
-        raise SystemExit(f"{TARGET.name} does not end with ']'")
-    body = body[:-1].rstrip()
-    if not body.endswith("]"):
-        body += ","
+    text = json.dumps(entries, ensure_ascii=False, indent=4) + "\n"
 
-    block = ",\n".join(
-        "    " + json.dumps(e, ensure_ascii=False, indent=4).replace("\n", "\n    ")
-        for e in entries
-    )
-    new_text = body + "\n" + block + "\n]\n"
-
-    print(f"entries: {len(entries)} (templates {len(TEMPLATES)}, items {len(entries) - len(TEMPLATES)})")
-    print(f"id range: {entries[0]['id']}..{entries[-1]['id']}")
+    gen = len(entries) - len(kept)
+    print(f"entries: {len(entries)} (generated {gen}, replaced {len(replaced)}, kept {len(kept)})")
+    print(f"id range: {entries[-gen]['id']}..{entries[-1]['id']}")
     if args.dry_run:
-        for e in entries[:5] + entries[-5:]:
+        for e in entries[len(kept):len(kept) + 3] + entries[-3:]:
             print(" ", e["Key"], "=>", e["zhCN"], "|", e["enUS"])
         return 0
 
-    TARGET.write_text(new_text, encoding="utf-8-sig")
+    TARGET.write_text(text, encoding="utf-8-sig", newline="\n")
     print(f"written: {TARGET}")
     return 0
 
