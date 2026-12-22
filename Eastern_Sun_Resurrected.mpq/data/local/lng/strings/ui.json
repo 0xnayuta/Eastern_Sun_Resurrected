@@ -26041,7 +26041,7 @@
     "jaJP": "Ctrlを押しながら左クリックで場所の移動",
     "ptBR": "Ctrl + clique para mover",
     "ruRU": "Переместить – Ctrl + ЛКМ",
-    "zhCN": "Ctrl+左键点击进行移动"
+    "zhCN": "Ctrl + 左键点击移动"
   },
   {
     "id": 26762,
@@ -26058,7 +26058,7 @@
     "jaJP": "Ctrlを押しながら左クリックで売却",
     "ptBR": "Ctrl + clique para vender",
     "ruRU": "Продать – Ctrl + ЛКМ",
-    "zhCN": "Ctrl+左键点击进行出售"
+    "zhCN": "Ctrl + 左键点击出售"
   },
   {
     "id": 26763,
@@ -35187,7 +35187,7 @@
     "jaJP": " （右クリックで%uを移動）",
     "ptBR": " (Clique com o botão direito para mover %u)",
     "ruRU": " (Перенести %u – ПКМ)",
-    "zhCN": " （右键点击移动%u 个）"
+    "zhCN": " （右键点击移动 %u 个）"
   },
   {
     "id": 28008,
