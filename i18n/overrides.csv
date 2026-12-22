@@ -1986,3 +1986,4 @@ item-runes.json,Holy,官方前缀词缀为“圣佑”，ESR 作符文名“神�
 commands.json,UnknownLeaderboardName,commands 为占位空串，与 ui 的“未知”语义不同，保留现译,active,i18n,2026-12-22
 ui.json,InventoryItemTooltipAppenderMove,N1/N2 规范：键位组合与词组间加空格，官方为“Ctrl+左键点击进行移动”,accepted,,2026-12-22
 ui.json,InventoryItemTooltipAppenderSell,N1/N2 规范：键位组合与词组间加空格，官方为“Ctrl+左键点击进行出售”,accepted,,2026-12-22
+item-gems.json,skl,官方为“无瑕疵的头骨宝石”，与其他 Flawless 宝石的“无瑕的”不一致，按品级体系统一,accepted,,2026-12-22

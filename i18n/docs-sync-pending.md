@@ -20,6 +20,13 @@
 | 缺 `有瑕疵的`（Flawed） | 有瑕疵的 | 文档未使用该前缀，需核对实际写法 |
 | 缺 `无瑕的`（Flawless） | 无瑕的 | 同上 |
 
+## 水晶/原石品级前缀（`docs/zhCN/gems.htm`）
+
+| 文档文本 | 游戏内文本 | 说明 |
+|---|---|---|
+| 缺陷（16 处） | 有瑕疵的 | Flawed 水晶统一为宝石体系前缀 |
+| 碎裂XX | 碎裂的XX | Chipped 水晶补“的” |
+
 ## 处理约定
 
 - 游戏内文本以本仓库 `Eastern_Sun_Resurrected.mpq/data/local/lng/strings/` 为准。

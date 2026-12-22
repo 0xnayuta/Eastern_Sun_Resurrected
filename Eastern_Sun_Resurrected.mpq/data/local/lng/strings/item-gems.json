@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": 3632,
     "Key": "gemeffect1",
@@ -575,7 +575,7 @@
     "jaJP": "ÿc9欠けた燃える硫黄",
     "ptBR": "ÿc9Enxofre Queimado Lascado",
     "ruRU": "ÿc9Надколотая пылающая сера",
-    "zhCN": "ÿc9碎裂燃烧硫磺"
+    "zhCN": "ÿc9碎裂的燃烧硫磺"
   },
   {
     "id": 62043,
@@ -609,7 +609,7 @@
     "jaJP": "ÿc9欠陥の燃える硫黄",
     "ptBR": "ÿc9Enxofre Ardente Imperfeito",
     "ruRU": "ÿc9Мутная пылающая сера",
-    "zhCN": "ÿc9缺陷燃烧硫磺"
+    "zhCN": "ÿc9有瑕疵的燃烧硫磺"
   },
   {
     "id": 2236,
@@ -762,7 +762,7 @@
     "jaJP": "ÿc3欠けた氷の魂",
     "ptBR": "ÿc3Alma Congelada Lascada",
     "ruRU": "ÿc3Надколотая замерзшая душа",
-    "zhCN": "ÿc3碎裂冰霜魂石"
+    "zhCN": "ÿc3碎裂的冰霜魂石"
   },
   {
     "id": 62028,
@@ -779,7 +779,7 @@
     "jaJP": "ÿc5欠けたシャドウクォーツ",
     "ptBR": "ÿc5Quartzo Sombrio Lascado",
     "ruRU": "ÿc5Надколотый теневой кварц",
-    "zhCN": "ÿc5碎裂暗影石英"
+    "zhCN": "ÿc5碎裂的暗影石英"
   },
   {
     "id": 62029,
@@ -796,7 +796,7 @@
     "jaJP": "ÿc1欠けた出血の石",
     "ptBR": "ÿc1Pedra Sangrenta Lascada",
     "ruRU": "ÿc1Надколотый кровоточащий камень",
-    "zhCN": "ÿc1碎裂绯血原石"
+    "zhCN": "ÿc1碎裂的绯血原石"
   },
   {
     "id": 62032,
@@ -830,7 +830,7 @@
     "jaJP": "ÿc:欠けた苦いペリドット",
     "ptBR": "ÿc:Peridoto Amargo Lascado",
     "ruRU": "ÿc:Надколотый горький перидот",
-    "zhCN": "ÿc:碎裂苦橄榄石"
+    "zhCN": "ÿc:碎裂的苦橄榄石"
   },
   {
     "id": 62034,
@@ -847,7 +847,7 @@
     "jaJP": "ÿc7欠けた脈動オパール",
     "ptBR": "ÿc7Opala Pulsante Lascada",
     "ruRU": "ÿc7Надколотый пульсирующий опал",
-    "zhCN": "ÿc7碎裂脉冲蛋白"
+    "zhCN": "ÿc7碎裂的脉冲蛋白"
   },
   {
     "id": 62035,
@@ -864,7 +864,7 @@
     "jaJP": "ÿc1欠けた謎めいた辰砂",
     "ptBR": "ÿc1Cinnabar Enigmático Lascado",
     "ruRU": "ÿc1Надколотая загадочная киноварь",
-    "zhCN": "ÿc1碎裂神秘朱砂"
+    "zhCN": "ÿc1碎裂的神秘朱砂"
   },
   {
     "id": 62036,
@@ -881,7 +881,7 @@
     "jaJP": "ÿc2欠けた墓の翡翠",
     "ptBR": "ÿc2Jade de Tumba Lascado",
     "ruRU": "ÿc2Надколотый гробничный нефрит",
-    "zhCN": "ÿc2碎裂古墓玉石"
+    "zhCN": "ÿc2碎裂的古墓玉石"
   },
   {
     "id": 62037,
@@ -898,7 +898,7 @@
     "jaJP": "ÿc0欠けた固体水銀",
     "ptBR": "ÿc0Mercúrio Sólido Picado",
     "ruRU": "ÿc0Надколотая твердая ртуть",
-    "zhCN": "ÿc0碎裂固体水银"
+    "zhCN": "ÿc0碎裂的固体水银"
   },
   {
     "id": 62038,
@@ -915,7 +915,7 @@
     "jaJP": "ÿc8欠けた嵐の琥珀",
     "ptBR": "ÿc8Âmbar Tempestuoso Lascado",
     "ruRU": "ÿc8Надколотый штормовой янтарь",
-    "zhCN": "ÿc8碎裂风暴琥珀"
+    "zhCN": "ÿc8碎裂的风暴琥珀"
   },
   {
     "id": 2237,
@@ -1068,7 +1068,7 @@
     "jaJP": "ÿc3欠陥の凍った魂",
     "ptBR": "ÿc3Alma Congelada Imperfeita",
     "ruRU": "ÿc3Мутная замерзшая душа",
-    "zhCN": "ÿc3缺陷冰霜魂石"
+    "zhCN": "ÿc3有瑕疵的冰霜魂石"
   },
   {
     "id": 62068,
@@ -1085,7 +1085,7 @@
     "jaJP": "ÿc5欠陥の影の水晶",
     "ptBR": "ÿc5Quartzo Sombrio Imperfeito",
     "ruRU": "ÿc5Мутный теневой кварц",
-    "zhCN": "ÿc5缺陷暗影石英"
+    "zhCN": "ÿc5有瑕疵的暗影石英"
   },
   {
     "id": 62069,
@@ -1102,7 +1102,7 @@
     "jaJP": "ÿc1欠陥の流血石",
     "ptBR": "ÿc1Pedra Sangrenta Imperfeita",
     "ruRU": "ÿc1Мутный кровоточащий камень",
-    "zhCN": "ÿc1缺陷绯血原石"
+    "zhCN": "ÿc1有瑕疵的绯血原石"
   },
   {
     "id": 62071,
@@ -1119,7 +1119,7 @@
     "jaJP": "ÿc3欠陥のダークアズライト",
     "ptBR": "ÿc3Azurita Escura Imperfeita",
     "ruRU": "ÿc3Мутный темный азурит",
-    "zhCN": "ÿc3缺陷暗苍晶石"
+    "zhCN": "ÿc3有瑕疵的暗苍晶石"
   },
   {
     "id": 62072,
@@ -1136,7 +1136,7 @@
     "jaJP": "ÿc:欠陥の苦いペリドット",
     "ptBR": "ÿc:Peridoto Amargo Imperfeito",
     "ruRU": "ÿc:Мутный горький перидот",
-    "zhCN": "ÿc:缺陷苦橄榄石"
+    "zhCN": "ÿc:有瑕疵的苦橄榄石"
   },
   {
     "id": 62073,
@@ -1153,7 +1153,7 @@
     "jaJP": "ÿc7欠陥の脈動オパール",
     "ptBR": "ÿc7Opala Pulsante Imperfeita",
     "ruRU": "ÿc7Мутный пульсирующий опал",
-    "zhCN": "ÿc7缺陷脉冲蛋白"
+    "zhCN": "ÿc7有瑕疵的脉冲蛋白"
   },
   {
     "id": 62074,
@@ -1170,7 +1170,7 @@
     "jaJP": "ÿc1欠陥の謎めいた朱色鉱石",
     "ptBR": "ÿc1Cinnabar Enigmático Imperfeito",
     "ruRU": "ÿc1Мутная загадочная киноварь",
-    "zhCN": "ÿc1缺陷神秘朱砂"
+    "zhCN": "ÿc1有瑕疵的神秘朱砂"
   },
   {
     "id": 62075,
@@ -1187,7 +1187,7 @@
     "jaJP": "ÿc2欠陥の墓の翡翠",
     "ptBR": "ÿc2Jade Tumba Imperfeito",
     "ruRU": "ÿc2Мутный гробничный нефрит",
-    "zhCN": "ÿc2缺陷古墓玉石"
+    "zhCN": "ÿc2有瑕疵的古墓玉石"
   },
   {
     "id": 62076,
@@ -1204,7 +1204,7 @@
     "jaJP": "ÿc0欠陥の固体水銀",
     "ptBR": "ÿc0Mercúrio Sólido Imperfeito",
     "ruRU": "ÿc0Мутная твердая ртуть",
-    "zhCN": "ÿc0缺陷固体水银"
+    "zhCN": "ÿc0有瑕疵的固体水银"
   },
   {
     "id": 62077,
@@ -1221,7 +1221,7 @@
     "jaJP": "ÿc8欠陥の嵐の琥珀",
     "ptBR": "ÿc8Âmbar Tempestuoso Imperfeito",
     "ruRU": "ÿc8Мутный штормовой янтарь",
-    "zhCN": "ÿc8缺陷风暴琥珀"
+    "zhCN": "ÿc8有瑕疵的风暴琥珀"
   },
   {
     "id": 62078,
@@ -1238,7 +1238,7 @@
     "jaJP": "ÿc;欠陥の汚れたトルマリン",
     "ptBR": "ÿc;Turmalina Tinta Imperfeita",
     "ruRU": "ÿc;Мутный оскверненный турмалин",
-    "zhCN": "ÿc;缺陷污染碧玺"
+    "zhCN": "ÿc;有瑕疵的污染碧玺"
   },
   {
     "id": 2239,
@@ -1357,7 +1357,7 @@
     "jaJP": "ÿcN完璧な頭骨",
     "ptBR": "ÿcNCráneo Perfeito",
     "ruRU": "ÿcNБезупречный череп",
-    "zhCN": "ÿcN无瑕疵的头骨宝石"
+    "zhCN": "ÿcN无瑕的头骨宝石"
   },
   {
     "id": 40002,
