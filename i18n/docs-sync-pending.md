@@ -47,6 +47,146 @@
 
 `specializations.htm` 的“神秘超立方体”对应 Mystical Tesseract，非魔盒，无需改。
 
+## 插件 wiki 文本（`d2rloader/plugins/esr-wiki-overlay/locales/zhCN/`）
+
+`esr-wiki-overlay` 的中文文本仍使用旧译名，本次仅修正游戏内 `strings/*.json`，wiki 暂不改动；下表为需要后续同步的差异（次数为对应 wiki 文件中的当前出现次数）。
+
+### 兑换券（2026-12-28 已改游戏文本）
+
+| wiki 旧文本 | 游戏内文本 | wiki-data.txt | cube-wiki-data.txt | ui-strings.txt |
+|---|---|---:|---:|---:|
+| 优惠券 | 兑换券 | 389 | 27 | 1 |
+
+### 新增底材与神话底材（2026-12-28 已改游戏文本）
+
+| Key | enUS | wiki 旧文本 | 游戏内新文本 | wiki-data | cube-wiki | ui-strings |
+|---|---|---|---|---:|---:|---:|
+| `yap` | Hood | 兜帽 | 头罩 | 3 | 0 | 0 |
+| `ykp` | Fedora | 费多拉 | 费多拉帽 | 3 | 0 | 0 |
+| `yrn` | Royal Crown | 皇家皇冠 | 皇家王冠 | 3 | 0 | 0 |
+| `ysk` | Devil Mask | 魔鬼面具 | 魔鬼面甲 | 3 | 0 | 0 |
+| `yui` | Padded Armor | 衬垫盔甲 | 衬垫甲 | 3 | 0 | 0 |
+| `ytu` | Gemstoned Armor | 宝石铸造的盔甲 | 宝石铸甲 | 3 | 0 | 0 |
+| `ycl` | Dragon Scale | 龙鳞 | 龙鳞甲 | 4 | 0 | 0 |
+| `yhn` | Chain Shirt | 链甲衫 | 锁链甲衫 | 3 | 0 | 0 |
+| `ypl` | Demon Fleece | 恶魔羊毛 | 恶魔羊绒皮甲 | 3 | 0 | 0 |
+| `ylt` | Plated Cuirass | 铠甲胸甲 | 板甲胸甲 | 3 | 0 | 0 |
+| `yld` | Combat Plate | 战斗铠甲 | 战斗板甲 | 3 | 0 | 0 |
+| `yth` | Royal Armor | 皇家盔甲 | 皇家铠甲 | 3 | 0 | 0 |
+| `yul` | Ceremonial Armor | 仪式盔甲 | 仪式铠甲 | 3 | 0 | 0 |
+| `yar` | Archaic Armor | 古代盔甲 | 远古甲 | 10 | 0 | 0 |
+| `ytp` | Archmage Plate | 大法师铠甲 | 大法师板甲 | 3 | 0 | 0 |
+| `yml` | Desert Shield | 沙漠之盾 | 沙漠盾 | 3 | 0 | 0 |
+| `yit` | Military Shield | 军用盾牌 | 军用盾 | 3 | 0 | 0 |
+| `yow` | Royal Guard | 皇家卫队 | 皇家卫盾 | 5 | 0 | 0 |
+| `yts` | Body Shield | 身体护盾 | 身体盾 | 2 | 0 | 0 |
+| `ylg` | Spellcaster Gloves | 法术施展者手套 | 施法者手套 | 3 | 0 | 0 |
+| `yvg` | Viper Hands | 毒蛇之手 | 毒蛇护手 | 3 | 0 | 0 |
+| `ylb` | Rogue Boots | 游侠靴子 | 游侠靴 | 3 | 0 | 0 |
+| `yhb` | Titan Boots | 泰坦靴子 | 泰坦靴 | 3 | 0 | 0 |
+| `alb` | Hemp Band | 麻带 | 麻腰带 | 3 | 0 | 0 |
+| `yh9` | Demon Skull | 恶魔头骨 | 恶魔颅骨 | 3 | 0 | 0 |
+| `ysh` | Demon Shield | 恶魔之盾 | 恶魔盾 | 2 | 0 | 0 |
+| `ypk` | Thorned Shield | 荆棘盾牌 | 荆棘盾 | 2 | 0 | 0 |
+| `cix` | Hachigane | 哈奇甘 | 额甲 | 6 | 0 | 0 |
+| `eht` | Spirit Crown | 灵魂之冠 | 灵魂王冠 | 24 | 0 | 0 |
+| `xht` | Ethereal Crown | 虚无之冠 | 虚无王冠 | 2 | 0 | 0 |
+| `xdw` | Dwarven Faceguard | 矮人面甲 | 矮人护面甲 | 2 | 0 | 0 |
+| `clk` | Cloak | 斗蓬 | 披风 | 64 | 0 | 0 |
+| `xlk` | Summoner's Cloak | 召唤者的斗篷 | 召唤者的披风 | 3 | 0 | 0 |
+| `ylk` | Enchanted Cloak | 魔法斗篷 | 魔法披风 | 3 | 0 | 0 |
+| `xhh` | Thorned Armor | 荆棘盔甲 | 荆棘甲 | 3 | 0 | 0 |
+| `yhh` | Spiked Armor | 尖刺盔甲 | 尖刺甲 | 3 | 0 | 0 |
+| `0ax` | Precision Cleaver | 精准切割者 | 精准剁肉斧 | 2 | 0 | 0 |
+| `0ba` | Heavy Axe | 重斧 | 重型斧 | 2 | 0 | 0 |
+| `0yw` | Sepulcher Wand | 墓穴法杖 | 墓穴魔杖 | 5 | 0 | 0 |
+| `0bw` | Callous Wand | 冷酷法杖 | 冷酷魔杖 | 2 | 0 | 0 |
+| `0qs` | Holy Scepter | 神圣权杖 | 圣洁权杖 | 7 | 0 | 0 |
+| `0sp` | Thorned Club | 荆棘权杖 | 荆棘木棒 | 2 | 0 | 0 |
+| `0fl` | Dire Flail | 恐怖钉锤 | 恐怖连枷 | 2 | 0 | 0 |
+| `9sh` | Shaman Wand | 萨满法杖 | 萨满魔杖 | 2 | 0 | 0 |
+| `0sh` | Shillelagh | 木棍 | 橡木棍 | 3 | 0 | 0 |
+| `nrd` | Ritualistic Dagger | 仪式匕首 | 仪礼匕首 | 13 | 1 | 0 |
+| `9rd` | Sacrificial Dagger | 祭祀匕首 | 献祭匕首 | 3 | 0 | 0 |
+| `nsy` | Wretched Scythe | 可怜的镰刀 | 卑劣镰刀 | 8 | 2 | 0 |
+| `kkl` | Brass Knuckle | 黄铜拳套 | 黄铜指虎 | 5 | 1 | 0 |
+| `9kl` | Tekko | 铁手 | 铁手甲 | 2 | 1 | 0 |
+| `0kl` | Raging Knuckle | 狂怒之拳 | 狂怒指虎 | 2 | 0 | 0 |
+| `0cr` | Jeweled Edge | 宝石边缘 | 宝石之刃 | 2 | 0 | 0 |
+| `0ls` | Arcane Sword | 秘法剑 | 奥术剑 | 2 | 0 | 0 |
+| `0cm` | Titan's Dagger | 泰坦之匕 | 泰坦匕首 | 3 | 0 | 0 |
+| `0dg` | Carved Bone | 雕刻的骨头 | 雕骨刀 | 2 | 0 | 0 |
+| `0bl` | Ancient Spike | 古老的尖刺 | 古代尖刺 | 2 | 0 | 0 |
+| `0ta` | Throwing Hatchet | 投掷斧头 | 投掷小斧 | 2 | 0 | 0 |
+| `0b6` | Balanced Hatchet | 平衡斧 | 平衡小斧 | 9 | 2 | 0 |
+| `0pi` | Dire Pilum | 恐怖长矛 | 恐怖重标枪 | 2 | 0 | 0 |
+| `0s9` | Lissom Spear | 灵活之矛 | 灵活矛 | 2 | 0 | 0 |
+| `0gl` | Ahab Spear | 亚哈布之矛 | 亚哈布矛 | 2 | 0 | 0 |
+| `0vo` | Pole Gauche | 左杆 | 左长柄斧 | 2 | 0 | 0 |
+| `0s8` | Shadow Scythe | 影之镰 | 暗影镰刀 | 2 | 0 | 0 |
+| `1ss` | Elder Cane | 长者之杖 | 长者杖 | 2 | 0 | 0 |
+| `1bs` | Mage Staff | 法师杖 | 法师法杖 | 2 | 0 | 0 |
+| `1hb` | Sharp Bow | 锋利的弓 | 锋利弓 | 2 | 0 | 0 |
+| `1cb` | Dark Bow | 黑暗之弓 | 黑暗弓 | 2 | 0 | 0 |
+| `1s8` | Rogue Bow | 游侠之弓 | 游侠弓 | 2 | 0 | 0 |
+| `1l8` | Marksman Bow | 神射手之弓 | 神射手弓 | 2 | 0 | 0 |
+| `1lw` | Ancient Bow | 古老的弓 | 古代弓 | 2 | 0 | 0 |
+| `gsp` | Great Scepter | 伟大的权杖 | 重权杖 | 5 | 0 | 0 |
+| `9gp` | Consecrated Scepter | 神圣权杖 | 圣化权杖 | 7 | 0 | 0 |
+| `0gp` | Seraphic Scepter | 天使权杖 | 炽天使权杖 | 4 | 1 | 0 |
+| `0nn` | Katana | 刀剑 | 武士刀 | 3 | 2 | 0 |
+| `bts` | Tribal Hatchet | 部落斧 | 部落小斧 | 7 | 0 | 0 |
+| `9xb` | Highland Hatchet | 高地斧 | 高地小斧 | 2 | 0 | 0 |
+| `0xb` | Arreat's Hatchet | 阿瑞特的斧头 | 亚瑞特的手斧 | 2 | 0 | 0 |
+| `elv` | Elven Chain | 精灵链甲 | 精灵锁甲 | 6 | 0 | 0 |
+| `ylv` | Sylvan Chain | 林间锁链 | 林间锁甲 | 3 | 0 | 0 |
+| `fts` | Fortress Shield | 堡垒盾牌 | 堡垒盾 | 5 | 0 | 0 |
+| `xft` | Reflection Shield | 反射护盾 | 反射盾 | 2 | 0 | 0 |
+| `yft` | Ceremonial Shield | 仪式盾牌 | 仪式盾 | 2 | 0 | 0 |
+| `irg` | Iron Guards | 铁卫 | 铁护臂 | 7 | 0 | 0 |
+| `xig` | Military Guards | 军事卫兵 | 军用护臂 | 3 | 0 | 0 |
+| `yig` | Royal Guards | 皇家卫队 | 皇家护臂 | 5 | 0 | 0 |
+| `xbt` | Dimensional Boots | 维度靴 | 次元靴 | 3 | 0 | 0 |
+| `msb` | Muscle Wrap | 肌肉包裹 | 肌肉束带 | 6 | 0 | 0 |
+| `yms` | Herculean Wrap | 赫拉克勒斯之裹 | 赫拉克勒斯束带 | 3 | 0 | 0 |
+| `ci4` | Faceguard | 面甲 | 护面甲 | 6 | 0 | 0 |
+| `m01` | Mythical Marksman Bow | 神话射手弓 | 神话神射手弓 | 2 | 0 | 0 |
+| `m02` | Mythical Odysseus Crossbow | 神话奥德修斯十字弓 | 神话奥德修斯弩 | 2 | 0 | 0 |
+| `m06` | Mythical Gemstoned Armor | 神话宝石盔甲 | 神话宝石铸甲 | 2 | 0 | 0 |
+| `m09` | Mythical Magic Blade | 神话魔法之刃 | 神话魔法刀刃 | 2 | 0 | 0 |
+| `m10` | Mythical Hemp Band | 神话麻绳腰带 | 神话麻腰带 | 2 | 0 | 0 |
+| `m15` | Mythical Dream Spirit | 神话梦魇之灵 | 神话梦境之灵 | 2 | 0 | 0 |
+| `m16` | Mythical Rapier | 神话刺剑 | 神话细剑 | 2 | 0 | 0 |
+| `m20` | Mythical Diadem | 神话头冠 | 神话权冠 | 4 | 0 | 0 |
+| `m03` | Mythical Titan's Maul | 神话泰坦之槌 | 神话泰坦之锤 | 2 | 0 | 0 |
+| `m13` | Mythical Scissors Suwayyah | 神话剪刃苏维亚 | 神话剪咬手推剑 | 2 | 0 | 0 |
+| `9nn` | Wakizashi | 脇差 | 胁差 | 3 | 0 | 0 |
+| `m40` | Mythical Slayer Axe | 神话弑杀者之斧 | 神话屠杀斧 | 2 | 0 | 0 |
+| `m41` | Mythical Thorned Club | 神话棘刺之锤 | 神话荆棘木棒 | 2 | 0 | 0 |
+| `m44` | Mythical Military Hammer | 神话破军战锤 | 神话军用锤 | 2 | 0 | 0 |
+| `m45` | Mythical Ancient Maul | 神话太古碎地锤 | 神话古代巨锤 | 2 | 0 | 0 |
+| `m46` | Mythical Jeweled Edge | 神话璀璨宝锋 | 神话宝石之刃 | 2 | 0 | 0 |
+| `m47` | Mythical Ancient Spike | 神话上古殒刺 | 神话古代尖刺 | 2 | 0 | 0 |
+| `m48` | Mythical Impaler | 神话噬魂穿刺 | 神话刺戟 | 2 | 0 | 0 |
+| `m51` | Mythical Raging Knuckle | 神话狂暴指虎 | 神话狂怒指虎 | 2 | 0 | 0 |
+| `m52` | Mythical Wrecking Arm | 神话破坏之臂 | 神话毁灭之臂 | 2 | 0 | 0 |
+| `m53` | Mythical Matriarchal Bow | 神话主母之弓 | 神话女族长弓 | 2 | 0 | 0 |
+| `m54` | Mythical Grand Matron Bow | 神话大院长之弓 | 神话仕女长之弓 | 2 | 0 | 0 |
+| `m55` | Mythical Elven Bow | 神话精灵之弓 | 神话精灵弓 | 2 | 0 | 0 |
+| `m56` | Mythical Matriarchal Spear | 神话主母之矛 | 神话女族长矛 | 2 | 0 | 0 |
+| `m57` | Mythical Matriarchal Pike | 神话主母长矛 | 神话女族长尖枪 | 2 | 0 | 0 |
+| `m58` | Mythical Runic Talons | 神话符文爪 | 神话符文刃爪 | 2 | 0 | 0 |
+| `m59` | Mythical Demonic Scythe | 神话恶魔之镰 | 神话恶魔镰刀 | 2 | 0 | 0 |
+| `m60` | Mythical Light Plate | 神话轻型铠甲 | 神话轻板甲 | 2 | 0 | 0 |
+| `m26` | Mythical Balanced Hatchet | 神话平衡斧 | 神话平衡小斧 | 2 | 0 | 0 |
+| `m33` | Mythical Ancient Shards | 神话古代碎片长矛 | 神话古代碎片 | 2 | 0 | 0 |
+| `m34` | Mythical Shillelagh | 神话古橡灵杖 | 神话橡木棍 | 2 | 0 | 0 |
+| `m35` | Mythical Celestial Sword | 神话天界之剑 | 神话天界之刃 | 2 | 0 | 0 |
+| `m22` | Mythical Hellfire Sword | 神话地狱之火剑 | 神话地狱火剑 | 2 | 0 | 0 |
+| `m24` | Mythical Shade Bow | 神话阴影之弓 | 神话阴影弓 | 2 | 0 | 0 |
+| `nsw` | Nether Sword | 地狱之剑 | 幽冥剑 | 3 | 2 | 0 |
+| `m38` | Mythical Arreat's Hatchet | 神话亚瑞特之斧 | 神话亚瑞特的手斧 | 2 | 0 | 0 |
+
 ## 处理约定
 
 - 游戏内文本以本仓库 `Eastern_Sun_Resurrected.mpq/data/local/lng/strings/` 为准。
