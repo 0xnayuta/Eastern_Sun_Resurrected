@@ -30,15 +30,9 @@ i18n/
 ├─ official/3.4.95041/   官方基线（21 个 json + MANIFEST.json）
 ├─ glossary.csv          术语表（唯一术语权威）
 ├─ overrides.csv         有意偏离官方的条目登记
-├─ reports/
-│  ├─ official-vs-esr.csv 全量对照台账（脚本生成，不手工编辑）
-│  ├─ stats.csv           每文件统计
-│  ├─ check-report.csv    校验明细
-│  ├─ check-summary.csv   校验汇总
-│  ├─ todo-batch1..4.csv  分批复核清单
-│  ├─ manual-fix-batch1.csv 第一批自译清单
-│  ├─ manual-fix-batch2.csv / manual-fix-batch2-review.csv 第二批自译清单与审查表
-│  └─ percent-audit.csv   固定值 %% 审计（待润色）
+├─ reports/              本地生成产物（已 gitignore，不入库）
+├─ term-ignore.csv       术语校验忽略清单
+├─ docs-sync-pending.md  游戏文本与 docs/ 的差异记录
 └─ README.md             本文件
 tools/
 ├─ i18n_report.py        台账生成脚本
@@ -46,8 +40,13 @@ tools/
 ├─ i18n_todo.py          分批次待改清单生成
 ├─ i18n_apply.py         按清单批量替换指定字段（保留编码/换行/缩进）
 ├─ i18n_percent_audit.py 固定值 %% 审计
-└─ i18n_normalize.py     按规范规范化 zhCN（标点/空格/术语）
+├─ i18n_normalize.py     按规范规范化 zhCN（标点/空格/术语）
+├─ i18n_terms.py         按 glossary 作用域校验术语
+├─ i18n_review.py        生成人工审阅表
+└─ i18n_*.py             其余辅助脚本见文件头注释
 ```
+
+`i18n/reports/` 下全部为脚本输出或一次性审阅产物（`official-vs-esr.csv`、`stats.csv`、`check-*.csv`、`term-violations.csv`、`todo-batch*.csv`、`review-*.csv`、`manual-fix-*.csv`、`*-fix.csv` 等），**不纳入版本控制**，需要时按第 7 节工作流重新生成；历史产物可从 git 历史中查看。工具链 `i18n_todo.py` 依赖 `official-vs-esr.csv`，运行前先执行 `i18n_report.py`。
 
 ## 3. 台账
 

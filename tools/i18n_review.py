@@ -148,6 +148,7 @@ def main():
             })
         # 有标记的排前面，便于逐条处理
         rows.sort(key=lambda row: (row["flags"] == "", row["key"]))
+        os.makedirs(args.out, exist_ok=True)
         target = os.path.join(args.out, dst)
         with open(target, "w", newline="", encoding="utf-8-sig") as handle:
             writer = csv.DictWriter(handle, fieldnames=["file", "key", "lines", "flags", "enUS", "zhCN"])

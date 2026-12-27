@@ -88,6 +88,9 @@ def main():
                         "zhCN": dst,
                     })
 
+    out_parent = os.path.dirname(args.out)
+    if out_parent:
+        os.makedirs(out_parent, exist_ok=True)
     with open(args.out, "w", newline="", encoding="utf-8-sig") as handle:
         writer = csv.DictWriter(handle, fieldnames=["term_en", "official_zh", "scope", "file", "key", "zhCN"])
         writer.writeheader()

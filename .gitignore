@@ -1,6 +1,7 @@
 *.py
 !tools/*.py
 Eastern_Sun_Resurrected.mpq/esr_launcher_manifest.json
+i18n/reports/
 d2rloader/logs
 __pycache__/
 *.pyc
