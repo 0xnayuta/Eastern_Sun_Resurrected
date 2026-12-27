@@ -9977,5 +9977,22 @@
     "ptBR": "Entrando no Cofre Oculto",
     "ruRU": "Вход в Скрытое хранилище",
     "zhCN": "进入隐藏宝库"
+  },
+  {
+    "id": 27867,
+    "Key": "ColossalSummit",
+    "enUS": "Colossal Summit",
+    "zhTW": "宏偉山巔",
+    "deDE": "Kolossaler Gipfel",
+    "esES": "Cima Colosal",
+    "frFR": "Sommet Colossal",
+    "itIT": "Sommità Colossale",
+    "koKR": "위압적인 정상",
+    "plPL": "Wierzchołek Kolosów",
+    "esMX": "Cima Colosal",
+    "jaJP": "高峰の頂き",
+    "ptBR": "Cume Colossal",
+    "ruRU": "Вершина колосса",
+    "zhCN": "巨像之巅"
   }
 ]

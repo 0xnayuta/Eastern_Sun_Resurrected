@@ -16,17 +16,15 @@ python tools/i18n_data_audit.py
 
 `file,field,row_key,value_key,status,official_file,official_enUS,official_zhCN,context,detail`
 
-本次共发现 **190 条缺失引用**（`missing` 178，`official_only` 12），按表和字段汇总：
+当前审计共发现 **184 条缺失引用**（`missing` 178，`official_only` 6）。此前 4 项 `official_only`（`d33`、`ColossalSummit`、`ModStrMagMastery`、`StrSkillManaCostPerSecond`）已按官方基线补齐，见第 2 节。
 
 | 数据表 | 字段 | 状态 | 行数 | 唯一 Key |
 |---|---|---|---:|---:|
 | `misc.txt` | `namestr` | `missing` | 95 | 44 |
 | `misc.txt` | `spelldescstr` | `missing` | 3 | 2 |
 | `itemstatcost.txt` | `descstrpos` / `descstrneg` | `missing` | 4 | 2 |
-| `itemstatcost.txt` | `descstrpos` / `descstrneg` | `official_only` | 2 | 1 |
 | `skilldesc.txt` | `str short` / `str long` | `missing` | 2 | 1 |
 | `skilldesc.txt` | `desctexta3` | `missing` | 2 | 1 |
-| `skilldesc.txt` | `desctexta1` | `official_only` | 1 | 1 |
 | `uniqueitems.txt` | `index` | `missing` | 2 | 2 |
 | `uniqueitems.txt` | `index` | `official_only` | 6 | 6 |
 | `setitems.txt` | `index` | `missing` | 3 | 3 |
@@ -36,9 +34,6 @@ python tools/i18n_data_audit.py
 | `automagic.txt` | `Name` | `missing` | 20 | 3 |
 | `pettype.txt` | `name` | `missing` | 5 | 5 |
 | `objects.txt` | `Name` | `missing` | 17 | 17 |
-| `weapons.txt` | `namestr` | `official_only` | 1 | 1 |
-| `levels.txt` | `LevelName` | `official_only` | 1 | 1 |
-| `levelgroups.txt` | `NameString` | `official_only` | 1 | 1 |
 
 ## 1. 已知项：`cm7` / `Damage Augmenter`
 
@@ -55,17 +50,21 @@ python tools/i18n_data_audit.py
 
 结论：`cm7` 的 `zhCN` 与 `enUS` `Large Charm` 一致；`大型神符` 不改。`Damage Augmenter` 是内部唯一名，玩家看到的唯一名来自 `item-names` 的 `Character Augmenter`；内部名与显示名不一致属于上游数据遗留，记录但不单独改 `zhCN`。`dmgaugdesc` 缺失见下文。
 
-## 2. 官方基线有、ESR 缺失（`official_only`，12 条）
+## 2. 已补齐：原 `official_only` 的 4 个 Key
 
-这些 Key 在 `i18n/official/3.4.95041/` 存在，但 ESR strings 未包含。可直接参考官方文本，但是否恢复需先确认对应数据行是否启用；本轮只记录，不实施。
+以下 4 项已从官方基线补回，当前不再出现在 `data-audit.csv` 中；新条目保留官方完整字段，仅 `StrSkillManaCostPerSecond` 按本项目标点/空格规范调整 `zhCN` 并登记 override。
+
+| 文件 | Key | id | enUS | zhCN | 说明 |
+|---|---|---:|---|---|---|
+| `item-names.json` | `d33` | 2190 | `Decoy Gidbinn` | `赝品吉德宾` | 补回任务武器名称 |
+| `levels.json` | `ColossalSummit` | 27867 | `Colossal Summit` | `巨像之巅` | 覆盖 `levels.txt` 与 `levelgroups.txt` |
+| `item-modifiers.json` | `ModStrMagMastery` | 27678 | `%+d%% to Magic Skill Damage` | `%+d%% 魔法技能伤害` | 对应 `passive_mag_mastery` / `extra-mag` |
+| `skills.json` | `StrSkillManaCostPerSecond` | 23025 | `Mana Cost: %d per second` | `法力消耗：每秒 %d 点` | `Bind Demon` 技能描述；与 `StrSkill34` 一致，已登记 override |
+
+### 剩余 `official_only`（6 条）
 
 | 数据表:字段 | Key | 数据行/上下文 | 官方简中 |
 |---|---|---|---|
-| `weapons.txt:namestr` | `d33` | `name=Decoy Gidbinn`，`type=knif` | `赝品吉德宾` |
-| `levels.txt:LevelName` | `ColossalSummit` | `Id=137`，`Name=Act 5 - Colossal Summit` | `巨像之巅` |
-| `levelgroups.txt:NameString` | `ColossalSummit` | 同关卡分组 | `巨像之巅` |
-| `itemstatcost.txt:descstrpos/descstrneg` | `ModStrMagMastery` | `Stat=passive_mag_mastery`，`descfunc=19`；`properties.txt` 引用 `passive_mag_mastery` | `%+d%% 魔法技能伤害` |
-| `skilldesc.txt:desctexta1` | `StrSkillManaCostPerSecond` | `skilldesc=bind demon`，技能 `Bind Demon` | `法力消耗: 每秒%d点` |
 | `uniqueitems.txt:index` | `Cold Rupture` | `code=cm3`，`disabled=1` | `寒冰裂口` |
 | `uniqueitems.txt:index` | `Flame Rift` | `code=cm3`，`disabled=1` | `火焰裂隙` |
 | `uniqueitems.txt:index` | `Crack of the Heavens` | `code=cm3`，`disabled=1` | `天堂裂痕` |
@@ -73,7 +72,7 @@ python tools/i18n_data_audit.py
 | `uniqueitems.txt:index` | `Bone Break` | `code=cm3`，`disabled=1` | `白骨裂纹` |
 | `uniqueitems.txt:index` | `Black Cleft` | `code=cm3`，`disabled=1` | `漆黑裂痕` |
 
-说明：6 个 `uniqueitems` 条目均为 `disabled=1`，ESR 当前不会由正常掉落出现；其余条目是否实际显示需结合技能/关卡启用状态核对，恢复时只补齐缺失 Key，不改 `enUS`。
+这 6 个 `uniqueitems` 条目均为 `disabled=1`，ESR 当前不会由正常掉落出现；暂不为本分支单独补。
 
 ## 3. ESR 与官方均无 Key（`missing`，178 条）
 
@@ -195,17 +194,12 @@ python tools/i18n_data_audit.py
 
 ## 5. 建议
 
-1. **本轮不修改任何文本/数据**：`cm7` 保持 `ÿc2大型神符` 与 `角色增强器`，不删除不存在的 Key 引用，也不凭推测新增文案。
-2. 优先核对 `official_only` 中仍活跃的条目：
-   - `ModStrMagMastery`（`passive_mag_mastery`，`properties.txt` 确实引用）；
-   - `StrSkillManaCostPerSecond`（`Bind Demon`）；
-   - `d33`（`Decoy Gidbinn`）；
-   - `ColossalSummit`（关卡 137）。
-   确认数据行仍启用后，可从官方基线恢复对应 `zhCN`；6 个 `disabled=1` 的 unique 不建议为本分支单独补。
+1. **`cm7` 继续不改**：保持 `ÿc2大型神符` 与 `角色增强器`，不删除不存在的 Key 引用，也不凭推测新增文案。
+2. 剩余 6 个 `official_only` 均为 `disabled=1` 的 Sunder 护符；除非上游启用这些数据行，否则不补文本。
 3. 优先核对高可能可见的 `missing`：
    - `skilldesc`: `lightningstrike3`、`physicaldamagewhilewwdesc`；
    - `misc`: `me1`–`me8`、`ek2`、`dmgaugdesc`、`ascendancystonedesc`；
    - `setitems`: 三个 `_old` 套装物品（`spawnable=1`）；
    - 其余 `monstats`/`magicsuffix`/`automagic`/`pettype` 在游戏内遇到后再补。
-4. 将本清单作为上游同步检查项：每次拉取上游后运行 `python tools/i18n_data_audit.py`，与当前结果对比；若上游补齐了缺失 Key，再按官方基线/术语表翻译。
+4. 将本清单作为上游同步检查项：每次拉取上游后运行 `python tools/i18n_data_audit.py`，与当前结果（184 条：missing 178、official_only 6）对比；若上游补齐了缺失 Key，再按官方基线/术语表翻译。
 5. `Ascendancy Stone` 的 `ascendancystonedesc` 若上游未提供，需由上游补充英文原文后再翻译；本分支不自行发明物品描述。
