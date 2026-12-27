@@ -252,9 +252,11 @@ r94,ÿcNLife Rune,ÿcN生 符文,ÿcN生 符文,NEW,esr,locked,key,概念符文�
 r95,ÿcNDeath Rune,ÿcN死 符文,ÿcN死 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
 r96,ÿcNHeaven Rune,ÿcN天 符文,ÿcN天 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
 r97,ÿcNGod Rune,ÿcN神 符文,ÿcN神 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
-Cube,Cube,魔盒,赫拉迪姆魔盒,NEW,official,locked,all,官方 Horadric Cube=赫拉迪姆魔盒；短提示可用简称魔盒，禁用方块/立方体/魔方
+Cube,Cube,魔盒,赫拉迪姆魔盒,NEW,official,locked,all,官方 Horadric Cube=赫拉迪姆魔盒；短提示用简称魔盒并以“一同放入魔盒”句式描述配方，禁用方块/立方体/魔方；动作 Transmute 译为重塑
 Transmute,Transmute,重塑,重塑,SAME,official,locked,all,官方 strUiMenu2、qstsa3q25 与 Cain 台词；英文 transform 仍译“转化”
 Transmutation,Transmutation,嬗变,嬗变,NEW,esr,locked,key,ESR 炼金专精名，与动作 Transmute（重塑）区分
+Rerolling Orb,Rerolling Orb,,重铸之球,DIFF,retranslate,locked,all,mod 新增物品 can7；描述 ib7desc 统一使用“重铸之球”与“重铸”
+Crafting Material,Crafting Material,,合成材料,DIFF,retranslate,locked,all,非 Cube/Transmute 语境，保留“合成材料”义项
 Deadly Strike,Deadly Strike,致死打击,致死打击,NEW,official,locked,all,官方 ModStr5q；禁止致命打击/致命一击/致命攻击混用
 Crushing Blow,Crushing Blow,粉碎打击,粉碎打击,NEW,official,locked,all,官方 ModStr5c；禁止粉碎性打击/压碎性打击/压碎打击混用
 Attack Rating,Attack Rating,命中值,命中值,NEW,official,locked,all,官方命中值；禁止攻击命中/命中率/攻击等级混用
