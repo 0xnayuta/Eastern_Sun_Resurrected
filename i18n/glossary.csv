@@ -237,3 +237,18 @@ r80,Ber Rune,30# Ber 贝符文,30# Ber 贝符文,NEW,esr,locked,key,原版符文
 r81,Jah Rune,31# Jah 扎哈符文,31# Jah 扎哈符文,NEW,esr,locked,key,原版符文加编号与英文名；官方原文“扎哈符文”
 r82,Cham Rune,32# Cham 查姆符文,32# Cham 查姆符文,NEW,esr,locked,key,原版符文加编号与英文名；官方原文“查姆符文”
 r83,Zod Rune,33# Zod 佐德符文,33# Zod 佐德符文,NEW,esr,locked,key,原版符文加编号与英文名；官方原文“佐德符文”
+r50,ÿc;Null Rune,ÿc;空 符文,ÿc;空 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r84,ÿcNMoon Rune,ÿcN月 符文,ÿcN月 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r85,ÿcNFire Rune,ÿcN火 符文,ÿcN火 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r86,ÿcNWater Rune,ÿcN水 符文,ÿcN水 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r87,ÿcNWood Rune,ÿcN木 符文,ÿcN木 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r88,ÿcNMetal Rune,ÿcN金 符文,ÿcN金 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r89,ÿcNEarth Rune,ÿcN土 符文,ÿcN土 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r90,ÿcNSun Rune,ÿcN日 符文,ÿcN日 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r91,ÿcNThunder Rune,ÿcN雷 符文,ÿcN雷 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r92,ÿcNWind Rune,ÿcN风 符文,ÿcN风 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r93,ÿcNDragon Rune,ÿcN龙 符文,ÿcN龙 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r94,ÿcNLife Rune,ÿcN生 符文,ÿcN生 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r95,ÿcNDeath Rune,ÿcN死 符文,ÿcN死 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r96,ÿcNHeaven Rune,ÿcN天 符文,ÿcN天 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+r97,ÿcNGod Rune,ÿcN神 符文,ÿcN神 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
