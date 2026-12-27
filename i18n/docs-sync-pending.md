@@ -116,9 +116,9 @@
 | `nrd` | Ritualistic Dagger | 仪式匕首 | 仪礼匕首 | 13 | 1 | 0 |
 | `9rd` | Sacrificial Dagger | 祭祀匕首 | 献祭匕首 | 3 | 0 | 0 |
 | `nsy` | Wretched Scythe | 可怜的镰刀 | 卑劣镰刀 | 8 | 2 | 0 |
-| `kkl` | Brass Knuckle | 黄铜拳套 | 黄铜指虎 | 5 | 1 | 0 |
+| `kkl` | Brass Knuckle | 黄铜拳套 | 黄铜指拳 | 5 | 1 | 0 |
 | `9kl` | Tekko | 铁手 | 铁手甲 | 2 | 1 | 0 |
-| `0kl` | Raging Knuckle | 狂怒之拳 | 狂怒指虎 | 2 | 0 | 0 |
+| `0kl` | Raging Knuckle | 狂怒之拳 | 狂怒指拳 | 2 | 0 | 0 |
 | `0cr` | Jeweled Edge | 宝石边缘 | 宝石之刃 | 2 | 0 | 0 |
 | `0ls` | Arcane Sword | 秘法剑 | 奥术剑 | 2 | 0 | 0 |
 | `0cm` | Titan's Dagger | 泰坦之匕 | 泰坦匕首 | 3 | 0 | 0 |
@@ -175,7 +175,7 @@
 | `m46` | Mythical Jeweled Edge | 神话璀璨宝锋 | 神话宝石之刃 | 2 | 0 | 0 |
 | `m47` | Mythical Ancient Spike | 神话上古殒刺 | 神话古代尖刺 | 2 | 0 | 0 |
 | `m48` | Mythical Impaler | 神话噬魂穿刺 | 神话刺戟 | 2 | 0 | 0 |
-| `m51` | Mythical Raging Knuckle | 神话狂暴指虎 | 神话狂怒指虎 | 2 | 0 | 0 |
+| `m51` | Mythical Raging Knuckle | 神话狂暴指虎 | 神话狂怒指拳 | 2 | 0 | 0 |
 | `m52` | Mythical Wrecking Arm | 神话破坏之臂 | 神话毁灭之臂 | 2 | 0 | 0 |
 | `m53` | Mythical Matriarchal Bow | 神话主母之弓 | 神话女族长弓 | 2 | 0 | 0 |
 | `m54` | Mythical Grand Matron Bow | 神话大院长之弓 | 神话仕女长之弓 | 2 | 0 | 0 |

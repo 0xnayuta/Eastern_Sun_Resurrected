@@ -361,9 +361,9 @@ yhh,Spiked Armor,尖刺甲,尖刺甲,NEW,esr,locked,key,ESR 新增底材，无�
 nrd,Ritualistic Dagger,仪礼匕首,仪礼匕首,NEW,esr,locked,key,ESR 新增底材，无官方对应
 9rd,Sacrificial Dagger,献祭匕首,献祭匕首,NEW,esr,locked,key,ESR 新增底材，无官方对应
 nsy,Wretched Scythe,卑劣镰刀,卑劣镰刀,NEW,esr,locked,key,ESR 新增底材；Wretched 按官方 monsters=卑劣
-kkl,Brass Knuckle,黄铜指虎,黄铜指虎,NEW,esr,locked,key,ESR 新增底材；Knuckle 类武器统一指虎
+kkl,Brass Knuckle,黄铜指拳,黄铜指拳,NEW,esr,locked,key,ESR 新增底材；含官方 Knuckle=指拳
 9kl,Tekko,铁手甲,铁手甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
-0kl,Raging Knuckle,狂怒指虎,狂怒指虎,NEW,esr,locked,key,ESR 新增底材；Knuckle 类武器统一指虎
+0kl,Raging Knuckle,狂怒指拳,狂怒指拳,NEW,esr,locked,key,ESR 新增底材；含官方 Knuckle=指拳
 0cr,Jeweled Edge,宝石之刃,宝石之刃,NEW,esr,locked,key,ESR 新增底材；Edge 按官方 Hydra Edge=九头蛇刃
 0ls,Arcane Sword,奥术剑,奥术剑,NEW,esr,locked,key,ESR 新增底材；Arcane 按 ESR 统一=奥术
 0cm,Titan's Dagger,泰坦匕首,泰坦匕首,NEW,esr,locked,key,ESR 新增底材；Dagger 按官方 dgr=匕首
@@ -421,7 +421,7 @@ m45,Mythical Ancient Maul,神话古代巨锤,神话古代巨锤,NEW,esr,locked,k
 m46,Mythical Jeweled Edge,神话宝石之刃,神话宝石之刃,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0cr 宝石之刃
 m47,Mythical Ancient Spike,神话古代尖刺,神话古代尖刺,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0bl 古代尖刺
 m48,Mythical Impaler,神话刺戟,神话刺戟,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0p0 刺戟
-m51,Mythical Raging Knuckle,神话狂怒指虎,神话狂怒指虎,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0kl 狂怒指虎
+m51,Mythical Raging Knuckle,神话狂怒指拳,神话狂怒指拳,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0kl 狂怒指拳
 m52,Mythical Wrecking Arm,神话毁灭之臂,神话毁灭之臂,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0rm 毁灭之臂
 m53,Mythical Matriarchal Bow,神话女族长弓,神话女族长弓,NEW,esr,locked,key,ESR 神话底材；= 神话 + amb 女族长弓
 m54,Mythical Grand Matron Bow,神话仕女长之弓,神话仕女长之弓,NEW,esr,locked,key,ESR 神话底材；= 神话 + amc 仕女长之弓
@@ -450,3 +450,5 @@ bcpn2,ÿc5Coupon (exc),ÿc5兑换券（优异）,ÿc5兑换券（优异）,NEW,e
 an1,ÿc4Unique Stone (exc),ÿc4独特之石（优异）,ÿc4独特之石（优异）,NEW,esr,locked,key,ESR 独特之石标签；品质轴统一优异
 an2,ÿc4Unique Stone (eli),ÿc4独特之石（精英）,ÿc4独特之石（精英）,NEW,esr,locked,key,ESR 独特之石标签；品质轴统一精英
 bcpn3,ÿc9Coupon (eli),ÿc9兑换券（精英）,ÿc9兑换券（精英）,NEW,esr,locked,key,ESR 兑换券标签；品质轴统一精英
+knuckle,Knuckle,指拳,指拳,SAME,official,locked,all,官方 item-names knuckle=指拳；禁止指虎
+as2,Knuckles,铁指套,铁指套,SAME,official,locked,key,官方 item-names as2；Knuckles=铁指套
