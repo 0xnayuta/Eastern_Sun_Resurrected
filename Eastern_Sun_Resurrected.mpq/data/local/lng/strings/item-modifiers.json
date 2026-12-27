@@ -8020,7 +8020,7 @@
         "plPL": "ÿc@Upuszczone złoto nie jest modyfikowane przez szansę na znalezienie złota\nZabici wrogowie mają 1% szansy na upuszczenie dużej stosy złota.",
         "ptBR": "ÿc@O ouro deixado não é afetado pelo encontro de ouro\nInimigos que você mata têm 1% de chance de soltar uma grande pilha de ouro.",
         "ruRU": "ÿc@На выпавшее золото не влияет бонус к поиску золота\nУбитые вами враги с вероятностью 1% роняют большую кучу золота",
-        "zhCN": "ÿc@掉落的金币不受额外金币获取影响\n击杀敌人有 1% 的几率掉落一大堆金币。",
+        "zhCN": "ÿc@掉落的金币不受金币获取量影响\n击杀敌人有 1% 的几率掉落一大堆金币。",
         "zhTW": "ÿc@掉落的金幣不受額外金幣獲取影響\n擊殺敵人有 1% 的機率掉落一大堆金幣。"
     },
     {
@@ -8088,7 +8088,7 @@
         "plPL": "ÿc@Każdy zabity potwór upuszcza dodatkowe złoto, na które nie wpływa szansa na znalezienie złota",
         "ptBR": "ÿc@Cada monstro morto solta ouro extra que não é afetado pelo encontro de ouro",
         "ruRU": "ÿc@Каждый убитый монстр роняет доп. золото, на которое не влияет поиск золота",
-        "zhCN": "ÿc@击杀的每个怪物都会掉落额外金币，且不受额外金币获取影响",
+        "zhCN": "ÿc@击杀的每个怪物都会掉落额外金币，且不受金币获取量影响",
         "zhTW": "ÿc@擊殺的每個怪物都會掉落額外金幣，且不受額外金幣獲取影響"
     },
     {
@@ -8751,7 +8751,7 @@
         "plPL": "ÿc@Maksymalne stosy: 250\nZyskujesz 4% szansy na znalezienie złota i 1% obrażeń od czarów błyskawic na każde 10000 przenoszonego złota",
         "ptBR": "ÿc@Acúmulos máximos: 250\nGanha 4% de encontro de ouro e 1% de dano de feitiço de raio a cada 10000 de ouro carregado",
         "ruRU": "ÿc@Макс. эффектов: 250\nДает +4% к поиску золота и +1% к урону заклинаний молнии за каждые 10 000 золота при себе",
-        "zhCN": "ÿc@最大叠加：250\n携带的每 10000 金币获得 4% 额外金币获取与 1% 闪电法术伤害",
+        "zhCN": "ÿc@最大叠加：250\n携带的每 10000 金币获得 4% 金币获取量与 1% 闪电法术伤害",
         "zhTW": "ÿc@最大疊加：250\n攜帶的每 10000 金幣獲得 4% 額外金幣獲取與 1% 閃電法術傷害"
     },
     {
@@ -9856,7 +9856,7 @@
         "plPL": "ÿc@Zyskaj 200% prędkości ataku, jeśli nie masz złota w ekwipunku\nWrogowie mają 10% szansy na upuszczenie złota przy uderzeniu, na co nie wpływa znajdowanie złota",
         "ptBR": "ÿc@Ganha 200% de velocidade de ataque se você não tiver ouro no seu inventário\nInimigos têm 10% de chance de soltar ouro ao serem atingidos, o que não é afetado pelo encontro de ouro",
         "ruRU": "ÿc@Дает +200% к скорости атаки, если в вашем инвентаре нет золота\nВраги с вероятностью 10% роняют золото при ударе (поиск золота не влияет)",
-        "zhCN": "ÿc@如果你的物品栏中没有金币，则获得 200% 攻击速度\n被击中的敌人有 10% 的几率掉落金币，不受金币获取率影响",
+        "zhCN": "ÿc@如果你的物品栏中没有金币，则获得 200% 攻击速度\n被击中的敌人有 10% 的几率掉落金币，不受金币获取量影响",
         "zhTW": "ÿc@如果你的物品欄中沒有金幣，則獲得 200% 攻擊速度\n擊中敵人時有 10% 的機率掉落金幣，不受金幣獲取率影響"
     },
     {
@@ -10077,7 +10077,7 @@
         "plPL": "ÿc@Zyskaj 5% szansy na znalezienie magicznych przedmiotów po zabójstwie na jedną sekundę. Sumuje się w nieskończoność",
         "ptBR": "ÿc@Ganhe 5% de chance de encontrar itens mágicos ao matar por um segundo. Acumula indefinidamente",
         "ruRU": "ÿc@Дает +5% к поиску магических предметов при убийстве на 1 сек. Суммируется бесконечно",
-        "zhCN": "ÿc@击杀后获得 5% 寻找魔法物品几率，持续一秒。可无限叠加",
+        "zhCN": "ÿc@击杀后获得 5% 掉宝率，持续一秒。可无限叠加",
         "zhTW": "ÿc@擊殺後獲得 5% 尋找魔法物品機率，持續一秒。可無限疊加"
     },
     {
@@ -11930,7 +11930,7 @@
         "plPL": "jakbyś posiadał 500% premii do złota i magicznych przedmiotów\nTwoje zabójstwa mają 10% szans, by liczyć się tak,",
         "ptBR": "500% de ouro e descoberta de itens mágicos\nSeus abates têm 10% de chance de contar como se você tivesse",
         "ruRU": "+500% к поиску золота и магических предметов\nВаши убийства с вероятностью 10% засчитываются так, словно у вас",
-        "zhCN": "你的击杀有 10% 的几率视为拥有 500% 的金币与寻获魔法物品加成",
+        "zhCN": "你的击杀有 10% 的几率视为拥有 500% 金币获取量与掉宝率加成",
         "zhTW": "500%的金幣與尋獲魔法物品加成\n你的擊殺有10%的機率視為擁有"
     },
     {
@@ -13087,7 +13087,7 @@
         "jaJP": "ÿc@捕食の効果が永久に持続するようになる\nライフとマナの回復が2%上昇する\nキル時に10000%のマジックファインドボーナスが適用され、\nメフィストを捕縛できるようになる。メフィストを捕食すると5%の確率で",
         "ptBR": "ÿc@Consumir dura permanentemente agora\ne você ganha 2% de regeneração de vida e mana\nde suas mortes receberem um bônus de 10000% de descoberta mágica\nAgora você pode atar Mephisto. Consumir Mephisto concede 5% de chance",
         "ruRU": "ÿc@'Поглощение' теперь действует постоянно\nи вы получаете 2% восполнения здоровья и маны\nчтобы убийства получили бонус +10 000% к поиску маг. предметов,\nВы можете связать Мефисто. Его поглощение дает 5% шанс,",
-        "zhCN": "ÿc@吞噬效果现在变为永久\n并获得 2% 生命和法力回复\n使你的击杀获得 10000% 魔法物品寻获加成，\n你现在可以束缚墨菲斯托。吞噬墨菲斯托有 5% 几率"
+        "zhCN": "ÿc@吞噬效果现在变为永久\n并获得 2% 生命和法力回复\n使你的击杀获得 10000% 掉宝率加成，\n你现在可以束缚墨菲斯托。吞噬墨菲斯托有 5% 几率"
     },
     {
         "id": 30406,
@@ -17473,7 +17473,7 @@
         "jaJP": "鍛造モッドとして\nモンスターからのゴールドドロップ+100%を追加\n->\n（この巻物）\n10 ÿc1ハートÿc0\n5 ÿc9アイÿc0\nルーンワード以外の任意の武器",
         "ptBR": "como modificador de forja\nadiciona 100% de Ouro Extra de Monstros\n->\n(este pergaminho)\n10 ÿc1Coraçõesÿc0\n5 ÿc9Olhosÿc0\nQualquer arma que não seja palavra rúnica",
         "ruRU": "как свойство ковки\nдобавляет +100% к золоту с монстров\n->\n(этот свиток)\n10 ÿc1Сердецÿc0\n5 ÿc9Глазÿc0\nЛюбое оружие (не рунное слово)",
-        "zhCN": "作为锻造属性\n增加 100% 额外金币掉落\n->\n（此卷轴）\n10 ÿc1心脏ÿc0\n5 ÿc9眼睛ÿc0\n任何非符文之语武器"
+        "zhCN": "作为锻造属性\n增加 100% 怪物额外掉落金币\n->\n（此卷轴）\n10 ÿc1心脏ÿc0\n5 ÿc9眼睛ÿc0\n任何非符文之语武器"
     },
     {
         "id": 30664,
@@ -22301,7 +22301,7 @@
         "jaJP": "モンスターからの獲得ゴールド総量 %+d%%",
         "ptBR": "%+d%% de Ouro Total de Monstros",
         "ruRU": "%+d%% к общему золоту с монстров",
-        "zhCN": "从怪物获得的总金币 %+d%%"
+        "zhCN": "%+d%% 怪物掉落金币总量"
     },
     {
         "id": 30947,
@@ -24885,7 +24885,7 @@
         "jaJP": "+3 クラススキルレベル\n+50% 攻撃速度増加\n+50% キャスト速度向上\n+100 キル時ライフ回復\n+50 キル時マナ回復",
         "ptBR": "+3 aos Níveis de Habilidades de Classe\n+50% de Aumento de Velocidade de Ataque\n+50% de Velocidade de Lançamento mais Rápida\n+100 de Vida após cada Abatimento\n+50 de Mana após cada Abatimento",
         "ruRU": "+3 к уровню классовых умений\n+50% к скорости атаки\n+50% к скорости применения умений\n+100 к здоровью после каждого убийства\n+50 к мане после каждого убийства",
-        "zhCN": "+3 职业技能等级\n+50% 攻击速度\n+50% 更快速施法\n每杀死一个敌人恢复 +100 生命\n每杀死一个敌人恢复 +50 法力"
+        "zhCN": "+3 职业技能等级\n+50% 攻击速度\n+50% 更快速施法\n+100 每次消灭恢复的生命\n+50 每次消灭恢复的法力"
     },
     {
         "id": 31087,

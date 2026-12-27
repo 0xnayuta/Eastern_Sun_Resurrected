@@ -262,3 +262,7 @@ Defense Rating,Defense Rating,防御值,防御值,NEW,official,locked,all,官方
 Faster Hit Recovery,Faster Hit Recovery,更快速打击回复,更快速打击回复,NEW,official,locked,all,官方 ModStr4p
 Faster Cast Rate,Faster Cast Rate,更快速施法,更快速施法,NEW,official,locked,all,官方 ModStr4v
 Faster Block Rate,Faster Block Rate,更快速格挡,更快速格挡,NEW,official,locked,all,官方 ModStr4y
+Magic Find,Magic Find,掉宝率,掉宝率,NEW,official,locked,all,官方 ui LimitedEventMagicFindPercent；ESR 新内容统一用掉宝率
+Gold Find,Gold Find,金币获取量,金币获取量,NEW,official,locked,all,官方 ui LimitedEventGoldFindPercent；ESR 新内容统一用金币获取量
+Extra Gold from Monsters,Extra Gold from Monsters,怪物额外掉落金币,怪物额外掉落金币,NEW,official,locked,all,官方 ModStr1w
+Better Chance of Getting Magic Items,Better Chance of Getting Magic Items,额外几率获得魔法物品,额外几率获得魔法物品,NEW,official,locked,all,官方 ModStr1x

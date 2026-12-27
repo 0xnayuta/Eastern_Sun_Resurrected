@@ -1,0 +1,16 @@
+﻿file,before,after,count
+item-modifiers.json,不受额外金币获取影响,不受金币获取量影响,2
+item-modifiers.json,获得 4% 额外金币获取,获得 4% 金币获取量,1
+item-modifiers.json,不受金币获取率影响,不受金币获取量影响,1
+item-modifiers.json,获得 5% 寻找魔法物品几率,获得 5% 掉宝率,1
+item-modifiers.json,500% 的金币与寻获魔法物品加成,500% 金币获取量与掉宝率加成,1
+item-modifiers.json,10000% 魔法物品寻获加成,10000% 掉宝率加成,1
+item-modifiers.json,增加 100% 额外金币掉落,增加 100% 怪物额外掉落金币,1
+item-modifiers.json,从怪物获得的总金币 %+d%%,%+d%% 怪物掉落金币总量,1
+item-modifiers.json,每杀死一个敌人恢复 +100 生命,+100 每次消灭恢复的生命,1
+item-modifiers.json,每杀死一个敌人恢复 +50 法力,+50 每次消灭恢复的法力,1
+skills.json,提升金币及魔法物品掉落,提升金币获取量及掉宝率,1
+skills.json,增加 %+d%% 金币与魔法物品掉落,增加 %+d%% 金币获取量与掉宝率,1
+skills.json,耐力提供金币与魔法物品掉落：,耐力提供金币获取量与掉宝率：,1
+skills.json,每次击杀后的骨甲生命：,每次消灭恢复的骨甲生命：,1
+skills.json,每次击杀后的生命：,每次消灭恢复的生命：,1
