@@ -14,7 +14,7 @@
     "jaJP": "ÿc9ユ・ルーン",
     "ptBR": "ÿc9Runa Yu",
     "ruRU": "ÿc9Руна Ю",
-    "zhCN": "ÿc9余 符文"
+    "zhCN": "ÿc9ゆ 符文"
   },
   {
     "id": 10903,
@@ -48,7 +48,7 @@
     "jaJP": "ÿc1ツ・ルーン",
     "ptBR": "ÿc1Runa Tsu",
     "ruRU": "ÿc1Руна Цу",
-    "zhCN": "ÿc1津 符文"
+    "zhCN": "ÿc1つ 符文"
   },
   {
     "id": 10905,
@@ -82,7 +82,7 @@
     "jaJP": "ÿc2セ・ルーン",
     "ptBR": "ÿc2Runa Se",
     "ruRU": "ÿc2Руна Се",
-    "zhCN": "ÿc2世 符文"
+    "zhCN": "ÿc2せ 符文"
   },
   {
     "id": 10907,
@@ -133,7 +133,7 @@
     "jaJP": "ÿc2マ・ルーン",
     "ptBR": "ÿc2Runa Ma",
     "ruRU": "ÿc2Руна Ма",
-    "zhCN": "ÿc2真 符文"
+    "zhCN": "ÿc2ま 符文"
   },
   {
     "id": 20441,
@@ -150,7 +150,7 @@
     "jaJP": "ÿc2フ・ルーン",
     "ptBR": "ÿc2Runa Fu",
     "ruRU": "ÿc2Руна Фу",
-    "zhCN": "ÿc2福 符文"
+    "zhCN": "ÿc2ふ 符文"
   },
   {
     "id": 20443,
@@ -167,7 +167,7 @@
     "jaJP": "ÿc2ニ・ルーン",
     "ptBR": "ÿc2Runa Ni",
     "ruRU": "ÿc2Руна Ни",
-    "zhCN": "ÿc2仁 符文"
+    "zhCN": "ÿc2に 符文"
   },
   {
     "id": 20444,
@@ -184,7 +184,7 @@
     "jaJP": "ÿc2ナ・ルーン",
     "ptBR": "ÿc2Runa Na",
     "ruRU": "ÿc2Руна На",
-    "zhCN": "ÿc2纳 符文"
+    "zhCN": "ÿc2な 符文"
   },
   {
     "id": 20445,
@@ -201,7 +201,7 @@
     "jaJP": "ÿc8ハ・ルーン",
     "ptBR": "ÿc8Runa Ha",
     "ruRU": "ÿc8Руна Ха",
-    "zhCN": "ÿc8哈 符文"
+    "zhCN": "ÿc8は 符文"
   },
   {
     "id": 20446,
@@ -218,7 +218,7 @@
     "jaJP": "ÿc8ワ・ルーン",
     "ptBR": "ÿc8Runa Wa",
     "ruRU": "ÿc8Руна Ва",
-    "zhCN": "ÿc8瓦 符文"
+    "zhCN": "ÿc8わ 符文"
   },
   {
     "id": 20447,
@@ -235,7 +235,7 @@
     "jaJP": "ÿc8ト・ルーン",
     "ptBR": "ÿc8Runa To",
     "ruRU": "ÿc8Руна То",
-    "zhCN": "ÿc8托 符文"
+    "zhCN": "ÿc8と 符文"
   },
   {
     "id": 20448,
@@ -252,7 +252,7 @@
     "jaJP": "ÿc8タ・ルーン",
     "ptBR": "ÿc8Runa Ta",
     "ruRU": "ÿc8Руна Та",
-    "zhCN": "ÿc8多 符文"
+    "zhCN": "ÿc8た 符文"
   },
   {
     "id": 20449,
@@ -269,7 +269,7 @@
     "jaJP": "ÿc8ル・ルーン",
     "ptBR": "ÿc8Runa Ru",
     "ruRU": "ÿc8Руна Ру",
-    "zhCN": "ÿc8鲁 符文"
+    "zhCN": "ÿc8る 符文"
   },
   {
     "id": 20450,
@@ -286,7 +286,7 @@
     "jaJP": "ÿc8メ・ルーン",
     "ptBR": "ÿc8Runa Me",
     "ruRU": "ÿc8Руна Ме",
-    "zhCN": "ÿc8目 符文"
+    "zhCN": "ÿc8め 符文"
   },
   {
     "id": 20451,
@@ -303,7 +303,7 @@
     "jaJP": "ÿc8ホ・ルーン",
     "ptBR": "ÿc8Runa Ho",
     "ruRU": "ÿc8Руна Хо",
-    "zhCN": "ÿc8霍 符文"
+    "zhCN": "ÿc8ほ 符文"
   },
   {
     "id": 20452,
@@ -320,7 +320,7 @@
     "jaJP": "ÿc9オ・ルーン",
     "ptBR": "ÿc9Runa O",
     "ruRU": "ÿc9Руна О",
-    "zhCN": "ÿc9奥 符文"
+    "zhCN": "ÿc9お 符文"
   },
   {
     "id": 20453,
@@ -337,7 +337,7 @@
     "jaJP": "ÿc9ラ・ルーン",
     "ptBR": "ÿc9Runa Ra",
     "ruRU": "ÿc9Руна Ра",
-    "zhCN": "ÿc9拉 符文"
+    "zhCN": "ÿc9ら 符文"
   },
   {
     "id": 20454,
@@ -354,7 +354,7 @@
     "jaJP": "ÿc9コ・ルーン",
     "ptBR": "ÿc9Runa Ko",
     "ruRU": "ÿc9Руна Ко",
-    "zhCN": "ÿc9科 符文"
+    "zhCN": "ÿc9こ 符文"
   },
   {
     "id": 20455,
@@ -371,7 +371,7 @@
     "jaJP": "ÿc9エ・ルーン",
     "ptBR": "ÿc9Runa E",
     "ruRU": "ÿc9Руна Э",
-    "zhCN": "ÿc9依 符文"
+    "zhCN": "ÿc9え 符文"
   },
   {
     "id": 20456,
@@ -388,7 +388,7 @@
     "jaJP": "ÿc9ケ・ルーン",
     "ptBR": "ÿc9Runa Ke",
     "ruRU": "ÿc9Руна Ке",
-    "zhCN": "ÿc9凯 符文"
+    "zhCN": "ÿc9け 符文"
   },
   {
     "id": 20458,
@@ -405,7 +405,7 @@
     "jaJP": "ÿc9サ・ルーン",
     "ptBR": "ÿc9Runa Sa",
     "ruRU": "ÿc9Руна Са",
-    "zhCN": "ÿc9萨 符文"
+    "zhCN": "ÿc9さ 符文"
   },
   {
     "id": 20459,
@@ -422,7 +422,7 @@
     "jaJP": "ÿc1チ・ルーン",
     "ptBR": "ÿc1Runa Chi",
     "ruRU": "ÿc1Руна Чи",
-    "zhCN": "ÿc1智 符文"
+    "zhCN": "ÿc1ち 符文"
   },
   {
     "id": 20461,
@@ -439,7 +439,7 @@
     "jaJP": "ÿc1ア・ルーン",
     "ptBR": "ÿc1Runa A",
     "ruRU": "ÿc1Руна А",
-    "zhCN": "ÿc1阿 符文"
+    "zhCN": "ÿc1あ 符文"
   },
   {
     "id": 20462,
@@ -456,7 +456,7 @@
     "jaJP": "ÿc1ヤ・ルーン",
     "ptBR": "ÿc1Runa Ya",
     "ruRU": "ÿc1Руна Я",
-    "zhCN": "ÿc1雅 符文"
+    "zhCN": "ÿc1や 符文"
   },
   {
     "id": 20463,
@@ -473,7 +473,7 @@
     "jaJP": "ÿc1ミ・ルーン",
     "ptBR": "ÿc1Runa Mi",
     "ruRU": "ÿc1Руна Ми",
-    "zhCN": "ÿc1米 符文"
+    "zhCN": "ÿc1み 符文"
   },
   {
     "id": 20464,
@@ -490,7 +490,7 @@
     "jaJP": "ÿc1リ・ルーン",
     "ptBR": "ÿc1Runa Ri",
     "ruRU": "ÿc1Руна Ри",
-    "zhCN": "ÿc1瑞 符文"
+    "zhCN": "ÿc1り 符文"
   },
   {
     "id": 20465,
@@ -507,7 +507,7 @@
     "jaJP": "ÿc1キ・ルーン",
     "ptBR": "ÿc1Runa Ki",
     "ruRU": "ÿc1Руна Ки",
-    "zhCN": "ÿc1气 符文"
+    "zhCN": "ÿc1き 符文"
   },
   {
     "id": 20466,
@@ -524,7 +524,7 @@
     "jaJP": "ÿc0ヨ・ルーン",
     "ptBR": "ÿc0Runa Yo",
     "ruRU": "ÿc0Руна Йо",
-    "zhCN": "ÿc0约 符文"
+    "zhCN": "ÿc0よ 符文"
   },
   {
     "id": 20467,
@@ -541,7 +541,7 @@
     "jaJP": "ÿc0ク・ルーン",
     "ptBR": "ÿc0Runa Ku",
     "ruRU": "ÿc0Руна Ку",
-    "zhCN": "ÿc0库 符文"
+    "zhCN": "ÿc0く 符文"
   },
   {
     "id": 20468,
@@ -558,7 +558,7 @@
     "jaJP": "ÿc0ン・ルーン",
     "ptBR": "ÿc0Runa N",
     "ruRU": "ÿc0Руна Н",
-    "zhCN": "ÿc0恩 符文"
+    "zhCN": "ÿc0ん 符文"
   },
   {
     "id": 20469,
@@ -575,7 +575,7 @@
     "jaJP": "ÿc0カ・ルーン",
     "ptBR": "ÿc0Runa Ka",
     "ruRU": "ÿc0Руна Ка",
-    "zhCN": "ÿc0卡 符文"
+    "zhCN": "ÿc0か 符文"
   },
   {
     "id": 20470,
@@ -592,7 +592,7 @@
     "jaJP": "ÿc0シ・ルーン",
     "ptBR": "ÿc0Runa Shi",
     "ruRU": "ÿc0Руна Ши",
-    "zhCN": "ÿc0石 符文"
+    "zhCN": "ÿc0し 符文"
   },
   {
     "id": 20471,
@@ -609,7 +609,7 @@
     "jaJP": "ÿc0ウ・ルーン",
     "ptBR": "ÿc0Runa U",
     "ruRU": "ÿc0Руна У",
-    "zhCN": "ÿc0宇 符文"
+    "zhCN": "ÿc0う 符文"
   },
   {
     "id": 20472,
@@ -626,7 +626,7 @@
     "jaJP": "ÿc0イ・ルーン",
     "ptBR": "ÿc0Runa I",
     "ruRU": "ÿc0Руна И",
-    "zhCN": "ÿc0伊 符文"
+    "zhCN": "ÿc0い 符文"
   },
   {
     "id": 20473,
@@ -7935,7 +7935,7 @@
     "plPL": "ÿc2Runa Hi",
     "ptBR": "ÿc2Runa Hi",
     "ruRU": "ÿc2Руна Хи",
-    "zhCN": "ÿc2希 符文",
+    "zhCN": "ÿc2ひ 符文",
     "zhTW": "ÿc2Hi 符文"
   },
   {
@@ -7952,7 +7952,7 @@
     "plPL": "ÿc2Runa Mo",
     "ptBR": "ÿc2Runa Mo",
     "ruRU": "ÿc2Руна Мо",
-    "zhCN": "ÿc2摩 符文",
+    "zhCN": "ÿc2も 符文",
     "zhTW": "ÿc2Mo 符文"
   },
   {
@@ -7969,7 +7969,7 @@
     "plPL": "ÿc4Runa No",
     "ptBR": "ÿc4Runa No",
     "ruRU": "ÿc4Руна Но",
-    "zhCN": "ÿc4诺 符文",
+    "zhCN": "ÿc4の 符文",
     "zhTW": "ÿc4No 符文"
   },
   {
@@ -7986,7 +7986,7 @@
     "plPL": "ÿc4Runa Te",
     "ptBR": "ÿc4Runa Te",
     "ruRU": "ÿc4Руна Те",
-    "zhCN": "ÿc4特 符文",
+    "zhCN": "ÿc4て 符文",
     "zhTW": "ÿc4Te 符文"
   },
   {
@@ -8003,7 +8003,7 @@
     "plPL": "ÿc4Runa Ro",
     "ptBR": "ÿc4Runa Ro",
     "ruRU": "ÿc4Руна Ро",
-    "zhCN": "ÿc4罗 符文",
+    "zhCN": "ÿc4ろ 符文",
     "zhTW": "ÿc4Ro 符文"
   },
   {
@@ -8020,7 +8020,7 @@
     "plPL": "ÿc4Runa So",
     "ptBR": "ÿc4Runa So",
     "ruRU": "ÿc4Руна Со",
-    "zhCN": "ÿc4索 符文",
+    "zhCN": "ÿc4そ 符文",
     "zhTW": "ÿc4So 符文"
   },
   {
@@ -8037,7 +8037,7 @@
     "plPL": "ÿc4Runa Mu",
     "ptBR": "ÿc4Runa Mu",
     "ruRU": "ÿc4Руна Му",
-    "zhCN": "ÿc4穆 符文",
+    "zhCN": "ÿc4む 符文",
     "zhTW": "ÿc4Mu 符文"
   },
   {
@@ -8054,7 +8054,7 @@
     "plPL": "ÿc4Runa Ne",
     "ptBR": "ÿc4Runa Ne",
     "ruRU": "ÿc4Руна Не",
-    "zhCN": "ÿc4尼 符文",
+    "zhCN": "ÿc4ね 符文",
     "zhTW": "ÿc4Ne 符文"
   },
   {
@@ -8071,7 +8071,7 @@
     "plPL": "ÿc4Runa Re",
     "ptBR": "ÿc4Runa Re",
     "ruRU": "ÿc4Руна Ре",
-    "zhCN": "ÿc4雷 符文",
+    "zhCN": "ÿc4れ 符文",
     "zhTW": "ÿc4Re 符文"
   },
   {
@@ -8088,7 +8088,7 @@
     "plPL": "ÿc;Runa He",
     "ptBR": "ÿc;Runa He",
     "ruRU": "ÿc;Руна Хе",
-    "zhCN": "ÿc;赫 符文",
+    "zhCN": "ÿc;へ 符文",
     "zhTW": "ÿc;He 符文"
   },
   {
@@ -8105,7 +8105,7 @@
     "plPL": "ÿc;Runa Nu",
     "ptBR": "ÿc;Runa Nu",
     "ruRU": "ÿc;Руна Ну",
-    "zhCN": "ÿc;怒 符文",
+    "zhCN": "ÿc;ぬ 符文",
     "zhTW": "ÿc;Nu 符文"
   },
   {
@@ -8122,7 +8122,7 @@
     "plPL": "ÿc;Runa Wo",
     "ptBR": "ÿc;Runa Wo",
     "ruRU": "ÿc;Руна Во",
-    "zhCN": "ÿc;沃 符文",
+    "zhCN": "ÿc;を 符文",
     "zhTW": "ÿc;Wo 符文"
   },
   {
@@ -8139,7 +8139,7 @@
     "plPL": "Runa El",
     "ptBR": "Runa El",
     "ruRU": "Руна Эл",
-    "zhCN": "艾尔符文",
+    "zhCN": "1# El 艾尔符文",
     "zhTW": "El 符文"
   },
   {
@@ -8156,7 +8156,7 @@
     "plPL": "Runa Eld",
     "ptBR": "Runa Eld",
     "ruRU": "Руна Элд",
-    "zhCN": "艾德符文",
+    "zhCN": "2# Eld 艾德符文",
     "zhTW": "Eld 符文"
   },
   {
@@ -8173,7 +8173,7 @@
     "plPL": "Runa Nef",
     "ptBR": "Runa Nef",
     "ruRU": "Руна Неф",
-    "zhCN": "奈夫符文",
+    "zhCN": "4# Nef 奈夫符文",
     "zhTW": "Nef 符文"
   },
   {
@@ -8190,7 +8190,7 @@
     "plPL": "Runa Eth",
     "ptBR": "Runa Eth",
     "ruRU": "Руна Эт",
-    "zhCN": "艾斯符文",
+    "zhCN": "5# Eth 艾斯符文",
     "zhTW": "Eth 符文"
   },
   {
@@ -8207,7 +8207,7 @@
     "plPL": "Runa Ith",
     "ptBR": "Runa Ith",
     "ruRU": "Руна Ит",
-    "zhCN": "伊司符文",
+    "zhCN": "6# Ith 伊司符文",
     "zhTW": "Ith 符文"
   },
   {
@@ -8224,7 +8224,7 @@
     "plPL": "Runa Tal",
     "ptBR": "Runa Tal",
     "ruRU": "Руна Тал",
-    "zhCN": "塔尔符文",
+    "zhCN": "7# Tal 塔尔符文",
     "zhTW": "Tal 符文"
   },
   {
@@ -8241,7 +8241,7 @@
     "plPL": "Runa Ral",
     "ptBR": "Runa Ral",
     "ruRU": "Руна Рал",
-    "zhCN": "拉尔符文",
+    "zhCN": "8# Ral 拉尔符文",
     "zhTW": "Ral 符文"
   },
   {
@@ -8258,7 +8258,7 @@
     "plPL": "Runa Ort",
     "ptBR": "Runa Ort",
     "ruRU": "Руна Орт",
-    "zhCN": "欧特符文",
+    "zhCN": "9# Ort 欧特符文",
     "zhTW": "Ort 符文"
   },
   {
@@ -8275,7 +8275,7 @@
     "plPL": "Runa Thul",
     "ptBR": "Runa Thul",
     "ruRU": "Руна Тул",
-    "zhCN": "图尔符文",
+    "zhCN": "10# Thul 图尔符文",
     "zhTW": "Thul 符文"
   },
   {
@@ -8292,7 +8292,7 @@
     "plPL": "Runa Amn",
     "ptBR": "Runa Amn",
     "ruRU": "Руна Амн",
-    "zhCN": "安姆符文",
+    "zhCN": "11# Amn 安姆符文",
     "zhTW": "Amn 符文"
   },
   {
@@ -8309,7 +8309,7 @@
     "plPL": "Runa Sol",
     "ptBR": "Runa Sol",
     "ruRU": "Руна Сол",
-    "zhCN": "索尔符文",
+    "zhCN": "12# Sol 索尔符文",
     "zhTW": "Sol 符文"
   },
   {
@@ -8326,7 +8326,7 @@
     "plPL": "Runa Dol",
     "ptBR": "Runa Dol",
     "ruRU": "Руна Дол",
-    "zhCN": "多尔符文",
+    "zhCN": "14# Dol 多尔符文",
     "zhTW": "Dol 符文"
   },
   {
@@ -8343,7 +8343,7 @@
     "plPL": "Runa Hel",
     "ptBR": "Runa Hel",
     "ruRU": "Руна Хел",
-    "zhCN": "海尔符文",
+    "zhCN": "15# Hel 海尔符文",
     "zhTW": "Hel 符文"
   },
   {
@@ -8360,7 +8360,7 @@
     "plPL": "Runa Io",
     "ptBR": "Runa Io",
     "ruRU": "Руна Ио",
-    "zhCN": "艾欧符文",
+    "zhCN": "16# Io 艾欧符文",
     "zhTW": "Io 符文"
   },
   {
@@ -8377,7 +8377,7 @@
     "plPL": "Runa Lum",
     "ptBR": "Runa Lum",
     "ruRU": "Руна Лум",
-    "zhCN": "卢姆符文",
+    "zhCN": "17# Lum 卢姆符文",
     "zhTW": "Lum 符文"
   },
   {
@@ -8394,7 +8394,7 @@
     "plPL": "Runa Ko",
     "ptBR": "Runa Ko",
     "ruRU": "Руна Ко",
-    "zhCN": "科符文",
+    "zhCN": "18# Ko 科符文",
     "zhTW": "Ko 符文"
   },
   {
@@ -8411,7 +8411,7 @@
     "plPL": "Runa Fal",
     "ptBR": "Runa Fal",
     "ruRU": "Руна Фал",
-    "zhCN": "法尔符文",
+    "zhCN": "19# Fal 法尔符文",
     "zhTW": "Fal 符文"
   },
   {
@@ -8428,7 +8428,7 @@
     "plPL": "Runa Lem",
     "ptBR": "Runa Lem",
     "ruRU": "Руна Лем",
-    "zhCN": "兰姆符文",
+    "zhCN": "20# Lem 兰姆符文",
     "zhTW": "Lem 符文"
   },
   {
@@ -8445,7 +8445,7 @@
     "plPL": "Runa Pul",
     "ptBR": "Runa Pul",
     "ruRU": "Руна Пул",
-    "zhCN": "普尔符文",
+    "zhCN": "21# Pul 普尔符文",
     "zhTW": "Pul 符文"
   },
   {
@@ -8462,7 +8462,7 @@
     "plPL": "Runa Um",
     "ptBR": "Runa Um",
     "ruRU": "Руна Ум",
-    "zhCN": "乌姆符文",
+    "zhCN": "22# Um 乌姆符文",
     "zhTW": "Um 符文"
   },
   {
@@ -8479,7 +8479,7 @@
     "plPL": "Runa Ist",
     "ptBR": "Runa Ist",
     "ruRU": "Руна Ист",
-    "zhCN": "伊司特符文",
+    "zhCN": "24# Ist 伊司特符文",
     "zhTW": "Ist 符文"
   },
   {
@@ -8496,7 +8496,7 @@
     "plPL": "Runa Gul",
     "ptBR": "Runa Gul",
     "ruRU": "Руна Гул",
-    "zhCN": "古尔符文",
+    "zhCN": "25# Gul 古尔符文",
     "zhTW": "Gul 符文"
   },
   {
@@ -8513,7 +8513,7 @@
     "plPL": "Runa Vex",
     "ptBR": "Runa Vex",
     "ruRU": "Руна Векс",
-    "zhCN": "伐克斯符文",
+    "zhCN": "26# Vex 伐克斯符文",
     "zhTW": "Vex 符文"
   },
   {
@@ -8530,7 +8530,7 @@
     "plPL": "Runa Ohm",
     "ptBR": "Runa Ohm",
     "ruRU": "Руна Ом",
-    "zhCN": "欧姆符文",
+    "zhCN": "27# Ohm 欧姆符文",
     "zhTW": "Ohm 符文"
   },
   {
@@ -8547,7 +8547,7 @@
     "plPL": "Runa Lo",
     "ptBR": "Runa Lo",
     "ruRU": "Руна Ло",
-    "zhCN": "罗符文",
+    "zhCN": "28# Lo 罗符文",
     "zhTW": "Lo 符文"
   },
   {
@@ -8564,7 +8564,7 @@
     "plPL": "Runa Sur",
     "ptBR": "Runa Sur",
     "ruRU": "Руна Сур",
-    "zhCN": "瑟符文",
+    "zhCN": "29# Sur 瑟符文",
     "zhTW": "Sur 符文"
   },
   {
@@ -8581,7 +8581,7 @@
     "plPL": "Runa Ber",
     "ptBR": "Runa Ber",
     "ruRU": "Руна Бер",
-    "zhCN": "贝符文",
+    "zhCN": "30# Ber 贝符文",
     "zhTW": "Ber 符文"
   },
   {
@@ -8598,7 +8598,7 @@
     "plPL": "Runa Jah",
     "ptBR": "Runa Jah",
     "ruRU": "Руна Джа",
-    "zhCN": "扎哈符文",
+    "zhCN": "31# Jah 扎哈符文",
     "zhTW": "Jah 符文"
   },
   {
@@ -8615,7 +8615,7 @@
     "plPL": "Runa Cham",
     "ptBR": "Runa Cham",
     "ruRU": "Руна Чам",
-    "zhCN": "查姆符文",
+    "zhCN": "32# Cham 查姆符文",
     "zhTW": "Cham 符文"
   },
   {
@@ -8870,7 +8870,7 @@
     "plPL": "ÿc;Runa Su",
     "ptBR": "ÿc;Runa Su",
     "ruRU": "ÿc;Руна Су",
-    "zhCN": "ÿc;苏 符文",
+    "zhCN": "ÿc;す 符文",
     "zhTW": "ÿc;Su 符文"
   },
   {
@@ -8887,7 +8887,7 @@
     "plPL": "Runa Tir",
     "ptBR": "Runa Tir",
     "ruRU": "Руна Тир",
-    "zhCN": "提尔符文",
+    "zhCN": "3# Tir 提尔符文",
     "zhTW": "Tir 符文"
   },
   {
@@ -8904,7 +8904,7 @@
     "plPL": "Runa Shael",
     "ptBR": "Runa Shael",
     "ruRU": "Руна Шаэл",
-    "zhCN": "沙伊符文",
+    "zhCN": "13# Shael 沙伊符文",
     "zhTW": "Shael 符文"
   },
   {
@@ -8921,7 +8921,7 @@
     "plPL": "Runa Mal",
     "ptBR": "Runa Mal",
     "ruRU": "Руна Мал",
-    "zhCN": "玛尔符文",
+    "zhCN": "23# Mal 玛尔符文",
     "zhTW": "Mal 符文"
   },
   {
@@ -8938,7 +8938,7 @@
     "plPL": "Runa Zod",
     "ptBR": "Runa Zod",
     "ruRU": "Руна Зод",
-    "zhCN": "佐德符文",
+    "zhCN": "33# Zod 佐德符文",
     "zhTW": "Zod 符文"
   },
   {

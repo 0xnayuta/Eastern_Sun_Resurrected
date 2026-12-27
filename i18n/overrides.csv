@@ -1987,3 +1987,36 @@ commands.json,UnknownLeaderboardName,commands 为占位空串，与 ui 的“未
 ui.json,InventoryItemTooltipAppenderMove,N1/N2 规范：键位组合与词组间加空格，官方为“Ctrl+左键点击进行移动”,accepted,,2026-12-22
 ui.json,InventoryItemTooltipAppenderSell,N1/N2 规范：键位组合与词组间加空格，官方为“Ctrl+左键点击进行出售”,accepted,,2026-12-22
 item-gems.json,skl,官方为“无瑕疵的头骨宝石”，与其他 Flawless 宝石的“无瑕的”不一致，按品级体系统一,accepted,,2026-12-22
+item-runes.json,r51,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r52,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r53,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r54,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r55,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r56,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r57,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r58,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r59,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r60,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r61,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r62,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r63,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r64,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r65,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r66,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r67,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r68,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r69,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r70,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r71,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r72,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r73,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r74,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r75,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r76,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r77,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r78,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r79,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r80,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r81,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r82,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
+item-runes.json,r83,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27

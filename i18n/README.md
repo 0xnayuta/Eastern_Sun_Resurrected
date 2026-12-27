@@ -97,6 +97,7 @@ official_only    2877
 7. **术语**：官方简中原版优先；官方没有的 ESR 新创词按统一表：Sigil 符徽、Maul 猛槌、Feral Rage 野性狂暴、Eldritch 邪术、Abyss 深渊、Miasma 瘴气、Goatman 羊头人、Primal Savagery 原始狂暴、Charm Inventory 护身符背包、Endgame 终局、Warlock 术士、Soft Vitality/Energy 软性体能/软性能量。
 8. **官方疑点**：官方译法可疑时先对齐（保持 `same`），在 `glossary.csv` 的 `note` 标 `official-issue`，另行评审。
 9. **重复 Key**：修改前确认游戏取首条还是末条；台账以最后出现的条目为准，与 Python 字典语义一致。
+10. **符文命名**：分三类。东日符文（`r01`–`r46`，图标为平假名）用假名，如 `い 符文`。原版符文（`r51`–`r83`）用“编号 + 英文 + 中文”，如 `1# El 艾尔符文`。概念符文（`r84`–`r97`）与官方符文保持无空格复合名，如 `火符文`、`空符文`。只有单字假名后加空格。
 
 规范与官方不一致之处（标点为全角、数字与单位加空格）属有意偏离，已在 `overrides.csv` 中按批次登记，校验时不视为错误。
 
@@ -393,6 +394,9 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | 外部引用 | 79 条：`s01`–`s30` 输出符文名 77、底材英文 2 |
 | 术语校验 | 按 scope 校验后 0 违规；技能名引用统一 11 条 |
 | 审阅表 | 6899 行：`review-item-modifiers` 1504、`review-skills` 1767、`review-item-names` 3628 |
+| 宝石品级 | Flawless 头骨与水晶前缀统一 23 条；Blemished 改「莹润的」；宝石旧称 21 条 |
+| 插件文本 | `material-upgrade` 480 条写入 `item-modifiers`，键位提示规范 3 条 |
+| 符文命名 | 东日 46 条改假名、原版 33 条加编号与英文；选择器与配方引用 82 条同步 |
 
 ### 剩余
 
