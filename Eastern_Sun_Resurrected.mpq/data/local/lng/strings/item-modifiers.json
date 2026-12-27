@@ -7765,7 +7765,7 @@
         "plPL": "zostaje skrócony do 2 sekund, a promień do 4 jardów\nWszystkie klątwy są dwa razy silniejsze, ale ich czas trwania\nÿc@Klątwyÿc0\n\nÿc;Kamieniem kowalskimÿc0, aby wzmocnić go w następujący sposób\nTransmutuj to z wariantem Sztyletu rytualnego, ÿc1Blackmoormÿc0 i",
         "ptBR": "é reduzida para 2 segundos e o raio para 4 jardas\nTodas as maldições são duas vezes mais fortes, mas sua duração\nÿc@Maldiçõesÿc0\n\nÿc;Pedra de Bigornaÿc0 para fortalecê-lo da seguinte forma\nTransmute isso com uma variante de Adaga Ritualística, um ÿc1Blackmoorÿc0 e uma",
         "ruRU": "сокращается до 2 сек., а радиус — до 4 ярдов\nВсе проклятия вдвое сильнее, но их длительность\nÿc@Проклятияÿc0\n\nи ÿc;Камнем наковальниÿc0, чтобы усилить следующим образом:\nСмешайте в кубе с вариантом Ритуального кинжала, ÿc1Блэкмуромÿc0",
-        "zhCN": "缩短为 2 秒，半径缩短为 4 码\n所有诅咒强度翻倍，但持续时间\nÿc@诅咒ÿc0\n\nÿc;铁砧石ÿc0一同重塑以增强如下\n将此物品与仪式匕首变体、ÿc1黑沼泽ÿc0和",
+        "zhCN": "缩短为 2 秒，半径缩短为 4 码\n所有诅咒强度翻倍，但持续时间\nÿc@诅咒ÿc0\n\nÿc;铁砧石ÿc0一同重塑以增强如下\n将此物品与仪礼匕首变体、ÿc1黑沼泽ÿc0和",
         "zhTW": "縮短為 2 秒，半徑縮短為 4 碼\n所有詛咒強度翻倍，但持續時間\nÿc@詛咒ÿc0\n\nÿc;鐵砧石ÿc0合成以增強如下\n將此與儀式匕首變體、ÿc1黑沼澤ÿc0和"
     },
     {
@@ -7782,7 +7782,7 @@
         "plPL": "życie. Twoja odporność na magię wynosi zawsze 0\nmają 1% szansy na powtórzenie za każdy 1% brakującego życia\nCzary magii bezpośrednich obrażeń twojego Nekromanty\nÿc@Czary magiiÿc0\n\nÿc;Kamieniem kowalskimÿc0, aby wzmocnić go w następujący sposób\nTransmutuj to z wariantem Nędznej kosy, ÿc1Blackmoormÿc0 i",
         "ptBR": "vida. Sua resistência mágica é sempre 0\ntêm 1% de chance de se repetir para cada 1% de vida perdida\nOs feitiços mágicos de dano direto do seu Necromante\nÿc@Feitiços Mágicosÿc0\n\numa ÿc;Pedra de Bigornaÿc0 para fortalecê-lo da seguinte forma\nTransmute isso com uma variante de Foice Miserável, um ÿc1Blackmoorÿc0 e",
         "ruRU": "здоровья. Ваше сопротивление магии всегда равно 0\nимеют 1% шанс сработать повторно за каждый 1% недостающего\nМагические заклинания прямого урона вашего некроманта\nÿc@Магические заклинанияÿc0\n\nи ÿc;Камнем наковальниÿc0, чтобы усилить следующим образом:\nСмешайте в кубе с вариантом Проклятой косы, ÿc1Блэкмуромÿc0",
-        "zhCN": "生命。你的魔法抗性始终为 0\n每缺少 1% 的生命，就有 1% 的几率重复\n你的死灵法师的直接伤害魔法咒语\nÿc@魔法咒语ÿc0\n\nÿc;铁砧石ÿc0一同重塑以增强如下\n将此物品与悲惨镰刀变体、ÿc1黑沼泽ÿc0和",
+        "zhCN": "生命。你的魔法抗性始终为 0\n每缺少 1% 的生命，就有 1% 的几率重复\n你的死灵法师的直接伤害魔法咒语\nÿc@魔法咒语ÿc0\n\nÿc;铁砧石ÿc0一同重塑以增强如下\n将此物品与卑劣镰刀变体、ÿc1黑沼泽ÿc0和",
         "zhTW": "生命值。你的魔法抗性始終為 0\n每缺少 1% 的生命值，就有 1% 的幾率重複\n你的死靈法師的直接傷害魔法咒語\nÿc@魔法咒語ÿc0\n\nÿc;鐵砧石ÿc0合成以增強如下\n將此與悲慘鐮刀變體、ÿc1黑沼澤ÿc0和"
     },
     {
@@ -22590,7 +22590,7 @@
         "jaJP": "ÿc@武器マスタリー（部族の斧のバリアント）",
         "ptBR": "ÿc@Maestria em Armas (Variante de Machado Tribal)",
         "ruRU": "ÿc@Владение оружием (вариант: Племенной топорик)",
-        "zhCN": "ÿc@武器精通（部落斧变体）"
+        "zhCN": "ÿc@武器精通（部落小斧变体）"
     },
     {
         "id": 30964,
@@ -22641,7 +22641,7 @@
         "jaJP": "ÿc@武器マスタリー（儀式的な短剣のバリアント）",
         "ptBR": "ÿc@Maestria em Armas (Variante de Adaga Ritualística)",
         "ruRU": "ÿc@Владение оружием (вариант: Ритуальный кинжал)",
-        "zhCN": "ÿc@武器精通（仪式匕首变体）"
+        "zhCN": "ÿc@武器精通（仪礼匕首变体）"
     },
     {
         "id": 30967,
@@ -22658,7 +22658,7 @@
         "jaJP": "ÿc@武器マスタリー（忌まわしき鎌のバリアント）",
         "ptBR": "ÿc@Maestria em Armas (Variante de Foice Miserável)",
         "ruRU": "ÿc@Владение оружием (вариант: Проклятая коса)",
-        "zhCN": "ÿc@武器精通（可怜的镰刀变体）"
+        "zhCN": "ÿc@武器精通（卑劣镰刀变体）"
     },
     {
         "id": 30968,
@@ -22930,7 +22930,7 @@
         "jaJP": "ÿc@鍛冶師の武器マスタリー（部族の斧のバリアント）",
         "ptBR": "ÿc@Maestria em Armas de Ferreiro (Variante de Machado Tribal)",
         "ruRU": "ÿc@Владение оружием кузнеца (вариант: Племенной топорик)",
-        "zhCN": "ÿc@铁匠武器精通（部落斧变体）"
+        "zhCN": "ÿc@铁匠武器精通（部落小斧变体）"
     },
     {
         "id": 65007,
@@ -22981,7 +22981,7 @@
         "jaJP": "ÿc@鍛冶師の武器マスタリー（儀式的な短剣のバリアント）",
         "ptBR": "ÿc@Maestria em Armas de Ferreiro (Variante de Adaga Ritualística)",
         "ruRU": "ÿc@Владение оружием кузнеца (вариант: Ритуальный кинжал)",
-        "zhCN": "ÿc@铁匠武器精通（仪式匕首变体）"
+        "zhCN": "ÿc@铁匠武器精通（仪礼匕首变体）"
     },
     {
         "id": 65010,
@@ -22998,7 +22998,7 @@
         "jaJP": "ÿc@鍛冶師の武器マスタリー（忌まわしき鎌のバリアント）",
         "ptBR": "ÿc@Maestria em Armas de Ferreiro (Variante de Foice Miserável)",
         "ruRU": "ÿc@Владение оружием кузнеца (вариант: Проклятая коса)",
-        "zhCN": "ÿc@铁匠武器精通（可怜的镰刀变体）"
+        "zhCN": "ÿc@铁匠武器精通（卑劣镰刀变体）"
     },
     {
         "id": 65011,
