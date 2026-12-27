@@ -255,3 +255,10 @@ r97,ÿcNGod Rune,ÿcN神 符文,ÿcN神 符文,NEW,esr,locked,key,概念符文�
 Cube,Cube,魔盒,赫拉迪姆魔盒,NEW,official,locked,all,官方 Horadric Cube=赫拉迪姆魔盒；短提示可用简称魔盒，禁用方块/立方体/魔方
 Transmute,Transmute,重塑,重塑,SAME,official,locked,all,官方 strUiMenu2、qstsa3q25 与 Cain 台词；英文 transform 仍译“转化”
 Transmutation,Transmutation,嬗变,嬗变,NEW,esr,locked,key,ESR 炼金专精名，与动作 Transmute（重塑）区分
+Deadly Strike,Deadly Strike,致死打击,致死打击,NEW,official,locked,all,官方 ModStr5q；禁止致命打击/致命一击/致命攻击混用
+Crushing Blow,Crushing Blow,粉碎打击,粉碎打击,NEW,official,locked,all,官方 ModStr5c；禁止粉碎性打击/压碎性打击/压碎打击混用
+Attack Rating,Attack Rating,命中值,命中值,NEW,official,locked,all,官方命中值；禁止攻击命中/命中率/攻击等级混用
+Defense Rating,Defense Rating,防御值,防御值,NEW,official,locked,all,官方防御值；禁止防御评级/防御力混用
+Faster Hit Recovery,Faster Hit Recovery,更快速打击回复,更快速打击回复,NEW,official,locked,all,官方 ModStr4p
+Faster Cast Rate,Faster Cast Rate,更快速施法,更快速施法,NEW,official,locked,all,官方 ModStr4v
+Faster Block Rate,Faster Block Rate,更快速格挡,更快速格挡,NEW,official,locked,all,官方 ModStr4y
