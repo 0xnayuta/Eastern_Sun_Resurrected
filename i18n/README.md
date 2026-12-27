@@ -33,6 +33,7 @@ i18n/
 ├─ reports/              本地生成产物（已 gitignore，不入库）
 ├─ term-ignore.csv       术语校验忽略清单
 ├─ docs-sync-pending.md  游戏文本与 docs/ 的差异记录
+├─ upstream-issues.md    数据表与字符串 Key 引用的上游遗留项
 └─ README.md             本文件
 tools/
 ├─ i18n_report.py        台账生成脚本
@@ -43,6 +44,7 @@ tools/
 ├─ i18n_normalize.py     按规范规范化 zhCN（标点/空格/术语）
 ├─ i18n_terms.py         按 glossary 作用域校验术语
 ├─ i18n_review.py        生成人工审阅表
+├─ i18n_data_audit.py    审计数据表引用的字符串 Key
 └─ i18n_*.py             其余辅助脚本见文件头注释
 ```
 
@@ -214,6 +216,14 @@ python tools/i18n_check.py
 | `cross_file_miss` | warning | 官方把该 Key 放在别的文件，简中与官方不同 |
 
 当前基线结果（3.4.95041）：error 0，warning 95（`missing_zhCN` 90、`official_placeholder_divergence` 5）。
+
+### 数据表引用审计
+
+```bash
+python tools/i18n_data_audit.py
+```
+
+输出 `i18n/reports/data-audit.csv`，检查 `data/global/excel/*.txt` 的显示文本字段是否在 ESR strings 中存在对应 Key，区分 `missing`（ESR 与官方均无）与 `official_only`（官方有、ESR 无）。结果与已知上游遗留项记录在 `i18n/upstream-issues.md`。
 
 ### 待改清单
 
