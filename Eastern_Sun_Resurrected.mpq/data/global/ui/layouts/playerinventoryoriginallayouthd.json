@@ -192,7 +192,7 @@
                 "pressedFrame": 1,
                 "disabledFrame": 2,
                 "hoveredFrame": 3,
-                "textString": "Transfer to Stash",
+                "textString": "@TransferToStash",
                 "pointSize": "$SmallPanelFontSize",
                 "textColor": { "r": 207, "g": 193, "b": 119, "a": 255 },
                 "textHoverColor": { "r": 240, "g": 226, "b": 160, "a": 255 },

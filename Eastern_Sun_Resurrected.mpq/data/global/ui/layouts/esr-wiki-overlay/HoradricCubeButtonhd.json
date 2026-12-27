@@ -1,0 +1,15 @@
+{
+    "type": "Panel", "name": "esr-wiki-overlay/HoradricCubeButton",
+    "fields": { "priority": 9500, "rect": "$LeftPanelRectS", "anchor": "$LeftPanelAnchor" },
+    "children": [ {
+        "type": "ButtonWidget", "name": "recipes",
+        "fields": {
+            "rect": { "x": 1502, "y": 1518, "scale": 1.6 },
+            "filename": "panel\\hud_02\\questlog",
+            "tooltipString": "@d2r:CubeRecipes",
+            "hoveredFrame": 2,
+            "onClickMessage": "PanelManager:OpenPanel:esr-wiki-overlay/OpenCubeOverlay",
+            "frame": 5
+        }
+    } ]
+}

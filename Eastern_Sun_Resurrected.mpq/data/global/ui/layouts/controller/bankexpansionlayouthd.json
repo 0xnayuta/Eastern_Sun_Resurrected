@@ -119,12 +119,12 @@
         "textStrings": [
           "@personal",
           "@shared",
-          "Gems & Scrolls",
-          "Currency",
+          "@StashTabGemsScrolls",
+          "@StashTabCurrency",
           "@runes",
-          "Normal Coupons",
-          "Exceptional Coupons",
-          "Elite Coupons"
+          "@StashTabCouponsNormal",
+          "@StashTabCouponsExceptional",
+          "@StashTabCouponsElite"
         ],
         "textStyle": {
           "pointSize": "$MediumFontSize",

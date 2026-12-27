@@ -33811,5 +33811,10 @@
         "ptBR": "%+d%% para dano de habilidade mágica",
         "ruRU": "%+d%% к урону от магических умений",
         "zhCN": "%+d%% 魔法技能伤害"
+    },
+    {
+        "Key": "celestialrayone.transfer-to-stash:TransferButtonTooltip",
+        "enUS": "ÿc5Shift + Left Click to transfer\nÿc5everything to shared stash",
+        "zhCN": "ÿc5Shift + 左键点击，将所有物品\nÿc5转移至共享储藏箱"
     }
 ]

@@ -36208,5 +36208,53 @@
     "ptBR": "Portátil",
     "ruRU": "Портативный",
     "zhCN": "手持设备"
+  },
+  {
+    "id": 28109,
+    "Key": "StashTabGemsScrolls",
+    "enUS": "Gems & Scrolls",
+    "zhCN": "宝石与卷轴"
+  },
+  {
+    "id": 28113,
+    "Key": "StashTabCurrency",
+    "enUS": "Currency",
+    "zhCN": "货币"
+  },
+  {
+    "id": 28114,
+    "Key": "StashTabCouponsNormal",
+    "enUS": "Normal Coupons",
+    "zhCN": "普通兑换券"
+  },
+  {
+    "id": 28115,
+    "Key": "StashTabCouponsExceptional",
+    "enUS": "Exceptional Coupons",
+    "zhCN": "优异兑换券"
+  },
+  {
+    "id": 28116,
+    "Key": "StashTabCouponsElite",
+    "enUS": "Elite Coupons",
+    "zhCN": "精英兑换券"
+  },
+  {
+    "id": 28117,
+    "Key": "TransferToStash",
+    "enUS": "Transfer to Stash",
+    "zhCN": "转移至储藏箱"
+  },
+  {
+    "id": 28118,
+    "Key": "StoreInRerollingOrb",
+    "enUS": "Store in Rerolling Orb",
+    "zhCN": "存入重铸之球"
+  },
+  {
+    "id": 28119,
+    "Key": "CubeRecipes",
+    "enUS": "Recipes",
+    "zhCN": "魔盒配方"
   }
 ]

@@ -241,7 +241,7 @@ frames per cast	每次施法帧数
 casts / sec	施法 / 秒
 FCR needed	所需 FCR
 Casts / sec	施法 / 秒
-Horadric Cube Recipes	赫拉迪姆方块配方
+Horadric Cube Recipes	赫拉迪姆魔盒配方
 {0} Rune	{0} 符文
 Any Gem	任意宝石
 Any Jewel	任意珠宝
@@ -285,7 +285,7 @@ Mathael's Imp	马萨尔的小鬼
 Inarius' Stalker	伊纳里乌斯的追踪者
 Combine the 5 elemental orbs in the cube to create Orb of Creation	在魔盒中合成 5 个元素宝珠以创造“创造宝珠”
 To upgrade your Ascendancy refer to the Higher Tier Challenges	要升级你的进阶职业，请参阅高阶挑战
-Elemental Runes cannot be found as monster drops - they must be crafted using the Horadric Cube.	元素符文无法通过怪物掉落获得，必须使用赫拉迪姆方块制作。
+Elemental Runes cannot be found as monster drops - they must be crafted using the Horadric Cube.	元素符文无法通过怪物掉落获得，必须使用赫拉迪姆魔盒制作。
 1. Cube a Wo Rune together with a Full Rejuvenation Potion to create a Null Rune.	1. 将一枚 Wo 符文和一瓶完全恢复药水在魔盒中合成，制作空符文。
 2. Hell difficulty Treasure Goblins drop Crystal Shards. Cube 5 matching Crystal Shards to upgrade them into a Flawed Crystal, then cube 5 matching Flawed Crystals to upgrade into a named Catalyst Stone.	2. 地狱难度的宝藏哥布林会掉落水晶碎片。将 5 个相同的水晶碎片在魔盒中合成，升级为有瑕疵的水晶，再将 5 个相同的有瑕疵的水晶合成，升级为指定的催化石。
 3. Cube the Catalyst Stone together with a Null Rune to create the matching Elemental Rune.	3. 将催化石与空符文在魔盒中合成，制作对应的元素符文。
@@ -300,7 +300,7 @@ Organs	器官
 Soul cost	灵魂消耗
 Blemished ingredients	瑕疵材料
 Mythical base	神话基础
-To craft combine the following in the Horadric Cube	制作时，请在赫拉迪姆方块中合成以下物品
+To craft combine the following in the Horadric Cube	制作时，请在赫拉迪姆魔盒中合成以下物品
 a corresponding Magic base item	一件对应的魔法基础物品
 Your hits apply a 3% physical resist debuff for every 2% of enemy's	你的攻击每对应敌人当前生命的 2%，就施加 3% 的物理抗性削减。
 current life. Enemies you hit that are below 20% life die instantly	被你攻击且生命低于 20% 的敌人会立即死亡

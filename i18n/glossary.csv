@@ -278,3 +278,12 @@ Grand Charm,Grand Charm,巨型神符,巨型神符,SAME,official,locked,all,官�
 Necklace,Necklace,项链,项链,SAME,official,locked,all,官方 item-names necklace；与 Amulet（护符）区分
 Talisman,Talisman,护身符,护身符,SAME,official,locked,all,官方 item-names talisman；与 Charm（神符）区分
 Charm Inventory,Charm Inventory,,神符物品栏,NEW,retranslate,locked,all,ESR 自创 Charm Inventory 概念；使用神符物品栏
+StashTabGemsScrolls,Gems & Scrolls,宝石与卷轴,宝石与卷轴,NEW,esr,locked,key,储物箱标签
+StashTabCurrency,Currency,货币,货币,NEW,esr,locked,key,储物箱标签
+StashTabCouponsNormal,Normal Coupons,普通兑换券,普通兑换券,NEW,esr,locked,key,储物箱标签；与官方品质术语一致
+StashTabCouponsExceptional,Exceptional Coupons,优异兑换券,优异兑换券,NEW,esr,locked,key,储物箱标签；官方品质术语
+StashTabCouponsElite,Elite Coupons,精英兑换券,精英兑换券,NEW,esr,locked,key,储物箱标签；官方品质术语
+TransferToStash,Transfer to Stash,转移至储藏箱,转移至储藏箱,NEW,esr,locked,key,物品栏按钮
+StoreInRerollingOrb,Store in Rerolling Orb,存入重铸之球,存入重铸之球,NEW,esr,locked,key,控制器按钮；与 Rerolling Orb 锁定术语一致
+CubeRecipes,Recipes,魔盒配方,魔盒配方,NEW,esr,locked,key,魔盒按钮提示；官方 Horadric Cube=赫拉迪姆魔盒
+LobbySearch,Search,搜索,搜索,SAME,official,locked,key,官方 ui LobbySearch；储物箱搜索框占位符复用
