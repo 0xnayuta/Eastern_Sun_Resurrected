@@ -4519,7 +4519,7 @@
     "jaJP": "矢またはボルトを発射し、 着弾時に火葬台を作成する。\n基本ポイント20で、3本目の矢またはボルトが強化され、\n敵を追跡する執拗な炎を放出する\n常に命中",
     "ptBR": "Dispare uma flecha ou virote para criar uma pira ao impactar.\nCom 20 pontos base, a cada terceira flecha ou virote é aprimorada,\nliberando chamas devoradoras que perseguem os inimigos\nSempre acerta",
     "ruRU": "Выпускает стрелу или болт, создавая костер при попадании.\nПри 20 базовых очках каждая третья стрела или болт усиливается,\nвыпуская всепожирающее пламя, преследующее врагов\nВсегда попадает в цель",
-    "zhCN": "发射箭矢或弩箭，在撞击时创造火堆。\n基础技能点数达 20 点时，每三支箭或弩箭会强化，\n释放会追寻敌人的吞噬之火\n必定命中"
+    "zhCN": "发射箭矢或弩矢，在撞击时创造火堆。\n基础技能点数达 20 点时，每三支箭或弩矢会强化，\n释放会追寻敌人的吞噬之火\n必定命中"
   },
   {
     "id": 10310,
@@ -4536,7 +4536,7 @@
     "jaJP": "効果範囲内の敵を凍らせる矢またはボルトを発射する。\n基本ポイント20で、3本目の矢またはボルトが強化され、\n敵を追跡して破壊する氷の破片を生成する\n常に命中",
     "ptBR": "Dispare uma flecha ou virote que congela inimigos em uma área de efeito.\nCom 20 pontos base, a cada terceira flecha ou virote é aprimorada,\ngerando fragmentos de gelo que perseguem e destroem seus inimigos\nSempre acerta",
     "ruRU": "Выпускает стрелу или болт, замораживая врагов в области поражения.\nПри 20 базовых очках каждая третья стрела или болт усиливается,\nсоздавая ледяные осколки, преследующие и уничтожающие врагов\nВсегда попадает в цель",
-    "zhCN": "发射箭矢或弩箭，冻结范围内的敌人。\n基础技能点数达 20 点时，每三支箭或弩箭会强化，\n产生追踪并摧毁敌人的冰霜碎片\n必定命中"
+    "zhCN": "发射箭矢或弩矢，冻结范围内的敌人。\n基础技能点数达 20 点时，每三支箭或弩矢会强化，\n产生追踪并摧毁敌人的冰霜碎片\n必定命中"
   },
   {
     "id": 10428,
@@ -11607,7 +11607,7 @@
     "plPL": "Bonus obrażenia z kuszy",
     "ptBR": "Bônus de Dano de Besta",
     "ruRU": "Дополнительный урон арбалетов",
-    "zhCN": "额外弩箭伤害",
+    "zhCN": "额外弩伤害",
     "zhTW": "額外弩箭傷害"
   },
   {
@@ -11947,7 +11947,7 @@
     "plPL": "Czas przeładowania kuszy: %d sekund",
     "ptBR": "Tempo de Recarga da Balestra: %d segundos",
     "ruRU": "Время перезарядки арбалета: %d сек.",
-    "zhCN": "弩箭重装时间：%d 秒",
+    "zhCN": "弩重装时间：%d 秒",
     "zhTW": "弩的重裝時間：%d 秒"
   },
   {
@@ -11964,7 +11964,7 @@
     "plPL": "Czas przeładowania kuszy: %d sekund",
     "ptBR": "Tempo de Recarga da Balestra: %d segundo",
     "ruRU": "Время перезарядки арбалета: %d сек.",
-    "zhCN": "弩箭重装时间：%d 秒",
+    "zhCN": "弩重装时间：%d 秒",
     "zhTW": "弩的重裝時間：%d 秒"
   },
   {
@@ -12237,7 +12237,7 @@
     "jaJP": "着弾時に爆発して範囲ダメージを与える毒矢を発射する。\n基本ポイント20で、3本目の矢またはボルトが強化され、\nより広範囲に2倍のダメージを与える\n常に命中",
     "ptBR": "Dispare uma flecha de veneno que explode ao impactar, causando dano em área.\nCom 20 pontos base, a cada terceira flecha ou virote é aprimorada,\ncausando o dobro de dano em uma área de efeito maior\nSempre acerta",
     "ruRU": "Выпускает ядовитую стрелу, взрывающуюся при попадании и наносящую урон по области.\nПри 20 базовых очках каждая третья стрела или болт усиливается,\nнанося двойной урон в увеличенной области поражения\nВсегда попадает в цель",
-    "zhCN": "射出一支毒箭，命中时爆炸，造成范围伤害。\n基础技能点数达 20 点时，每第三支箭或弩箭强化，\n造成双倍伤害并扩大范围\n必定命中"
+    "zhCN": "射出一支毒箭，命中时爆炸，造成范围伤害。\n基础技能点数达 20 点时，每第三支箭或弩矢强化，\n造成双倍伤害并扩大范围\n必定命中"
   },
   {
     "id": 64438,
@@ -12322,7 +12322,7 @@
     "jaJP": "着弾時に複数のボルトに分裂する雷の矢を発射する。\n基本ポイント20で、3本目の矢またはボルトが強化され、\n敵に命中した二次ボルトが追加のボルトに分裂するようになる\n常に命中",
     "ptBR": "Dispare uma flecha relâmpago que se divide em vários projéteis ao impactar.\nCom 20 pontos base, a cada terceira flecha ou virote é aprimorada, fazendo com que os\nprojéteis secundários se dividam em um projétil adicional ao atingir um inimigo\nSempre acerta",
     "ruRU": "Выпускает молниеносную стрелу, разделяющуюся на несколько разрядов при попадании.\nПри 20 базовых очках каждая третья стрела или болт усиливается, заставляя\nвторичные разряды разделяться еще на один разряд при попадании во врага\nВсегда попадает в цель",
-    "zhCN": "射出一支闪电箭，命中时分裂成数支箭矢。\n基础技能点数达 20 点时，每第三支箭或弩箭强化，\n使次级箭矢在命中敌人时再分裂出一支箭矢\n必定命中"
+    "zhCN": "射出一支闪电箭，命中时分裂成数支箭矢。\n基础技能点数达 20 点时，每第三支箭或弩矢强化，\n使次级箭矢在命中敌人时再分裂出一支箭矢\n必定命中"
   },
   {
     "id": 64459,
@@ -13138,7 +13138,7 @@
     "jaJP": "魔法で矢やボルトを強化し、\n衝撃時にいくつかの破片に分裂して\n近くの敵を追いかける。",
     "ptBR": "Aumenta magicamente um dardo ou flecha\npara se dividir em vários fragmentos ao impacto\nque buscam inimigos próximos",
     "ruRU": "С помощью магии усиливает болт или стрелу, заставляя их\nпри попадании раскалываться на осколки,\nпреследующие ближайших врагов",
-    "zhCN": "魔法强化弩箭或箭矢\n命中时分裂成数个追踪附近敌人的碎片"
+    "zhCN": "魔法强化弩矢或箭矢\n命中时分裂成数个追踪附近敌人的碎片"
   },
   {
     "id": 46664,
@@ -13155,7 +13155,7 @@
     "jaJP": "魔法的にボルトまたは矢を強化し、\n衝撃で爆発し、\n影響を受けた敵ごとに追加の爆発を引き起こします。",
     "ptBR": "Aumenta magicamente um dardo ou flecha\npara explodir ao impacto e desencadear\numa explosão adicional para cada inimigo afetado",
     "ruRU": "С помощью магии усиливает болт или стрелу, заставляя их\nвзрываться при попадании и вызывать дополнительный взрыв\nза каждого пораженного врага",
-    "zhCN": "魔法强化弩箭或箭矢\n命中时爆炸并为每个受影响敌人触发额外爆炸"
+    "zhCN": "魔法强化弩矢或箭矢\n命中时爆炸并为每个受影响敌人触发额外爆炸"
   },
   {
     "id": 46678,

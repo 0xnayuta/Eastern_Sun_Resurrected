@@ -10706,7 +10706,7 @@
     "esMX": "Hacha de guerra",
     "jaJP": "トマホーク",
     "ptBR": "Tomahawk",
-    "zhCN": "土着战斧",
+    "zhCN": "土著战斧",
     "ruRU": "Томагавк"
   },
   {
@@ -18186,7 +18186,7 @@
     "esMX": "Piel del Desollado",
     "jaJP": "剥ぎ取られた者の皮",
     "ptBR": "Pele do Despedaçado",
-    "zhCN": "剥皮者之皮",
+    "zhCN": "剥离者之皮",
     "ruRU": "Кожа освежеванного"
   },
   {
@@ -27995,7 +27995,7 @@
     "esMX": "Los Virotes Encantados de Delthanes",
     "jaJP": "デルサネスの魔法のボルト",
     "ptBR": "Os Virotes Encantados de Delthanes",
-    "zhCN": "德尔塞尼斯的魔法弩箭",
+    "zhCN": "德尔塞尼斯的魔法弩矢",
     "ruRU": "Зачарованные болты Дельтана"
   },
   {
@@ -28029,7 +28029,7 @@
     "esMX": "Los Dardos Mortales de Casca",
     "jaJP": "カスカの致命的なボルト",
     "ptBR": "Setas Mortais de Casca",
-    "zhCN": "卡斯卡的致命弩箭",
+    "zhCN": "卡斯卡的致命弩矢",
     "ruRU": "Смертоносные болты Каски"
   },
   {
@@ -28063,7 +28063,7 @@
     "esMX": "Los Virotes de Borgoff",
     "jaJP": "ボルゴフのボルト",
     "ptBR": "Virotes do Borgoff",
-    "zhCN": "博尔戈夫的弩箭",
+    "zhCN": "博尔戈夫的弩矢",
     "ruRU": "Болты Боргофа"
   },
   {
@@ -39742,7 +39742,7 @@
     "esMX": "ÿc3Punto de Rayo",
     "jaJP": "ÿc3ボルトポイント",
     "ptBR": "ÿc3Ponto de Raio",
-    "zhCN": "ÿc3弩箭点数",
+    "zhCN": "ÿc3弩矢点数",
     "ruRU": "ÿc3Очко болтов"
   },
   {
@@ -39878,7 +39878,7 @@
     "esMX": "ÿc9Punto de Rayo",
     "jaJP": "ÿc9ボルトポイント",
     "ptBR": "ÿc9Ponto de Raio",
-    "zhCN": "ÿc9弩箭点数",
+    "zhCN": "ÿc9弩矢点数",
     "ruRU": "ÿc9Очко болтов"
   },
   {
@@ -49279,7 +49279,7 @@
     "esMX": "ÿc5Cupón (exc)",
     "jaJP": "ÿc5クーポン (エクセ)",
     "ptBR": "ÿc5Cupom (exc)",
-    "zhCN": "ÿc5兑换券（优秀）",
+    "zhCN": "ÿc5兑换券（优异）",
     "ruRU": "ÿc5Купон (исключ.)"
   },
   {
@@ -49296,7 +49296,7 @@
     "esMX": "ÿc4Piedra Única (exc)",
     "jaJP": "ÿc4ユニークストーン (エクセ)",
     "ptBR": "ÿc4Pedra Única (exc)",
-    "zhCN": "ÿc4独特之石（优秀）",
+    "zhCN": "ÿc4独特之石（优异）",
     "ruRU": "ÿc4Уникальный камень (исключ.)"
   },
   {
@@ -49313,7 +49313,7 @@
     "esMX": "ÿc4Piedra Única (eli)",
     "jaJP": "ÿc4ユニークストーン (eli)",
     "ptBR": "ÿc4Pedra Única (eli)",
-    "zhCN": "ÿc4独特之石（精华）",
+    "zhCN": "ÿc4独特之石（精英）",
     "ruRU": "ÿc4Уникальный камень (элит.)"
   },
   {
@@ -54362,7 +54362,7 @@
     "esMX": "ÿc4Cupón Antiguo (exc)",
     "jaJP": "ÿc4古代クーポン (エクセ)",
     "ptBR": "ÿc4Cupom Antigo (exc)",
-    "zhCN": "ÿc4（优秀）\n古代兑换券",
+    "zhCN": "ÿc4（优异）\n古代兑换券",
     "ruRU": "ÿc4Древний купон (исключ.)"
   },
   {
@@ -56844,7 +56844,7 @@
     "esMX": "ÿc9Cupón (eli)",
     "jaJP": "ÿc9クーポン (eli)",
     "ptBR": "ÿc9Cupom (eli)",
-    "zhCN": "ÿc9兑换券（精华）",
+    "zhCN": "ÿc9兑换券（精英）",
     "ruRU": "ÿc9Купон (элит.)"
   },
   {
