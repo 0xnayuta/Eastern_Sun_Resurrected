@@ -20582,7 +20582,7 @@
     "koKR": "마법사의 부적",
     "plPL": "Talizman Czarodzieja",
     "ptBR": "Talismã do Feiticeiro",
-    "zhCN": "法师的护符",
+    "zhCN": "法师的护身符",
     "zhTW": "法師的護符",
     "ruRU": "Талисман волшебницы"
   },
@@ -20684,7 +20684,7 @@
     "koKR": "이상한 부적",
     "plPL": "Dziwaczny Urok",
     "ptBR": "Amuleto Estranho",
-    "zhCN": "奇异护符",
+    "zhCN": "奇异神符",
     "zhTW": "奇異護符",
     "ruRU": "Особый оберег"
   },
@@ -20701,7 +20701,7 @@
     "koKR": "사각 부적",
     "plPL": "Kwadratowy Amulet",
     "ptBR": "Amuleto Quadrado",
-    "zhCN": "方形护符",
+    "zhCN": "方形神符",
     "zhTW": "方形護符",
     "ruRU": "Квадратный оберег"
   },
@@ -20718,7 +20718,7 @@
     "koKR": "베테랑의 이상한 부적",
     "plPL": "Dziwaczny Urok Weterana",
     "ptBR": "Amuleto Estranho do Veterano",
-    "zhCN": "老兵的奇异护符",
+    "zhCN": "老兵的奇异神符",
     "zhTW": "老兵的奇異護符",
     "ruRU": "Особый оберег ветерана"
   },
@@ -20735,7 +20735,7 @@
     "koKR": "ÿc2대형 부적",
     "plPL": "ÿc2Duży Amulet",
     "ptBR": "ÿc2Amuleto Grande",
-    "zhCN": "ÿc2大型咒符",
+    "zhCN": "ÿc2大型神符",
     "zhTW": "ÿc2大型護符",
     "ruRU": "ÿc2Большой оберег"
   },
@@ -20752,7 +20752,7 @@
     "koKR": "작은 부적",
     "plPL": "Mały Urok",
     "ptBR": "Amuleto Pequeno",
-    "zhCN": "小型咒符",
+    "zhCN": "小型神符",
     "zhTW": "小飾品",
     "ruRU": "Малый оберег"
   },
@@ -20769,7 +20769,7 @@
     "koKR": "대형 부적",
     "plPL": "Duży Amulet",
     "ptBR": "Amuleto Grande",
-    "zhCN": "大型咒符",
+    "zhCN": "大型神符",
     "zhTW": "大型護身符",
     "ruRU": "Большой оберег"
   },
@@ -23201,7 +23201,7 @@
     "esMX": "Amuleto Óptico",
     "jaJP": "オプティックアミュレット",
     "ptBR": "Amuleto Óptico",
-    "zhCN": "光学护身符",
+    "zhCN": "光学护符",
     "ruRU": "Оптический амулет"
   },
   {
@@ -23983,7 +23983,7 @@
     "esMX": "El Encanto de Motoko",
     "jaJP": "モトコの魅力",
     "ptBR": "Encanto de Motoko",
-    "zhCN": "元子的护符",
+    "zhCN": "元子的神符",
     "ruRU": "Оберег Мотоко"
   },
   {
@@ -25224,7 +25224,7 @@
     "esMX": "Encanto de Griffith",
     "jaJP": "グリフィスのチャーム",
     "ptBR": "Amuleto de Griffith",
-    "zhCN": "格里菲斯的护符",
+    "zhCN": "格里菲斯的神符",
     "ruRU": "Оберег Гриффита"
   },
   {
@@ -27451,7 +27451,7 @@
     "esMX": "Talisman de Benzaiten",
     "jaJP": "弁才天のタリスマン",
     "ptBR": "Talismã de Benzaiten",
-    "zhCN": "弁财天之护符",
+    "zhCN": "弁财天之护身符",
     "ruRU": "Талисман Бэндзайтэн"
   },
   {
@@ -27468,7 +27468,7 @@
     "esMX": "Talisman de Fukurokuju",
     "jaJP": "福禄寿のタリスマン",
     "ptBR": "Talismã de Fukurokuju",
-    "zhCN": "福禄寿之护符",
+    "zhCN": "福禄寿之护身符",
     "ruRU": "Талисман Фукурокудзю"
   },
   {
@@ -27485,7 +27485,7 @@
     "esMX": "Talisman de Ebisu",
     "jaJP": "恵比寿のタリスマン",
     "ptBR": "Talismã de Ebisu",
-    "zhCN": "惠比寿之护符",
+    "zhCN": "惠比寿之护身符",
     "ruRU": "Талисман Эбису"
   },
   {
@@ -27502,7 +27502,7 @@
     "esMX": "Talisman de Daikokuten",
     "jaJP": "大黒天のタリスマン",
     "ptBR": "Talismã de Daikokuten",
-    "zhCN": "大黑天之护符",
+    "zhCN": "大黑天之护身符",
     "ruRU": "Талисман Дайкокутэна"
   },
   {
@@ -27519,7 +27519,7 @@
     "esMX": "Talisman de Bishamonten",
     "jaJP": "毘沙門天のタリスマン",
     "ptBR": "Talismã de Bishamonten",
-    "zhCN": "毗沙门天之护符",
+    "zhCN": "毗沙门天之护身符",
     "ruRU": "Талисман Бисямонтэна"
   },
   {
@@ -27536,7 +27536,7 @@
     "esMX": "Talisman de Hotei",
     "jaJP": "ホテイのタリスマン",
     "ptBR": "Talismã de Hotei",
-    "zhCN": "布袋之护符",
+    "zhCN": "布袋之护身符",
     "ruRU": "Талисман Хотэя"
   },
   {
@@ -27553,7 +27553,7 @@
     "esMX": "Talisman de Kisshoten",
     "jaJP": "キシュテンのタリスマン",
     "ptBR": "Talismã de Kisshoten",
-    "zhCN": "吉祥天之护符",
+    "zhCN": "吉祥天之护身符",
     "ruRU": "Талисман Киссётэн"
   },
   {
@@ -28131,7 +28131,7 @@
     "esMX": "Encanto Lunar",
     "jaJP": "月の魅力",
     "ptBR": "Encanto Lunar",
-    "zhCN": "月亮护符",
+    "zhCN": "月亮神符",
     "ruRU": "Лунный оберег"
   },
   {
@@ -39657,7 +39657,7 @@
     "esMX": "ÿc3Punto de Amuleto",
     "jaJP": "ÿc3アミュレットポイント",
     "ptBR": "ÿc3Ponto de Amuleto",
-    "zhCN": "ÿc3护身符点数",
+    "zhCN": "ÿc3护符点数",
     "ruRU": "ÿc3Очко амулета"
   },
   {
@@ -39674,7 +39674,7 @@
     "esMX": "ÿc3Punto de SC",
     "jaJP": "ÿc3SCポイント",
     "ptBR": "ÿc3Ponto SC",
-    "zhCN": "ÿc3小咒符点数",
+    "zhCN": "ÿc3小型神符点数",
     "ruRU": "ÿc3Очко МО"
   },
   {
@@ -39691,7 +39691,7 @@
     "esMX": "ÿc3Punto LC",
     "jaJP": "ÿc3LCポイント",
     "ptBR": "ÿc3Ponto LC",
-    "zhCN": "ÿc3大咒符点数",
+    "zhCN": "ÿc3大型神符点数",
     "ruRU": "ÿc3Очко БО"
   },
   {
@@ -39708,7 +39708,7 @@
     "esMX": "ÿc3Punto GC",
     "jaJP": "ÿc3GCポイント",
     "ptBR": "ÿc3Ponto GC",
-    "zhCN": "ÿc3特大咒符点数",
+    "zhCN": "ÿc3巨型神符点数",
     "ruRU": "ÿc3Очко ВО"
   },
   {
@@ -39793,7 +39793,7 @@
     "esMX": "ÿc9Punto de Amuleto",
     "jaJP": "ÿc9アミュレットポイント",
     "ptBR": "ÿc9Ponto de Amuleto",
-    "zhCN": "ÿc9护身符点数",
+    "zhCN": "ÿc9护符点数",
     "ruRU": "ÿc9Очко амулета"
   },
   {
@@ -39810,7 +39810,7 @@
     "esMX": "ÿc9Punto de SC",
     "jaJP": "ÿc9SCポイント",
     "ptBR": "ÿc9Ponto SC",
-    "zhCN": "ÿc9小咒符点数",
+    "zhCN": "ÿc9小型神符点数",
     "ruRU": "ÿc9Очко МО"
   },
   {
@@ -39827,7 +39827,7 @@
     "esMX": "ÿc9Punto LC",
     "jaJP": "ÿc9LCポイント",
     "ptBR": "ÿc9Ponto LC",
-    "zhCN": "ÿc9大咒符点数",
+    "zhCN": "ÿc9大型神符点数",
     "ruRU": "ÿc9Очко БО"
   },
   {
@@ -39844,7 +39844,7 @@
     "esMX": "ÿc9Punto GC",
     "jaJP": "ÿc9GCポイント",
     "ptBR": "ÿc9Ponto GC",
-    "zhCN": "ÿc9特大咒符点数",
+    "zhCN": "ÿc9巨型神符点数",
     "ruRU": "ÿc9Очко ВО"
   },
   {
@@ -40779,7 +40779,7 @@
     "esMX": "El extraño amuleto del novato",
     "jaJP": "ノーブの奇妙なお守り",
     "ptBR": "Amuleto Estranho do Noob",
-    "zhCN": "新手的奇异护符",
+    "zhCN": "新手的奇异神符",
     "ruRU": "Особый оберег новичка"
   },
   {
@@ -47324,7 +47324,7 @@
     "esMX": "ÿc4Amuleto I (Relicario de Nokozan)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット I (ノコザンの遺物)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto I (Relíquia Nokozan)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 I（诺科赞遗物）\n古代优惠券",
+    "zhCN": "ÿc4护符 I（诺科赞遗物）\n古代优惠券",
     "ruRU": "ÿc4Амулет I (Реликвия Нокозана)\nДревний купон"
   },
   {
@@ -47341,7 +47341,7 @@
     "esMX": "ÿc4Amuleto II (El Ojo de Etlich)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット II (エトリックの目)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto II (O Olho de Etlich)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 II（埃特利奇之眼）\n古代优惠券",
+    "zhCN": "ÿc4护符 II（埃特利奇之眼）\n古代优惠券",
     "ruRU": "ÿc4Амулет II (Око Этлиха)\nДревний купон"
   },
   {
@@ -47358,7 +47358,7 @@
     "esMX": "ÿc4Amuleto III (El Curio Mahim-Oak)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット III (マヒム・オークの好奇心)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto III (O Curio Mahim-Oak)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 III（马希姆-橡树好物）\n古代优惠券",
+    "zhCN": "ÿc4护符 III（马希姆-橡树好物）\n古代优惠券",
     "ruRU": "ÿc4Амулет III (Диковинка Махим-Оук)\nДревний купон"
   },
   {
@@ -47375,7 +47375,7 @@
     "esMX": "ÿc4Amuleto IV (Oportunidad del Saraceno)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット IV (サラセンのチャンス)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto IV (Chance do Saraceno)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 IV（萨拉森的机会）\n古代优惠券",
+    "zhCN": "ÿc4护符 IV（萨拉森的机会）\n古代优惠券",
     "ruRU": "ÿc4Амулет IV (Шанс сарацина)\nДревний купон"
   },
   {
@@ -47392,7 +47392,7 @@
     "esMX": "ÿc4Amuleto V (El Ojo del Gato)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット V (猫の目)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto V (O Olho do Gato)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 V（猫眼）\n古代优惠券",
+    "zhCN": "ÿc4护符 V（猫眼）\n古代优惠券",
     "ruRU": "ÿc4Амулет V (Кошачий глаз)\nДревний купон"
   },
   {
@@ -47409,7 +47409,7 @@
     "esMX": "ÿc4Amuleto VI (Luna Creciente)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット VI (三日月)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto VI (Lua Crescente)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 VI（新月）\n古代优惠券",
+    "zhCN": "ÿc4护符 VI（新月）\n古代优惠券",
     "ruRU": "ÿc4Амулет VI (Полумесяц)\nДревний купон"
   },
   {
@@ -47426,7 +47426,7 @@
     "esMX": "ÿc4Amuleto VII (Escarabajo de Atma)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット VII (アトマのスカラベ)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto VII (Escaravelho de Atma)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 VII（阿特玛的圣甲虫）\n古代优惠券",
+    "zhCN": "ÿc4护符 VII（阿特玛的圣甲虫）\n古代优惠券",
     "ruRU": "ÿc4Амулет VII (Скарабей Атмы)\nДревний купон"
   },
   {
@@ -47443,7 +47443,7 @@
     "esMX": "ÿc4Amuleto VIII (El Sol Naciente)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット VIII (昇る太陽)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto VIII (O Sol Nascente)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 VIII（旭日）\n古代优惠券",
+    "zhCN": "ÿc4护符 VIII（旭日）\n古代优惠券",
     "ruRU": "ÿc4Амулет VIII (Восходящее солнце)\nДревний купон"
   },
   {
@@ -47460,7 +47460,7 @@
     "esMX": "ÿc4Amuleto IX (Ira del Alto Señor)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット IX (ハイロードの怒り)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto IX (Ira do Alto Senhor)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 IX（高领主的愤怒）\n古代优惠券",
+    "zhCN": "ÿc4护符 IX（高领主的愤怒）\n古代优惠券",
     "ruRU": "ÿc4Амулет IX (Гнев верховного владыки)\nДревний купон"
   },
   {
@@ -47477,7 +47477,7 @@
     "esMX": "ÿc4Amuleto X (El Caleidoscopio de Mara)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット X (マラの万華鏡)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto X (Kaleidoscópio de Mara)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 X（玛拉的万花筒）\n古代优惠券",
+    "zhCN": "ÿc4护符 X（玛拉的万花筒）\n古代优惠券",
     "ruRU": "ÿc4Амулет X (Калейдоскоп Мары)\nДревний купон"
   },
   {
@@ -47494,7 +47494,7 @@
     "esMX": "ÿc4Amuleto XI (Himno de los Serafines)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット XI (セラフの賛歌)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto XI (Hino do Serafim)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 XI（天使的赞歌）\n古代优惠券",
+    "zhCN": "ÿc4护符 XI（天使的赞歌）\n古代优惠券",
     "ruRU": "ÿc4Амулет XI (Гимн серафима)\nДревний купон"
   },
   {
@@ -47511,7 +47511,7 @@
     "esMX": "ÿc4Amuleto XII (Metalgrilla)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット XII (メタルグリッド)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto XII (Metalgrid)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 XII（金属格子）\n古代优惠券",
+    "zhCN": "ÿc4护符 XII（金属格子）\n古代优惠券",
     "ruRU": "ÿc4Амулет XII (Металлическая решетка)\nДревний купон"
   },
   {
@@ -47528,7 +47528,7 @@
     "esMX": "ÿc4Amuleto XIII (Relicario entrópico)\nCupón Antiguo",
     "jaJP": "ÿc4アミュレット XIII (エントロピー・ロケット)\n古代のクーポン",
     "ptBR": "ÿc4Amuleto XIII (Amuleto Entrópico)\nCupom Antigo",
-    "zhCN": "ÿc4护身符 XIII（熵之护符）\n古代优惠券",
+    "zhCN": "ÿc4护符 XIII（熵之护符）\n古代优惠券",
     "ruRU": "ÿc4Амулет XIII (Медальон энтропии)\nДревний купон"
   },
   {
@@ -52560,7 +52560,7 @@
     "esMX": "ÿc1TRANSMUTA ESTE HECHIZO SOLOÿc3",
     "jaJP": "ÿc1このチャーム単体で合成するÿc3",
     "ptBR": "ÿc1TRANSMUTE ESTE AMULETO SOZINHOÿc3",
-    "zhCN": "ÿc1单独放入魔盒重塑此咒符ÿc3",
+    "zhCN": "ÿc1单独放入魔盒重塑此神符ÿc3",
     "ruRU": "ÿc1ПРЕОБРАЗУЙТЕ ЭТОТ ОБЕРЕГ В ОДИНОЧКУÿc3"
   },
   {
@@ -56775,7 +56775,7 @@
     "koKR": "대형 부적",
     "plPL": "Wielki Amulet",
     "ptBR": "Grande Amuleto",
-    "zhCN": "特大咒符",
+    "zhCN": "巨型神符",
     "zhTW": "大符文",
     "ruRU": "Великий оберег"
   },
@@ -59734,7 +59734,7 @@
     "esMX": "Talismán de Izanami",
     "jaJP": "イザナミのタリスマン",
     "ptBR": "Talismã de Izanami",
-    "zhCN": "伊邪那美护符",
+    "zhCN": "伊邪那美护身符",
     "ruRU": "Талисман Идзанами"
   },
   {

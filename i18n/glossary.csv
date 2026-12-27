@@ -268,3 +268,13 @@ Magic Find,Magic Find,掉宝率,掉宝率,NEW,official,locked,all,官方 ui Limi
 Gold Find,Gold Find,金币获取量,金币获取量,NEW,official,locked,all,官方 ui LimitedEventGoldFindPercent；ESR 新内容统一用金币获取量
 Extra Gold from Monsters,Extra Gold from Monsters,怪物额外掉落金币,怪物额外掉落金币,NEW,official,locked,all,官方 ModStr1w
 Better Chance of Getting Magic Items,Better Chance of Getting Magic Items,额外几率获得魔法物品,额外几率获得魔法物品,NEW,official,locked,all,官方 ModStr1x
+Amulet,Amulet,护符,护符,SAME,official,locked,all,官方 item-names amu/amule；禁止用项链或护身符
+Amulets,Amulets,护符,护符,SAME,official,locked,all,官方 item-names amule；禁止用项链或护身符
+Charm,Charm,神符,神符,SAME,official,locked,all,官方 item-names charm；禁止用护身符/咒符/护符/魅力
+Charms,Charms,神符,神符,SAME,official,locked,all,官方 item-names charm；禁止用护身符/咒符
+Small Charm,Small Charm,小型神符,小型神符,SAME,official,locked,all,官方 item-names cm1
+Large Charm,Large Charm,大型神符,大型神符,SAME,official,locked,all,官方 item-names cm2
+Grand Charm,Grand Charm,巨型神符,巨型神符,SAME,official,locked,all,官方 item-names cm3
+Necklace,Necklace,项链,项链,SAME,official,locked,all,官方 item-names necklace；与 Amulet（护符）区分
+Talisman,Talisman,护身符,护身符,SAME,official,locked,all,官方 item-names talisman；与 Charm（神符）区分
+Charm Inventory,Charm Inventory,,神符物品栏,NEW,retranslate,locked,all,ESR 自创 Charm Inventory 概念；使用神符物品栏
