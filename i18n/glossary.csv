@@ -253,3 +253,5 @@ r95,ÿcNDeath Rune,ÿcN死 符文,ÿcN死 符文,NEW,esr,locked,key,概念符文
 r96,ÿcNHeaven Rune,ÿcN天 符文,ÿcN天 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
 r97,ÿcNGod Rune,ÿcN神 符文,ÿcN神 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
 Cube,Cube,魔盒,赫拉迪姆魔盒,NEW,official,locked,all,官方 Horadric Cube=赫拉迪姆魔盒；短提示可用简称魔盒，禁用方块/立方体/魔方
+Transmute,Transmute,重塑,重塑,SAME,official,locked,all,官方 strUiMenu2、qstsa3q25 与 Cain 台词；英文 transform 仍译“转化”
+Transmutation,Transmutation,嬗变,嬗变,NEW,esr,locked,key,ESR 炼金专精名，与动作 Transmute（重塑）区分

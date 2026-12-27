@@ -50809,7 +50809,7 @@
     "esMX": "ÿc8Transmutar para corromper el objeto",
     "jaJP": "ÿc8変換してアイテムを汚染する",
     "ptBR": "ÿc8Transmutar para corromper o item",
-    "zhCN": "ÿc8转化以腐化物品",
+    "zhCN": "ÿc8重塑以腐化物品",
     "ruRU": "ÿc8Преобразуйте, чтобы осквернить предмет"
   },
   {
@@ -52560,7 +52560,7 @@
     "esMX": "ÿc1TRANSMUTA ESTE HECHIZO SOLOÿc3",
     "jaJP": "ÿc1このチャーム単体で合成するÿc3",
     "ptBR": "ÿc1TRANSMUTE ESTE AMULETO SOZINHOÿc3",
-    "zhCN": "ÿc1单独放盒子转换此咒符ÿc3",
+    "zhCN": "ÿc1单独放入魔盒重塑此咒符ÿc3",
     "ruRU": "ÿc1ПРЕОБРАЗУЙТЕ ЭТОТ ОБЕРЕГ В ОДИНОЧКУÿc3"
   },
   {
@@ -55705,7 +55705,7 @@
     "esMX": "ÿc;Transmutar para Ungir Objeto",
     "jaJP": "ÿc;アイテムに聖油を塗る",
     "ptBR": "ÿc;Transmutar para Ungir Item",
-    "zhCN": "ÿc;转换以祝福物品",
+    "zhCN": "ÿc;重塑以祝福物品",
     "ruRU": "ÿc;Преобразуйте, чтобы помазать предмет"
   },
   {
@@ -57695,7 +57695,7 @@
     "jaJP": "その複製。ÿc4刻印されたÿc0アイテムはいかなる me 方法でも変更できません\nこれを装備可能でルーンワード以外のアイテムと一緒に変換してÿc4刻印されたÿc0アイテムを作成します",
     "ptBR": "uma cópia dele. Itens ÿc4marcadosÿc0 não podem ser modificados de forma alguma\nTransmute isso com qualquer item equipável que não seja palavra runica para criar um item ÿc4marcadoÿc0",
     "ruRU": "копию. ÿc4Клейменыеÿc0 предметы нельзя изменять никоим образом\nПреобразуйте с любым надеваемым предметом (кроме рунных слов), чтобы создать его ÿc4клейменуюÿc0",
-    "zhCN": "复制它。ÿc4铭印ÿc0 物品无法以任何方式修改\n将此物品与任何可装备的非符文语言物品转换，以制造 ÿc4铭印ÿc0"
+    "zhCN": "复制它。ÿc4铭印ÿc0 物品无法以任何方式修改\n将此物品与任何可装备的非符文之语物品一同重塑，以制造 ÿc4铭印ÿc0"
   },
   {
     "id": 28168,
@@ -61264,7 +61264,7 @@
     "plPL": "Przetransmutuj 10 odłamek, aby uwolnić potężną moc\nPromieniuje starożytną mocą...",
     "ptBR": "Transmute 10 estilhaços para liberar um vasto poder\nIrradia um poder ancestral...",
     "ruRU": "Преобразуйте 10 осколков, чтобы высвободить огромную мощь\nИзлучает древнюю силу...",
-    "zhCN": "转化 10 个碎片以解锁强大的力量\n散发着远古的力量……",
+    "zhCN": "重塑 10 个碎片以解锁强大的力量\n散发着远古的力量……",
     "zhTW": "轉化10個碎片以解鎖強大的力量\n散發著遠古的力量..."
   },
   {
