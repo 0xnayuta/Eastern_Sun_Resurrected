@@ -1,0 +1,139 @@
+# AGENTS.md
+
+本文件约束在本仓库本分支上工作的自动化代理与协作者。范围之外的内容一律视为上游代码，**只读**。
+
+## 1. 分支定位
+
+- 分支：`i18n/zh-cn`，跟踪 `origin/i18n/zh-cn`（复刻仓库 `0xnayuta/Eastern_Sun_Resurrected`）。
+- 基线上游：`upstream` = `CelestialRayOne/Eastern_Sun_Resurrected`，基准分支 `3.4`。
+- 唯一目标：**Eastern Sun Resurrected（ESR）模组游戏内文本的简体中文（`zhCN`）优化与修正**。
+- 不做：其他语言（`enUS`、`zhTW`、`deDE` 等）、legacy 原版 D2、文档站 `docs/`、掉落过滤 `LootFilters/`、插件代码逻辑、游戏本体。
+
+## 2. 可修改范围
+
+允许修改：
+
+```text
+Eastern_Sun_Resurrected.mpq/data/local/lng/strings/*.json   # 仅 zhCN 字段的值
+i18n/                                                       # 术语表、override、报告、基线（基线只读）
+tools/                                                      # i18n 相关脚本
+AGENTS.md                                                   # 仅在明确要求时
+```
+
+严禁修改（保持与上游一致）：
+
+```text
+Eastern_Sun_Resurrected.mpq/data/local/lng/strings/ 之外的任何 mpq 内容
+Eastern_Sun_Resurrected.mpq/data/global/、data/hd/ 等
+docs/、LootFilters/、patchnotes/、.github/、d2rloader-install/
+d2rloader/                                                  # 见第 3 节例外
+README.md 等根目录文件（除本文件）
+```
+
+`i18n/official/` 是官方只读快照，禁止编辑；D2R 升级时新建 build 目录，不覆盖旧目录。
+
+## 3. 插件文本的例外
+
+后续可能纳入 `d2rloader/plugins/esr-wiki-overlay` 等**插件内置文本**的简中修正。
+
+- 仅在用户明确指示时执行，且只改文本资源（如插件 `strings.json`、`lang/` 下的简中条目）。
+- 不改插件 C++/构建脚本/加载逻辑，不改 `d2rloader/` 其他内容。
+- 插件文本覆盖机制已验证：游戏优先查 `d2r:<Key>`（即本模组 `strings/*.json`），再回退插件内置文本。因此能用游戏字符串表覆盖的，优先写入既有 `strings/*.json`，不新建文件名（D2R 只加载固定文件名）。
+
+## 4. 上游同步
+
+- 定期 `git fetch upstream 3.4`，对比 `upstream/3.4` 与当前分支。
+- 上游改动了本分支也改过的文件时，**必须拉取并解决冲突**，不得丢弃上游改动。
+- 冲突处理原则：非 `zhCN` 字段、`Key`、`id`、结构一律取上游；`zhCN` 取本分支译文；若上游同时改了 `enUS`，按新 `enUS` 重新核对译文与占位符。
+- 禁止 `git push --force` 覆盖他人提交；禁止改写已推送历史。
+- 推送目标为 `origin`（复刻仓库）。上游仓库无写权限。
+
+## 5. 文本修改不变量
+
+修改 `strings/*.json` 时：
+
+1. 只改目标条目的 `zhCN` 值。`Key`、`id`、`enUS`、`zhTW` 及其他语言、条目顺序、数组结构不动。
+2. 保留文件原有 BOM、LF 换行、两空格缩进与末尾换行。
+3. 保留颜色码 `ÿcX`（含 `ÿc;`、`ÿc0`–`ÿc9` 等）与 enUS 的多重集一致；不得手写译文覆盖带颜色前缀的原文。
+4. 占位符 `%d`、`%+d`、`%s`、`%%`、`%0`、`%1` 必须与 enUS 一致；`enUS` 写 `+%d`、`zhCN` 写 `%+d` 属官方惯例。
+5. 删除条目必须有两项证据：重复 Key 解析规则（D2R 取数组首条）或明确的 mod 数据调整；不得凭推测删除。
+6. 批量替换优先用 `tools/i18n_apply.py`（按 `file,key,value` 精确替换），不要用全局正则替换。
+7. 修改后必须通过第 8 节校验；非 `zhCN` 行变更数必须为 0。
+
+## 6. 翻译规范
+
+完整规则见 `i18n/README.md`，核心：
+
+- **官方简体中文是权威基线**：先对齐官方，再记录“官方待改进”项，不擅自改官方既有译名。
+- 术语以 `i18n/glossary.csv` 为唯一权威；锁定术语（`status=locked`）不得违反。新增术语同步更新 glossary。
+- 与官方不一致且需保留的条目，必须登记 `i18n/overrides.csv`（`file,key,reason,status,owner,date`）。
+- 标点：中文全角（`：`、`，`、`？`、`。`、`、`、`（）`、`……`），不用“半角 + 空格”。
+- 空格：数字、不译英文、占位符与中文之间加空格（`每 2 秒`、`回复 25% 生命值`）；数字与 `%` 之间不加空格。
+- ESR 新创词无官方依据时，按游戏语境给出统一译名并登记 glossary，避免同概念多译名。
+
+## 7. 工具职责
+
+| 工具 | 用途 |
+|---|---|
+| `tools/i18n_report.py` | 生成官方 vs ESR 全量台账（`i18n/reports/official-vs-esr.csv`） |
+| `tools/i18n_check.py` | JSON、占位符、颜色码、禁用词、锁定术语、override、跨文件冲突校验 |
+| `tools/i18n_todo.py` | 按 `translation_diff` 生成分批待改清单 |
+| `tools/i18n_apply.py` | 按清单精确替换 `enUS`/`zhCN`，保留编码与格式；支持 `--dry-run` |
+| `tools/i18n_normalize.py` | 标点、空格、术语规范化（幂等，可重复执行） |
+| `tools/i18n_terms.py` | 按 glossary `scope` 校验术语一致性 |
+| `tools/i18n_percent_audit.py` | 审计固定值误用 `%%` |
+| `tools/i18n_review.py` | 生成人工审阅表（按文件，带标记） |
+| `tools/i18n_glossary_sync.py` | 从当前字符串回填 glossary 的 `esr_zhCN`/`match`/`decision` |
+| `tools/i18n_dedup.py` | 删除重复 Key（按首条优先或指定 id） |
+| `tools/i18n_plugin_strings.py` | 生成 `material-upgrade` 插件文本覆盖 |
+
+`i18n/reports/` 下的 CSV 为脚本产物，可提交；不要手工编辑结果列。
+
+## 8. 验证基线
+
+提交前必须执行：
+
+```bash
+python tools/i18n_check.py
+python tools/i18n_terms.py
+```
+
+- 当前基线：`i18n_check.py` **error 0，warning 95**（`missing_zhCN` 90、`official_placeholder_divergence` 5）。
+- `i18n_terms.py` 违规必须为 0。
+- warning 数量变化需在提交说明中解释原因，不得用新增 override 掩盖真实错误。
+- 21 个 JSON 必须全部可解析。
+
+游戏内验证由用户执行；游戏安装目录（`E:\SteamLibrary\steamapps\common\Diablo II Resurrected`）**只读**，禁止修改、禁止自动化写入。
+
+## 9. 临时文件与探测
+
+- 探针、试译、验证用临时文件一律放 `G:\tmp\`，不得提交，不得留在工作区。
+- 探针需可还原：先备份目标文件，验证后提示用户还原。
+- 不提交 `__pycache__`、编辑器临时文件、截图等。
+
+## 10. 提交规范
+
+- 遵循 Conventional Commits（`type(scope): subject`），subject 用中文，一行说明改了什么。
+- 正文列要点：影响文件、条数、术语依据、验证结果。示例：
+
+```text
+fix(i18n): 统一掉宝率与金币获取量等 P3 属性短语
+
+- Magic Find → 掉宝率、Gold Find → 金币获取量（官方 UI 术语）。
+- 15 处 zhCN 短语修正（item-modifiers 10、skills 5）。
+- glossary 新增 4 条锁定术语。
+```
+
+- 按主题拆分提交：术语统一、错译修正、格式规范化、工具/文档分开。
+- 只提交本分支允许路径；提交前 `git status` 确认无范围外改动。
+- 提交后默认不推送，除非用户明确要求。
+
+## 11. 禁止事项
+
+- 修改任何非 `zhCN` 文本、其他语言、`Key`、`id`。
+- 修改 `docs/`、`LootFilters/`、`d2rloader/`（第 3 节例外除外）、`patchnotes/`。
+- 在文本层修补游戏引擎逻辑缺陷（如 tooltip 分隔符），应报告并记录，不改文本绕过。
+- 掩盖校验错误：删除检查项、放宽规则、批量加 override 而无逐条理由。
+- 使用游戏内文件作为编辑目标；游戏目录只读。
+- 提交探针、临时脚本、截图、`G:\tmp` 内容。
+- 强制推送或改写已推送历史。
