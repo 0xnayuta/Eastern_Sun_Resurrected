@@ -5,7 +5,7 @@
 ## 1. 分支定位
 
 - 分支：`i18n/zh-cn`，跟踪 `origin/i18n/zh-cn`（复刻仓库 `0xnayuta/Eastern_Sun_Resurrected`）。
-- 基线上游：`upstream` = `CelestialRayOne/Eastern_Sun_Resurrected`，基准分支 `3.4`。
+- 基线上游：`upstream` = `CelestialRayOne/Eastern_Sun_Resurrected`，基准分支 `main`（当前 `3.4.01`）；`3.4` 已合并入 `main`，不再单独作为基准。
 - 唯一目标：**Eastern Sun Resurrected（ESR）模组游戏内文本的简体中文（`zhCN`）优化与修正**。
 - 不做：其他语言（`enUS`、`zhTW`、`deDE` 等）、legacy 原版 D2、文档站 `docs/`、掉落过滤 `LootFilters/`、插件代码逻辑、游戏本体。
 
@@ -18,7 +18,7 @@ Eastern_Sun_Resurrected.mpq/data/local/lng/strings/*.json                       
 Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/*.json                       # 仅文本字段的 @Key / @d2r:Key 引用
 Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/controller/*.json            # 同上
 Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/esr-wiki-overlay/*.json      # 插件布局覆盖，仅文本字段
-i18n/                                                                           # 术语表、override、报告、基线（基线只读）
+i18n/                                                                           # 术语表、override、报告（生成产物不入库）、基线（基线只读）
 tools/                                                                          # i18n 相关脚本
 d2rloader/plugins/esr-wiki-overlay/locales/zhCN/ui-strings.txt                  # 仅简中文本值
 AGENTS.md                                                                       # 仅在明确要求时
@@ -56,7 +56,7 @@ README.md 等根目录文件（除本文件）
 
 ## 4. 上游同步
 
-- 定期 `git fetch upstream 3.4`，对比 `upstream/3.4` 与当前分支。
+- 定期 `git fetch upstream`，对比 `upstream/main` 与当前分支；`upstream/3.4` 为历史分支（已并入 `main`），仅作追溯。
 - 上游改动了本分支也改过的文件时，**必须拉取并解决冲突**，不得丢弃上游改动。
 - 冲突处理原则：非 `zhCN` 字段、`Key`、`id`、结构一律取上游；`zhCN` 取本分支译文；若上游同时改了 `enUS`，按新 `enUS` 重新核对译文与占位符。
 - 布局文件合并：坐标、尺寸、动画、导航、消息名等非文本字段取上游；文本字段保留本分支引用。
@@ -70,8 +70,8 @@ README.md 等根目录文件（除本文件）
 
 修改 `strings/*.json` 时：
 
-1. 只改目标条目的 `zhCN` 值。`Key`、`id`、`enUS`、`zhTW` 及其他语言、条目顺序、数组结构不动。
-2. 保留文件原有 BOM、LF 换行、两空格缩进与末尾换行。
+1. 只改目标条目的 `zhCN` 值。`Key`、`id`、`enUS`、`zhTW` 及其他语言、条目顺序、数组结构不动（新增条目按第 3 节例外）。
+2. 保留文件原有的 BOM、LF 换行、缩进宽度与末尾换行状态；各文件不统一（多数 4 空格，`item-modifiers.json` 为 8 空格；部分文件无末尾换行；`item-names.json` 无 BOM），不要统一改写。
 3. 保留颜色码 `ÿcX`（含 `ÿc;`、`ÿc0`–`ÿc9` 等）与 enUS 的多重集一致；不得手写译文覆盖带颜色前缀的原文。
 4. 占位符 `%d`、`%+d`、`%s`、`%%`、`%0`、`%1` 必须与 enUS 一致；`enUS` 写 `+%d`、`zhCN` 写 `%+d` 属官方惯例。
 5. 删除条目必须有两项证据：重复 Key 解析规则（D2R 取数组首条）或明确的 mod 数据调整；不得凭推测删除。
@@ -104,6 +104,7 @@ README.md 等根目录文件（除本文件）
 | `tools/i18n_glossary_sync.py` | 从当前字符串回填 glossary 的 `esr_zhCN`/`match`/`decision` |
 | `tools/i18n_dedup.py` | 删除重复 Key（按首条优先或指定 id） |
 | `tools/i18n_plugin_strings.py` | 生成 `material-upgrade` 插件文本覆盖 |
+| `tools/i18n_data_audit.py` | 审计数据表引用的字符串 Key（`missing` / `official_only`） |
 
 `i18n/reports/` 下的 CSV 均为脚本输出或一次性审阅产物，已被 `.gitignore` 忽略，不入库，不要手工编辑结果列；`i18n_todo.py` 依赖 `official-vs-esr.csv`，运行前先执行 `i18n_report.py`。
 
@@ -148,7 +149,7 @@ fix(i18n): 统一掉宝率与金币获取量等 P3 属性短语
 
 ## 11. 禁止事项
 
-- 修改任何非 `zhCN` 文本、其他语言、`Key`、`id`。
+- 修改任何非 `zhCN` 文本、其他语言、`Key`、`id`（新增条目按第 3 节例外）。
 - 修改 `docs/`、`LootFilters/`、`d2rloader/`（第 3 节例外除外）、`patchnotes/`。
 - 在文本层修补游戏引擎逻辑缺陷（如 tooltip 分隔符），应报告并记录，不改文本绕过。
 - 修改布局文件除文本字段以外的任何字段，或硬编码中文。
