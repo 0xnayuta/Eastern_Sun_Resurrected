@@ -87,7 +87,7 @@ README.md 等根目录文件（除本文件）
 | `tools/i18n_dedup.py` | 删除重复 Key（按首条优先或指定 id） |
 | `tools/i18n_plugin_strings.py` | 生成 `material-upgrade` 插件文本覆盖 |
 
-`i18n/reports/` 下的 CSV 为脚本产物，可提交；不要手工编辑结果列。
+`i18n/reports/` 下的 CSV 均为脚本输出或一次性审阅产物，已被 `.gitignore` 忽略，不入库，不要手工编辑结果列；`i18n_todo.py` 依赖 `official-vs-esr.csv`，运行前先执行 `i18n_report.py`。
 
 ## 8. 验证基线
 
