@@ -252,3 +252,4 @@ r94,ÿcNLife Rune,ÿcN生 符文,ÿcN生 符文,NEW,esr,locked,key,概念符文�
 r95,ÿcNDeath Rune,ÿcN死 符文,ÿcN死 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
 r96,ÿcNHeaven Rune,ÿcN天 符文,ÿcN天 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
 r97,ÿcNGod Rune,ÿcN神 符文,ÿcN神 符文,NEW,esr,locked,key,概念符文改为图标单字并空格；官方无对应
+Cube,Cube,魔盒,赫拉迪姆魔盒,NEW,official,locked,all,官方 Horadric Cube=赫拉迪姆魔盒；短提示可用简称魔盒，禁用方块/立方体/魔方

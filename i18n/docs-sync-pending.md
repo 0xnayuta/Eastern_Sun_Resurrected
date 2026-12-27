@@ -38,6 +38,15 @@
 | 死亡符文 | 死 符文 | 同上 |
 | 火/水/木/金/土/天/神符文 | X 符文 | 单字后补空格 |
 
+## 赫拉迪姆魔盒（`docs/zhCN/` 多处）
+
+| 文档文本 | 游戏内文本 | 位置示例 |
+|---|---|---|
+| 赫拉迪姆方块配方 | 赫拉迪姆魔盒配方 | `unique_armors.htm` |
+| 方块材料、方块试剂、放入方块 | 魔盒材料、魔盒试剂、放入魔盒 | `Eastern Sun Resurrected Cube Recipes.html`、`anointments.htm`、`special_crafting_outcomes.htm` |
+
+`specializations.htm` 的“神秘超立方体”对应 Mystical Tesseract，非魔盒，无需改。
+
 ## 处理约定
 
 - 游戏内文本以本仓库 `Eastern_Sun_Resurrected.mpq/data/local/lng/strings/` 为准。
