@@ -1,10 +1,17 @@
 # 简体中文（zhCN）翻译规范与官方对照
 
-本目录只服务于本模组**游戏内文本的简体中文**：`Eastern_Sun_Resurrected.mpq/data/local/lng/strings/*.json` 的 `zhCN` 字段。
+本目录服务于本模组**游戏内文本的简体中文**：
+
+- `Eastern_Sun_Resurrected.mpq/data/local/lng/strings/*.json` 的 `zhCN` 字段；
+- UI 布局文件的文本字段引用（`@Key` / `@d2r:Key`）；
+- `d2rloader/plugins/esr-wiki-overlay/locales/zhCN/ui-strings.txt` 的简中文本值。
+
+约束：
 
 - 不修改其他语言（`zhTW`、`enUS` 等）。
-- 不修改文档站 `docs/`、`LootFilters/`、`d2rloader/` 或其他资源。
+- 不修改文档站 `docs/`、`LootFilters/` 或布局的非文本字段。
 - 官方文本是**权威基线**：先对齐，再记录“官方待改进”项。
+- 详细允许范围与合并策略见仓库根目录 `AGENTS.md`。
 
 ## 1. 官方基线
 
@@ -407,6 +414,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | 插件文本 | `material-upgrade` 480 条写入 `item-modifiers`，键位提示规范 3 条 |
 | 符文命名 | 东日 46 条改假名、原版 33 条加编号与英文；选择器与配方引用 82 条同步 |
 | 概念符文 | 15 条改为图标单字加空格，简体风/龙 |
+| UI 布局与插件文本 | `ui.json` 新增 8 条（储物箱标签/搜索/转移/魔盒配方）；4 个布局文本字段改 `@Key`；`esr-wiki-overlay` 插件文本 3 条统一为“赫拉迪姆魔盒”，布局覆盖 `HoradricCubeButtonhd.json` |
 
 ### 剩余
 

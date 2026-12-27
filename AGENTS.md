@@ -14,37 +14,55 @@
 允许修改：
 
 ```text
-Eastern_Sun_Resurrected.mpq/data/local/lng/strings/*.json   # 仅 zhCN 字段的值
-i18n/                                                       # 术语表、override、报告、基线（基线只读）
-tools/                                                      # i18n 相关脚本
-AGENTS.md                                                   # 仅在明确要求时
+Eastern_Sun_Resurrected.mpq/data/local/lng/strings/*.json                       # 仅 zhCN 字段的值；可新增带 namespace:Key 的插件覆盖条目
+Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/*.json                       # 仅文本字段的 @Key / @d2r:Key 引用
+Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/controller/*.json            # 同上
+Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/esr-wiki-overlay/*.json      # 插件布局覆盖，仅文本字段
+i18n/                                                                           # 术语表、override、报告、基线（基线只读）
+tools/                                                                          # i18n 相关脚本
+d2rloader/plugins/esr-wiki-overlay/locales/zhCN/ui-strings.txt                  # 仅简中文本值
+AGENTS.md                                                                       # 仅在明确要求时
 ```
 
 严禁修改（保持与上游一致）：
 
 ```text
-Eastern_Sun_Resurrected.mpq/data/local/lng/strings/ 之外的任何 mpq 内容
-Eastern_Sun_Resurrected.mpq/data/global/、data/hd/ 等
+上述以外的任何 Eastern_Sun_Resurrected.mpq 内容（data/hd/、data/global/excel/ 等）
+Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/ 下除文本字段以外的任何字段
 docs/、LootFilters/、patchnotes/、.github/、d2rloader-install/
-d2rloader/                                                  # 见第 3 节例外
+d2rloader/ 除第 3 节例外外的任何内容
 README.md 等根目录文件（除本文件）
 ```
 
 `i18n/official/` 是官方只读快照，禁止编辑；D2R 升级时新建 build 目录，不覆盖旧目录。
 
-## 3. 插件文本的例外
+## 3. 插件文本与 UI 布局的例外
 
-后续可能纳入 `d2rloader/plugins/esr-wiki-overlay` 等**插件内置文本**的简中修正。
+### 3.1 插件文本
 
-- 仅在用户明确指示时执行，且只改文本资源（如插件 `strings.json`、`lang/` 下的简中条目）。
-- 不改插件 C++/构建脚本/加载逻辑，不改 `d2rloader/` 其他内容。
-- 插件文本覆盖机制已验证：游戏优先查 `d2r:<Key>`（即本模组 `strings/*.json`），再回退插件内置文本。因此能用游戏字符串表覆盖的，优先写入既有 `strings/*.json`，不新建文件名（D2R 只加载固定文件名）。
+- 仅在用户明确指示时执行，且只改文本资源（`d2rloader/plugins/esr-wiki-overlay/locales/zhCN/ui-strings.txt`）。
+- 只改简中文本值，不改键名、其他语言、插件 C++、构建脚本与加载逻辑。
+- 插件文本覆盖机制：游戏优先查 `d2r:<Key>`（本模组 `strings/*.json`），再回退插件内置文本。能用字符串表覆盖的，优先写入既有 `strings/*.json`，不新建 `strings/d2rloader/` 目录（D2R 只加载固定文件名）。
+- 插件命名空间文本用完整 Key 覆盖，例如 `celestialrayone.transfer-to-stash:TransferButtonTooltip`；这类覆盖条目不需要 `id`。
+
+### 3.2 UI 布局文本引用
+
+- 布局文件只允许改文本字段：`text`、`textString`、`buttonLegendString`、`tooltipString`、`textStrings`、`hint.text`。
+- 不得改坐标、尺寸、动画、导航、消息名、脚本逻辑、资源路径。
+- 布局文本不得硬编码中文；必须通过 `@Key`（模组字符串）或 `@d2r:Key`（原生/模组字符串）引用。
+- 插件布局中的引用必须是完整命名空间引用，如 `@d2r:CubeRecipes`；不得写未限定的 `@CubeRecipes`。
+- 允许在 `Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/esr-wiki-overlay/` 新增覆盖插件内嵌布局的文件；仅改文本字段，其余字段与插件版本保持一致。
+- 允许在 `ui.json` 新增文本条目，必须提供唯一 `id`、`Key`、`enUS`、`zhCN`；新增 `id` 前扫描全库占用，避免与上游冲突。
 
 ## 4. 上游同步
 
 - 定期 `git fetch upstream 3.4`，对比 `upstream/3.4` 与当前分支。
 - 上游改动了本分支也改过的文件时，**必须拉取并解决冲突**，不得丢弃上游改动。
 - 冲突处理原则：非 `zhCN` 字段、`Key`、`id`、结构一律取上游；`zhCN` 取本分支译文；若上游同时改了 `enUS`，按新 `enUS` 重新核对译文与占位符。
+- 布局文件合并：坐标、尺寸、动画、导航、消息名等非文本字段取上游；文本字段保留本分支引用。
+- 插件布局覆盖文件合并：与插件新版 `kCubeButtonLayout` 对比，非文本字段取插件新版，仅保留 `tooltipString` 的 `@d2r:Key` 引用。
+- 插件命名空间 Key 覆盖：插件升级后确认仍定义该 Key，否则覆盖会静默失效。
+- 上游同步后必须检查：布局文本引用是否仍存在、`ui.json` 新增 `id` 是否与上游冲突、21 个 JSON 可解析、`i18n_check.py` 与 `i18n_terms.py` 通过。
 - 禁止 `git push --force` 覆盖他人提交；禁止改写已推送历史。
 - 推送目标为 `origin`（复刻仓库）。上游仓库无写权限。
 
@@ -133,6 +151,9 @@ fix(i18n): 统一掉宝率与金币获取量等 P3 属性短语
 - 修改任何非 `zhCN` 文本、其他语言、`Key`、`id`。
 - 修改 `docs/`、`LootFilters/`、`d2rloader/`（第 3 节例外除外）、`patchnotes/`。
 - 在文本层修补游戏引擎逻辑缺陷（如 tooltip 分隔符），应报告并记录，不改文本绕过。
+- 修改布局文件除文本字段以外的任何字段，或硬编码中文。
+- 在 `strings/` 下新建 D2R 不会加载的字符串文件名。
+- 修改插件 C++、构建脚本、加载逻辑。
 - 掩盖校验错误：删除检查项、放宽规则、批量加 override 而无逐条理由。
 - 使用游戏内文件作为编辑目标；游戏目录只读。
 - 提交探针、临时脚本、截图、`G:\tmp` 内容。
