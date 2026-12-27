@@ -75,3 +75,4 @@ monsters.json,mongraveling,死亡时的寒冷减益,死亡时的冰霜减益
 monsters.json,moncarrionrat,高击碎率和暴击几率,高粉碎打击率和暴击几率
 monsters.json,moncleavecrush,范围攻击 • 高击溃几率与伤害,范围攻击 • 高粉碎打击几率与伤害
 monsters.json,crushdeadlypierce,致命暴击 • 高压碎性打击与穿透概率,致命暴击 • 高粉碎打击与穿透几率
+item-modifiers.json,UsePotionOfLife,右键点击永久添加 20 点到生命,右键点击永久添加 20 点到生命值

@@ -1,5 +1,4 @@
 ﻿key,kind,files,detail
 UnknownLeaderboardName,conflict,"commands.json,ui.json",commands.json: ；ui.json: 未知
-UsePotionOfLife,conflict,"item-modifiers.json,ui.json",item-modifiers.json: 右键点击永久添加 20 点到生命；ui.json: 右键点击永久添加 20 点到生命值
 Strengthening,conflict,"item-nameaffixes.json,ui.json",item-nameaffixes.json: 强化；ui.json: 增强中
 Quality,conflict,"item-nameaffixes.json,ui.json",item-nameaffixes.json: 品质；ui.json: 质量
