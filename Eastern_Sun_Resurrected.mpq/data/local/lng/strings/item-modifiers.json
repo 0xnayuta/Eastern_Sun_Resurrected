@@ -25638,7 +25638,7 @@
     {
         "id": 251781,
         "Key": "MaterialDowngrade_02a",
-        "enUS": "Ancient Scroll 3",
+        "enUS": "Ancient Scroll 1",
         "zhTW": "古代卷軸 1",
         "deDE": "Alte Schriftrolle 1",
         "esES": "Pergamino antiguo 1",
@@ -25650,12 +25650,12 @@
         "jaJP": "古代のスクロール 1",
         "ptBR": "Pergaminho antigo 1",
         "ruRU": "Древний свиток 1",
-        "zhCN": "古代卷轴 3"
+        "zhCN": "古代卷轴 1"
     },
     {
         "id": 251782,
         "Key": "MaterialDowngrade_02l",
-        "enUS": "(Shi -> Tir)\nAncient Decal",
+        "enUS": "(I -> El)\nAncient Decal",
         "zhTW": "古老的貼花 (I -> El)",
         "deDE": "Uraltes Emblem (I -> El)",
         "esES": "Calcomanía Antigua (I -> El)",
@@ -25667,12 +25667,12 @@
         "jaJP": "古代のデカール (I -> El)",
         "ptBR": "Decal Antigo (I -> El)",
         "ruRU": "Древняя декаль (I -> El)",
-        "zhCN": "（Shi -> Tir）\n古老的贴花"
+        "zhCN": "（い → 1# El 艾尔符文）\n古老的贴花"
     },
     {
         "id": 251783,
         "Key": "MaterialDowngrade_03a",
-        "enUS": "Ancient Scroll 4",
+        "enUS": "Ancient Scroll 2",
         "zhTW": "古代卷軸 2",
         "deDE": "Alte Schriftrolle 2",
         "esES": "Pergamino antiguo 2",
@@ -25684,12 +25684,12 @@
         "jaJP": "古代のスクロール 2",
         "ptBR": "Pergaminho antigo 2",
         "ruRU": "Древний свиток 2",
-        "zhCN": "古代卷轴 4"
+        "zhCN": "古代卷轴 2"
     },
     {
         "id": 251784,
         "Key": "MaterialDowngrade_03l",
-        "enUS": "(Ka -> Nef)\nAncient Decal",
+        "enUS": "(U -> Eld)\nAncient Decal",
         "zhTW": "古老的貼花 (U -> Eld)",
         "deDE": "Uraltes Emblem (U -> Eld)",
         "esES": "Calcomanía Antigua (U -> Eld)",
@@ -25701,12 +25701,12 @@
         "jaJP": "古代のデカール (U -> Eld)",
         "ptBR": "Decal Antigo (U -> Eld)",
         "ruRU": "Древняя декаль (U -> Eld)",
-        "zhCN": "（Ka -> Nef）\n古老的贴花"
+        "zhCN": "（う → 2# Eld 艾德符文）\n古老的贴花"
     },
     {
         "id": 251785,
         "Key": "MaterialDowngrade_04a",
-        "enUS": "Ancient Scroll 5",
+        "enUS": "Ancient Scroll 3",
         "zhTW": "古代卷軸 3",
         "deDE": "Alte Schriftrolle 3",
         "esES": "Pergamino antiguo 3",
@@ -25718,12 +25718,12 @@
         "jaJP": "古代のスクロール 3",
         "ptBR": "Pergaminho antigo 3",
         "ruRU": "Древний свиток 3",
-        "zhCN": "古代卷轴 5"
+        "zhCN": "古代卷轴 3"
     },
     {
         "id": 251786,
         "Key": "MaterialDowngrade_04l",
-        "enUS": "(N -> Eth)\nAncient Decal",
+        "enUS": "(Shi -> Tir)\nAncient Decal",
         "zhTW": "古老的貼花 (Shi -> Tir)",
         "deDE": "Uraltes Emblem (Shi -> Tir)",
         "esES": "Calcomanía Antigua (Shi -> Tir)",
@@ -25735,12 +25735,12 @@
         "jaJP": "古代のデカール (Shi -> Tir)",
         "ptBR": "Decal Antigo (Shi -> Tir)",
         "ruRU": "Древняя декаль (Shi -> Tir)",
-        "zhCN": "（N -> Eth）\n古老的贴花"
+        "zhCN": "（し → 3# Tir 提尔符文）\n古老的贴花"
     },
     {
         "id": 251787,
         "Key": "MaterialDowngrade_05a",
-        "enUS": "Ancient Scroll 6",
+        "enUS": "Ancient Scroll 4",
         "zhTW": "古代卷軸 4",
         "deDE": "Alte Schriftrolle 4",
         "esES": "Pergamino antiguo 4",
@@ -25752,12 +25752,12 @@
         "jaJP": "古代のスクロール 4",
         "ptBR": "Pergaminho antigo 4",
         "ruRU": "Древний свиток 4",
-        "zhCN": "古代卷轴 6"
+        "zhCN": "古代卷轴 4"
     },
     {
         "id": 251788,
         "Key": "MaterialDowngrade_05l",
-        "enUS": "(Ku -> Ith)\nAncient Decal",
+        "enUS": "(Ka -> Nef)\nAncient Decal",
         "zhTW": "古老的貼花 (Ka -> Nef)",
         "deDE": "Uraltes Emblem (Ka -> Nef)",
         "esES": "Calcomanía Antigua (Ka -> Nef)",
@@ -25769,12 +25769,12 @@
         "jaJP": "古代のデカール (Ka -> Nef)",
         "ptBR": "Decal Antigo (Ka -> Nef)",
         "ruRU": "Древняя декаль (Ka -> Nef)",
-        "zhCN": "（Ku -> Ith）\n古老的贴花"
+        "zhCN": "（か → 4# Nef 奈夫符文）\n古老的贴花"
     },
     {
         "id": 251789,
         "Key": "MaterialDowngrade_06a",
-        "enUS": "Ancient Scroll 7",
+        "enUS": "Ancient Scroll 5",
         "zhTW": "古代卷軸 5",
         "deDE": "Alte Schriftrolle 5",
         "esES": "Pergamino antiguo 5",
@@ -25786,12 +25786,12 @@
         "jaJP": "古代のスクロール 5",
         "ptBR": "Pergaminho antigo 5",
         "ruRU": "Древний свиток 5",
-        "zhCN": "古代卷轴 7"
+        "zhCN": "古代卷轴 5"
     },
     {
         "id": 251790,
         "Key": "MaterialDowngrade_06l",
-        "enUS": "(Yo -> Tal)\nAncient Decal",
+        "enUS": "(N -> Eth)\nAncient Decal",
         "zhTW": "古老的貼花 (N -> Eth)",
         "deDE": "Uraltes Emblem (N -> Eth)",
         "esES": "Calcomanía Antigua (N -> Eth)",
@@ -25803,12 +25803,12 @@
         "jaJP": "古代のデカール (N -> Eth)",
         "ptBR": "Decal Antigo (N -> Eth)",
         "ruRU": "Древняя декаль (N -> Eth)",
-        "zhCN": "（Yo -> Tal）\n古老的贴花"
+        "zhCN": "（ん → 5# Eth 艾斯符文）\n古老的贴花"
     },
     {
         "id": 251791,
         "Key": "MaterialDowngrade_07a",
-        "enUS": "Ancient Scroll 8",
+        "enUS": "Ancient Scroll 6",
         "zhTW": "古代卷軸 6",
         "deDE": "Alte Schriftrolle 6",
         "esES": "Pergamino antiguo 6",
@@ -25820,12 +25820,12 @@
         "jaJP": "古代のスクロール 6",
         "ptBR": "Pergaminho antigo 6",
         "ruRU": "Древний свиток 6",
-        "zhCN": "古代卷轴 8"
+        "zhCN": "古代卷轴 6"
     },
     {
         "id": 251792,
         "Key": "MaterialDowngrade_07l",
-        "enUS": "(Ki -> Ral)\nAncient Decal",
+        "enUS": "(Ku -> Ith)\nAncient Decal",
         "zhTW": "古老的貼花 (Ku -> Ith)",
         "deDE": "Uraltes Emblem (Ku -> Ith)",
         "esES": "Calcomanía Antigua (Ku -> Ith)",
@@ -25837,12 +25837,12 @@
         "jaJP": "古代のデカール (Ku -> Ith)",
         "ptBR": "Decal Antigo (Ku -> Ith)",
         "ruRU": "Древняя декаль (Ku -> Ith)",
-        "zhCN": "（Ki -> Ral）\n古老的贴花"
+        "zhCN": "（く → 6# Ith 伊司符文）\n古老的贴花"
     },
     {
         "id": 251793,
         "Key": "MaterialDowngrade_08a",
-        "enUS": "Ancient Scroll 9",
+        "enUS": "Ancient Scroll 7",
         "zhTW": "古代卷軸 7",
         "deDE": "Alte Schriftrolle 7",
         "esES": "Pergamino antiguo 7",
@@ -25854,12 +25854,12 @@
         "jaJP": "古代のスクロール 7",
         "ptBR": "Pergaminho antigo 7",
         "ruRU": "Древний свиток 7",
-        "zhCN": "古代卷轴 9"
+        "zhCN": "古代卷轴 7"
     },
     {
         "id": 251794,
         "Key": "MaterialDowngrade_08l",
-        "enUS": "(Ri -> Ort)\nAncient Decal",
+        "enUS": "(Yo -> Tal)\nAncient Decal",
         "zhTW": "古老的貼花 (Yo -> Tal)",
         "deDE": "Uraltes Emblem (Yo -> Tal)",
         "esES": "Calcomanía Antigua (Yo -> Tal)",
@@ -25871,12 +25871,12 @@
         "jaJP": "古代のデカール (Yo -> Tal)",
         "ptBR": "Decal Antigo (Yo -> Tal)",
         "ruRU": "Древняя декаль (Yo -> Tal)",
-        "zhCN": "（Ri -> Ort）\n古老的贴花"
+        "zhCN": "（よ → 7# Tal 塔尔符文）\n古老的贴花"
     },
     {
         "id": 251795,
         "Key": "MaterialDowngrade_09a",
-        "enUS": "Ancient Scroll 10",
+        "enUS": "Ancient Scroll 8",
         "zhTW": "古代卷軸 8",
         "deDE": "Alte Schriftrolle 8",
         "esES": "Pergamino antiguo 8",
@@ -25888,12 +25888,12 @@
         "jaJP": "古代のスクロール 8",
         "ptBR": "Pergaminho antigo 8",
         "ruRU": "Древний свиток 8",
-        "zhCN": "古代卷轴 10"
+        "zhCN": "古代卷轴 8"
     },
     {
         "id": 251796,
         "Key": "MaterialDowngrade_09l",
-        "enUS": "(Mi -> Thul)\nAncient Decal",
+        "enUS": "(Ki -> Ral)\nAncient Decal",
         "zhTW": "古老的貼花 (Ki -> Ral)",
         "deDE": "Uraltes Emblem (Ki -> Ral)",
         "esES": "Calcomanía Antigua (Ki -> Ral)",
@@ -25905,12 +25905,12 @@
         "jaJP": "古代のデカール (Ki -> Ral)",
         "ptBR": "Decal Antigo (Ki -> Ral)",
         "ruRU": "Древняя декаль (Ki -> Ral)",
-        "zhCN": "（Mi -> Thul）\n古老的贴花"
+        "zhCN": "（き → 8# Ral 拉尔符文）\n古老的贴花"
     },
     {
         "id": 251797,
         "Key": "MaterialDowngrade_10a",
-        "enUS": "Ancient Scroll 11",
+        "enUS": "Ancient Scroll 9",
         "zhTW": "古代卷軸 9",
         "deDE": "Alte Schriftrolle 9",
         "esES": "Pergamino antiguo 9",
@@ -25922,12 +25922,12 @@
         "jaJP": "古代のスクロール 9",
         "ptBR": "Pergaminho antigo 9",
         "ruRU": "Древний свиток 9",
-        "zhCN": "古代卷轴 11"
+        "zhCN": "古代卷轴 9"
     },
     {
         "id": 251798,
         "Key": "MaterialDowngrade_10l",
-        "enUS": "(Ya -> Amn)\nAncient Decal",
+        "enUS": "(Ri -> Ort)\nAncient Decal",
         "zhTW": "古老的貼花 (Ri -> Ort)",
         "deDE": "Uraltes Emblem (Ri -> Ort)",
         "esES": "Calcomanía Antigua (Ri -> Ort)",
@@ -25939,12 +25939,12 @@
         "jaJP": "古代のデカール (Ri -> Ort)",
         "ptBR": "Decal Antigo (Ri -> Ort)",
         "ruRU": "Древняя декаль (Ri -> Ort)",
-        "zhCN": "（Ya -> Amn）\n古老的贴花"
+        "zhCN": "（り → 9# Ort 欧特符文）\n古老的贴花"
     },
     {
         "id": 251799,
         "Key": "MaterialDowngrade_11a",
-        "enUS": "Ancient Scroll 12",
+        "enUS": "Ancient Scroll 10",
         "zhTW": "古代卷軸 10",
         "deDE": "Alte Schriftrolle 10",
         "esES": "Pergamino antiguo 10",
@@ -25956,12 +25956,12 @@
         "jaJP": "古代のスクロール 10",
         "ptBR": "Pergaminho antigo 10",
         "ruRU": "Древний свиток 10",
-        "zhCN": "古代卷轴 12"
+        "zhCN": "古代卷轴 10"
     },
     {
         "id": 251800,
         "Key": "MaterialDowngrade_11l",
-        "enUS": "(A -> Sol)\nAncient Decal",
+        "enUS": "(Mi -> Thul)\nAncient Decal",
         "zhTW": "古老的貼花 (Mi -> Thul)",
         "deDE": "Uraltes Emblem (Mi -> Thul)",
         "esES": "Calcomanía Antigua (Mi -> Thul)",
@@ -25973,12 +25973,12 @@
         "jaJP": "古代のデカール (Mi -> Thul)",
         "ptBR": "Decal Antigo (Mi -> Thul)",
         "ruRU": "Древняя декаль (Mi -> Thul)",
-        "zhCN": "（A -> Sol）\n古老的贴花"
+        "zhCN": "（み → 10# Thul 图尔符文）\n古老的贴花"
     },
     {
         "id": 251801,
         "Key": "MaterialDowngrade_12a",
-        "enUS": "Ancient Scroll 13",
+        "enUS": "Ancient Scroll 11",
         "zhTW": "古代卷軸 11",
         "deDE": "Alte Schriftrolle 11",
         "esES": "Pergamino antiguo 11",
@@ -25990,12 +25990,12 @@
         "jaJP": "古代のスクロール 11",
         "ptBR": "Pergaminho antigo 11",
         "ruRU": "Древний свиток 11",
-        "zhCN": "古代卷轴 13"
+        "zhCN": "古代卷轴 11"
     },
     {
         "id": 251802,
         "Key": "MaterialDowngrade_12l",
-        "enUS": "(Tsu -> Shael)\nAncient Decal",
+        "enUS": "(Ya -> Amn)\nAncient Decal",
         "zhTW": "古老的貼花 (Ya -> Amn)",
         "deDE": "Uraltes Emblem (Ya -> Amn)",
         "esES": "Calcomanía Antigua (Ya -> Amn)",
@@ -26007,12 +26007,12 @@
         "jaJP": "古代のデカール (Ya -> Amn)",
         "ptBR": "Decal Antigo (Ya -> Amn)",
         "ruRU": "Древняя декаль (Ya -> Amn)",
-        "zhCN": "（Tsu -> Shael）\n古老的贴花"
+        "zhCN": "（や → 11# Amn 安姆符文）\n古老的贴花"
     },
     {
         "id": 251803,
         "Key": "MaterialDowngrade_13a",
-        "enUS": "Ancient Scroll 14",
+        "enUS": "Ancient Scroll 12",
         "zhTW": "古代卷軸 12",
         "deDE": "Alte Schriftrolle 12",
         "esES": "Pergamino antiguo 12",
@@ -26024,12 +26024,12 @@
         "jaJP": "古代のスクロール 12",
         "ptBR": "Pergaminho antigo 12",
         "ruRU": "Древний свиток 12",
-        "zhCN": "古代卷轴 14"
+        "zhCN": "古代卷轴 12"
     },
     {
         "id": 251804,
         "Key": "MaterialDowngrade_13l",
-        "enUS": "(Chi -> Dol)\nAncient Decal",
+        "enUS": "(A -> Sol)\nAncient Decal",
         "zhTW": "古老的貼花 (A -> Sol)",
         "deDE": "Uraltes Emblem (A -> Sol)",
         "esES": "Calcomanía Antigua (A -> Sol)",
@@ -26041,12 +26041,12 @@
         "jaJP": "古代のデカール (A -> Sol)",
         "ptBR": "Decal Antigo (A -> Sol)",
         "ruRU": "Древняя декаль (A -> Sol)",
-        "zhCN": "（Chi -> Dol）\n古老的贴花"
+        "zhCN": "（あ → 12# Sol 索尔符文）\n古老的贴花"
     },
     {
         "id": 251805,
         "Key": "MaterialDowngrade_14a",
-        "enUS": "Ancient Scroll 15",
+        "enUS": "Ancient Scroll 13",
         "zhTW": "古代卷軸 13",
         "deDE": "Alte Schriftrolle 13",
         "esES": "Pergamino antiguo 13",
@@ -26058,12 +26058,12 @@
         "jaJP": "古代のスクロール 13",
         "ptBR": "Pergaminho antigo 13",
         "ruRU": "Древний свиток 13",
-        "zhCN": "古代卷轴 15"
+        "zhCN": "古代卷轴 13"
     },
     {
         "id": 251806,
         "Key": "MaterialDowngrade_14l",
-        "enUS": "(Sa -> Hel)\nAncient Decal",
+        "enUS": "(Tsu -> Shael)\nAncient Decal",
         "zhTW": "古老的貼花 (Tsu -> Shael)",
         "deDE": "Uraltes Emblem (Tsu -> Shael)",
         "esES": "Calcomanía Antigua (Tsu -> Shael)",
@@ -26075,12 +26075,12 @@
         "jaJP": "古代のデカール (Tsu -> Shael)",
         "ptBR": "Decal Antigo (Tsu -> Shael)",
         "ruRU": "Древняя декаль (Tsu -> Shael)",
-        "zhCN": "（Sa -> Hel）\n古老的贴花"
+        "zhCN": "（つ → 13# Shael 沙伊符文）\n古老的贴花"
     },
     {
         "id": 251807,
         "Key": "MaterialDowngrade_15a",
-        "enUS": "Ancient Scroll 16",
+        "enUS": "Ancient Scroll 14",
         "zhTW": "古代卷軸 14",
         "deDE": "Alte Schriftrolle 14",
         "esES": "Pergamino antiguo 14",
@@ -26092,12 +26092,12 @@
         "jaJP": "古代のスクロール 14",
         "ptBR": "Pergaminho antigo 14",
         "ruRU": "Древний свиток 14",
-        "zhCN": "古代卷轴 16"
+        "zhCN": "古代卷轴 14"
     },
     {
         "id": 251808,
         "Key": "MaterialDowngrade_15l",
-        "enUS": "(Yu -> Io)\nAncient Decal",
+        "enUS": "(Chi -> Dol)\nAncient Decal",
         "zhTW": "古老的貼花 (Chi -> Dol)",
         "deDE": "Uraltes Emblem (Chi -> Dol)",
         "esES": "Calcomanía Antigua (Chi -> Dol)",
@@ -26109,12 +26109,12 @@
         "jaJP": "古代のデカール (Chi -> Dol)",
         "ptBR": "Decal Antigo (Chi -> Dol)",
         "ruRU": "Древняя декаль (Chi -> Dol)",
-        "zhCN": "（Yu -> Io）\n古老的贴花"
+        "zhCN": "（ち → 14# Dol 多尔符文）\n古老的贴花"
     },
     {
         "id": 251809,
         "Key": "MaterialDowngrade_16a",
-        "enUS": "Ancient Scroll 17",
+        "enUS": "Ancient Scroll 15",
         "zhTW": "古代卷軸 15",
         "deDE": "Alte Schriftrolle 15",
         "esES": "Pergamino antiguo 15",
@@ -26126,12 +26126,12 @@
         "jaJP": "古代のスクロール 15",
         "ptBR": "Pergaminho antigo 15",
         "ruRU": "Древний свиток 15",
-        "zhCN": "古代卷轴 17"
+        "zhCN": "古代卷轴 15"
     },
     {
         "id": 251810,
         "Key": "MaterialDowngrade_16l",
-        "enUS": "(Ke -> Lum)\nAncient Decal",
+        "enUS": "(Sa -> Hel)\nAncient Decal",
         "zhTW": "古老的貼花 (Sa -> Hel)",
         "deDE": "Uraltes Emblem (Sa -> Hel)",
         "esES": "Calcomanía Antigua (Sa -> Hel)",
@@ -26143,12 +26143,12 @@
         "jaJP": "古代のデカール (Sa -> Hel)",
         "ptBR": "Decal Antigo (Sa -> Hel)",
         "ruRU": "Древняя декаль (Sa -> Hel)",
-        "zhCN": "（Ke -> Lum）\n古老的贴花"
+        "zhCN": "（さ → 15# Hel 海尔符文）\n古老的贴花"
     },
     {
         "id": 251811,
         "Key": "MaterialDowngrade_17a",
-        "enUS": "Ancient Scroll 18",
+        "enUS": "Ancient Scroll 16",
         "zhTW": "古代卷軸 16",
         "deDE": "Alte Schriftrolle 16",
         "esES": "Pergamino antiguo 16",
@@ -26160,12 +26160,12 @@
         "jaJP": "古代のスクロール 16",
         "ptBR": "Pergaminho antigo 16",
         "ruRU": "Древний свиток 16",
-        "zhCN": "古代卷轴 18"
+        "zhCN": "古代卷轴 16"
     },
     {
         "id": 251812,
         "Key": "MaterialDowngrade_17l",
-        "enUS": "(E -> Ko)\nAncient Decal",
+        "enUS": "(Yu -> Io)\nAncient Decal",
         "zhTW": "古老的貼花 (Yu -> Io)",
         "deDE": "Uraltes Emblem (Yu -> Io)",
         "esES": "Calcomanía Antigua (Yu -> Io)",
@@ -26177,12 +26177,12 @@
         "jaJP": "古代のデカール (Yu -> Io)",
         "ptBR": "Decal Antigo (Yu -> Io)",
         "ruRU": "Древняя декаль (Yu -> Io)",
-        "zhCN": "（E -> Ko）\n古老的贴花"
+        "zhCN": "（ゆ → 16# Io 艾欧符文）\n古老的贴花"
     },
     {
         "id": 251813,
         "Key": "MaterialDowngrade_18a",
-        "enUS": "Ancient Scroll 19",
+        "enUS": "Ancient Scroll 17",
         "zhTW": "古代卷軸 17",
         "deDE": "Alte Schriftrolle 17",
         "esES": "Pergamino antiguo 17",
@@ -26194,12 +26194,12 @@
         "jaJP": "古代のスクロール 17",
         "ptBR": "Pergaminho antigo 17",
         "ruRU": "Древний свиток 17",
-        "zhCN": "古代卷轴 19"
+        "zhCN": "古代卷轴 17"
     },
     {
         "id": 251814,
         "Key": "MaterialDowngrade_18l",
-        "enUS": "(Ko -> Fal)\nAncient Decal",
+        "enUS": "(Ke -> Lum)\nAncient Decal",
         "zhTW": "古老的貼花 (Ke -> Lum)",
         "deDE": "Uraltes Emblem (Ke -> Lum)",
         "esES": "Calcomanía Antigua (Ke -> Lum)",
@@ -26211,12 +26211,12 @@
         "jaJP": "古代のデカール (Ke -> Lum)",
         "ptBR": "Decal Antigo (Ke -> Lum)",
         "ruRU": "Древняя декаль (Ke -> Lum)",
-        "zhCN": "（Ko -> Fal）\n古老的贴花"
+        "zhCN": "（け → 17# Lum 卢姆符文）\n古老的贴花"
     },
     {
         "id": 251815,
         "Key": "MaterialDowngrade_19a",
-        "enUS": "Ancient Scroll 20",
+        "enUS": "Ancient Scroll 18",
         "zhTW": "古代卷軸 18",
         "deDE": "Alte Schriftrolle 18",
         "esES": "Pergamino antiguo 18",
@@ -26228,12 +26228,12 @@
         "jaJP": "古代のスクロール 18",
         "ptBR": "Pergaminho antigo 18",
         "ruRU": "Древний свиток 18",
-        "zhCN": "古代卷轴 20"
+        "zhCN": "古代卷轴 18"
     },
     {
         "id": 251816,
         "Key": "MaterialDowngrade_19l",
-        "enUS": "(Ra -> Lem)\nAncient Decal",
+        "enUS": "(E -> Ko)\nAncient Decal",
         "zhTW": "古老的貼花 (E -> Ko)",
         "deDE": "Uraltes Emblem (E -> Ko)",
         "esES": "Calcomanía Antigua (E -> Ko)",
@@ -26245,12 +26245,12 @@
         "jaJP": "古代のデカール (E -> Ko)",
         "ptBR": "Decal Antigo (E -> Ko)",
         "ruRU": "Древняя декаль (E -> Ko)",
-        "zhCN": "（Ra -> Lem）\n古老的贴花"
+        "zhCN": "（え → 18# Ko 科符文）\n古老的贴花"
     },
     {
         "id": 251817,
         "Key": "MaterialDowngrade_20a",
-        "enUS": "Ancient Scroll 21",
+        "enUS": "Ancient Scroll 19",
         "zhTW": "古代卷軸 19",
         "deDE": "Alte Schriftrolle 19",
         "esES": "Pergamino antiguo 19",
@@ -26262,12 +26262,12 @@
         "jaJP": "古代のスクロール 19",
         "ptBR": "Pergaminho antigo 19",
         "ruRU": "Древний свиток 19",
-        "zhCN": "古代卷轴 21"
+        "zhCN": "古代卷轴 19"
     },
     {
         "id": 251818,
         "Key": "MaterialDowngrade_20l",
-        "enUS": "(Ho -> Pul)\nAncient Decal",
+        "enUS": "(Ko -> Fal)\nAncient Decal",
         "zhTW": "古老的貼花 (Ko -> Fal)",
         "deDE": "Uraltes Emblem (Ko -> Fal)",
         "esES": "Calcomanía Antigua (Ko -> Fal)",
@@ -26279,12 +26279,12 @@
         "jaJP": "古代のデカール (Ko -> Fal)",
         "ptBR": "Decal Antigo (Ko -> Fal)",
         "ruRU": "Древняя декаль (Ko -> Fal)",
-        "zhCN": "（Ho -> Pul）\n古老的贴花"
+        "zhCN": "（こ → 19# Fal 法尔符文）\n古老的贴花"
     },
     {
         "id": 251819,
         "Key": "MaterialDowngrade_21a",
-        "enUS": "Ancient Scroll 22",
+        "enUS": "Ancient Scroll 20",
         "zhTW": "古代卷軸 20",
         "deDE": "Alte Schriftrolle 20",
         "esES": "Pergamino antiguo 20",
@@ -26296,12 +26296,12 @@
         "jaJP": "古代のスクロール 20",
         "ptBR": "Pergaminho antigo 20",
         "ruRU": "Древний свиток 20",
-        "zhCN": "古代卷轴 22"
+        "zhCN": "古代卷轴 20"
     },
     {
         "id": 251820,
         "Key": "MaterialDowngrade_21l",
-        "enUS": "(Ru -> Um)\nAncient Decal",
+        "enUS": "(Ra -> Lem)\nAncient Decal",
         "zhTW": "古老的貼花 (Ra -> Lem)",
         "deDE": "Uraltes Emblem (Ra -> Lem)",
         "esES": "Calcomanía Antigua (Ra -> Lem)",
@@ -26313,12 +26313,12 @@
         "jaJP": "古代のデカール (Ra -> Lem)",
         "ptBR": "Decal Antigo (Ra -> Lem)",
         "ruRU": "Древняя декаль (Ra -> Lem)",
-        "zhCN": "（Ru -> Um）\n古老的贴花"
+        "zhCN": "（ら → 20# Lem 兰姆符文）\n古老的贴花"
     },
     {
         "id": 251821,
         "Key": "MaterialDowngrade_22a",
-        "enUS": "Ancient Scroll 23",
+        "enUS": "Ancient Scroll 21",
         "zhTW": "古代卷軸 21",
         "deDE": "Alte Schriftrolle 21",
         "esES": "Pergamino antiguo 21",
@@ -26330,12 +26330,12 @@
         "jaJP": "古代のスクロール 21",
         "ptBR": "Pergaminho antigo 21",
         "ruRU": "Древний свиток 21",
-        "zhCN": "古代卷轴 23"
+        "zhCN": "古代卷轴 21"
     },
     {
         "id": 251822,
         "Key": "MaterialDowngrade_22l",
-        "enUS": "(To -> Mal)\nAncient Decal",
+        "enUS": "(Ho -> Pul)\nAncient Decal",
         "zhTW": "古老的貼花 (Ho -> Pul)",
         "deDE": "Uraltes Emblem (Ho -> Pul)",
         "esES": "Calcomanía Antigua (Ho -> Pul)",
@@ -26347,12 +26347,12 @@
         "jaJP": "古代のデカール (Ho -> Pul)",
         "ptBR": "Decal Antigo (Ho -> Pul)",
         "ruRU": "Древняя декаль (Ho -> Pul)",
-        "zhCN": "（To -> Mal）\n古老的贴花"
+        "zhCN": "（ほ → 21# Pul 普尔符文）\n古老的贴花"
     },
     {
         "id": 251823,
         "Key": "MaterialDowngrade_23a",
-        "enUS": "Ancient Scroll 24",
+        "enUS": "Ancient Scroll 22",
         "zhTW": "古代卷軸 22",
         "deDE": "Alte Schriftrolle 22",
         "esES": "Pergamino antiguo 22",
@@ -26364,12 +26364,12 @@
         "jaJP": "古代のスクロール 22",
         "ptBR": "Pergaminho antigo 22",
         "ruRU": "Древний свиток 22",
-        "zhCN": "古代卷轴 24"
+        "zhCN": "古代卷轴 22"
     },
     {
         "id": 251824,
         "Key": "MaterialDowngrade_23l",
-        "enUS": "(Ha -> Ist)\nAncient Decal",
+        "enUS": "(Ru -> Um)\nAncient Decal",
         "zhTW": "古老的貼花 (Ru -> Um)",
         "deDE": "Uraltes Emblem (Ru -> Um)",
         "esES": "Calcomanía Antigua (Ru -> Um)",
@@ -26381,12 +26381,12 @@
         "jaJP": "古代のデカール (Ru -> Um)",
         "ptBR": "Decal Antigo (Ru -> Um)",
         "ruRU": "Древняя декаль (Ru -> Um)",
-        "zhCN": "（Ha -> Ist）\n古老的贴花"
+        "zhCN": "（る → 22# Um 乌姆符文）\n古老的贴花"
     },
     {
         "id": 251825,
         "Key": "MaterialDowngrade_24a",
-        "enUS": "Ancient Scroll 25",
+        "enUS": "Ancient Scroll 23",
         "zhTW": "古代卷軸 23",
         "deDE": "Alte Schriftrolle 23",
         "esES": "Pergamino antiguo 23",
@@ -26398,12 +26398,12 @@
         "jaJP": "古代のスクロール 23",
         "ptBR": "Pergaminho antigo 23",
         "ruRU": "Древний свиток 23",
-        "zhCN": "古代卷轴 25"
+        "zhCN": "古代卷轴 23"
     },
     {
         "id": 251826,
         "Key": "MaterialDowngrade_24l",
-        "enUS": "(Ni -> Gul)\nAncient Decal",
+        "enUS": "(To -> Mal)\nAncient Decal",
         "zhTW": "古老的貼花 (To -> Mal)",
         "deDE": "Uraltes Emblem (To -> Mal)",
         "esES": "Calcomanía Antigua (To -> Mal)",
@@ -26415,12 +26415,12 @@
         "jaJP": "古代のデカール (To -> Mal)",
         "ptBR": "Decal Antigo (To -> Mal)",
         "ruRU": "Древняя декаль (To -> Mal)",
-        "zhCN": "（Ni -> Gul）\n古老的贴花"
+        "zhCN": "（と → 23# Mal 玛尔符文）\n古老的贴花"
     },
     {
         "id": 251827,
         "Key": "MaterialDowngrade_25a",
-        "enUS": "Ancient Scroll 26",
+        "enUS": "Ancient Scroll 24",
         "zhTW": "古代卷軸 24",
         "deDE": "Alte Schriftrolle 24",
         "esES": "Pergamino antiguo 24",
@@ -26432,12 +26432,12 @@
         "jaJP": "古代のスクロール 24",
         "ptBR": "Pergaminho antigo 24",
         "ruRU": "Древний свиток 24",
-        "zhCN": "古代卷轴 26"
+        "zhCN": "古代卷轴 24"
     },
     {
         "id": 251828,
         "Key": "MaterialDowngrade_25l",
-        "enUS": "(Fu -> Vex)\nAncient Decal",
+        "enUS": "(Ha -> Ist)\nAncient Decal",
         "zhTW": "古老的貼花 (Ha -> Ist)",
         "deDE": "Uraltes Emblem (Ha -> Ist)",
         "esES": "Calcomanía Antigua (Ha -> Ist)",
@@ -26449,12 +26449,12 @@
         "jaJP": "古代のデカール (Ha -> Ist)",
         "ptBR": "Decal Antigo (Ha -> Ist)",
         "ruRU": "Древняя декаль (Ha -> Ist)",
-        "zhCN": "（Fu -> Vex）\n古老的贴花"
+        "zhCN": "（は → 24# Ist 伊司特符文）\n古老的贴花"
     },
     {
         "id": 251829,
         "Key": "MaterialDowngrade_26a",
-        "enUS": "Ancient Scroll 27",
+        "enUS": "Ancient Scroll 25",
         "zhTW": "古代卷軸 25",
         "deDE": "Alte Schriftrolle 25",
         "esES": "Pergamino antiguo 25",
@@ -26466,12 +26466,12 @@
         "jaJP": "古代のスクロール 25",
         "ptBR": "Pergaminho antigo 25",
         "ruRU": "Древний свиток 25",
-        "zhCN": "古代卷轴 27"
+        "zhCN": "古代卷轴 25"
     },
     {
         "id": 251830,
         "Key": "MaterialDowngrade_26l",
-        "enUS": "(Hi -> Ohm)\nAncient Decal",
+        "enUS": "(Ni -> Gul)\nAncient Decal",
         "zhTW": "古老的貼花 (Ni -> Gul)",
         "deDE": "Uraltes Emblem (Ni -> Gul)",
         "esES": "Calcomanía Antigua (Ni -> Gul)",
@@ -26483,12 +26483,12 @@
         "jaJP": "古代のデカール (Ni -> Gul)",
         "ptBR": "Decal Antigo (Ni -> Gul)",
         "ruRU": "Древняя декаль (Ni -> Gul)",
-        "zhCN": "（Hi -> Ohm）\n古老的贴花"
+        "zhCN": "（に → 25# Gul 古尔符文）\n古老的贴花"
     },
     {
         "id": 251831,
         "Key": "MaterialDowngrade_27a",
-        "enUS": "Ancient Scroll 28",
+        "enUS": "Ancient Scroll 26",
         "zhTW": "古代卷軸 26",
         "deDE": "Alte Schriftrolle 26",
         "esES": "Pergamino antiguo 26",
@@ -26500,12 +26500,12 @@
         "jaJP": "古代のスクロール 26",
         "ptBR": "Pergaminho antigo 26",
         "ruRU": "Древний свиток 26",
-        "zhCN": "古代卷轴 28"
+        "zhCN": "古代卷轴 26"
     },
     {
         "id": 251832,
         "Key": "MaterialDowngrade_27l",
-        "enUS": "(No -> Lo)\nAncient Decal",
+        "enUS": "(Fu -> Vex)\nAncient Decal",
         "zhTW": "古老的貼花 (Fu -> Vex)",
         "deDE": "Uraltes Emblem (Fu -> Vex)",
         "esES": "Calcomanía Antigua (Fu -> Vex)",
@@ -26517,12 +26517,12 @@
         "jaJP": "古代のデカール (Fu -> Vex)",
         "ptBR": "Decal Antigo (Fu -> Vex)",
         "ruRU": "Древняя декаль (Fu -> Vex)",
-        "zhCN": "（No -> Lo）\n古老的贴花"
+        "zhCN": "（ふ → 26# Vex 伐克斯符文）\n古老的贴花"
     },
     {
         "id": 251833,
         "Key": "MaterialDowngrade_28a",
-        "enUS": "Ancient Scroll 29",
+        "enUS": "Ancient Scroll 27",
         "zhTW": "古代卷軸 27",
         "deDE": "Alte Schriftrolle 27",
         "esES": "Pergamino antiguo 27",
@@ -26534,12 +26534,12 @@
         "jaJP": "古代のスクロール 27",
         "ptBR": "Pergaminho antigo 27",
         "ruRU": "Древний свиток 27",
-        "zhCN": "古代卷轴 29"
+        "zhCN": "古代卷轴 27"
     },
     {
         "id": 251834,
         "Key": "MaterialDowngrade_28l",
-        "enUS": "(Ro -> Sur)\nAncient Decal",
+        "enUS": "(Hi -> Ohm)\nAncient Decal",
         "zhTW": "古老的貼花 (Hi -> Ohm)",
         "deDE": "Uraltes Emblem (Hi -> Ohm)",
         "esES": "Calcomanía Antigua (Hi -> Ohm)",
@@ -26551,12 +26551,12 @@
         "jaJP": "古代のデカール (Hi -> Ohm)",
         "ptBR": "Decal Antigo (Hi -> Ohm)",
         "ruRU": "Древняя декаль (Hi -> Ohm)",
-        "zhCN": "（Ro -> Sur）\n古老的贴花"
+        "zhCN": "（ひ → 27# Ohm 欧姆符文）\n古老的贴花"
     },
     {
         "id": 251835,
         "Key": "MaterialDowngrade_29a",
-        "enUS": "Ancient Scroll 30",
+        "enUS": "Ancient Scroll 28",
         "zhTW": "古代卷軸 28",
         "deDE": "Alte Schriftrolle 28",
         "esES": "Pergamino antiguo 28",
@@ -26568,12 +26568,12 @@
         "jaJP": "古代のスクロール 28",
         "ptBR": "Pergaminho antigo 28",
         "ruRU": "Древний свиток 28",
-        "zhCN": "古代卷轴 30"
+        "zhCN": "古代卷轴 28"
     },
     {
         "id": 251836,
         "Key": "MaterialDowngrade_29l",
-        "enUS": "(Mu -> Ber)\nAncient Decal",
+        "enUS": "(No -> Lo)\nAncient Decal",
         "zhTW": "古老的貼花 (No -> Lo)",
         "deDE": "Uraltes Emblem (No -> Lo)",
         "esES": "Calcomanía Antigua (No -> Lo)",
@@ -26585,12 +26585,12 @@
         "jaJP": "古代のデカール (No -> Lo)",
         "ptBR": "Decal Antigo (No -> Lo)",
         "ruRU": "Древняя декаль (No -> Lo)",
-        "zhCN": "（Mu -> Ber）\n古老的贴花"
+        "zhCN": "（の → 28# Lo 罗符文）\n古老的贴花"
     },
     {
         "id": 251837,
         "Key": "MaterialDowngrade_30a",
-        "enUS": "Ancient Scroll 31",
+        "enUS": "Ancient Scroll 29",
         "zhTW": "古代卷軸 29",
         "deDE": "Alte Schriftrolle 29",
         "esES": "Pergamino antiguo 29",
@@ -26602,12 +26602,12 @@
         "jaJP": "古代のスクロール 29",
         "ptBR": "Pergaminho antigo 29",
         "ruRU": "Древний свиток 29",
-        "zhCN": "古代卷轴 31"
+        "zhCN": "古代卷轴 29"
     },
     {
         "id": 251838,
         "Key": "MaterialDowngrade_30l",
-        "enUS": "(Re -> Jah)\nAncient Decal",
+        "enUS": "(Ro -> Sur)\nAncient Decal",
         "zhTW": "古老的貼花 (Ro -> Sur)",
         "deDE": "Uraltes Emblem (Ro -> Sur)",
         "esES": "Calcomanía Antigua (Ro -> Sur)",
@@ -26619,12 +26619,12 @@
         "jaJP": "古代のデカール (Ro -> Sur)",
         "ptBR": "Decal Antigo (Ro -> Sur)",
         "ruRU": "Древняя декаль (Ro -> Sur)",
-        "zhCN": "（Re -> Jah）\n古老的贴花"
+        "zhCN": "（ろ → 29# Sur 瑟符文）\n古老的贴花"
     },
     {
         "id": 251839,
         "Key": "MaterialDowngrade_31a",
-        "enUS": "Ancient Scroll 32",
+        "enUS": "Ancient Scroll 30",
         "zhTW": "古代卷軸 30",
         "deDE": "Alte Schriftrolle 30",
         "esES": "Pergamino antiguo 30",
@@ -26636,12 +26636,12 @@
         "jaJP": "古代のスクロール 30",
         "ptBR": "Pergaminho antigo 30",
         "ruRU": "Древний свиток 30",
-        "zhCN": "古代卷轴 32"
+        "zhCN": "古代卷轴 30"
     },
     {
         "id": 251840,
         "Key": "MaterialDowngrade_31l",
-        "enUS": "(He -> Cham)\nAncient Decal",
+        "enUS": "(Mu -> Ber)\nAncient Decal",
         "zhTW": "古老的貼花 (Mu -> Ber)",
         "deDE": "Uraltes Emblem (Mu -> Ber)",
         "esES": "Calcomanía Antigua (Mu -> Ber)",
@@ -26653,12 +26653,12 @@
         "jaJP": "古代のデカール (Mu -> Ber)",
         "ptBR": "Decal Antigo (Mu -> Ber)",
         "ruRU": "Древняя декаль (Mu -> Ber)",
-        "zhCN": "（He -> Cham）\n古老的贴花"
+        "zhCN": "（む → 30# Ber 贝符文）\n古老的贴花"
     },
     {
         "id": 251841,
         "Key": "MaterialDowngrade_32a",
-        "enUS": "Ancient Scroll 33",
+        "enUS": "Ancient Scroll 31",
         "zhTW": "古代卷軸 31",
         "deDE": "Alte Schriftrolle 31",
         "esES": "Pergamino antiguo 31",
@@ -26670,12 +26670,12 @@
         "jaJP": "古代のスクロール 31",
         "ptBR": "Pergaminho antigo 31",
         "ruRU": "Древний свиток 31",
-        "zhCN": "古代卷轴 33"
+        "zhCN": "古代卷轴 31"
     },
     {
         "id": 251842,
         "Key": "MaterialDowngrade_32l",
-        "enUS": "(Wo -> Zod)\nAncient Decal",
+        "enUS": "(Re -> Jah)\nAncient Decal",
         "zhTW": "古老的貼花 (Re -> Jah)",
         "deDE": "Uraltes Emblem (Re -> Jah)",
         "esES": "Calcomanía Antigua (Re -> Jah)",
@@ -26687,12 +26687,12 @@
         "jaJP": "古代のデカール (Re -> Jah)",
         "ptBR": "Decal Antigo (Re -> Jah)",
         "ruRU": "Древняя декаль (Re -> Jah)",
-        "zhCN": "（Wo -> Zod）\n古老的贴花"
+        "zhCN": "（れ → 31# Jah 扎哈符文）\n古老的贴花"
     },
     {
         "id": 251843,
         "Key": "MaterialDowngrade_33a",
-        "enUS": "Ancient Scroll 34",
+        "enUS": "Ancient Scroll 32",
         "zhTW": "古代卷軸 32",
         "deDE": "Alte Schriftrolle 32",
         "esES": "Pergamino antiguo 32",
@@ -26704,12 +26704,12 @@
         "jaJP": "古代のスクロール 32",
         "ptBR": "Pergaminho antigo 32",
         "ruRU": "Древний свиток 32",
-        "zhCN": "古代卷轴 34"
+        "zhCN": "古代卷轴 32"
     },
     {
         "id": 251844,
         "Key": "MaterialDowngrade_33l",
-        "enUS": "(I -> El)\nAncient Decal",
+        "enUS": "(He -> Cham)\nAncient Decal",
         "zhTW": "古老的貼花 (He -> Cham)",
         "deDE": "Uraltes Emblem (He -> Cham)",
         "esES": "Calcomanía Antigua (He -> Cham)",
@@ -26721,12 +26721,12 @@
         "jaJP": "古代のデカール (He -> Cham)",
         "ptBR": "Decal Antigo (He -> Cham)",
         "ruRU": "Древняя декаль (He -> Cham)",
-        "zhCN": "（I -> El）\n古老的贴花"
+        "zhCN": "（へ → 32# Cham 查姆符文）\n古老的贴花"
     },
     {
         "id": 251845,
         "Key": "MaterialDowngrade_34a",
-        "enUS": "Ancient Scroll 35",
+        "enUS": "Ancient Scroll 33",
         "zhTW": "古代卷軸 33",
         "deDE": "Alte Schriftrolle 33",
         "esES": "Pergamino antiguo 33",
@@ -26738,12 +26738,12 @@
         "jaJP": "古代のスクロール 33",
         "ptBR": "Pergaminho antigo 33",
         "ruRU": "Древний свиток 33",
-        "zhCN": "古代卷轴 35"
+        "zhCN": "古代卷轴 33"
     },
     {
         "id": 251846,
         "Key": "MaterialDowngrade_35a",
-        "enUS": "Ancient Scroll 36",
+        "enUS": "Ancient Scroll 34",
         "zhTW": "古代卷軸 34",
         "deDE": "Alte Schriftrolle 34",
         "esES": "Pergamino antiguo 34",
@@ -26755,12 +26755,12 @@
         "jaJP": "古代のスクロール 34",
         "ptBR": "Pergaminho antigo 34",
         "ruRU": "Древний свиток 34",
-        "zhCN": "古代卷轴 36"
+        "zhCN": "古代卷轴 34"
     },
     {
         "id": 251847,
         "Key": "MaterialDowngrade_36a",
-        "enUS": "Ancient Scroll 37",
+        "enUS": "Ancient Scroll 35",
         "zhTW": "古代卷軸 35",
         "deDE": "Alte Schriftrolle 35",
         "esES": "Pergamino antiguo 35",
@@ -26772,12 +26772,12 @@
         "jaJP": "古代のスクロール 35",
         "ptBR": "Pergaminho antigo 35",
         "ruRU": "Древний свиток 35",
-        "zhCN": "古代卷轴 37"
+        "zhCN": "古代卷轴 35"
     },
     {
         "id": 251848,
         "Key": "MaterialDowngrade_37a",
-        "enUS": "Ancient Scroll 38",
+        "enUS": "Ancient Scroll 36",
         "zhTW": "古代卷軸 36",
         "deDE": "Alte Schriftrolle 36",
         "esES": "Pergamino antiguo 36",
@@ -26789,12 +26789,12 @@
         "jaJP": "古代のスクロール 36",
         "ptBR": "Pergaminho antigo 36",
         "ruRU": "Древний свиток 36",
-        "zhCN": "古代卷轴 38"
+        "zhCN": "古代卷轴 36"
     },
     {
         "id": 251849,
         "Key": "MaterialDowngrade_38a",
-        "enUS": "Ancient Scroll 39",
+        "enUS": "Ancient Scroll 37",
         "zhTW": "古代卷軸 37",
         "deDE": "Alte Schriftrolle 37",
         "esES": "Pergamino antiguo 37",
@@ -26806,12 +26806,12 @@
         "jaJP": "古代のスクロール 37",
         "ptBR": "Pergaminho antigo 37",
         "ruRU": "Древний свиток 37",
-        "zhCN": "古代卷轴 39"
+        "zhCN": "古代卷轴 37"
     },
     {
         "id": 251850,
         "Key": "MaterialDowngrade_39a",
-        "enUS": "Ancient Scroll 40",
+        "enUS": "Ancient Scroll 38",
         "zhTW": "古代卷軸 38",
         "deDE": "Alte Schriftrolle 38",
         "esES": "Pergamino antiguo 38",
@@ -26823,12 +26823,12 @@
         "jaJP": "古代のスクロール 38",
         "ptBR": "Pergaminho antigo 38",
         "ruRU": "Древний свиток 38",
-        "zhCN": "古代卷轴 40"
+        "zhCN": "古代卷轴 38"
     },
     {
         "id": 251851,
         "Key": "MaterialDowngrade_40a",
-        "enUS": "Ancient Scroll 41",
+        "enUS": "Ancient Scroll 39",
         "zhTW": "古代卷軸 39",
         "deDE": "Alte Schriftrolle 39",
         "esES": "Pergamino antiguo 39",
@@ -26840,12 +26840,12 @@
         "jaJP": "古代のスクロール 39",
         "ptBR": "Pergaminho antigo 39",
         "ruRU": "Древний свиток 39",
-        "zhCN": "古代卷轴 41"
+        "zhCN": "古代卷轴 39"
     },
     {
         "id": 251852,
         "Key": "MaterialDowngrade_41a",
-        "enUS": "Ancient Scroll 42",
+        "enUS": "Ancient Scroll 40",
         "zhTW": "古代卷軸 40",
         "deDE": "Alte Schriftrolle 40",
         "esES": "Pergamino antiguo 40",
@@ -26857,12 +26857,12 @@
         "jaJP": "古代のスクロール 40",
         "ptBR": "Pergaminho antigo 40",
         "ruRU": "Древний свиток 40",
-        "zhCN": "古代卷轴 42"
+        "zhCN": "古代卷轴 40"
     },
     {
         "id": 251853,
         "Key": "MaterialDowngrade_42a",
-        "enUS": "Ancient Scroll 43",
+        "enUS": "Ancient Scroll 41",
         "zhTW": "古代卷軸 41",
         "deDE": "Alte Schriftrolle 41",
         "esES": "Pergamino antiguo 41",
@@ -26874,12 +26874,12 @@
         "jaJP": "古代のスクロール 41",
         "ptBR": "Pergaminho antigo 41",
         "ruRU": "Древний свиток 41",
-        "zhCN": "古代卷轴 43"
+        "zhCN": "古代卷轴 41"
     },
     {
         "id": 251854,
         "Key": "MaterialDowngrade_43a",
-        "enUS": "Ancient Scroll 44",
+        "enUS": "Ancient Scroll 42",
         "zhTW": "古代卷軸 42",
         "deDE": "Alte Schriftrolle 42",
         "esES": "Pergamino antiguo 42",
@@ -26891,12 +26891,12 @@
         "jaJP": "古代のスクロール 42",
         "ptBR": "Pergaminho antigo 42",
         "ruRU": "Древний свиток 42",
-        "zhCN": "古代卷轴 44"
+        "zhCN": "古代卷轴 42"
     },
     {
         "id": 251855,
         "Key": "MaterialDowngrade_44a",
-        "enUS": "Ancient Scroll 45",
+        "enUS": "Ancient Scroll 43",
         "zhTW": "古代卷軸 43",
         "deDE": "Alte Schriftrolle 43",
         "esES": "Pergamino antiguo 43",
@@ -26908,12 +26908,12 @@
         "jaJP": "古代のスクロール 43",
         "ptBR": "Pergaminho antigo 43",
         "ruRU": "Древний свиток 43",
-        "zhCN": "古代卷轴 45"
+        "zhCN": "古代卷轴 43"
     },
     {
         "id": 251856,
         "Key": "MaterialDowngrade_45a",
-        "enUS": "Ancient Scroll 46",
+        "enUS": "Ancient Scroll 44",
         "zhTW": "古代卷軸 44",
         "deDE": "Alte Schriftrolle 44",
         "esES": "Pergamino antiguo 44",
@@ -26925,12 +26925,12 @@
         "jaJP": "古代のスクロール 44",
         "ptBR": "Pergaminho antigo 44",
         "ruRU": "Древний свиток 44",
-        "zhCN": "古代卷轴 46"
+        "zhCN": "古代卷轴 44"
     },
     {
         "id": 251857,
         "Key": "MaterialDowngrade_46a",
-        "enUS": "Ancient Scroll 47",
+        "enUS": "Ancient Scroll 45",
         "zhTW": "古代卷軸 45",
         "deDE": "Alte Schriftrolle 45",
         "esES": "Pergamino antiguo 45",
@@ -26942,12 +26942,12 @@
         "jaJP": "古代のスクロール 45",
         "ptBR": "Pergaminho antigo 45",
         "ruRU": "Древний свиток 45",
-        "zhCN": "古代卷轴 47"
+        "zhCN": "古代卷轴 45"
     },
     {
         "id": 251858,
         "Key": "MaterialDowngrade_47a",
-        "enUS": "Ancient Scroll 48",
+        "enUS": "Ancient Scroll 46",
         "zhTW": "古代卷軸 46",
         "deDE": "Alte Schriftrolle 46",
         "esES": "Pergamino antiguo 46",
@@ -26959,12 +26959,12 @@
         "jaJP": "古代のスクロール 46",
         "ptBR": "Pergaminho antigo 46",
         "ruRU": "Древний свиток 46",
-        "zhCN": "古代卷轴 48"
+        "zhCN": "古代卷轴 46"
     },
     {
         "id": 251859,
         "Key": "MaterialDowngrade_48a",
-        "enUS": "Ancient Scroll 49",
+        "enUS": "Ancient Scroll 47",
         "zhTW": "古代卷軸 47",
         "deDE": "Alte Schriftrolle 47",
         "esES": "Pergamino antiguo 47",
@@ -26976,12 +26976,12 @@
         "jaJP": "古代のスクロール 47",
         "ptBR": "Pergaminho antigo 47",
         "ruRU": "Древний свиток 47",
-        "zhCN": "古代卷轴 49"
+        "zhCN": "古代卷轴 47"
     },
     {
         "id": 251860,
         "Key": "MaterialDowngrade_49a",
-        "enUS": "Ancient Scroll 50",
+        "enUS": "Ancient Scroll 48",
         "zhTW": "古代卷軸 48",
         "deDE": "Alte Schriftrolle 48",
         "esES": "Pergamino antiguo 48",
@@ -26993,12 +26993,12 @@
         "jaJP": "古代のスクロール 48",
         "ptBR": "Pergaminho antigo 48",
         "ruRU": "Древний свиток 48",
-        "zhCN": "古代卷轴 50"
+        "zhCN": "古代卷轴 48"
     },
     {
         "id": 251861,
         "Key": "MaterialDowngrade_50a",
-        "enUS": "Ancient Scroll 1",
+        "enUS": "Ancient Scroll 49",
         "zhTW": "古代卷軸 49",
         "deDE": "Alte Schriftrolle 49",
         "esES": "Pergamino antiguo 49",
@@ -27010,12 +27010,12 @@
         "jaJP": "古代のスクロール 49",
         "ptBR": "Pergaminho antigo 49",
         "ruRU": "Древний свиток 49",
-        "zhCN": "古代卷轴 1"
+        "zhCN": "古代卷轴 49"
     },
     {
         "id": 251862,
         "Key": "MaterialDowngrade_gbb",
-        "enUS": "Chipped Sapphire",
+        "enUS": "Blemished Sapphire",
         "zhTW": "瑕疵藍寶石",
         "deDE": "Fehlerhafter Saphir",
         "esES": "Zafiro Manchado",
@@ -27027,12 +27027,12 @@
         "jaJP": "傷ついたサファイア",
         "ptBR": "Safira Manchada",
         "ruRU": "Запятнанный Сапфир",
-        "zhCN": "碎裂的蓝宝石"
+        "zhCN": "莹润的蓝宝石"
     },
     {
         "id": 251863,
         "Key": "MaterialDowngrade_gbk",
-        "enUS": "Chipped Obsidian",
+        "enUS": "Blemished Obsidian",
         "zhTW": "瑕疵黑曜石",
         "deDE": "Befleckter Obsidian",
         "esES": "Obsidiana Manchada",
@@ -27044,12 +27044,12 @@
         "jaJP": "傷ついたオブシディアン",
         "ptBR": "Obsidiana Manchada",
         "ruRU": "Запятнанный обсидиан",
-        "zhCN": "碎裂的黑曜石"
+        "zhCN": "莹润的黑曜石"
     },
     {
         "id": 251864,
         "Key": "MaterialDowngrade_gfb",
-        "enUS": "Sapphire",
+        "enUS": "Chipped Sapphire",
         "zhTW": "碎藍寶石",
         "deDE": "Abgeschliffener Saphir",
         "esES": "Zafiro Astillado",
@@ -27061,12 +27061,12 @@
         "jaJP": "欠けたサファイア",
         "ptBR": "Safira Lascada",
         "ruRU": "Затупленный сапфир",
-        "zhCN": "蓝宝石"
+        "zhCN": "碎裂的蓝宝石"
     },
     {
         "id": 251865,
         "Key": "MaterialDowngrade_gfg",
-        "enUS": "Emerald",
+        "enUS": "Chipped Emerald",
         "zhTW": "碎綠寶石",
         "deDE": "Abgeschliffener Smaragd",
         "esES": "Esmeralda Astillada",
@@ -27078,12 +27078,12 @@
         "jaJP": "欠けたエメラルド",
         "ptBR": "Esmeralda Lascada",
         "ruRU": "Заточенный изумруд",
-        "zhCN": "绿宝石"
+        "zhCN": "碎裂的绿宝石"
     },
     {
         "id": 251866,
         "Key": "MaterialDowngrade_gfk",
-        "enUS": "Obsidian",
+        "enUS": "Chipped Obsidian",
         "zhTW": "碎裂的黑曜石",
         "deDE": "Abgeschliffener Obsidian",
         "esES": "Obsidiana Astillada",
@@ -27095,12 +27095,12 @@
         "jaJP": "欠けた黒曜石",
         "ptBR": "Obsidiana Lascada",
         "ruRU": "Осколок Обсидиана",
-        "zhCN": "黑曜石"
+        "zhCN": "碎裂的黑曜石"
     },
     {
         "id": 251867,
         "Key": "MaterialDowngrade_gfr",
-        "enUS": "Ruby",
+        "enUS": "Chipped Ruby",
         "zhTW": "碎紅寶石",
         "deDE": "Abgebrochener Rubin",
         "esES": "Rubí Astillado",
@@ -27112,12 +27112,12 @@
         "jaJP": "欠けたルビー",
         "ptBR": "Rubí Lascado",
         "ruRU": "Заточенный рубин",
-        "zhCN": "红宝石"
+        "zhCN": "碎裂的红宝石"
     },
     {
         "id": 251868,
         "Key": "MaterialDowngrade_gfv",
-        "enUS": "Amethyst",
+        "enUS": "Chipped Amethyst",
         "zhTW": "碎裂的紫水晶",
         "deDE": "Abgebrochener Amethyst",
         "esES": "Amatista Astillada",
@@ -27129,12 +27129,12 @@
         "jaJP": "欠けたアメジスト",
         "ptBR": "Ametista Lascada",
         "ruRU": "Осколок аметиста",
-        "zhCN": "紫宝石"
+        "zhCN": "碎裂的紫宝石"
     },
     {
         "id": 251869,
         "Key": "MaterialDowngrade_gfw",
-        "enUS": "Diamond",
+        "enUS": "Chipped Diamond",
         "zhTW": "碎鑽石",
         "deDE": "Abgeschliffener Diamant",
         "esES": "Diamante Astillado",
@@ -27146,12 +27146,12 @@
         "jaJP": "欠けたダイヤモンド",
         "ptBR": "Diamante Lascado",
         "ruRU": "Осколок алмаза",
-        "zhCN": "钻石"
+        "zhCN": "碎裂的钻石"
     },
     {
         "id": 251870,
         "Key": "MaterialDowngrade_gfy",
-        "enUS": "Topaz",
+        "enUS": "Chipped Topaz",
         "zhTW": "碎裂的黃玉",
         "deDE": "Abgeschliffener Topas",
         "esES": "Topacio Astillado",
@@ -27163,12 +27163,12 @@
         "jaJP": "欠けたトパーズ",
         "ptBR": "Topázio Lascado",
         "ruRU": "Затупленный Топаз",
-        "zhCN": "黄宝石"
+        "zhCN": "碎裂的黄宝石"
     },
     {
         "id": 251871,
         "Key": "MaterialDowngrade_ggb",
-        "enUS": "Chipped Emerald",
+        "enUS": "Blemished Emerald",
         "zhTW": "瑕疵綠寶石",
         "deDE": "Fehlerhafter Smaragd",
         "esES": "Esmeralda Manchada",
@@ -27180,12 +27180,12 @@
         "jaJP": "傷んだエメラルド",
         "ptBR": "Esmeralda Manchada",
         "ruRU": "Запятнанный Изумруд",
-        "zhCN": "碎裂的绿宝石"
+        "zhCN": "莹润的绿宝石"
     },
     {
         "id": 251872,
         "Key": "MaterialDowngrade_glb",
-        "enUS": "Blemished Sapphire",
+        "enUS": "Sapphire",
         "zhTW": "藍寶石",
         "deDE": "Saphir",
         "esES": "Zafiro",
@@ -27197,12 +27197,12 @@
         "jaJP": "サファイア",
         "ptBR": "Safira",
         "ruRU": "Сапфир",
-        "zhCN": "莹润的蓝宝石"
+        "zhCN": "蓝宝石"
     },
     {
         "id": 251873,
         "Key": "MaterialDowngrade_glg",
-        "enUS": "Blemished Emerald",
+        "enUS": "Emerald",
         "zhTW": "翡翠",
         "deDE": "Smaragd",
         "esES": "Esmeralda",
@@ -27214,12 +27214,12 @@
         "jaJP": "エメラルド",
         "ptBR": "Esmeralda",
         "ruRU": "Изумруд",
-        "zhCN": "莹润的绿宝石"
+        "zhCN": "绿宝石"
     },
     {
         "id": 251874,
         "Key": "MaterialDowngrade_glr",
-        "enUS": "Blemished Ruby",
+        "enUS": "Ruby",
         "zhTW": "紅寶石",
         "deDE": "Rubin",
         "esES": "Rubí",
@@ -27231,12 +27231,12 @@
         "jaJP": "ルビー",
         "ptBR": "Rubí",
         "ruRU": "Рубин",
-        "zhCN": "莹润的红宝石"
+        "zhCN": "红宝石"
     },
     {
         "id": 251875,
         "Key": "MaterialDowngrade_glw",
-        "enUS": "Blemished Diamond",
+        "enUS": "Diamond",
         "zhTW": "鑽石",
         "deDE": "Diamant",
         "esES": "Diamante",
@@ -27248,12 +27248,12 @@
         "jaJP": "ダイヤモンド",
         "ptBR": "Diamante",
         "ruRU": "Алмаз",
-        "zhCN": "莹润的钻石"
+        "zhCN": "钻石"
     },
     {
         "id": 251876,
         "Key": "MaterialDowngrade_gly",
-        "enUS": "Blemished Topaz",
+        "enUS": "Topaz",
         "zhTW": "黃玉",
         "deDE": "Topas",
         "esES": "Topacio",
@@ -27265,12 +27265,12 @@
         "jaJP": "トパーズ",
         "ptBR": "Topázio",
         "ruRU": "Топаз",
-        "zhCN": "莹润的黄宝石"
+        "zhCN": "黄宝石"
     },
     {
         "id": 251877,
         "Key": "MaterialDowngrade_gpb",
-        "enUS": "Perfect Sapphire",
+        "enUS": "Flawless Sapphire",
         "zhTW": "完美藍寶石",
         "deDE": "Makelloser Saphir",
         "esES": "Zafiro Perfecto",
@@ -27282,12 +27282,12 @@
         "jaJP": "完璧なサファイア",
         "ptBR": "Safira Perfeita",
         "ruRU": "Безупречный Сапфир",
-        "zhCN": "完美的蓝宝石"
+        "zhCN": "无瑕的蓝宝石"
     },
     {
         "id": 251878,
         "Key": "MaterialDowngrade_gpg",
-        "enUS": "Perfect Emerald",
+        "enUS": "Flawless Emerald",
         "zhTW": "完美綠寶石",
         "deDE": "Makelloser Smaragd",
         "esES": "Esmeralda Perfecta",
@@ -27299,12 +27299,12 @@
         "jaJP": "完璧なエメラルド",
         "ptBR": "Esmeralda Perfeita",
         "ruRU": "Безупречный Изумруд",
-        "zhCN": "完美的绿宝石"
+        "zhCN": "无瑕的绿宝石"
     },
     {
         "id": 251879,
         "Key": "MaterialDowngrade_gpk",
-        "enUS": "Perfect Obsidian",
+        "enUS": "Flawless Obsidian",
         "zhTW": "完美黑曜石",
         "deDE": "Makelloser Obsidian",
         "esES": "Obsidiana Perfecta",
@@ -27316,12 +27316,12 @@
         "jaJP": "完璧なオブシディアン",
         "ptBR": "Obsidiana Impecável",
         "ruRU": "Безупречный Обсидиан",
-        "zhCN": "完美的黑曜石"
+        "zhCN": "无瑕的黑曜石"
     },
     {
         "id": 251880,
         "Key": "MaterialDowngrade_gpr",
-        "enUS": "Perfect Ruby",
+        "enUS": "Flawless Ruby",
         "zhTW": "完美紅寶石",
         "deDE": "Makelloser Rubin",
         "esES": "Rubí Perfecto",
@@ -27333,12 +27333,12 @@
         "jaJP": "完璧なルビー",
         "ptBR": "Rubí Perfeito",
         "ruRU": "Безупречный рубин",
-        "zhCN": "完美的红宝石"
+        "zhCN": "无瑕的红宝石"
     },
     {
         "id": 251881,
         "Key": "MaterialDowngrade_gpv",
-        "enUS": "Perfect Amethyst",
+        "enUS": "Flawless Amethyst",
         "zhTW": "完美紫水晶",
         "deDE": "Makelloser Amethyst",
         "esES": "Amatista Perfecta",
@@ -27350,12 +27350,12 @@
         "jaJP": "完璧なアメジスト",
         "ptBR": "Ametista Perfeita",
         "ruRU": "Безупречный аметист",
-        "zhCN": "完美的紫宝石"
+        "zhCN": "无瑕的紫宝石"
     },
     {
         "id": 251882,
         "Key": "MaterialDowngrade_gpw",
-        "enUS": "Perfect Diamond",
+        "enUS": "Flawless Diamond",
         "zhTW": "完美鑽石",
         "deDE": "Makelloser Diamant",
         "esES": "Diamante Perfecto",
@@ -27367,12 +27367,12 @@
         "jaJP": "完璧なダイヤモンド",
         "ptBR": "Diamante Perfeito",
         "ruRU": "Безупречный Алмаз",
-        "zhCN": "完美的钻石"
+        "zhCN": "无瑕的钻石"
     },
     {
         "id": 251883,
         "Key": "MaterialDowngrade_gpy",
-        "enUS": "Perfect Topaz",
+        "enUS": "Flawless Topaz",
         "zhTW": "完美黃玉",
         "deDE": "Makelloser Topas",
         "esES": "Topacio Perfecto",
@@ -27384,12 +27384,12 @@
         "jaJP": "完璧なトパーズ",
         "ptBR": "Topázio Perfeito",
         "ruRU": "Безупречный Топаз",
-        "zhCN": "完美的黄宝石"
+        "zhCN": "无瑕的黄宝石"
     },
     {
         "id": 251884,
         "Key": "MaterialDowngrade_grb",
-        "enUS": "Chipped Ruby",
+        "enUS": "Blemished Ruby",
         "zhTW": "瑕疵紅寶石",
         "deDE": "Makelloser Rubin",
         "esES": "Rubí Manchado",
@@ -27401,12 +27401,12 @@
         "jaJP": "傷ついたルビー",
         "ptBR": "Rubí Manchado",
         "ruRU": "Порочный Рубин",
-        "zhCN": "碎裂的红宝石"
+        "zhCN": "莹润的红宝石"
     },
     {
         "id": 251885,
         "Key": "MaterialDowngrade_gsb",
-        "enUS": "Flawless Sapphire",
+        "enUS": "Flawed Sapphire",
         "zhTW": "瑕疵藍寶石",
         "deDE": "Fehlerhafter Saphir",
         "esES": "Zafiro Defectuoso",
@@ -27418,12 +27418,12 @@
         "jaJP": "欠けたサファイア",
         "ptBR": "Safira Imperfeita",
         "ruRU": "Неправильный сапфир",
-        "zhCN": "无瑕的蓝宝石"
+        "zhCN": "有瑕疵的蓝宝石"
     },
     {
         "id": 251886,
         "Key": "MaterialDowngrade_gsg",
-        "enUS": "Flawless Emerald",
+        "enUS": "Flawed Emerald",
         "zhTW": "瑕疵翡翠",
         "deDE": "Fehlerhafter Smaragd",
         "esES": "Esmeralda Defectuosa",
@@ -27435,12 +27435,12 @@
         "jaJP": "欠けたエメラルド",
         "ptBR": "Esmeralda Imperfeita",
         "ruRU": "Неправильный изумруд",
-        "zhCN": "无瑕的绿宝石"
+        "zhCN": "有瑕疵的绿宝石"
     },
     {
         "id": 251887,
         "Key": "MaterialDowngrade_gsk",
-        "enUS": "Flawless Obsidian",
+        "enUS": "Flawed Obsidian",
         "zhTW": "瑕疵黑曜石",
         "deDE": "Fehlerhafter Obsidian",
         "esES": "Obsidiana Defectuosa",
@@ -27452,12 +27452,12 @@
         "jaJP": "欠陥のオブシディアン",
         "ptBR": "Obsidiana Imperfeita",
         "ruRU": "Дефектный Обсидиан",
-        "zhCN": "无瑕的黑曜石"
+        "zhCN": "有瑕疵的黑曜石"
     },
     {
         "id": 251888,
         "Key": "MaterialDowngrade_gsr",
-        "enUS": "Flawless Ruby",
+        "enUS": "Flawed Ruby",
         "zhTW": "瑕疵紅寶石",
         "deDE": "Fehlerhafter Rubin",
         "esES": "Rubí Defectuoso",
@@ -27469,12 +27469,12 @@
         "jaJP": "欠けたルビー",
         "ptBR": "Rubí Imperfeito",
         "ruRU": "Неидеальный рубин",
-        "zhCN": "无瑕的红宝石"
+        "zhCN": "有瑕疵的红宝石"
     },
     {
         "id": 251889,
         "Key": "MaterialDowngrade_gsv",
-        "enUS": "Flawless Amethyst",
+        "enUS": "Flawed Amethyst",
         "zhTW": "瑕疵紫水晶",
         "deDE": "Fehlerhafter Amethyst",
         "esES": "Amatista Defectuosa",
@@ -27486,12 +27486,12 @@
         "jaJP": "欠陥のアメジスト",
         "ptBR": "Ametista Imperfeita",
         "ruRU": "Неправильный аметист",
-        "zhCN": "无瑕的紫宝石"
+        "zhCN": "有瑕疵的紫宝石"
     },
     {
         "id": 251890,
         "Key": "MaterialDowngrade_gsw",
-        "enUS": "Flawless Diamond",
+        "enUS": "Flawed Diamond",
         "zhTW": "瑕疵鑽石",
         "deDE": "Fehlerhafter Diamant",
         "esES": "Diamante Defectuoso",
@@ -27503,12 +27503,12 @@
         "jaJP": "欠陥のダイヤモンド",
         "ptBR": "Diamante Imperfeito",
         "ruRU": "Дефектный Алмаз",
-        "zhCN": "无瑕的钻石"
+        "zhCN": "有瑕疵的钻石"
     },
     {
         "id": 251891,
         "Key": "MaterialDowngrade_gsy",
-        "enUS": "Flawless Topaz",
+        "enUS": "Flawed Topaz",
         "zhTW": "瑕疵黃玉",
         "deDE": "Fehlerhafter Topas",
         "esES": "Topacio Defectuoso",
@@ -27520,12 +27520,12 @@
         "jaJP": "欠けたトパーズ",
         "ptBR": "Topázio Imperfeito",
         "ruRU": "Неправильный Топаз",
-        "zhCN": "无瑕的黄宝石"
+        "zhCN": "有瑕疵的黄宝石"
     },
     {
         "id": 251892,
         "Key": "MaterialDowngrade_gvb",
-        "enUS": "Chipped Amethyst",
+        "enUS": "Blemished Amethyst",
         "zhTW": "瑕疵的紫水晶",
         "deDE": "Fehlerhafter Amethyst",
         "esES": "Amatista Manchada",
@@ -27537,12 +27537,12 @@
         "jaJP": "傷ついたアメジスト",
         "ptBR": "Ametista Manchada",
         "ruRU": "Запятнанный аметист",
-        "zhCN": "碎裂的紫宝石"
+        "zhCN": "莹润的紫宝石"
     },
     {
         "id": 251893,
         "Key": "MaterialDowngrade_gwb",
-        "enUS": "Chipped Diamond",
+        "enUS": "Blemished Diamond",
         "zhTW": "瑕疵鑽石",
         "deDE": "Fehlerhafter Diamant",
         "esES": "Diamante Manchado",
@@ -27554,12 +27554,12 @@
         "jaJP": "傷ついたダイヤモンド",
         "ptBR": "Diamante Manchado",
         "ruRU": "Пятнистый Алмаз",
-        "zhCN": "碎裂的钻石"
+        "zhCN": "莹润的钻石"
     },
     {
         "id": 251894,
         "Key": "MaterialDowngrade_gyb",
-        "enUS": "Chipped Topaz",
+        "enUS": "Blemished Topaz",
         "zhTW": "瑕疵黃玉",
         "deDE": "Fehlerhafter Topas",
         "esES": "Topacio Manchado",
@@ -27571,12 +27571,12 @@
         "jaJP": "傷んだトパーズ",
         "ptBR": "Topázio Manchado",
         "ruRU": "Пятнистый Топаз",
-        "zhCN": "碎裂的黄宝石"
+        "zhCN": "莹润的黄宝石"
     },
     {
         "id": 251895,
         "Key": "MaterialDowngrade_gzk",
-        "enUS": "Blemished Obsidian",
+        "enUS": "Obsidian",
         "zhTW": "黑曜石",
         "deDE": "Obsidian",
         "esES": "Obsidiana",
@@ -27588,12 +27588,12 @@
         "jaJP": "オブシディアン",
         "ptBR": "Obsidiana",
         "ruRU": "Обсидиан",
-        "zhCN": "莹润的黑曜石"
+        "zhCN": "黑曜石"
     },
     {
         "id": 251896,
         "Key": "MaterialDowngrade_gzv",
-        "enUS": "Blemished Amethyst",
+        "enUS": "Amethyst",
         "zhTW": "紫水晶",
         "deDE": "Amethyst",
         "esES": "Amatista",
@@ -27605,12 +27605,12 @@
         "jaJP": "アメジスト",
         "ptBR": "Ametista",
         "ruRU": "Аметист",
-        "zhCN": "莹润的紫宝石"
+        "zhCN": "紫宝石"
     },
     {
         "id": 251897,
         "Key": "MaterialDowngrade_r02",
-        "enUS": "Shi Rune",
+        "enUS": "I Rune",
         "zhTW": "I 符文",
         "deDE": "I Rune",
         "esES": "I Runa",
@@ -27622,12 +27622,12 @@
         "jaJP": "I ルーン",
         "ptBR": "I Runa",
         "ruRU": "I Руна",
-        "zhCN": "し 符文"
+        "zhCN": "い 符文"
     },
     {
         "id": 251898,
         "Key": "MaterialDowngrade_r03",
-        "enUS": "Ka Rune",
+        "enUS": "U Rune",
         "zhTW": "U 符文",
         "deDE": "U Rune",
         "esES": "Runa U",
@@ -27639,12 +27639,12 @@
         "jaJP": "U ルーン",
         "ptBR": "U Runa",
         "ruRU": "U Руна",
-        "zhCN": "か 符文"
+        "zhCN": "う 符文"
     },
     {
         "id": 251899,
         "Key": "MaterialDowngrade_r04",
-        "enUS": "N Rune",
+        "enUS": "Shi Rune",
         "zhTW": "獅子符文",
         "deDE": "Shi-Rune",
         "esES": "Runa Shi",
@@ -27656,12 +27656,12 @@
         "jaJP": "シルーン",
         "ptBR": "Runa Shi",
         "ruRU": "Руна Ши",
-        "zhCN": "ん 符文"
+        "zhCN": "し 符文"
     },
     {
         "id": 251900,
         "Key": "MaterialDowngrade_r05",
-        "enUS": "Ku Rune",
+        "enUS": "Ka Rune",
         "zhTW": "卡魯恩",
         "deDE": "Ka Rune",
         "esES": "Runa Ka",
@@ -27673,12 +27673,12 @@
         "jaJP": "カルーン",
         "ptBR": "Runa Ka",
         "ruRU": "Ка Руна",
-        "zhCN": "く 符文"
+        "zhCN": "か 符文"
     },
     {
         "id": 251901,
         "Key": "MaterialDowngrade_r06",
-        "enUS": "Yo Rune",
+        "enUS": "N Rune",
         "zhTW": "N 符文",
         "deDE": "N Rune",
         "esES": "Runa N",
@@ -27690,12 +27690,12 @@
         "jaJP": "N ルーン",
         "ptBR": "N Runa",
         "ruRU": "N Руна",
-        "zhCN": "よ 符文"
+        "zhCN": "ん 符文"
     },
     {
         "id": 251902,
         "Key": "MaterialDowngrade_r07",
-        "enUS": "Ki Rune",
+        "enUS": "Ku Rune",
         "zhTW": "庫魯恩",
         "deDE": "Ku Rune",
         "esES": "Runa Ku",
@@ -27707,12 +27707,12 @@
         "jaJP": "ク rune",
         "ptBR": "Rune Ku",
         "ruRU": "Ку Руна",
-        "zhCN": "き 符文"
+        "zhCN": "く 符文"
     },
     {
         "id": 251903,
         "Key": "MaterialDowngrade_r08",
-        "enUS": "Ri Rune",
+        "enUS": "Yo Rune",
         "zhTW": "優 Rune",
         "deDE": "Yo-Rune",
         "esES": "Runa Yo",
@@ -27724,12 +27724,12 @@
         "jaJP": "ヨルーン",
         "ptBR": "Runas Yo",
         "ruRU": "Руна Йо",
-        "zhCN": "り 符文"
+        "zhCN": "よ 符文"
     },
     {
         "id": 251904,
         "Key": "MaterialDowngrade_r09",
-        "enUS": "Mi Rune",
+        "enUS": "Ki Rune",
         "zhTW": "Ki 符文",
         "deDE": "Ki Rune",
         "esES": "Runa Ki",
@@ -27741,12 +27741,12 @@
         "jaJP": "キルーン",
         "ptBR": "Rune Ki",
         "ruRU": "Ки Руна",
-        "zhCN": "み 符文"
+        "zhCN": "き 符文"
     },
     {
         "id": 251905,
         "Key": "MaterialDowngrade_r10",
-        "enUS": "Ya Rune",
+        "enUS": "Ri Rune",
         "zhTW": "瑞符文",
         "deDE": "Ri Rune",
         "esES": "Runa Ri",
@@ -27758,12 +27758,12 @@
         "jaJP": "リルーン",
         "ptBR": "Rune Ri",
         "ruRU": "Руна Ри",
-        "zhCN": "や 符文"
+        "zhCN": "り 符文"
     },
     {
         "id": 251906,
         "Key": "MaterialDowngrade_r11",
-        "enUS": "A Rune",
+        "enUS": "Mi Rune",
         "zhTW": "米符文",
         "deDE": "Mi Rune",
         "esES": "Mi Runa",
@@ -27775,12 +27775,12 @@
         "jaJP": "ミルーン",
         "ptBR": "Runa Mi",
         "ruRU": "Ми Руна",
-        "zhCN": "あ 符文"
+        "zhCN": "み 符文"
     },
     {
         "id": 251907,
         "Key": "MaterialDowngrade_r12",
-        "enUS": "Tsu Rune",
+        "enUS": "Ya Rune",
         "zhTW": "雅魯恩",
         "deDE": "Ya Rune",
         "esES": "Runa Ya",
@@ -27792,12 +27792,12 @@
         "jaJP": "ヤルーン",
         "ptBR": "Runa Ya",
         "ruRU": "Я Руна",
-        "zhCN": "つ 符文"
+        "zhCN": "や 符文"
     },
     {
         "id": 251908,
         "Key": "MaterialDowngrade_r13",
-        "enUS": "Chi Rune",
+        "enUS": "A Rune",
         "zhTW": "A 符文",
         "deDE": "Eine Rune",
         "esES": "Una runa",
@@ -27809,12 +27809,12 @@
         "jaJP": "A ルーン",
         "ptBR": "Uma Runa",
         "ruRU": "Руна",
-        "zhCN": "ち 符文"
+        "zhCN": "あ 符文"
     },
     {
         "id": 251909,
         "Key": "MaterialDowngrade_r14",
-        "enUS": "Sa Rune",
+        "enUS": "Tsu Rune",
         "zhTW": "Tsu 符文",
         "deDE": "Tsu Rune",
         "esES": "Runa Tsu",
@@ -27826,12 +27826,12 @@
         "jaJP": "ツルーンク",
         "ptBR": "Runa Tsu",
         "ruRU": "Руна Цу",
-        "zhCN": "さ 符文"
+        "zhCN": "つ 符文"
     },
     {
         "id": 251910,
         "Key": "MaterialDowngrade_r15",
-        "enUS": "Yu Rune",
+        "enUS": "Chi Rune",
         "zhTW": "氣符文",
         "deDE": "Chi-Rune",
         "esES": "Runa Chi",
@@ -27843,12 +27843,12 @@
         "jaJP": "チー ルーン",
         "ptBR": "Runa Chi",
         "ruRU": "Руна Чи",
-        "zhCN": "ゆ 符文"
+        "zhCN": "ち 符文"
     },
     {
         "id": 251911,
         "Key": "MaterialDowngrade_r16",
-        "enUS": "Ke Rune",
+        "enUS": "Sa Rune",
         "zhTW": "薩魯恩",
         "deDE": "Sa Rune",
         "esES": "Runa Sa",
@@ -27860,12 +27860,12 @@
         "jaJP": "サルーン",
         "ptBR": "Sa Rune",
         "ruRU": "Са Руна",
-        "zhCN": "け 符文"
+        "zhCN": "さ 符文"
     },
     {
         "id": 251912,
         "Key": "MaterialDowngrade_r17",
-        "enUS": "E Rune",
+        "enUS": "Yu Rune",
         "zhTW": "余魯恩",
         "deDE": "Yu-Rune",
         "esES": "Runa Yu",
@@ -27877,12 +27877,12 @@
         "jaJP": "ユ Rune",
         "ptBR": "Runa Yu",
         "ruRU": "Руна Ю",
-        "zhCN": "え 符文"
+        "zhCN": "ゆ 符文"
     },
     {
         "id": 251913,
         "Key": "MaterialDowngrade_r18",
-        "enUS": "Ko Rune",
+        "enUS": "Ke Rune",
         "zhTW": "克魯恩",
         "deDE": "Ke Rune",
         "esES": "Runa Ke",
@@ -27894,12 +27894,12 @@
         "jaJP": "ケルン",
         "ptBR": "Runa Ke",
         "ruRU": "Ке Руна",
-        "zhCN": "こ 符文"
+        "zhCN": "け 符文"
     },
     {
         "id": 251914,
         "Key": "MaterialDowngrade_r19",
-        "enUS": "Ra Rune",
+        "enUS": "E Rune",
         "zhTW": "E 符文",
         "deDE": "E Rune",
         "esES": "Runa E",
@@ -27911,12 +27911,12 @@
         "jaJP": "E ルーン",
         "ptBR": "E Runa",
         "ruRU": "E Руна",
-        "zhCN": "ら 符文"
+        "zhCN": "え 符文"
     },
     {
         "id": 251915,
         "Key": "MaterialDowngrade_r20",
-        "enUS": "O Rune",
+        "enUS": "Ko Rune",
         "zhTW": "Ko 符文",
         "deDE": "Ko Rune",
         "esES": "Ko Runa",
@@ -27928,12 +27928,12 @@
         "jaJP": "Ko ルーン",
         "ptBR": "Ko Runas",
         "ruRU": "Ko Руна",
-        "zhCN": "お 符文"
+        "zhCN": "こ 符文"
     },
     {
         "id": 251916,
         "Key": "MaterialDowngrade_r21",
-        "enUS": "Ho Rune",
+        "enUS": "Ra Rune",
         "zhTW": "拉魯恩",
         "deDE": "Ra Rune",
         "esES": "Runa Ra",
@@ -27945,12 +27945,12 @@
         "jaJP": "ラルルーン",
         "ptBR": "Rune Ra",
         "ruRU": "Ра Руна",
-        "zhCN": "ほ 符文"
+        "zhCN": "ら 符文"
     },
     {
         "id": 251917,
         "Key": "MaterialDowngrade_r22",
-        "enUS": "Me Rune",
+        "enUS": "O Rune",
         "zhTW": "O 符文",
         "deDE": "O Rune",
         "esES": "Runa O",
@@ -27962,12 +27962,12 @@
         "jaJP": "O ルーン",
         "ptBR": "Runa O",
         "ruRU": "O Руна",
-        "zhCN": "め 符文"
+        "zhCN": "お 符文"
     },
     {
         "id": 251918,
         "Key": "MaterialDowngrade_r23",
-        "enUS": "Ru Rune",
+        "enUS": "Ho Rune",
         "zhTW": "霍符",
         "deDE": "Ho Rune",
         "esES": "Runa Ho",
@@ -27979,12 +27979,12 @@
         "jaJP": "ホルーン",
         "ptBR": "Runas Ho",
         "ruRU": "Руна Хо",
-        "zhCN": "る 符文"
+        "zhCN": "ほ 符文"
     },
     {
         "id": 251919,
         "Key": "MaterialDowngrade_r24",
-        "enUS": "Ta Rune",
+        "enUS": "Me Rune",
         "zhTW": "梅符",
         "deDE": "Me Rune",
         "esES": "Me Runa",
@@ -27996,12 +27996,12 @@
         "jaJP": "メルーン",
         "ptBR": "Rune de Me",
         "ruRU": "Руна Ме",
-        "zhCN": "た 符文"
+        "zhCN": "め 符文"
     },
     {
         "id": 251920,
         "Key": "MaterialDowngrade_r25",
-        "enUS": "To Rune",
+        "enUS": "Ru Rune",
         "zhTW": "魯魯恩",
         "deDE": "Ru Rune",
         "esES": "Runa Ru",
@@ -28013,12 +28013,12 @@
         "jaJP": "ルーン",
         "ptBR": "Runa Ru",
         "ruRU": "Ру Руна",
-        "zhCN": "と 符文"
+        "zhCN": "る 符文"
     },
     {
         "id": 251921,
         "Key": "MaterialDowngrade_r26",
-        "enUS": "Wa Rune",
+        "enUS": "Ta Rune",
         "zhTW": "塔魯恩",
         "deDE": "Ta Rune",
         "esES": "Runa Ta",
@@ -28030,12 +28030,12 @@
         "jaJP": "タルルーン",
         "ptBR": "Runa Ta",
         "ruRU": "Та Руна",
-        "zhCN": "わ 符文"
+        "zhCN": "た 符文"
     },
     {
         "id": 251922,
         "Key": "MaterialDowngrade_r27",
-        "enUS": "Ha Rune",
+        "enUS": "To Rune",
         "zhTW": "到符文",
         "deDE": "Zu Rune",
         "esES": "A Runa",
@@ -28047,12 +28047,12 @@
         "jaJP": "ルーンへ",
         "ptBR": "Para Runas",
         "ruRU": "К руне",
-        "zhCN": "は 符文"
+        "zhCN": "と 符文"
     },
     {
         "id": 251923,
         "Key": "MaterialDowngrade_r28",
-        "enUS": "Na Rune",
+        "enUS": "Wa Rune",
         "zhTW": "瓦魯恩",
         "deDE": "Wa Rune",
         "esES": "Runa Wa",
@@ -28064,12 +28064,12 @@
         "jaJP": "ワルーン",
         "ptBR": "Runa Wa",
         "ruRU": "Руна Ва",
-        "zhCN": "な 符文"
+        "zhCN": "わ 符文"
     },
     {
         "id": 251924,
         "Key": "MaterialDowngrade_r29",
-        "enUS": "Ni Rune",
+        "enUS": "Ha Rune",
         "zhTW": "哈符",
         "deDE": "Ha Rune",
         "esES": "Runa Ha",
@@ -28081,12 +28081,12 @@
         "jaJP": "ハルーン",
         "ptBR": "Runa Ha",
         "ruRU": "Руна Ха",
-        "zhCN": "に 符文"
+        "zhCN": "は 符文"
     },
     {
         "id": 251925,
         "Key": "MaterialDowngrade_r30",
-        "enUS": "Se Rune",
+        "enUS": "Na Rune",
         "zhTW": "那符文",
         "deDE": "Na Rune",
         "esES": "Runa Na",
@@ -28098,12 +28098,12 @@
         "jaJP": "ナルーン",
         "ptBR": "Rune Na",
         "ruRU": "На Руна",
-        "zhCN": "せ 符文"
+        "zhCN": "な 符文"
     },
     {
         "id": 251926,
         "Key": "MaterialDowngrade_r31",
-        "enUS": "Fu Rune",
+        "enUS": "Ni Rune",
         "zhTW": "尼符文",
         "deDE": "Ni Rune",
         "esES": "Runa Ni",
@@ -28115,12 +28115,12 @@
         "jaJP": "ニルーン",
         "ptBR": "Runa Ni",
         "ruRU": "Ни Руна",
-        "zhCN": "ふ 符文"
+        "zhCN": "に 符文"
     },
     {
         "id": 251927,
         "Key": "MaterialDowngrade_r32",
-        "enUS": "Ma Rune",
+        "enUS": "Se Rune",
         "zhTW": "塞魯恩",
         "deDE": "Se Rune",
         "esES": "Se Runa",
@@ -28132,12 +28132,12 @@
         "jaJP": "セ・ルーン",
         "ptBR": "Se Rune",
         "ruRU": "Се Руна",
-        "zhCN": "ま 符文"
+        "zhCN": "せ 符文"
     },
     {
         "id": 251928,
         "Key": "MaterialDowngrade_r33",
-        "enUS": "Hi Rune",
+        "enUS": "Fu Rune",
         "zhTW": "符文",
         "deDE": "Fu Rune",
         "esES": "Runa Fu",
@@ -28149,12 +28149,12 @@
         "jaJP": "フー・ルーン",
         "ptBR": "Runa Fu",
         "ruRU": "Руна Фу",
-        "zhCN": "ひ 符文"
+        "zhCN": "ふ 符文"
     },
     {
         "id": 251929,
         "Key": "MaterialDowngrade_r34",
-        "enUS": "Mo Rune",
+        "enUS": "Ma Rune",
         "zhTW": "馬符",
         "deDE": "Ma Rune",
         "esES": "Runa Ma",
@@ -28166,12 +28166,12 @@
         "jaJP": "マルーン",
         "ptBR": "Runa Ma",
         "ruRU": "Ма Руна",
-        "zhCN": "も 符文"
+        "zhCN": "ま 符文"
     },
     {
         "id": 251930,
         "Key": "MaterialDowngrade_r35",
-        "enUS": "No Rune",
+        "enUS": "Hi Rune",
         "zhTW": "嗨 符文",
         "deDE": "Hi Rune",
         "esES": "Hola Rune",
@@ -28183,12 +28183,12 @@
         "jaJP": "ハイルーン",
         "ptBR": "Oi Rune",
         "ruRU": "Привет, Руна",
-        "zhCN": "の 符文"
+        "zhCN": "ひ 符文"
     },
     {
         "id": 251931,
         "Key": "MaterialDowngrade_r36",
-        "enUS": "Te Rune",
+        "enUS": "Mo Rune",
         "zhTW": "摩符",
         "deDE": "Mo Rune",
         "esES": "Runa Mo",
@@ -28200,12 +28200,12 @@
         "jaJP": "モルーン",
         "ptBR": "Mo Rune",
         "ruRU": "Руна Мо",
-        "zhCN": "て 符文"
+        "zhCN": "も 符文"
     },
     {
         "id": 251932,
         "Key": "MaterialDowngrade_r37",
-        "enUS": "Ro Rune",
+        "enUS": "No Rune",
         "zhTW": "沒有符文",
         "deDE": "Keine Rune",
         "esES": "Sin Runa",
@@ -28217,12 +28217,12 @@
         "jaJP": "ルーンなし",
         "ptBR": "Sem Runa",
         "ruRU": "Нет руны",
-        "zhCN": "ろ 符文"
+        "zhCN": "の 符文"
     },
     {
         "id": 251933,
         "Key": "MaterialDowngrade_r38",
-        "enUS": "So Rune",
+        "enUS": "Te Rune",
         "zhTW": "特魯恩",
         "deDE": "Die Rune",
         "esES": "La Runa",
@@ -28234,12 +28234,12 @@
         "jaJP": "ルーン",
         "ptBR": "A Runa",
         "ruRU": "Руна",
-        "zhCN": "そ 符文"
+        "zhCN": "て 符文"
     },
     {
         "id": 251934,
         "Key": "MaterialDowngrade_r39",
-        "enUS": "Mu Rune",
+        "enUS": "Ro Rune",
         "zhTW": "羅符",
         "deDE": "Ro Rune",
         "esES": "Runa Ro",
@@ -28251,12 +28251,12 @@
         "jaJP": "ロルーン",
         "ptBR": "Rune Ro",
         "ruRU": "Руна Ро",
-        "zhCN": "む 符文"
+        "zhCN": "ろ 符文"
     },
     {
         "id": 251935,
         "Key": "MaterialDowngrade_r40",
-        "enUS": "Ne Rune",
+        "enUS": "So Rune",
         "zhTW": "索 rune",
         "deDE": "So Rune",
         "esES": "Runa So",
@@ -28268,12 +28268,12 @@
         "jaJP": "ソルルーン",
         "ptBR": "Runa So",
         "ruRU": "Со Руна",
-        "zhCN": "ね 符文"
+        "zhCN": "そ 符文"
     },
     {
         "id": 251936,
         "Key": "MaterialDowngrade_r41",
-        "enUS": "Re Rune",
+        "enUS": "Mu Rune",
         "zhTW": "穆符文",
         "deDE": "Mu Rune",
         "esES": "Runa Mu",
@@ -28285,12 +28285,12 @@
         "jaJP": "ムルーン",
         "ptBR": "Runa Mu",
         "ruRU": "Му Руна",
-        "zhCN": "れ 符文"
+        "zhCN": "む 符文"
     },
     {
         "id": 251937,
         "Key": "MaterialDowngrade_r42",
-        "enUS": "Su Rune",
+        "enUS": "Ne Rune",
         "zhTW": "聖符文",
         "deDE": "Eine Rune",
         "esES": "Runa Ne",
@@ -28302,12 +28302,12 @@
         "jaJP": "ネ・ルーン",
         "ptBR": "Rune Ne",
         "ruRU": "Не руна",
-        "zhCN": "す 符文"
+        "zhCN": "ね 符文"
     },
     {
         "id": 251938,
         "Key": "MaterialDowngrade_r43",
-        "enUS": "He Rune",
+        "enUS": "Re Rune",
         "zhTW": "瑞符",
         "deDE": "Re Rune",
         "esES": "Runa Re",
@@ -28319,12 +28319,12 @@
         "jaJP": "レルーン",
         "ptBR": "Rune Re",
         "ruRU": "Руна Ре",
-        "zhCN": "へ 符文"
+        "zhCN": "れ 符文"
     },
     {
         "id": 251939,
         "Key": "MaterialDowngrade_r44",
-        "enUS": "Nu Rune",
+        "enUS": "Su Rune",
         "zhTW": "蘇魯恩",
         "deDE": "Su Rune",
         "esES": "Runa Su",
@@ -28336,12 +28336,12 @@
         "jaJP": "スー・ルーン",
         "ptBR": "Runa Su",
         "ruRU": "Су Руна",
-        "zhCN": "ぬ 符文"
+        "zhCN": "す 符文"
     },
     {
         "id": 251940,
         "Key": "MaterialDowngrade_r45",
-        "enUS": "Wo Rune",
+        "enUS": "He Rune",
         "zhTW": "赫 rune",
         "deDE": "Die Rune",
         "esES": "La Runa",
@@ -28353,12 +28353,12 @@
         "jaJP": "ヘルルーン",
         "ptBR": "A Runa",
         "ruRU": "Х rune",
-        "zhCN": "を 符文"
+        "zhCN": "へ 符文"
     },
     {
         "id": 251941,
         "Key": "MaterialDowngrade_r46",
-        "enUS": "I Rune",
+        "enUS": "Nu Rune",
         "zhTW": "努符",
         "deDE": "Nu Rune",
         "esES": "Runa Nu",
@@ -28370,12 +28370,12 @@
         "jaJP": "ヌルーン",
         "ptBR": "Runa Nu",
         "ruRU": "Ну Руна",
-        "zhCN": "い 符文"
+        "zhCN": "ぬ 符文"
     },
     {
         "id": 251942,
         "Key": "MaterialDowngrade_r52",
-        "enUS": "Tir Rune",
+        "enUS": "El Rune",
         "zhTW": "El 符文",
         "deDE": "El Rune",
         "esES": "El Runa",
@@ -28387,12 +28387,12 @@
         "jaJP": "El ルーン",
         "ptBR": "El Runa",
         "ruRU": "El Руна",
-        "zhCN": "3# Tir 提尔符文"
+        "zhCN": "1# El 艾尔符文"
     },
     {
         "id": 251943,
         "Key": "MaterialDowngrade_r53",
-        "enUS": "Nef Rune",
+        "enUS": "Eld Rune",
         "zhTW": "Eld 符文",
         "deDE": "Eld Rune",
         "esES": "Eld Runa",
@@ -28404,12 +28404,12 @@
         "jaJP": "Eld ルーン",
         "ptBR": "Eld Runas",
         "ruRU": "Eld Руны",
-        "zhCN": "4# Nef 奈夫符文"
+        "zhCN": "2# Eld 艾德符文"
     },
     {
         "id": 251944,
         "Key": "MaterialDowngrade_r54",
-        "enUS": "Eth Rune",
+        "enUS": "Tir Rune",
         "zhTW": "Tir 符文",
         "deDE": "Tir Rune",
         "esES": "Tir Runa",
@@ -28421,12 +28421,12 @@
         "jaJP": "Tir ルーン",
         "ptBR": "Tir Runas",
         "ruRU": "Tir Руны",
-        "zhCN": "5# Eth 艾斯符文"
+        "zhCN": "3# Tir 提尔符文"
     },
     {
         "id": 251945,
         "Key": "MaterialDowngrade_r55",
-        "enUS": "Ith Rune",
+        "enUS": "Nef Rune",
         "zhTW": "Nef 符文",
         "deDE": "Nef Rune",
         "esES": "Nef Runa",
@@ -28438,12 +28438,12 @@
         "jaJP": "Nef ルーン",
         "ptBR": "Nef Runas",
         "ruRU": "Nef Руны",
-        "zhCN": "6# Ith 伊司符文"
+        "zhCN": "4# Nef 奈夫符文"
     },
     {
         "id": 251946,
         "Key": "MaterialDowngrade_r56",
-        "enUS": "Tal Rune",
+        "enUS": "Eth Rune",
         "zhTW": "Eth 符文",
         "deDE": "Eth Rune",
         "esES": "Eth Runa",
@@ -28455,12 +28455,12 @@
         "jaJP": "Eth ルーン",
         "ptBR": "Eth Runas",
         "ruRU": "Eth Руна",
-        "zhCN": "7# Tal 塔尔符文"
+        "zhCN": "5# Eth 艾斯符文"
     },
     {
         "id": 251947,
         "Key": "MaterialDowngrade_r57",
-        "enUS": "Ral Rune",
+        "enUS": "Ith Rune",
         "zhTW": "Ith 符文",
         "deDE": "Ith Rune",
         "esES": "Ith Runa",
@@ -28472,12 +28472,12 @@
         "jaJP": "Ith ルーン",
         "ptBR": "Ith Runas",
         "ruRU": "Ith Руна",
-        "zhCN": "8# Ral 拉尔符文"
+        "zhCN": "6# Ith 伊司符文"
     },
     {
         "id": 251948,
         "Key": "MaterialDowngrade_r58",
-        "enUS": "Ort Rune",
+        "enUS": "Tal Rune",
         "zhTW": "Tal 符文",
         "deDE": "Tal Rune",
         "esES": "Tal Runa",
@@ -28489,12 +28489,12 @@
         "jaJP": "Tal ルーン",
         "ptBR": "Tal Runas",
         "ruRU": "Tal Руна",
-        "zhCN": "9# Ort 欧特符文"
+        "zhCN": "7# Tal 塔尔符文"
     },
     {
         "id": 251949,
         "Key": "MaterialDowngrade_r59",
-        "enUS": "Thul Rune",
+        "enUS": "Ral Rune",
         "zhTW": "Ral 符文",
         "deDE": "Ral Rune",
         "esES": "Ral Runa",
@@ -28506,12 +28506,12 @@
         "jaJP": "Ral ルーン",
         "ptBR": "Ral Runas",
         "ruRU": "Ral Руны",
-        "zhCN": "10# Thul 图尔符文"
+        "zhCN": "8# Ral 拉尔符文"
     },
     {
         "id": 251950,
         "Key": "MaterialDowngrade_r60",
-        "enUS": "Amn Rune",
+        "enUS": "Ort Rune",
         "zhTW": "Ort 符文",
         "deDE": "Ort Rune",
         "esES": "Ort Runa",
@@ -28523,12 +28523,12 @@
         "jaJP": "Ort ルーン",
         "ptBR": "Ort Runas",
         "ruRU": "Ort Руна",
-        "zhCN": "11# Amn 安姆符文"
+        "zhCN": "9# Ort 欧特符文"
     },
     {
         "id": 251951,
         "Key": "MaterialDowngrade_r61",
-        "enUS": "Sol Rune",
+        "enUS": "Thul Rune",
         "zhTW": "Thul 符文",
         "deDE": "Thul Rune",
         "esES": "Thul Runa",
@@ -28540,12 +28540,12 @@
         "jaJP": "Thul ルーン",
         "ptBR": "Thul Runas",
         "ruRU": "Thul Руны",
-        "zhCN": "12# Sol 索尔符文"
+        "zhCN": "10# Thul 图尔符文"
     },
     {
         "id": 251952,
         "Key": "MaterialDowngrade_r62",
-        "enUS": "Shael Rune",
+        "enUS": "Amn Rune",
         "zhTW": "Amn 符文",
         "deDE": "Amn Rune",
         "esES": "Amn Runa",
@@ -28557,12 +28557,12 @@
         "jaJP": "Amn ルーン",
         "ptBR": "Amn Runas",
         "ruRU": "Amn Ру́на",
-        "zhCN": "13# Shael 沙伊符文"
+        "zhCN": "11# Amn 安姆符文"
     },
     {
         "id": 251953,
         "Key": "MaterialDowngrade_r63",
-        "enUS": "Dol Rune",
+        "enUS": "Sol Rune",
         "zhTW": "Sol 符文",
         "deDE": "Sol Rune",
         "esES": "Sol Runa",
@@ -28574,12 +28574,12 @@
         "jaJP": "Sol ルーン",
         "ptBR": "Sol Runas",
         "ruRU": "Sol Руны",
-        "zhCN": "14# Dol 多尔符文"
+        "zhCN": "12# Sol 索尔符文"
     },
     {
         "id": 251954,
         "Key": "MaterialDowngrade_r64",
-        "enUS": "Hel Rune",
+        "enUS": "Shael Rune",
         "zhTW": "Shael 符文",
         "deDE": "Shael Rune",
         "esES": "Shael Runa",
@@ -28591,12 +28591,12 @@
         "jaJP": "Shael ルーン",
         "ptBR": "Shael Runas",
         "ruRU": "Shael Руна",
-        "zhCN": "15# Hel 海尔符文"
+        "zhCN": "13# Shael 沙伊符文"
     },
     {
         "id": 251955,
         "Key": "MaterialDowngrade_r65",
-        "enUS": "Io Rune",
+        "enUS": "Dol Rune",
         "zhTW": "Dol 符文",
         "deDE": "Dol Rune",
         "esES": "Dol Runa",
@@ -28608,12 +28608,12 @@
         "jaJP": "Dol ルーン",
         "ptBR": "Dol Runas",
         "ruRU": "Dol Руна",
-        "zhCN": "16# Io 艾欧符文"
+        "zhCN": "14# Dol 多尔符文"
     },
     {
         "id": 251956,
         "Key": "MaterialDowngrade_r66",
-        "enUS": "Lum Rune",
+        "enUS": "Hel Rune",
         "zhTW": "Hel 符文",
         "deDE": "Hel Rune",
         "esES": "Hel Runa",
@@ -28625,12 +28625,12 @@
         "jaJP": "Hel ルーン",
         "ptBR": "Hel Runas",
         "ruRU": "Hel Руна",
-        "zhCN": "17# Lum 卢姆符文"
+        "zhCN": "15# Hel 海尔符文"
     },
     {
         "id": 251957,
         "Key": "MaterialDowngrade_r67",
-        "enUS": "Ko Rune",
+        "enUS": "Io Rune",
         "zhTW": "Io 符文",
         "deDE": "Io Rune",
         "esES": "Io Runa",
@@ -28642,12 +28642,12 @@
         "jaJP": "Io ルーン",
         "ptBR": "Io Runas",
         "ruRU": "Io Руна",
-        "zhCN": "18# Ko 科符文"
+        "zhCN": "16# Io 艾欧符文"
     },
     {
         "id": 251958,
         "Key": "MaterialDowngrade_r68",
-        "enUS": "Fal Rune",
+        "enUS": "Lum Rune",
         "zhTW": "Lum 符文",
         "deDE": "Lum Rune",
         "esES": "Lum Runa",
@@ -28659,12 +28659,12 @@
         "jaJP": "Lum ルーン",
         "ptBR": "Lum Runas",
         "ruRU": "Lum Руны",
-        "zhCN": "19# Fal 法尔符文"
+        "zhCN": "17# Lum 卢姆符文"
     },
     {
         "id": 251959,
         "Key": "MaterialDowngrade_r69",
-        "enUS": "Lem Rune",
+        "enUS": "Ko Rune",
         "zhTW": "Ko 符文",
         "deDE": "Ko Rune",
         "esES": "Ko Runa",
@@ -28676,12 +28676,12 @@
         "jaJP": "Ko ルーン",
         "ptBR": "Ko Runas",
         "ruRU": "Ko Руны",
-        "zhCN": "20# Lem 兰姆符文"
+        "zhCN": "18# Ko 科符文"
     },
     {
         "id": 251960,
         "Key": "MaterialDowngrade_r70",
-        "enUS": "Pul Rune",
+        "enUS": "Fal Rune",
         "zhTW": "Fal 符文",
         "deDE": "Fal Rune",
         "esES": "Fal Runa",
@@ -28693,12 +28693,12 @@
         "jaJP": "Fal ルーン",
         "ptBR": "Fal Runas",
         "ruRU": "Fal Ру́на",
-        "zhCN": "21# Pul 普尔符文"
+        "zhCN": "19# Fal 法尔符文"
     },
     {
         "id": 251961,
         "Key": "MaterialDowngrade_r71",
-        "enUS": "Um Rune",
+        "enUS": "Lem Rune",
         "zhTW": "Lem 符文",
         "deDE": "Lem Rune",
         "esES": "Lem Runa",
@@ -28710,12 +28710,12 @@
         "jaJP": "Lem ルーン",
         "ptBR": "Lem Runas",
         "ruRU": "Lem Руны",
-        "zhCN": "22# Um 乌姆符文"
+        "zhCN": "20# Lem 兰姆符文"
     },
     {
         "id": 251962,
         "Key": "MaterialDowngrade_r72",
-        "enUS": "Mal Rune",
+        "enUS": "Pul Rune",
         "zhTW": "Pul 符文",
         "deDE": "Pul Rune",
         "esES": "Pul Runa",
@@ -28727,12 +28727,12 @@
         "jaJP": "Pul ルーン",
         "ptBR": "Pul Runas",
         "ruRU": "Pul Руна",
-        "zhCN": "23# Mal 玛尔符文"
+        "zhCN": "21# Pul 普尔符文"
     },
     {
         "id": 251963,
         "Key": "MaterialDowngrade_r73",
-        "enUS": "Ist Rune",
+        "enUS": "Um Rune",
         "zhTW": "Um 符文",
         "deDE": "Um Rune",
         "esES": "Um Runa",
@@ -28744,12 +28744,12 @@
         "jaJP": "Um ルーン",
         "ptBR": "Um Runas",
         "ruRU": "Um Ру́на",
-        "zhCN": "24# Ist 伊司特符文"
+        "zhCN": "22# Um 乌姆符文"
     },
     {
         "id": 251964,
         "Key": "MaterialDowngrade_r74",
-        "enUS": "Gul Rune",
+        "enUS": "Mal Rune",
         "zhTW": "Mal 符文",
         "deDE": "Mal Rune",
         "esES": "Mal Runa",
@@ -28761,12 +28761,12 @@
         "jaJP": "Mal ルーン",
         "ptBR": "Mal Runas",
         "ruRU": "Mal Руны",
-        "zhCN": "25# Gul 古尔符文"
+        "zhCN": "23# Mal 玛尔符文"
     },
     {
         "id": 251965,
         "Key": "MaterialDowngrade_r75",
-        "enUS": "Vex Rune",
+        "enUS": "Ist Rune",
         "zhTW": "Ist 符文",
         "deDE": "Ist Rune",
         "esES": "Ist Runa",
@@ -28778,12 +28778,12 @@
         "jaJP": "Ist ルーン",
         "ptBR": "Ist Runas",
         "ruRU": "Ist Руна",
-        "zhCN": "26# Vex 伐克斯符文"
+        "zhCN": "24# Ist 伊司特符文"
     },
     {
         "id": 251966,
         "Key": "MaterialDowngrade_r76",
-        "enUS": "Ohm Rune",
+        "enUS": "Gul Rune",
         "zhTW": "Gul 符文",
         "deDE": "Gul Rune",
         "esES": "Gul Runa",
@@ -28795,12 +28795,12 @@
         "jaJP": "Gul ルーン",
         "ptBR": "Gul Runas",
         "ruRU": "Gul Руна",
-        "zhCN": "27# Ohm 欧姆符文"
+        "zhCN": "25# Gul 古尔符文"
     },
     {
         "id": 251967,
         "Key": "MaterialDowngrade_r77",
-        "enUS": "Lo Rune",
+        "enUS": "Vex Rune",
         "zhTW": "Vex 符文",
         "deDE": "Vex Rune",
         "esES": "Vex Runa",
@@ -28812,12 +28812,12 @@
         "jaJP": "Vex ルーン",
         "ptBR": "Vex Runas",
         "ruRU": "Vex Руна",
-        "zhCN": "28# Lo 罗符文"
+        "zhCN": "26# Vex 伐克斯符文"
     },
     {
         "id": 251968,
         "Key": "MaterialDowngrade_r78",
-        "enUS": "Sur Rune",
+        "enUS": "Ohm Rune",
         "zhTW": "Ohm 符文",
         "deDE": "Ohm Rune",
         "esES": "Ohm Runa",
@@ -28829,12 +28829,12 @@
         "jaJP": "Ohm ルーン",
         "ptBR": "Ohm Runas",
         "ruRU": "Ohm Руны",
-        "zhCN": "29# Sur 瑟符文"
+        "zhCN": "27# Ohm 欧姆符文"
     },
     {
         "id": 251969,
         "Key": "MaterialDowngrade_r79",
-        "enUS": "Ber Rune",
+        "enUS": "Lo Rune",
         "zhTW": "Lo 符文",
         "deDE": "Lo Rune",
         "esES": "Lo Runa",
@@ -28846,12 +28846,12 @@
         "jaJP": "Lo ルーン",
         "ptBR": "Lo Runas",
         "ruRU": "Lo Руна",
-        "zhCN": "30# Ber 贝符文"
+        "zhCN": "28# Lo 罗符文"
     },
     {
         "id": 251970,
         "Key": "MaterialDowngrade_r80",
-        "enUS": "Jah Rune",
+        "enUS": "Sur Rune",
         "zhTW": "Sur 符文",
         "deDE": "Sur Rune",
         "esES": "Sur Runa",
@@ -28863,12 +28863,12 @@
         "jaJP": "Sur ルーン",
         "ptBR": "Sur Runas",
         "ruRU": "Sur Руна",
-        "zhCN": "31# Jah 扎哈符文"
+        "zhCN": "29# Sur 瑟符文"
     },
     {
         "id": 251971,
         "Key": "MaterialDowngrade_r81",
-        "enUS": "Cham Rune",
+        "enUS": "Ber Rune",
         "zhTW": "Ber 符文",
         "deDE": "Ber Rune",
         "esES": "Ber Runa",
@@ -28880,12 +28880,12 @@
         "jaJP": "Ber ルーン",
         "ptBR": "Ber Runas",
         "ruRU": "Ber Ру́на",
-        "zhCN": "32# Cham 查姆符文"
+        "zhCN": "30# Ber 贝符文"
     },
     {
         "id": 251972,
         "Key": "MaterialDowngrade_r82",
-        "enUS": "Zod Rune",
+        "enUS": "Jah Rune",
         "zhTW": "Jah 符文",
         "deDE": "Jah Rune",
         "esES": "Jah Runa",
@@ -28897,12 +28897,12 @@
         "jaJP": "Jah ルーン",
         "ptBR": "Jah Runas",
         "ruRU": "Jah Руна",
-        "zhCN": "33# Zod 佐德符文"
+        "zhCN": "31# Jah 扎哈符文"
     },
     {
         "id": 251973,
         "Key": "MaterialDowngrade_r83",
-        "enUS": "El Rune",
+        "enUS": "Cham Rune",
         "zhTW": "Cham 符文",
         "deDE": "Cham Rune",
         "esES": "Cham Runa",
@@ -28914,12 +28914,12 @@
         "jaJP": "Cham ルーン",
         "ptBR": "Cham Runas",
         "ruRU": "Cham Руна",
-        "zhCN": "1# El 艾尔符文"
+        "zhCN": "32# Cham 查姆符文"
     },
     {
         "id": 251974,
         "Key": "MaterialDowngrade_skb",
-        "enUS": "Chipped Skull",
+        "enUS": "Blemished Skull",
         "zhTW": "Perfect Skull",
         "deDE": "Perfect Skull",
         "esES": "Perfect Skull",
@@ -28931,7 +28931,7 @@
         "jaJP": "Perfect Skull",
         "ptBR": "Perfect Skull",
         "ruRU": "Perfect Skull",
-        "zhCN": "碎裂的头骨宝石"
+        "zhCN": "莹润的头骨宝石"
     },
     {
         "id": 251975,
@@ -28953,7 +28953,7 @@
     {
         "id": 251976,
         "Key": "MaterialDowngrade_skf",
-        "enUS": "Skull",
+        "enUS": "Chipped Skull",
         "zhTW": "Chipped Skull",
         "deDE": "Chipped Skull",
         "esES": "Chipped Skull",
@@ -28965,12 +28965,12 @@
         "jaJP": "Chipped Skull",
         "ptBR": "Chipped Skull",
         "ruRU": "Chipped Skull",
-        "zhCN": "头骨宝石"
+        "zhCN": "碎裂的头骨宝石"
     },
     {
         "id": 251977,
         "Key": "MaterialDowngrade_skl",
-        "enUS": "Blemished Skull",
+        "enUS": "Skull",
         "zhTW": "Skull",
         "deDE": "Skull",
         "esES": "Skull",
@@ -28982,12 +28982,12 @@
         "jaJP": "Skull",
         "ptBR": "Skull",
         "ruRU": "Skull",
-        "zhCN": "莹润的头骨宝石"
+        "zhCN": "头骨宝石"
     },
     {
         "id": 251978,
         "Key": "MaterialDowngrade_sku",
-        "enUS": "Flawless Skull",
+        "enUS": "Flawed Skull",
         "zhTW": "Flawed Skull",
         "deDE": "Flawed Skull",
         "esES": "Flawed Skull",
@@ -28999,12 +28999,12 @@
         "jaJP": "Flawed Skull",
         "ptBR": "Flawed Skull",
         "ruRU": "Flawed Skull",
-        "zhCN": "无瑕的头骨宝石"
+        "zhCN": "有瑕疵的头骨宝石"
     },
     {
         "id": 251979,
         "Key": "MaterialDowngrade_skz",
-        "enUS": "Perfect Skull",
+        "enUS": "Flawless Skull",
         "zhTW": "Flawless Skull",
         "deDE": "Flawless Skull",
         "esES": "Flawless Skull",
@@ -29016,12 +29016,12 @@
         "jaJP": "Flawless Skull",
         "ptBR": "Flawless Skull",
         "ruRU": "Flawless Skull",
-        "zhCN": "完美的头骨宝石"
+        "zhCN": "无瑕的头骨宝石"
     },
     {
         "id": 251980,
         "Key": "MaterialDowngrade_xl0",
-        "enUS": "Frozen Soul",
+        "enUS": "Chipped Frozen Soul",
         "zhTW": "碎冰靈魂",
         "deDE": "Abgeplatzte Gefrorene Seele",
         "esES": "Alma Congelada Astillada",
@@ -29033,12 +29033,12 @@
         "jaJP": "欠けた氷の魂",
         "ptBR": "Alma Congelada Lascada",
         "ruRU": "Заточенная Ледяная Душа",
-        "zhCN": "冰霜魂石"
+        "zhCN": "碎裂的冰霜魂石"
     },
     {
         "id": 251981,
         "Key": "MaterialDowngrade_xl1",
-        "enUS": "Shadow Quartz",
+        "enUS": "Chipped Shadow Quartz",
         "zhTW": "碎裂的影子石英",
         "deDE": "Abgeschliffener Schattenquarz",
         "esES": "Cuarzo sombra Astillado",
@@ -29050,12 +29050,12 @@
         "jaJP": "欠けたシャドウクォーツ",
         "ptBR": "Quartzo Sombrio Lascado",
         "ruRU": "Затерянный Теневой Кварц",
-        "zhCN": "暗影石英"
+        "zhCN": "碎裂的暗影石英"
     },
     {
         "id": 251982,
         "Key": "MaterialDowngrade_xl2",
-        "enUS": "Bleeding Stone",
+        "enUS": "Chipped Bleeding Stone",
         "zhTW": "碎裂的流血石",
         "deDE": "Abgeschlagener Blutstein",
         "esES": "Piedra Sangrante Astillada",
@@ -29067,12 +29067,12 @@
         "jaJP": "欠けた出血の石",
         "ptBR": "Pedra Sangrenta Lascada",
         "ruRU": "Затупленный Кровавый Камень",
-        "zhCN": "绯血原石"
+        "zhCN": "碎裂的绯血原石"
     },
     {
         "id": 251983,
         "Key": "MaterialDowngrade_xl3",
-        "enUS": "Burning Sulphur",
+        "enUS": "Chipped Burning Sulphur",
         "zhTW": "碎裂的燃燒硫磺",
         "deDE": "Abgeplatzter Brennender Schwefel",
         "esES": "Azufre Ardiente Astillado",
@@ -29084,12 +29084,12 @@
         "jaJP": "欠けた燃える硫黄",
         "ptBR": "Enxofre Queimado Lascado",
         "ruRU": "Заточенный Горящий Сера",
-        "zhCN": "燃烧硫磺"
+        "zhCN": "碎裂的燃烧硫磺"
     },
     {
         "id": 251984,
         "Key": "MaterialDowngrade_xl4",
-        "enUS": "Dark Azurite",
+        "enUS": "Chipped Dark Azurite",
         "zhTW": "碎裂的黑暗藍寶石",
         "deDE": "Abgeschliffenes Dunkles Azurit",
         "esES": "Azurita Oscura Astillada",
@@ -29101,12 +29101,12 @@
         "jaJP": "欠けたダークアズライト",
         "ptBR": "Azurita Escura Lascada",
         "ruRU": "Затупленный Темный Азурит",
-        "zhCN": "暗苍晶石"
+        "zhCN": "碎裂的暗苍晶石"
     },
     {
         "id": 251985,
         "Key": "MaterialDowngrade_xl5",
-        "enUS": "Bitter Peridot",
+        "enUS": "Chipped Bitter Peridot",
         "zhTW": "碎裂的苦橄欖石",
         "deDE": "Abgeschliffenes Bitteres Peridot",
         "esES": "Peridoto Amargo Astillado",
@@ -29118,12 +29118,12 @@
         "jaJP": "欠けた苦いペリドット",
         "ptBR": "Peridoto Amargo Lascado",
         "ruRU": "Заточенный Горький Перидот",
-        "zhCN": "苦橄榄石"
+        "zhCN": "碎裂的苦橄榄石"
     },
     {
         "id": 251986,
         "Key": "MaterialDowngrade_xl6",
-        "enUS": "Pulsing Opal",
+        "enUS": "Chipped Pulsing Opal",
         "zhTW": "碎裂的脈動藍寶石",
         "deDE": "Geknickter Pulsierender Opal",
         "esES": "Ópalo Pulsante Astillado",
@@ -29135,12 +29135,12 @@
         "jaJP": "欠けた脈動オパール",
         "ptBR": "Opala Pulsante Lascada",
         "ruRU": "Затупленный Пульсирующий Опал",
-        "zhCN": "脉动蛋白"
+        "zhCN": "碎裂的脉冲蛋白"
     },
     {
         "id": 251987,
         "Key": "MaterialDowngrade_xl7",
-        "enUS": "Enigmatic Cinnabar",
+        "enUS": "Chipped Enigmatic Cinnabar",
         "zhTW": "碎裂的神秘朱砂",
         "deDE": "Geknickter rätselhafter Zinnober",
         "esES": "Cinnabar Enigmático Astillado",
@@ -29152,12 +29152,12 @@
         "jaJP": "欠けた謎めいた辰砂",
         "ptBR": "Cinnabar Enigmático Lascado",
         "ruRU": "Затерянный Энигматический Циннабър",
-        "zhCN": "神秘朱砂"
+        "zhCN": "碎裂的神秘朱砂"
     },
     {
         "id": 251988,
         "Key": "MaterialDowngrade_xl8",
-        "enUS": "Tomb Jade",
+        "enUS": "Chipped Tomb Jade",
         "zhTW": "碎裂的墓穴翡翠",
         "deDE": "Geknickter Grab-Jade",
         "esES": "Jade de Tumba Astillado",
@@ -29169,12 +29169,12 @@
         "jaJP": "欠けた墓の翡翠",
         "ptBR": "Jade de Tumba Lascado",
         "ruRU": "Осколок нефритовой печати",
-        "zhCN": "古墓玉石"
+        "zhCN": "碎裂的古墓玉石"
     },
     {
         "id": 251989,
         "Key": "MaterialDowngrade_xl9",
-        "enUS": "Solid Mercury",
+        "enUS": "Chipped Solid Mercury",
         "zhTW": "碎裂的固體水銀",
         "deDE": "Abgeschliffenes Festes Quecksilber",
         "esES": "Mercurio Sólido Astillado",
@@ -29186,12 +29186,12 @@
         "jaJP": "欠けた固体水銀",
         "ptBR": "Mercúrio Sólido Picado",
         "ruRU": "Заточенная Твердая Ртуть",
-        "zhCN": "固态水银"
+        "zhCN": "碎裂的固体水银"
     },
     {
         "id": 251990,
         "Key": "MaterialDowngrade_xlx",
-        "enUS": "Storm Amber",
+        "enUS": "Chipped Storm Amber",
         "zhTW": "碎裂的風暴琥珀",
         "deDE": "Abgeschliffenes Sturm-Amber",
         "esES": "Ámbar de Tormenta Astillado",
@@ -29203,12 +29203,12 @@
         "jaJP": "欠けた嵐の琥珀",
         "ptBR": "Âmbar Tempestuoso Lascado",
         "ruRU": "Заточенный Штормовой Янтарь",
-        "zhCN": "风暴琥珀"
+        "zhCN": "碎裂的风暴琥珀"
     },
     {
         "id": 251991,
         "Key": "MaterialDowngrade_xly",
-        "enUS": "Tainted Tourmaline",
+        "enUS": "Chipped Tainted Tourmaline",
         "zhTW": "碎裂的污穢碧璽",
         "deDE": "Geknickter Befleckter Turmalin",
         "esES": "Turmalina Tainted Astillada",
@@ -29220,12 +29220,12 @@
         "jaJP": "欠けた汚れたトルマリン",
         "ptBR": "Turmalina Tainted Lascada",
         "ruRU": "Потертый Оскверненный Турмалин",
-        "zhCN": "污染碧玺"
+        "zhCN": "碎裂污染碧玺"
     },
     {
         "id": 251992,
         "Key": "MaterialDowngrade_xt0",
-        "enUS": "Chipped Frozen Soul",
+        "enUS": "Flawed Frozen Soul",
         "zhTW": "瑕疵冰凍靈魂",
         "deDE": "Fehlerhafte Gefrorene Seele",
         "esES": "Alma Congelada Defectuosa",
@@ -29237,12 +29237,12 @@
         "jaJP": "欠陥の凍った魂",
         "ptBR": "Alma Congelada Imperfeita",
         "ruRU": "Неидеальная Замороженная Душа",
-        "zhCN": "碎裂的冰霜魂石"
+        "zhCN": "有瑕疵的冰霜魂石"
     },
     {
         "id": 251993,
         "Key": "MaterialDowngrade_xt1",
-        "enUS": "Chipped Shadow Quartz",
+        "enUS": "Flawed Shadow Quartz",
         "zhTW": "瑕疵的影子石英",
         "deDE": "Fehlerhafter Schattenquarz",
         "esES": "Cuarzo sombra imperfecto",
@@ -29254,12 +29254,12 @@
         "jaJP": "欠けたシャドウクォーツ",
         "ptBR": "Quartzo Sombrio Rachado",
         "ruRU": "Изъянный теневой кварц",
-        "zhCN": "碎裂的暗影石英"
+        "zhCN": "有瑕疵的暗影石英"
     },
     {
         "id": 251994,
         "Key": "MaterialDowngrade_xt2",
-        "enUS": "Chipped Bleeding Stone",
+        "enUS": "Flawed Bleeding Stone",
         "zhTW": "瑕疵流血石",
         "deDE": "Fehlerhafter Blutstein",
         "esES": "Piedra Sangrante Defectuosa",
@@ -29271,12 +29271,12 @@
         "jaJP": "欠陥の流血石",
         "ptBR": "Pedra Sangrenta Imperfeita",
         "ruRU": "Неидеальный Кровоточащий Камень",
-        "zhCN": "碎裂的绯血原石"
+        "zhCN": "有瑕疵的绯血原石"
     },
     {
         "id": 251995,
         "Key": "MaterialDowngrade_xt3",
-        "enUS": "Chipped Burning Sulphur",
+        "enUS": "Flawed Burning Sulphur",
         "zhTW": "缺陷的燃燒硫磺",
         "deDE": "Fehlerhafter Brennender Schwefel",
         "esES": "Azufre Ardiente Defectuoso",
@@ -29288,12 +29288,12 @@
         "jaJP": "欠陥の燃える硫黄",
         "ptBR": "Enxofre Ardente Imperfeito",
         "ruRU": "Неидеальный Горящий Сера",
-        "zhCN": "碎裂的燃烧硫磺"
+        "zhCN": "有瑕疵的燃烧硫磺"
     },
     {
         "id": 251996,
         "Key": "MaterialDowngrade_xt4",
-        "enUS": "Chipped Dark Azurite",
+        "enUS": "Flawed Dark Azurite",
         "zhTW": "瑕疵黑暗藍寶石",
         "deDE": "Fehlerhafte Dunkle Azurit",
         "esES": "Azurita Oscura Defectuosa",
@@ -29305,12 +29305,12 @@
         "jaJP": "欠陥のダークアズライト",
         "ptBR": "Azurita Escura Imperfeita",
         "ruRU": "Неидеальный Темный Азурит",
-        "zhCN": "碎裂的暗苍晶石"
+        "zhCN": "有瑕疵的暗苍晶石"
     },
     {
         "id": 251997,
         "Key": "MaterialDowngrade_xt5",
-        "enUS": "Chipped Bitter Peridot",
+        "enUS": "Flawed Bitter Peridot",
         "zhTW": "瑕疵苦橄欖石",
         "deDE": "Fehlerhafter Bitterer Peridot",
         "esES": "Peridoto Amargo Defectuoso",
@@ -29322,12 +29322,12 @@
         "jaJP": "欠陥の苦いペリドット",
         "ptBR": "Peridoto Amargo Imperfeito",
         "ruRU": "Неправильный Горький Перидот",
-        "zhCN": "碎裂的苦橄榄石"
+        "zhCN": "有瑕疵的苦橄榄石"
     },
     {
         "id": 251998,
         "Key": "MaterialDowngrade_xt6",
-        "enUS": "Chipped Pulsing Opal",
+        "enUS": "Flawed Pulsing Opal",
         "zhTW": "瑕疵脈動蛋白石",
         "deDE": "Fehlerhafter Pulsierender Opal",
         "esES": "Ópalo Pulsante Defectuoso",
@@ -29339,12 +29339,12 @@
         "jaJP": "欠陥の脈動オパール",
         "ptBR": "Opala Pulsante Imperfeita",
         "ruRU": "Неправильный Пульсирующий Опал",
-        "zhCN": "碎裂的脉冲蛋白"
+        "zhCN": "有瑕疵的脉冲蛋白"
     },
     {
         "id": 251999,
         "Key": "MaterialDowngrade_xt7",
-        "enUS": "Chipped Enigmatic Cinnabar",
+        "enUS": "Flawed Enigmatic Cinnabar",
         "zhTW": "瑕疵的謎樣朱砂",
         "deDE": "Fehlerhafter rätselhafter Zinnober",
         "esES": "Cinnabar Enigmático Defectuoso",
@@ -29356,12 +29356,12 @@
         "jaJP": "欠陥の謎めいた朱色鉱石",
         "ptBR": "Cinnabar Enigmático Imperfeito",
         "ruRU": "Неправильный Загадочный Циннабард",
-        "zhCN": "碎裂的神秘朱砂"
+        "zhCN": "有瑕疵的神秘朱砂"
     },
     {
         "id": 252000,
         "Key": "MaterialDowngrade_xt8",
-        "enUS": "Chipped Tomb Jade",
+        "enUS": "Flawed Tomb Jade",
         "zhTW": "瑕疵的墓穴翡翠",
         "deDE": "Fehlerhafter Grab-Jade",
         "esES": "Jade Tumba Defectuoso",
@@ -29373,12 +29373,12 @@
         "jaJP": "欠陥の墓の翡翠",
         "ptBR": "Jade Tumba Imperfeito",
         "ruRU": "Неправильный нефрит гробницы",
-        "zhCN": "碎裂的古墓玉石"
+        "zhCN": "有瑕疵的古墓玉石"
     },
     {
         "id": 252001,
         "Key": "MaterialDowngrade_xt9",
-        "enUS": "Chipped Solid Mercury",
+        "enUS": "Flawed Solid Mercury",
         "zhTW": "瑕疵的固體水銀",
         "deDE": "Fehlerhaftes Festes Quecksilber",
         "esES": "Mercurio Sólido Defectuoso",
@@ -29390,12 +29390,12 @@
         "jaJP": "欠陥の固体水銀",
         "ptBR": "Mercúrio Sólido Imperfeito",
         "ruRU": "Дефектная твердая ртуть",
-        "zhCN": "碎裂的固体水银"
+        "zhCN": "有瑕疵的固体水银"
     },
     {
         "id": 252002,
         "Key": "MaterialDowngrade_xtx",
-        "enUS": "Chipped Storm Amber",
+        "enUS": "Flawed Storm Amber",
         "zhTW": "瑕疵風暴琥珀",
         "deDE": "Fehlerhafter Sturmbernstein",
         "esES": "Ámbar de Tormenta Defectuoso",
@@ -29407,12 +29407,12 @@
         "jaJP": "欠陥の嵐の琥珀",
         "ptBR": "Âmbar Tempestuoso Imperfeito",
         "ruRU": "Неправильный Штормовой Янтарь",
-        "zhCN": "碎裂的风暴琥珀"
+        "zhCN": "有瑕疵的风暴琥珀"
     },
     {
         "id": 252003,
         "Key": "MaterialDowngrade_xty",
-        "enUS": "Chipped Tainted Tourmaline",
+        "enUS": "Flawed Tainted Tourmaline",
         "zhTW": "瑕疵的污穢碧璽",
         "deDE": "Fehlerhafter Befleckter Turmalin",
         "esES": "Tourmalina Tainted Defectuosa",
@@ -29424,7 +29424,7 @@
         "jaJP": "欠陥の汚れたトルマリン",
         "ptBR": "Turmalina Tinta Imperfeita",
         "ruRU": "Неправильный Порочный Турмалин",
-        "zhCN": "碎裂污染碧玺"
+        "zhCN": "有瑕疵的污染碧玺"
     },
     {
         "id": 252004,
@@ -29611,7 +29611,7 @@
         "jaJP": "古代のデカール (U -> Eld)",
         "ptBR": "Decal Antigo (U -> Eld)",
         "ruRU": "Древняя декаль (U -> Eld)",
-        "zhCN": "（U -> Eld）\n古老的贴花"
+        "zhCN": "（う → 2# Eld 艾德符文）\n古老的贴花"
     },
     {
         "id": 252015,
@@ -29645,7 +29645,7 @@
         "jaJP": "古代のデカール (Shi -> Tir)",
         "ptBR": "Decal Antigo (Shi -> Tir)",
         "ruRU": "Древняя декаль (Shi -> Tir)",
-        "zhCN": "（Shi -> Tir）\n古老的贴花"
+        "zhCN": "（し → 3# Tir 提尔符文）\n古老的贴花"
     },
     {
         "id": 252017,
@@ -29679,7 +29679,7 @@
         "jaJP": "古代のデカール (Ka -> Nef)",
         "ptBR": "Decal Antigo (Ka -> Nef)",
         "ruRU": "Древняя декаль (Ka -> Nef)",
-        "zhCN": "（Ka -> Nef）\n古老的贴花"
+        "zhCN": "（か → 4# Nef 奈夫符文）\n古老的贴花"
     },
     {
         "id": 252019,
@@ -29713,7 +29713,7 @@
         "jaJP": "古代のデカール (N -> Eth)",
         "ptBR": "Decal Antigo (N -> Eth)",
         "ruRU": "Древняя декаль (N -> Eth)",
-        "zhCN": "（N -> Eth）\n古老的贴花"
+        "zhCN": "（ん → 5# Eth 艾斯符文）\n古老的贴花"
     },
     {
         "id": 252021,
@@ -29747,7 +29747,7 @@
         "jaJP": "古代のデカール (Ku -> Ith)",
         "ptBR": "Decal Antigo (Ku -> Ith)",
         "ruRU": "Древняя декаль (Ku -> Ith)",
-        "zhCN": "（Ku -> Ith）\n古老的贴花"
+        "zhCN": "（く → 6# Ith 伊司符文）\n古老的贴花"
     },
     {
         "id": 252023,
@@ -29781,7 +29781,7 @@
         "jaJP": "古代のデカール (Yo -> Tal)",
         "ptBR": "Decal Antigo (Yo -> Tal)",
         "ruRU": "Древняя декаль (Yo -> Tal)",
-        "zhCN": "（Yo -> Tal）\n古老的贴花"
+        "zhCN": "（よ → 7# Tal 塔尔符文）\n古老的贴花"
     },
     {
         "id": 252025,
@@ -29815,7 +29815,7 @@
         "jaJP": "古代のデカール (Ki -> Ral)",
         "ptBR": "Decal Antigo (Ki -> Ral)",
         "ruRU": "Древняя декаль (Ki -> Ral)",
-        "zhCN": "（Ki -> Ral）\n古老的贴花"
+        "zhCN": "（き → 8# Ral 拉尔符文）\n古老的贴花"
     },
     {
         "id": 252027,
@@ -29849,7 +29849,7 @@
         "jaJP": "古代のデカール (Ri -> Ort)",
         "ptBR": "Decal Antigo (Ri -> Ort)",
         "ruRU": "Древняя декаль (Ri -> Ort)",
-        "zhCN": "（Ri -> Ort）\n古老的贴花"
+        "zhCN": "（り → 9# Ort 欧特符文）\n古老的贴花"
     },
     {
         "id": 252029,
@@ -29883,7 +29883,7 @@
         "jaJP": "古代のデカール (Mi -> Thul)",
         "ptBR": "Decal Antigo (Mi -> Thul)",
         "ruRU": "Древняя декаль (Mi -> Thul)",
-        "zhCN": "（Mi -> Thul）\n古老的贴花"
+        "zhCN": "（み → 10# Thul 图尔符文）\n古老的贴花"
     },
     {
         "id": 252031,
@@ -29917,7 +29917,7 @@
         "jaJP": "古代のデカール (Ya -> Amn)",
         "ptBR": "Decal Antigo (Ya -> Amn)",
         "ruRU": "Древняя декаль (Ya -> Amn)",
-        "zhCN": "（Ya -> Amn）\n古老的贴花"
+        "zhCN": "（や → 11# Amn 安姆符文）\n古老的贴花"
     },
     {
         "id": 252033,
@@ -29951,7 +29951,7 @@
         "jaJP": "古代のデカール (A -> Sol)",
         "ptBR": "Decal Antigo (A -> Sol)",
         "ruRU": "Древняя декаль (A -> Sol)",
-        "zhCN": "（A -> Sol）\n古老的贴花"
+        "zhCN": "（あ → 12# Sol 索尔符文）\n古老的贴花"
     },
     {
         "id": 252035,
@@ -29985,7 +29985,7 @@
         "jaJP": "古代のデカール (Tsu -> Shael)",
         "ptBR": "Decal Antigo (Tsu -> Shael)",
         "ruRU": "Древняя декаль (Tsu -> Shael)",
-        "zhCN": "（Tsu -> Shael）\n古老的贴花"
+        "zhCN": "（つ → 13# Shael 沙伊符文）\n古老的贴花"
     },
     {
         "id": 252037,
@@ -30019,7 +30019,7 @@
         "jaJP": "古代のデカール (Chi -> Dol)",
         "ptBR": "Decal Antigo (Chi -> Dol)",
         "ruRU": "Древняя декаль (Chi -> Dol)",
-        "zhCN": "（Chi -> Dol）\n古老的贴花"
+        "zhCN": "（ち → 14# Dol 多尔符文）\n古老的贴花"
     },
     {
         "id": 252039,
@@ -30053,7 +30053,7 @@
         "jaJP": "古代のデカール (Sa -> Hel)",
         "ptBR": "Decal Antigo (Sa -> Hel)",
         "ruRU": "Древняя декаль (Sa -> Hel)",
-        "zhCN": "（Sa -> Hel）\n古老的贴花"
+        "zhCN": "（さ → 15# Hel 海尔符文）\n古老的贴花"
     },
     {
         "id": 252041,
@@ -30087,7 +30087,7 @@
         "jaJP": "古代のデカール (Yu -> Io)",
         "ptBR": "Decal Antigo (Yu -> Io)",
         "ruRU": "Древняя декаль (Yu -> Io)",
-        "zhCN": "（Yu -> Io）\n古老的贴花"
+        "zhCN": "（ゆ → 16# Io 艾欧符文）\n古老的贴花"
     },
     {
         "id": 252043,
@@ -30121,7 +30121,7 @@
         "jaJP": "古代のデカール (Ke -> Lum)",
         "ptBR": "Decal Antigo (Ke -> Lum)",
         "ruRU": "Древняя декаль (Ke -> Lum)",
-        "zhCN": "（Ke -> Lum）\n古老的贴花"
+        "zhCN": "（け → 17# Lum 卢姆符文）\n古老的贴花"
     },
     {
         "id": 252045,
@@ -30155,7 +30155,7 @@
         "jaJP": "古代のデカール (E -> Ko)",
         "ptBR": "Decal Antigo (E -> Ko)",
         "ruRU": "Древняя декаль (E -> Ko)",
-        "zhCN": "（E -> Ko）\n古老的贴花"
+        "zhCN": "（え → 18# Ko 科符文）\n古老的贴花"
     },
     {
         "id": 252047,
@@ -30189,7 +30189,7 @@
         "jaJP": "古代のデカール (Ko -> Fal)",
         "ptBR": "Decal Antigo (Ko -> Fal)",
         "ruRU": "Древняя декаль (Ko -> Fal)",
-        "zhCN": "（Ko -> Fal）\n古老的贴花"
+        "zhCN": "（こ → 19# Fal 法尔符文）\n古老的贴花"
     },
     {
         "id": 252049,
@@ -30223,7 +30223,7 @@
         "jaJP": "古代のデカール (Ra -> Lem)",
         "ptBR": "Decal Antigo (Ra -> Lem)",
         "ruRU": "Древняя декаль (Ra -> Lem)",
-        "zhCN": "（Ra -> Lem）\n古老的贴花"
+        "zhCN": "（ら → 20# Lem 兰姆符文）\n古老的贴花"
     },
     {
         "id": 252051,
@@ -30257,7 +30257,7 @@
         "jaJP": "古代のデカール (Ho -> Pul)",
         "ptBR": "Decal Antigo (Ho -> Pul)",
         "ruRU": "Древняя декаль (Ho -> Pul)",
-        "zhCN": "（Ho -> Pul）\n古老的贴花"
+        "zhCN": "（ほ → 21# Pul 普尔符文）\n古老的贴花"
     },
     {
         "id": 252053,
@@ -30291,7 +30291,7 @@
         "jaJP": "古代のデカール (Ru -> Um)",
         "ptBR": "Decal Antigo (Ru -> Um)",
         "ruRU": "Древняя декаль (Ru -> Um)",
-        "zhCN": "（Ru -> Um）\n古老的贴花"
+        "zhCN": "（る → 22# Um 乌姆符文）\n古老的贴花"
     },
     {
         "id": 252055,
@@ -30325,7 +30325,7 @@
         "jaJP": "古代のデカール (To -> Mal)",
         "ptBR": "Decal Antigo (To -> Mal)",
         "ruRU": "Древняя декаль (To -> Mal)",
-        "zhCN": "（To -> Mal）\n古老的贴花"
+        "zhCN": "（と → 23# Mal 玛尔符文）\n古老的贴花"
     },
     {
         "id": 252057,
@@ -30359,7 +30359,7 @@
         "jaJP": "古代のデカール (Ha -> Ist)",
         "ptBR": "Decal Antigo (Ha -> Ist)",
         "ruRU": "Древняя декаль (Ha -> Ist)",
-        "zhCN": "（Ha -> Ist）\n古老的贴花"
+        "zhCN": "（は → 24# Ist 伊司特符文）\n古老的贴花"
     },
     {
         "id": 252059,
@@ -30393,7 +30393,7 @@
         "jaJP": "古代のデカール (Ni -> Gul)",
         "ptBR": "Decal Antigo (Ni -> Gul)",
         "ruRU": "Древняя декаль (Ni -> Gul)",
-        "zhCN": "（Ni -> Gul）\n古老的贴花"
+        "zhCN": "（に → 25# Gul 古尔符文）\n古老的贴花"
     },
     {
         "id": 252061,
@@ -30427,7 +30427,7 @@
         "jaJP": "古代のデカール (Fu -> Vex)",
         "ptBR": "Decal Antigo (Fu -> Vex)",
         "ruRU": "Древняя декаль (Fu -> Vex)",
-        "zhCN": "（Fu -> Vex）\n古老的贴花"
+        "zhCN": "（ふ → 26# Vex 伐克斯符文）\n古老的贴花"
     },
     {
         "id": 252063,
@@ -30461,7 +30461,7 @@
         "jaJP": "古代のデカール (Hi -> Ohm)",
         "ptBR": "Decal Antigo (Hi -> Ohm)",
         "ruRU": "Древняя декаль (Hi -> Ohm)",
-        "zhCN": "（Hi -> Ohm）\n古老的贴花"
+        "zhCN": "（ひ → 27# Ohm 欧姆符文）\n古老的贴花"
     },
     {
         "id": 252065,
@@ -30495,7 +30495,7 @@
         "jaJP": "古代のデカール (No -> Lo)",
         "ptBR": "Decal Antigo (No -> Lo)",
         "ruRU": "Древняя декаль (No -> Lo)",
-        "zhCN": "（No -> Lo）\n古老的贴花"
+        "zhCN": "（の → 28# Lo 罗符文）\n古老的贴花"
     },
     {
         "id": 252067,
@@ -30529,7 +30529,7 @@
         "jaJP": "古代のデカール (Ro -> Sur)",
         "ptBR": "Decal Antigo (Ro -> Sur)",
         "ruRU": "Древняя декаль (Ro -> Sur)",
-        "zhCN": "（Ro -> Sur）\n古老的贴花"
+        "zhCN": "（ろ → 29# Sur 瑟符文）\n古老的贴花"
     },
     {
         "id": 252069,
@@ -30563,7 +30563,7 @@
         "jaJP": "古代のデカール (Mu -> Ber)",
         "ptBR": "Decal Antigo (Mu -> Ber)",
         "ruRU": "Древняя декаль (Mu -> Ber)",
-        "zhCN": "（Mu -> Ber）\n古老的贴花"
+        "zhCN": "（む → 30# Ber 贝符文）\n古老的贴花"
     },
     {
         "id": 252071,
@@ -30597,7 +30597,7 @@
         "jaJP": "古代のデカール (Re -> Jah)",
         "ptBR": "Decal Antigo (Re -> Jah)",
         "ruRU": "Древняя декаль (Re -> Jah)",
-        "zhCN": "（Re -> Jah）\n古老的贴花"
+        "zhCN": "（れ → 31# Jah 扎哈符文）\n古老的贴花"
     },
     {
         "id": 252073,
@@ -30631,7 +30631,7 @@
         "jaJP": "古代のデカール (He -> Cham)",
         "ptBR": "Decal Antigo (He -> Cham)",
         "ruRU": "Древняя декаль (He -> Cham)",
-        "zhCN": "（He -> Cham）\n古老的贴花"
+        "zhCN": "（へ → 32# Cham 查姆符文）\n古老的贴花"
     },
     {
         "id": 252075,
@@ -30665,7 +30665,7 @@
         "jaJP": "古代のデカール (Wo -> Zod)",
         "ptBR": "Decal Antigo (Wo -> Zod)",
         "ruRU": "Древняя декаль (Wo -> Zod)",
-        "zhCN": "（Wo -> Zod）\n古老的贴花"
+        "zhCN": "（を → 33# Zod 佐德符文）\n古老的贴花"
     },
     {
         "id": 252077,

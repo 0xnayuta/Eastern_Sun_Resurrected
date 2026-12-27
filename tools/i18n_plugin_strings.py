@@ -130,7 +130,13 @@ def result_names(cfg: dict, en: dict[str, str], zh: dict[str, str]) -> dict[str,
                 if item not in items:
                     raise SystemExit(f"{key}: item {item} not in chain {block.get('name')}")
                 idx = items.index(item)
-                nxt = items[idx + 1] if kind == "chain" else items[idx - 1]
+                # toml 的 items 即转换顺序（upgrade 升序、downgrade 降序），
+                # 结果一律是下一项；末项无结果，不得出现在 strings 中。
+                if idx + 1 >= len(items):
+                    raise SystemExit(
+                        f"{key}: item {item} is the last of {block.get('name')} and has no result"
+                    )
+                nxt = items[idx + 1]
                 if nxt not in zh:
                     raise SystemExit(f"{key}: result item {nxt} has no zhCN in mod strings")
                 name = (en.get(nxt, ""), zh[nxt])
