@@ -287,3 +287,166 @@ TransferToStash,Transfer to Stash,转移至储藏箱,转移至储藏箱,NEW,esr,
 StoreInRerollingOrb,Store in Rerolling Orb,存入重铸之球,存入重铸之球,NEW,esr,locked,key,控制器按钮；与 Rerolling Orb 锁定术语一致
 CubeRecipes,Recipes,魔盒配方,魔盒配方,NEW,esr,locked,key,魔盒按钮提示；官方 Horadric Cube=赫拉迪姆魔盒
 LobbySearch,Search,搜索,搜索,SAME,official,locked,key,官方 ui LobbySearch；储物箱搜索框占位符复用
+Coupon,Coupon,兑换券,兑换券,NEW,esr,locked,all,ESR 兑换券体系；全库统一兑换券，禁用优惠券
+Coupons,Coupons,兑换券,兑换券,NEW,esr,locked,all,ESR 兑换券体系；全库统一兑换券
+Ancient Coupon,Ancient Coupon,古代兑换券,古代兑换券,NEW,esr,locked,all,ESR 古代兑换券；统一古代兑换券
+Exceptional,Exceptional,优异,优异,SAME,official,locked,all,品质轴/底材层级；官方 ui ExceptionalQuality
+Elite,Elite,精英,精英,SAME,official,locked,all,品质轴/底材层级；官方 ui EliteQuality
+Superior,Superior,精良,精良,SAME,official,locked,all,品质轴；官方 item-names Superior
+NormalQuality,Normal,普通,普通,SAME,official,locked,key,官方 ui NormalQuality；底材层级普通
+LootFilterNormalQuality,Normal,普通,普通,SAME,official,locked,key,官方 ui LootFilterNormalQuality
+LootFilterNormalRarity,Normal / Base,普通/基础,普通/基础,SAME,official,locked,key,官方 ui LootFilterNormalRarity
+Armor,Armor,护甲,护甲,SAME,official,locked,key,官方 item-names Armor；装备类别
+armor,Armor,护甲,护甲,SAME,official,locked,key,官方 item-names armor
+armo,Armor,护甲,护甲,SAME,official,locked,key,官方 item-names armo
+Body Armor,Body Armor,身体护甲,身体护甲,SAME,official,locked,all,官方 item-names r_arm；装备类别
+cqv,Bolts,弩矢,弩矢,SAME,official,locked,key,官方 item-names cqv；弹药名
+mxb,Crossbow,弩,弩,SAME,official,locked,key,官方 item-names mxb
+xbows,Crossbows,弩,弩,SAME,official,locked,key,官方 item-names xbows
+Crossbow,Crossbow,弩,弩,SAME,official,locked,all,官方 mxb Crossbow=弩；禁止十字弓
+Shillelagh,Shillelagh,橡木棍,橡木棍,SAME,official,locked,all,官方 6bs Shillelagh=橡木棍
+Flail,Flail,连枷,连枷,SAME,official,locked,all,官方 fla Flail=连枷
+Circlet,Circlet,头环,头环,SAME,official,locked,all,官方 ci0/circlet Circlet=头环
+Diadem,Diadem,权冠,权冠,SAME,official,locked,all,官方 ci3/Diadem Diadem=权冠
+Katana,Katana,武士刀,武士刀,NEW,esr,locked,all,ESR 新增底材；官方无对应
+Wakizashi,Wakizashi,胁差,胁差,NEW,esr,locked,all,ESR 新增底材；官方无对应；统一简体“胁差”
+Arreat's,Arreat's,亚瑞特,亚瑞特,NEW,official,locked,all,官方 Arreat's Face=亚瑞特之貌；禁止阿瑞特
+yap,Hood,头罩,头罩,SAME,official,locked,key,官方 hood Hood
+ykp,Fedora,费多拉帽,费多拉帽,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yrn,Royal Crown,皇家王冠,皇家王冠,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ysk,Devil Mask,魔鬼面甲,魔鬼面甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yui,Padded Armor,衬垫甲,衬垫甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ytu,Gemstoned Armor,宝石铸甲,宝石铸甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yng,Heavy Mail,重锁甲,重锁甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ycl,Dragon Scale,龙鳞甲,龙鳞甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yhn,Chain Shirt,锁链甲衫,锁链甲衫,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ypl,Demon Fleece,恶魔羊绒皮甲,恶魔羊绒皮甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ylt,Plated Cuirass,板甲胸甲,板甲胸甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yld,Combat Plate,战斗板甲,战斗板甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yth,Royal Armor,皇家铠甲,皇家铠甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yul,Ceremonial Armor,仪式铠甲,仪式铠甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yar,Archaic Armor,远古甲,远古甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ytp,Archmage Plate,大法师板甲,大法师板甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yml,Desert Shield,沙漠盾,沙漠盾,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yit,Military Shield,军用盾,军用盾,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yow,Royal Guard,皇家卫盾,皇家卫盾,NEW,esr,locked,key,ESR 新增底材；与 Royal Guards（皇家护臂）区分
+yts,Body Shield,身体盾,身体盾,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ylg,Spellcaster Gloves,施法者手套,施法者手套,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yvg,Viper Hands,毒蛇护手,毒蛇护手,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ylb,Rogue Boots,游侠靴,游侠靴,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yhb,Titan Boots,泰坦靴,泰坦靴,NEW,esr,locked,key,ESR 新增底材，无官方对应
+alb,Hemp Band,麻腰带,麻腰带,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yh9,Demon Skull,恶魔颅骨,恶魔颅骨,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ysh,Demon Shield,恶魔盾,恶魔盾,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ypk,Thorned Shield,荆棘盾,荆棘盾,NEW,esr,locked,key,ESR 新增底材，无官方对应
+cix,Hachigane,额甲,额甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+eht,Spirit Crown,灵魂王冠,灵魂王冠,NEW,esr,locked,key,ESR 新增底材，无官方对应
+xht,Ethereal Crown,虚无王冠,虚无王冠,NEW,esr,locked,key,ESR 新增底材，无官方对应
+xdw,Dwarven Faceguard,矮人护面甲,矮人护面甲,NEW,esr,locked,key,ESR 新增底材；与 Faceguard（护面甲）区分
+clk,Cloak,披风,披风,SAME,official,locked,key,官方 cloak Cloak
+xlk,Summoner's Cloak,召唤者的披风,召唤者的披风,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ylk,Enchanted Cloak,魔法披风,魔法披风,NEW,esr,locked,key,ESR 新增底材，无官方对应
+rob,Robe,长袍,长袍,SAME,official,locked,key,官方 Robe Robe
+xhh,Thorned Armor,荆棘甲,荆棘甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yhh,Spiked Armor,尖刺甲,尖刺甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+0ax,Precision Cleaver,精准剁肉斧,精准剁肉斧,NEW,esr,locked,key,ESR 新增底材；Cleaver 按官方 9ax=剁肉斧
+0ba,Heavy Axe,重型斧,重型斧,NEW,esr,locked,key,ESR 新增底材，无官方对应
+0yw,Sepulcher Wand,墓穴魔杖,墓穴魔杖,NEW,esr,locked,key,ESR 新增底材；Wand 按官方 wnd=魔杖
+0bw,Callous Wand,冷酷魔杖,冷酷魔杖,NEW,esr,locked,key,ESR 新增底材；Wand 按官方 wnd=魔杖
+0qs,Holy Scepter,圣洁权杖,圣洁权杖,NEW,esr,locked,key,ESR 新增底材；Scepter 按官方 scp=权杖
+0sp,Thorned Club,荆棘木棒,荆棘木棒,NEW,esr,locked,key,ESR 新增底材；Club 按官方 clb=木棒
+0fl,Dire Flail,恐怖连枷,恐怖连枷,NEW,esr,locked,key,ESR 新增底材；Flail 按官方 fla=连枷
+9sh,Shaman Wand,萨满魔杖,萨满魔杖,NEW,esr,locked,key,ESR 新增底材；Wand 按官方 wnd=魔杖
+0sh,Shillelagh,橡木棍,橡木棍,SAME,official,locked,key,官方 6bs Shillelagh
+nrd,Ritualistic Dagger,仪礼匕首,仪礼匕首,NEW,esr,locked,key,ESR 新增底材，无官方对应
+9rd,Sacrificial Dagger,献祭匕首,献祭匕首,NEW,esr,locked,key,ESR 新增底材，无官方对应
+nsy,Wretched Scythe,卑劣镰刀,卑劣镰刀,NEW,esr,locked,key,ESR 新增底材；Wretched 按官方 monsters=卑劣
+kkl,Brass Knuckle,黄铜指虎,黄铜指虎,NEW,esr,locked,key,ESR 新增底材；Knuckle 类武器统一指虎
+9kl,Tekko,铁手甲,铁手甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+0kl,Raging Knuckle,狂怒指虎,狂怒指虎,NEW,esr,locked,key,ESR 新增底材；Knuckle 类武器统一指虎
+0cr,Jeweled Edge,宝石之刃,宝石之刃,NEW,esr,locked,key,ESR 新增底材；Edge 按官方 Hydra Edge=九头蛇刃
+0ls,Arcane Sword,奥术剑,奥术剑,NEW,esr,locked,key,ESR 新增底材；Arcane 按 ESR 统一=奥术
+0cm,Titan's Dagger,泰坦匕首,泰坦匕首,NEW,esr,locked,key,ESR 新增底材；Dagger 按官方 dgr=匕首
+0dg,Carved Bone,雕骨刀,雕骨刀,NEW,esr,locked,key,ESR 新增底材；Carved Bone=雕骨刀
+0bl,Ancient Spike,古代尖刺,古代尖刺,NEW,esr,locked,key,ESR 新增底材；Ancient 按官方=古代
+0ta,Throwing Hatchet,投掷小斧,投掷小斧,NEW,esr,locked,key,ESR 新增底材；Hatchet 按官方 9ha=小斧
+0b6,Balanced Hatchet,平衡小斧,平衡小斧,NEW,esr,locked,key,ESR 新增底材；Hatchet 按官方 9ha=小斧
+0pi,Dire Pilum,恐怖重标枪,恐怖重标枪,NEW,esr,locked,key,ESR 新增底材；Pilum 按官方 Great Pilum=重标枪
+0s9,Lissom Spear,灵活矛,灵活矛,NEW,esr,locked,key,ESR 新增底材，无官方对应
+0gl,Ahab Spear,亚哈布矛,亚哈布矛,NEW,esr,locked,key,ESR 新增底材，无官方对应
+0vo,Pole Gauche,左长柄斧,左长柄斧,NEW,esr,locked,key,ESR 新增底材，无官方对应
+0s8,Shadow Scythe,暗影镰刀,暗影镰刀,NEW,esr,locked,key,ESR 新增底材；Shadow 按官方=暗影，Scythe=镰刀
+1ss,Elder Cane,长者杖,长者杖,NEW,esr,locked,key,ESR 新增底材，无官方对应
+1bs,Mage Staff,法师法杖,法师法杖,NEW,esr,locked,key,ESR 新增底材，无官方对应
+1hb,Sharp Bow,锋利弓,锋利弓,NEW,esr,locked,key,ESR 新增底材，无官方对应
+1cb,Dark Bow,黑暗弓,黑暗弓,NEW,esr,locked,key,ESR 新增底材，无官方对应
+1s8,Rogue Bow,游侠弓,游侠弓,NEW,esr,locked,key,ESR 新增底材，无官方对应
+1l8,Marksman Bow,神射手弓,神射手弓,NEW,esr,locked,key,ESR 新增底材，无官方对应
+1lw,Ancient Bow,古代弓,古代弓,NEW,esr,locked,key,ESR 新增底材；Ancient 按官方=古代
+gsp,Great Scepter,重权杖,重权杖,NEW,esr,locked,key,ESR 新增底材；Scepter 按官方 scp=权杖
+9gp,Consecrated Scepter,圣化权杖,圣化权杖,NEW,esr,locked,key,ESR 新增底材；Scepter 按官方 scp=权杖
+0gp,Seraphic Scepter,炽天使权杖,炽天使权杖,NEW,esr,locked,key,ESR 新增底材；Scepter 按官方 scp=权杖
+0nn,Katana,武士刀,武士刀,NEW,esr,locked,key,ESR 新增底材；Katana=武士刀
+bts,Tribal Hatchet,部落小斧,部落小斧,NEW,esr,locked,key,ESR 新增底材；Hatchet 按官方 9ha=小斧
+9xb,Highland Hatchet,高地小斧,高地小斧,NEW,esr,locked,key,ESR 新增底材；Hatchet 按官方 9ha=小斧
+0xb,Arreat's Hatchet,亚瑞特的手斧,亚瑞特的手斧,NEW,esr,locked,key,ESR 新增底材；Arreat's 按官方=亚瑞特，Hatchet 官方=小斧/手斧
+elv,Elven Chain,精灵锁甲,精灵锁甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+xlv,Drow Adamantite Chain,暗精灵精金锁甲,暗精灵精金锁甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ylv,Sylvan Chain,林间锁甲,林间锁甲,NEW,esr,locked,key,ESR 新增底材，无官方对应
+fts,Fortress Shield,堡垒盾,堡垒盾,NEW,esr,locked,key,ESR 新增底材，无官方对应
+xft,Reflection Shield,反射盾,反射盾,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yft,Ceremonial Shield,仪式盾,仪式盾,NEW,esr,locked,key,ESR 新增底材，无官方对应
+irg,Iron Guards,铁护臂,铁护臂,NEW,esr,locked,key,ESR 新增底材，无官方对应
+xig,Military Guards,军用护臂,军用护臂,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yig,Royal Guards,皇家护臂,皇家护臂,NEW,esr,locked,key,ESR 新增底材；与 Royal Guard（皇家卫盾）区分
+xbt,Dimensional Boots,次元靴,次元靴,NEW,esr,locked,key,ESR 新增底材，无官方对应
+msb,Muscle Wrap,肌肉束带,肌肉束带,NEW,esr,locked,key,ESR 新增底材，无官方对应
+yms,Herculean Wrap,赫拉克勒斯束带,赫拉克勒斯束带,NEW,esr,locked,key,ESR 新增底材，无官方对应
+ci4,Faceguard,护面甲,护面甲,NEW,esr,locked,key,ESR 新增底材；避免与 Visor（面甲）重名
+m01,Mythical Marksman Bow,神话神射手弓,神话神射手弓,NEW,esr,locked,key,ESR 神话底材；= 神话 + 1l8 神射手弓
+m02,Mythical Odysseus Crossbow,神话奥德修斯弩,神话奥德修斯弩,NEW,esr,locked,key,ESR 神话底材；= 神话 + 1hx 奥德修斯弩
+m06,Mythical Gemstoned Armor,神话宝石铸甲,神话宝石铸甲,NEW,esr,locked,key,ESR 神话底材；= 神话 + ytu 宝石铸甲
+m09,Mythical Magic Blade,神话魔法刀刃,神话魔法刀刃,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0mn 魔法刀刃
+m10,Mythical Hemp Band,神话麻腰带,神话麻腰带,NEW,esr,locked,key,ESR 神话底材；= 神话 + alb 麻腰带
+m15,Mythical Dream Spirit,神话梦境之灵,神话梦境之灵,NEW,esr,locked,key,ESR 神话底材；= 神话 + drf 梦境之灵
+m16,Mythical Rapier,神话细剑,神话细剑,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0sb 细剑
+m20,Mythical Diadem,神话权冠,神话权冠,NEW,esr,locked,key,ESR 神话底材；= 神话 + ci3 权冠
+m03,Mythical Titan's Maul,神话泰坦之锤,神话泰坦之锤,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0gm 泰坦之锤
+m13,Mythical Scissors Suwayyah,神话剪咬手推剑,神话剪咬手推剑,NEW,esr,locked,key,ESR 神话底材；= 神话 + 7qr 剪咬手推剑
+9nn,Wakizashi,胁差,胁差,NEW,esr,locked,key,ESR 新增底材；Wakizashi=胁差（简体）
+m40,Mythical Slayer Axe,神话屠杀斧,神话屠杀斧,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0gi 屠杀斧
+m41,Mythical Thorned Club,神话荆棘木棒,神话荆棘木棒,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0sp 荆棘木棒
+m44,Mythical Military Hammer,神话军用锤,神话军用锤,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0wh 军用锤
+m45,Mythical Ancient Maul,神话古代巨锤,神话古代巨锤,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0m0 古代巨锤
+m46,Mythical Jeweled Edge,神话宝石之刃,神话宝石之刃,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0cr 宝石之刃
+m47,Mythical Ancient Spike,神话古代尖刺,神话古代尖刺,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0bl 古代尖刺
+m48,Mythical Impaler,神话刺戟,神话刺戟,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0p0 刺戟
+m51,Mythical Raging Knuckle,神话狂怒指虎,神话狂怒指虎,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0kl 狂怒指虎
+m52,Mythical Wrecking Arm,神话毁灭之臂,神话毁灭之臂,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0rm 毁灭之臂
+m53,Mythical Matriarchal Bow,神话女族长弓,神话女族长弓,NEW,esr,locked,key,ESR 神话底材；= 神话 + amb 女族长弓
+m54,Mythical Grand Matron Bow,神话仕女长之弓,神话仕女长之弓,NEW,esr,locked,key,ESR 神话底材；= 神话 + amc 仕女长之弓
+m55,Mythical Elven Bow,神话精灵弓,神话精灵弓,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0pb 精灵弓
+m56,Mythical Matriarchal Spear,神话女族长矛,神话女族长矛,NEW,esr,locked,key,ESR 神话底材；= 神话 + amd 女族长矛
+m57,Mythical Matriarchal Pike,神话女族长尖枪,神话女族长尖枪,NEW,esr,locked,key,ESR 神话底材；= 神话 + ame 女族长尖枪
+m58,Mythical Runic Talons,神话符文刃爪,神话符文刃爪,NEW,esr,locked,key,ESR 神话底材；= 神话 + 7tw 符文刃爪
+m59,Mythical Demonic Scythe,神话恶魔镰刀,神话恶魔镰刀,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0ns 恶魔镰刀
+m60,Mythical Light Plate,神话轻板甲,神话轻板甲,NEW,esr,locked,key,ESR 神话底材；= 神话 + ltp 轻板甲
+m26,Mythical Balanced Hatchet,神话平衡小斧,神话平衡小斧,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0b6 平衡小斧
+m33,Mythical Ancient Shards,神话古代碎片,神话古代碎片,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0ja 古代碎片
+m34,Mythical Shillelagh,神话橡木棍,神话橡木棍,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0sh 橡木棍
+m35,Mythical Celestial Sword,神话天界之刃,神话天界之刃,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0be 天界之刃
+m22,Mythical Hellfire Sword,神话地狱火剑,神话地狱火剑,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0fb 地狱火剑
+m24,Mythical Shade Bow,神话阴影弓,神话阴影弓,NEW,esr,locked,key,ESR 神话底材；= 神话 + 1lb 阴影弓
+nsw,Nether Sword,幽冥剑,幽冥剑,NEW,esr,locked,key,ESR 新增底材，无官方对应
+m38,Mythical Arreat's Hatchet,神话亚瑞特的手斧,神话亚瑞特的手斧,NEW,esr,locked,key,ESR 神话底材；= 神话 + 0xb 亚瑞特的手斧
+7ha,Tomahawk,土著战斧,土著战斧,SAME,official,locked,key,官方 7ha Tomahawk
+Skin of the Flayerd One,Skin of the Flayed One,剥离者之皮,剥离者之皮,SAME,official,locked,all,官方同名条目；官方 enUS 拼写为 Skin of the Flayed One
+Delthanes' Enchanted Bolts,Delthanes' Enchanted Bolts,德尔塞尼斯的魔法弩矢,德尔塞尼斯的魔法弩矢,NEW,esr,locked,key,ESR 暗金弩矢；统一弩矢
+Casca's Deadly Bolts,Casca's Deadly Bolts,卡斯卡的致命弩矢,卡斯卡的致命弩矢,NEW,esr,locked,key,ESR 暗金弩矢；统一弩矢
+Borgoff's Bolts,Borgoff's Bolts,博尔戈夫的弩矢,博尔戈夫的弩矢,NEW,esr,locked,key,ESR 暗金弩矢；统一弩矢
+jr8,ÿc3Bolt Point,ÿc3弩矢点数,ÿc3弩矢点数,NEW,esr,locked,key,ESR 点数名；统一弩矢
+jr18,ÿc9Bolt Point,ÿc9弩矢点数,ÿc9弩矢点数,NEW,esr,locked,key,ESR 点数名；统一弩矢
+bcpn2,ÿc5Coupon (exc),ÿc5兑换券（优异）,ÿc5兑换券（优异）,NEW,esr,locked,key,ESR 兑换券标签；品质轴统一优异
+an1,ÿc4Unique Stone (exc),ÿc4独特之石（优异）,ÿc4独特之石（优异）,NEW,esr,locked,key,ESR 独特之石标签；品质轴统一优异
+an2,ÿc4Unique Stone (eli),ÿc4独特之石（精英）,ÿc4独特之石（精英）,NEW,esr,locked,key,ESR 独特之石标签；品质轴统一精英
+bcpn3,ÿc9Coupon (eli),ÿc9兑换券（精英）,ÿc9兑换券（精英）,NEW,esr,locked,key,ESR 兑换券标签；品质轴统一精英
