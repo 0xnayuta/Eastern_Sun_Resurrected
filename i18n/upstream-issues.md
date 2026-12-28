@@ -203,3 +203,16 @@ python tools/i18n_data_audit.py
    - 其余 `monstats`/`magicsuffix`/`automagic`/`pettype` 在游戏内遇到后再补。
 4. 将本清单作为上游同步检查项：每次拉取上游后运行 `python tools/i18n_data_audit.py`，与当前结果（184 条：missing 178、official_only 6）对比；若上游补齐了缺失 Key，再按官方基线/术语表翻译。
 5. `Ascendancy Stone` 的 `ascendancystonedesc` 若上游未提供，需由上游补充英文原文后再翻译；本分支不自行发明物品描述。
+
+## 6. 储藏箱遗留数据：`ht1` / `ht2` / `ht3`（已处理）
+
+`misc.txt` 第 1125–1127 行的 `ht1`（Diablo's Enhanced Horn）、`ht2`（Baal's Enhanced Eye）、`ht3`（Mephisto's Enhanced Brain）曾保留 `AdvancedStashStackable=1`、`*stash tab=materials`，但 `bankexpansionlayouthd.json`（桌面与手柄）没有对应 `AdvancedStashSlotWidget`。
+
+核查结果：
+
+- 3.2 v1（`5581d21e`）加入过 `ht1`/`ht2`/`ht3` 槽位；3.2 v10（`8a8d06b6`）移除槽位，同时 `um1`/`um2`/`um3` 槽位上移占位。
+- 3.2.02（`306ded8c`）移除 `ht1 + ht2 + ht3 -> Hellfire Torch` 配方；3.2.11（`61f473e6`）移除 Uber Diablo/Baal/Mephisto 掉落 `ht1`/`ht2`/`ht3` 的 TC 条目。
+- 当前 `cubemain.txt`、`treasureclassex.txt`、`uniqueitems.txt` 等数据表均无 `ht1`–`ht3` 引用；`spelldescstr=tristrampart` 是旧配方的过期描述。
+- `upstream/main` 仍为 `AdvancedStashStackable=1`、`*stash tab=materials` 且无槽位。
+
+处理：2026-12-28 在 `misc.txt` 与 `base/misc.txt` 中将三行的 `AdvancedStashStackable` 与 `*stash tab` 清空，避免它们被当作可存入高级储藏箱的物品；保留物品行以免旧存档引用失效。若上游确认这些物品已废弃，可进一步考虑删除数据行或清理 `spelldescstr`。
