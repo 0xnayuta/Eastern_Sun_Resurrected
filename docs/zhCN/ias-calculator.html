@@ -154,56 +154,56 @@ footer code{font-family:var(--mono);color:var(--dim);font-size:11px}
         <div class="hint" id="formhint"></div>
       </div>
       <div class="field">
-        <label for="skill">技能点</label>
+        <label for="skill">技能</label>
         <select id="skill"></select>
       </div>
       <div class="field" id="wepwrap">
         <label for="wep-q">主手</label>
-        <div class="cwrap"><input id="wep-q" autocomplete="off" spellcheck="false"><button type="button" class="clr" id="wep-x" tabindex="-1" title="Clear">&#215;</button><div class="dd" id="wep-dd"></div></div>
+        <div class="cwrap"><input id="wep-q" autocomplete="off" spellcheck="false"><button type="button" class="clr" id="wep-x" tabindex="-1" title="清除">&#215;</button><div class="dd" id="wep-dd"></div></div>
         <select id="wep" hidden></select>
-        <div class="hint">括号中的数字是武器速度修正。越低越快。</div>
+        <div class="hint">括号中的数字是武器速度修正。数值越低越快。</div>
       </div>
       <div class="field" id="wep2wrap">
         <label for="wep2-q">副手</label>
-        <div class="cwrap"><input id="wep2-q" autocomplete="off" spellcheck="false"><button type="button" class="clr" id="wep2-x" tabindex="-1" title="Clear">&#215;</button><div class="dd" id="wep2-dd"></div></div>
+        <div class="cwrap"><input id="wep2-q" autocomplete="off" spellcheck="false"><button type="button" class="clr" id="wep2-x" tabindex="-1" title="清除">&#215;</button><div class="dd" id="wep2-dd"></div></div>
         <select id="wep2" hidden></select>
         <div class="hint" id="wep2hint"></div>
-        <span id="t-nomatch" hidden>没有匹配的结果。</span>
+        <span id="t-nomatch" hidden>无匹配项</span>
       </div>
       <div class="field" id="wrap-ias">
-        <label for="ias">攻击速度提升 <span style="color:var(--faint)">全身装备</span></label>
+        <label for="ias">攻击速度提升（<span style="color:var(--faint)">所有装备）</span></label>
         <input id="ias" type="number" value="0" min="-1000" max="9999" step="1">
-        <div class="hint" id="hint-ias">你身上的一切，包括武器。会合并计算并一起套用递减。</div>
+        <div class="hint" id="hint-ias">你穿戴的一切，包括武器。一起合并并递减。</div>
       </div>
       <div class="field" id="wrap-wias">
-        <label for="wias">攻击速度提升 <span style="color:var(--faint)">主手武器上</span></label>
+        <label for="wias">攻击速度提升（<span style="color:var(--faint)">主手）</span></label>
         <input id="wias" type="number" value="0" min="-1000" max="9999" step="1">
-        <div class="hint" id="hint-wias">主手武器上的攻击速度提升，包括插槽。</div>
+        <div class="hint" id="hint-wias">主手武器的攻击速度提升，包含镶嵌孔内的部分。</div>
       </div>
       <div class="field" id="wrap-oias">
-        <label for="oias">攻击速度提升 <span style="color:var(--faint)">副手武器上</span></label>
+        <label for="oias">攻击速度提升（<span style="color:var(--faint)">副手）</span></label>
         <input id="oias" type="number" value="0" min="-1000" max="9999" step="1">
-        <div class="hint">与主手取平均：引擎会轮流开启与关闭每把武器的属性。</div>
+        <div class="hint">与主手取平均——引擎会轮流开关每把武器的属性。</div>
       </div>
       <div class="field" id="wrap-mar">
-        <label for="mar">基础攻击速度 <span style="color:var(--faint)">武器上</span></label>
+        <label for="mar">基础攻击速度（<span style="color:var(--faint)">武器）</span></label>
         <input id="mar" type="number" value="0" min="-1000" max="9999" step="1">
-        <div class="hint" id="hint-mar">武器本身提供的基础攻击速度。括号中的速度已经计入。</div>
+        <div class="hint" id="hint-mar">武器自身提供的基础攻击速度。其括号中的速度已计入。</div>
       </div>
       <div class="field" id="wrap-oar">
-        <label for="oar">基础攻击速度 <span style="color:var(--faint)">副手武器上</span></label>
+        <label for="oar">基础攻击速度（<span style="color:var(--faint)">副手）</span></label>
         <input id="oar" type="number" value="0" min="-1000" max="9999" step="1">
-        <div class="hint">与主手取平均，和速度修正一样。</div>
+        <div class="hint">与主手取平均，和速度修正相同。</div>
       </div>
       <div class="field" id="wrap-ar">
-        <label for="ar">基础攻击速度 <span style="color:var(--faint)">技能与增益</span></label>
+        <label for="ar">基础攻击速度（<span style="color:var(--faint)">技能、增益）</span></label>
         <input id="ar" type="number" value="0" min="-1000" max="9999" step="1">
-        <div class="hint" id="hint-ar">技能、增益与灵气。缓速以负值计算。</div>
+        <div class="hint" id="hint-ar">技能、增益和光环。减速按负值计算。</div>
       </div>
       <div class="field">
-        <label for="fcr">施法速度提升</label>
+        <label for="fcr">更快速施法</label>
         <input id="fcr" type="number" value="0" min="-1000" max="500" step="1">
-        <div class="hint">上限为 500，而速率在 480 时就已不再提升。</div>
+        <div class="hint">更快速施法上限为 500，它所允许的速度在 480 时已经达到。</div>
       </div>
 
       <div class="readout">
@@ -222,10 +222,10 @@ footer code{font-family:var(--mono);color:var(--dim);font-size:11px}
       <h2>攻击</h2>
       <div class="now">
         <div><span class="big" id="atk-fpa">—</span> <span class="bigunit" id="atk-lbl">每次攻击帧数</span> <span class="solo" id="atk-solo"></span></div>
-        <div class="aps"><div class="n" id="atk-aps">—</div><div class="l" id="atk-lbl2">次攻击 / 秒</div></div>
+        <div class="aps"><div class="n" id="atk-aps">—</div><div class="l" id="atk-lbl2">攻击 / 秒</div></div>
       </div>
       <table>
-        <thead><tr><th id="th-atk">所需 IAS</th><th>帧数</th><th id="th-aps">次攻击 / 秒</th><th>从这里起</th></tr></thead>
+        <thead><tr><th id="th-atk">所需 IAS</th><th>帧数</th><th id="th-aps">攻击 / 秒</th><th>从此处起</th></tr></thead>
         <tbody id="atk-body"></tbody>
       </table>
       <div class="note" id="atk-note"></div>
@@ -235,10 +235,10 @@ footer code{font-family:var(--mono);color:var(--dim);font-size:11px}
       <h2>施法</h2>
       <div class="now">
         <div><span class="big" id="cast-fpa">—</span> <span class="bigunit">每次施法帧数</span></div>
-        <div class="aps"><div class="n" id="cast-cps">—</div><div class="l">次施法 / 秒</div></div>
+        <div class="aps"><div class="n" id="cast-cps">—</div><div class="l">施法 / 秒</div></div>
       </div>
       <table>
-        <thead><tr><th>所需 FCR</th><th>帧数</th><th>次施法 / 秒</th><th>从这里起</th></tr></thead>
+        <thead><tr><th>所需 FCR</th><th>帧数</th><th>施法 / 秒</th><th>从此处起</th></tr></thead>
         <tbody id="cast-body"></tbody>
       </table>
       <div class="note" id="cast-note"></div>
@@ -248,21 +248,21 @@ footer code{font-family:var(--mono);color:var(--dim);font-size:11px}
 
 <footer>
   <p><b style="color:var(--dim)">计算方式。</b>
-  装备提供的速度会先套用递减效果：
-  <code>effective = 120 × IAS ÷ (120 + IAS)</code>，向零取整。负的攻击速度也走同一条曲线，所以惩罚的实际影响比数值更重，而刚好 −120 会让游戏除以零而当机。接著基础攻击速度与武器速度修正会以全额相加，并限制在 15% 到 175% 之间，变身时为 250%。之后动画的速率为 <code>rate = floor(AnimationSpeed × (100 + total) ÷ 100)</code> 并需要
+  装备提供的速度会先应用递减效果：
+  <code>effective = 120 × IAS ÷ (120 + IAS)</code>，向零取整。负的攻击速度也走同一条曲线，所以惩罚的实际影响比数值更重，而刚好 −120 会让游戏除以零而崩溃。接着基础攻击速度与武器速度修正会以全额相加，并限制在 15% 到 175% 之间，变身时为 250%。之后动画的速率为 <code>rate = floor(AnimationSpeed × (100 + total) ÷ 100)</code> 并需要
   <code>ceil(256 × BaseFrames ÷ rate) − 1</code> 帧。施法也是相同的公式，但有自己的上限：
-  <code>rate = min(120 × FCR ÷ (FCR + 120) + 100, 196)</code>，接著 <code>animSpeed = rate × AnimationSpeed ÷ 100</code>。上限 196 是曲线在施法速度 500（Eastern Sun 设定的上限）时给出的值，而取整在 480 时就已达到，所以 <b>施法速度超过 480 后不会再有任何改变</b>。施法速度在 −55 到 −119 之间时，游戏本身的运算会溢位，施法变成瞬发。</p>
-  <p id="ww-vanilla" hidden><b style="color:var(--dim)">旋风在你的攻击帧命中。</b> 旋风每次命中的间隔，就是你普通攻击命中的那一帧：你手持武器的攻击动画的攻击帧，以你的攻击速度播放， <code>floor(256 × AttackFrame ÷ floor(AnimationSpeed × rate ÷ 100))</code>。速率与其他所有攻击相同，所以全部装备、技能、灵气、增益与缓速都会计入，照常套用递减，只是旋风永远不会受到 −30 的序列惩罚。动画来自武器本身的类别，所以双手剑仍以单手动画计时。第一击落在旋转的第一次挥击，也就是开始后的几帧，之后每个间隔命中一次。</p>
+  <code>rate = min(120 × FCR ÷ (FCR + 120) + 100, 196)</code>，接着 <code>animSpeed = rate × AnimationSpeed ÷ 100</code>。上限 196 是曲线在更快速施法 500（Eastern Sun 设定的上限）时给出的值，而取整在 480 时就已达到，所以 <b>更快速施法超过 480 后不会再有任何改变</b>。更快速施法在 −55 到 −119 之间时，游戏本身的运算会回绕，施法变成瞬发。</p>
+  <p id="ww-vanilla" hidden><b style="color:var(--dim)">旋风在你的攻击帧命中。</b> 旋风每次命中的间隔，就是你普通攻击命中的那一帧：你手持武器的攻击动画的攻击帧，以你的攻击速度播放， <code>floor(256 × AttackFrame ÷ floor(AnimationSpeed × rate ÷ 100))</code>。速率与其他所有攻击相同，所以全部装备、技能、灵气、增益与缓速都会计入，照常应用递减，只是旋风永远不会受到 −30 的序列惩罚。动画来自武器本身的类别，所以双手剑仍以单手动画计时。第一击落在旋转的第一次挥击，也就是开始后的几帧，之后每个间隔命中一次。</p>
   <p id="ww-esr"><b style="color:var(--dim)">旋风在你的攻击帧命中。</b> 旋风每次命中的间隔以你普通攻击命中的那一帧为起点：你手持武器的攻击动画的攻击帧。Eastern Sun 将它延长 70%，并以旋风专属的速率播放，
-  <code>floor(256 × AttackFrame × 170 ÷ 100 ÷ floor(AnimationSpeed × rate ÷ 100))</code>。这个速率会全额计入攻击速度提升，照常套用递减，但基础攻击速度、武器速度修正与缓速只计入其数值的 50%。无论是否变身，它的上限都是 300，永远不会受到 −30 的序列惩罚，而且任何配置的命中间隔都不会低于 6 帧。动画来自武器本身的类别，所以双手剑仍以单手动画计时。第一击落在旋转的第一次挥击，也就是开始后的几帧，之后每个间隔命中一次。</p>
-  <p><b style="color:var(--dim)">变身形态。</b> 变身并不会让你使用该形态本身的帧数。引擎会按照形态帧数与人形帧数的比例重新缩放速率，所以 <b>你的断点就是手上武器的人形断点</b>，最多差一帧取整，表格会精确算出。变身真正带来的是更高的上限：速度限制从 175 提高到 250，所以攻击速度在未变身时已无意义的点之后，仍能持续带来收益。</p>
+  <code>floor(256 × AttackFrame × 170 ÷ 100 ÷ floor(AnimationSpeed × rate ÷ 100))</code>。这个速率会全额计入攻击速度提升，照常应用递减，但基础攻击速度、武器速度修正与缓速只计入其数值的 50%。无论是否变身，它的上限都是 300，永远不会受到 −30 的序列惩罚，而且任何配置的命中间隔都不会低于 6 帧。动画来自武器本身的类别，所以双手剑仍以单手动画计时。第一击落在旋转的第一次挥击，也就是开始后的几帧，之后每个间隔命中一次。</p>
+  <p><b style="color:var(--dim)">变身形态。</b> 变身并不会让你使用该形态本身的帧数。引擎会按照形态帧数与人形帧数的比例重新缩放速率，所以 <b>你的断点就是手上武器的人形断点</b>，最多差一帧取整，表格会精确算出。变身真正带来的是更高的上限：速度限制从 175 到 250，所以攻击速度在未变身时已无意义的点之后，仍能持续带来收益。</p>
   <p><b style="color:var(--dim)">扫射</b> 在每支箭后把动画倒回到
   <code>releaseFrame × (100 − Param6) ÷ 100</code>，所以第一发之后的每一发只会播放剩下的部分。ESR 全面使用 Param6 = 15。</p>
-  <p><b style="color:var(--dim)">序列。</b> 狂乱、蓄力攻击、劈砍与镜像之刃使用编译在游戏中的固定序列，而不是一般动画，每种武器类别各有一笔。序列会受到 −30 的序列惩罚，并把步数倒数到零，因此比相同长度的一般动画多一帧。狂乱共 17 步，主手在第 5 步命中，副手在第 10 步命中。蓄力攻击共 12 步，在第 7 步命中；双手各持一爪时变成 16 步，一只爪在第 7 步命中，另一只在第 11 步。劈砍与镜像之刃把施法动画的帧当作攻击播放，依武器为 16 到 22 步，所以决定其速度的是攻击速度，而不是施法速度。</p>
+  <p><b style="color:var(--dim)">序列。</b> 狂乱、蓄力攻击、劈砍与镜像之刃使用编译在游戏中的固定序列，而不是一般动画，每种武器类别各有一笔。序列会受到 −30 的序列惩罚，并把步数倒数到零，因此比相同长度的一般动画多一帧。狂乱共 17 步，主手在第 5 步命中，副手在第 10 步命中。蓄力攻击共 12 步，在第 7 步命中；双手各持一爪时变成 16 步，一只爪在第 7 步命中，另一只在第 11 步。劈砍与镜像之刃把施法动画的帧当作攻击播放，依武器为 16 到 22 步，所以决定其速度的是攻击速度，而不是更快速施法。</p>
 <p><b style="color:var(--dim)">谁可以双持武器。</b> 只有野蛮人与刺客。刺客只能双持爪类。野蛮人可以双持任何单手武器，还有标记为
   <code>1or2handed</code> （见 weapons.txt）的双手剑，共 39 把，从双手剑到巨神之刃。单手持剑时会改用单手动画，通常比双手动画更快。</p>
-  <p><b style="color:var(--dim)">第二把武器的作用。</b> 游戏一次只启用一把武器的属性，所以双手各持武器时，每只手都以自己的武器计算：该武器的攻击速度提升、基础攻击速度与速度修正，再加上你身上的其他一切。狂乱与蓄力攻击会先平均两边的速率，之后才套用 −30 与限制，所以单把武器上的速度只算一半，手套与戒指则全额计算。旋风则是平均两个间隔并无条件进位，而且两把武器每次都会命中。在原版游戏中第二把武器必须找另一个敌人；Eastern Sun 让两把都能打同一个敌人。</p>
-  <p><b style="color:var(--dim)">十字弓。</b> Eastern Sun 把所有十字弓攻击动画固定为 5 帧，与攻击速度无关，而十字弓搭配镜像之刃时整个攻击同样为 5 帧。增加或减少十字弓攻击帧数的物品会直接改变它。旋风不受影响。</p>
+  <p><b style="color:var(--dim)">第二把武器的作用。</b> 游戏一次只启用一把武器的属性，所以双手各持武器时，每只手都以自己的武器计算：该武器的攻击速度提升、基础攻击速度与速度修正，再加上你身上的其他一切。狂乱与蓄力攻击会先平均两边的速率，之后才应用 −30 与限制，所以单把武器上的速度只算一半，手套与戒指则全额计算。旋风则是平均两个间隔并无条件进位，而且两把武器每次都会命中。在原版游戏中第二把武器必须找另一个敌人；Eastern Sun 让两把都能打同一个敌人。</p>
+  <p><b style="color:var(--dim)">弩。</b> Eastern Sun 把所有弩攻击动画固定为 5 帧，与攻击速度无关，而弩搭配镜像之刃时整个攻击同样为 5 帧。增加或减少弩攻击帧数的物品会直接改变它。旋风不受影响。</p>
   <p><b style="color:var(--dim)">狂乱。</b> Eastern Sun 的狂乱帧数加成每点让狂乱的两次挥击各少一帧，即整个循环少两帧，最低到 3 帧，也就是两次命中仍能生效的最短循环。负值加成则改为每点增加两帧。其他都不受影响，表格显示的是没有加成的狂乱。</p>
   <p>基础帧数与动画速度读取自此版本的 <code>animdata.txt</code>；武器速度修正读取自 <code>weapons.txt</code>。在 Eastern Sun 修改过底层表格的地方，数值会与原版计算器不同。</p>
 </footer>
