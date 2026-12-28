@@ -1,0 +1,74 @@
+﻿enUS,zhCN,old_zhCN,en_regex,en_exclude,status,note
+Amulet,护符,护身符,\bAmulets?\b,,locked,官方 item-names amu/amule；禁止项链/护身符
+Charm,神符,护身符|护符,\bCharms?\b,,locked,官方 item-names cm1-cm4；禁止护身符/咒符/护符
+Talisman,护身符,护符,\bTalismans?\b,,locked,官方 item-names talisman；与 Charm（神符）区分
+Charm Inventory,神符物品栏,护身符背包|护身符栏|护符栏,Charm Inventory,,locked,ESR 自创；glossary 锁定神符物品栏
+Cube,魔盒,方块,\bCube\b,,locked,官方 item-names box=赫拉迪姆魔盒；短提示用魔盒；禁止方块/立方体/魔方
+Transmute,重塑,合成|转化,\bTransmute[sd]?\b|\bTransmuting\b,,locked,官方 strUiMenu2；Transmutation=嬗变；英文 transform 仍译转化
+Transmutation,嬗变,转化|合成,\bTransmutation\b,,locked,ESR 炼金专精名；与 Transmute（重塑）区分
+Coupon,兑换券,优惠券,\bCoupons?\b,,locked,ESR 兑换券体系；禁止优惠券
+Crossbow,弩,十字弓,\bCrossbows?\b,,locked,官方 item-names mxb=弩；禁止十字弓
+Knuckle,指拳,指虎,\bKnuckles?\b,,locked,官方 item-names knuckle=指拳；禁止指虎
+Skin of the Flayed One,剥离者之皮,剥皮者之皮,Flayed,,locked,官方同名条目；禁止剥皮者之皮
+Wirt's Leg,怀特的腿,维特的腿,Wirt'?s Leg,,locked,官方 item-names leg=怀特的腿
+Starter Pack,新手礼包,新手包,Starter'?s? Pack,,locked,官方 item-names ag8=新手礼包
+Tome of Town Portal,城镇传送之书,城镇传送卷轴,Tome of Town Portal,,locked,官方 item-names tbk=城镇传送之书
+Scroll of Town Portal,城镇传送卷轴,城镇传送之书,Scroll of Town Portal,,locked,官方 skills skillname219=城镇传送卷轴
+Tome of Identify,鉴定之书,鉴定卷轴,Tome of Identify,,locked,官方 item-names ibk=鉴定之书
+Scroll of Identify,鉴定卷轴,鉴定之书,Scroll of Identify,,locked,官方 skills skillname217=鉴定卷轴
+Mystical Tesseract,神秘超立方体,神秘魔盒|赫拉迪姆超立方体,Mystical Tesseract,,locked,官方 item-names u43=神秘超立方体；非魔盒
+Set,套装,设置,\bSets?\b,,locked,官方 ui LootFilterSetRarity=套装；英文词边界排除 settings
+Unique,暗金,,,\bUnique\b,,locked,官方 ui LootFilterUniqueRarity=暗金；普通词义 unique=独特不自动审计
+Rare,稀有,,,\bRare\b,,locked,官方 ui LootFilterRareRarity=稀有
+Magic,魔法,,,\bMagic\b,,locked,官方 ui LootFilterMagicRarity=魔法
+Superior,精良,,,\bSuperior\b,,locked,官方 item-names Superior=精良
+Exceptional,优异,,,\bExceptional\b,,locked,官方 ui ExceptionalQuality=优异
+Elite,精英,菁英,\bElite\b,,locked,官方 ui EliteQuality=精英；禁止菁英
+Magic Find,掉宝率,魔法寻获|寻宝,\bMagic Find\b,,locked,官方 ui LimitedEventMagicFindPercent=掉宝率
+Gold Find,金币获取量,金币寻获,\bGold Find\b,,locked,官方 ui LimitedEventGoldFindPercent=金币获取量
+Better Chance of Getting Magic Items,额外几率获得魔法物品,更好的获得魔法物品的机会|找到魔法物品机率,Better Chance of Getting Magic Items?,,locked,官方 ModStr1x=额外几率获得魔法物品
+Extra Gold from Monsters,怪物额外掉落金币,从怪物身上获得额外金币,Extra Gold [Ff]rom Monsters,,locked,官方 ModStr1w=怪物额外掉落金币
+Item Quantity,找到物品数量,(?<!找到)物品数量,Quantity of Items Found|Item Quantity,,locked,官方 item-modifiers itemquantity=找到物品数量提高
+Attack Rating,命中值,攻击评级|攻击准确率|准确率,\bAttack Rating\b,,locked,官方 ModStr1h=命中值；禁止攻击评级/准确率
+Defense Rating,防御值,防御评级|防御力,\bDefense Rating\b,,locked,官方防御值
+Deadly Strike,致死打击,致命一击,\bDeadly Strike\b,,locked,官方 ModStr5q=致死打击；禁止致命一击
+Crushing Blow,粉碎打击,压碎性打击|击碎打击,\bCrushing Blow\b,,locked,官方 ModStr5c=粉碎打击；禁止压碎性打击
+Faster Cast Rate,更快速施法,更快施法速度|更快速施法速度|施法速度,\bFaster Cast Rate\b,,locked,官方 ModStr4v=更快速施法
+Faster Hit Recovery,更快速打击回复,更快的击中恢复|更快速击中恢复|打击恢复速度,\bFaster Hit Recovery\b,,locked,官方 ModStr4p=更快速打击回复
+Faster Block Rate,更快速格挡,更快的格挡率|更快速格挡率|格挡速度,\bFaster Block Rate\b,,locked,官方 ModStr4y=更快速格挡
+Increased Attack Speed,提高攻击速度,提升攻击速度|增加攻击速度,\bIncreased Attack Speed\b,,locked,官方 ModStr4m=提高攻击速度
+Enhanced Damage,强化伤害,增强伤害,\bEnhanced Damage\b,,locked,官方 strModEnhancedDamage=强化伤害
+Chipped,碎裂的,碎裂(?!的|宝石)|(?<![粉碎破零琐])碎(?!裂),\bChipped\b,,locked,官方 item-gems 碎裂的X；通用配方碎裂宝石允许
+Flawed,有瑕疵的,缺陷|(?<!有)瑕疵,\bFlawed\b,,locked,官方 item-gems 有瑕疵的X；禁止缺陷X/瑕疵X
+Blemished,莹润的,(?<!有)瑕疵的|瑕疵(?!的),\bBlemished\b,,locked,ESR item-names gpv/skz=莹润的；禁止瑕疵的
+Flawless,无瑕的,完美,\bFlawless\b,\bPerfect\b,locked,官方 item-gems 无瑕的X；同块含 Perfect 时不报完美
+Perfect,完美的,完美(?!的|宝石),\bPerfect\b,,locked,官方 item-gems 完美的X；通用配方完美宝石允许
+Amethyst,紫宝石,紫水晶,\bAmethyst\b,,locked,官方 item-gems gcv=碎裂的紫宝石；禁止紫水晶
+Topaz,黄宝石,黄玉,\bTopaz\b,,locked,官方 item-gems gcy=碎裂的黄宝石；禁止黄玉
+Emerald,绿宝石,翡翠,\bEmerald\b,,locked,官方 item-gems gcg=碎裂的绿宝石；禁止翡翠
+Skull (gem),头骨宝石,骷髅|头骨(?!宝石),(?:Chipped|Flawed|Blemished|Flawless|Perfect) Skull,,locked,官方 item-gems skc=碎裂的头骨宝石
+Terrorized / Terror Zone,恐惧区域,恐怖地带|恐惧地带,Terroriz\w*|Terror Zones?,,locked,官方 ui EnteringDesecratedLevelNotification=恐惧区域；禁止恐怖地带/恐惧地带
+Champion,勇士,冠军|精英,\bChampions?\b(?!'s)(?!\s+(?:Axe|Sword)),,locked,官方 item-nameaffixes Champion=[勇士]；物品名 Champion Axe/Sword=冠军斧/冠军剑
+Minion,爪牙,仆从,\bMinions?\b,,locked,官方 monsters minion=爪牙；禁止仆从
+Herald,使者,,,\bHeralds?\b,,locked,官方 ui DesecratedZoneUniqueSpawned=使者；怪物名 HeraldOfDoom=末日先驱不自动审计
+Super Unique,超级精英,超级暗金,Super ?Unique,,provisional,待定：docs 用超级精英；wiki 用超级暗金；游戏无官方术语
+Act 1–5,第 N 幕,第 ?[1-5] ?章|第[一二三四五]章,\bAct [1-5]\b,,provisional,levels.json act1=一幕；quests 用第一幕；docs 现混用第1幕/第一幕/章节 1；待定
+Craft,合成,,\bCraft\w*\b,,locked,Craft 语境保留合成/制作；Crafting Material=合成材料；不自动审计旧译
+Kanji Rune,假名 符文,,,,provisional,东日符文 r01-r46 用假名加空格（如 い 符文）；docs 仍用 I 符文
+LoD Rune,编号 + 英文 + 中文符文,,,,provisional,原版符文 r51-r83 用 1# El 艾尔符文；docs 仍用 El 符文
+Elemental Rune,汉字 符文,,,,provisional,概念符文 r50/r84-r97 用 月 符文；docs 仍用月亮符文
+Arcanist,秘术师,奥术师,\bArcanist\b,,provisional,游戏 AscendancyNameArcanist=秘术师；docs 用奥术师；待统一
+Battlemage,战斗法师,,,\bBattlemage\b,,provisional,游戏 AscendancyNameBattlemage=战斗法师；docs 一致
+Berserker,狂战士,,,\bBerserker\b,,provisional,游戏 AscendancyNameBerserker=狂战士；docs 一致
+Blademaster,剑术大师,剑圣,\bBlademaster\b,,provisional,游戏 AscendancyNameBlademaster=剑术大师；item-names 升华石=剑圣；待统一
+Bloodmage,血魔法师,血法师,\bBloodmage\b,,provisional,游戏 AscendancyNameBloodmage=血魔法师；docs 用血法师；待统一
+Ironbolt,铁矢,铁弩,\bIronbolt\b,,provisional,游戏 AscendancyNameIronbolt=铁矢；item-names 升华石=铁弩；待统一
+Lifebreaker,破命者,生命破坏者,\bLifebreaker\b,,provisional,游戏 AscendancyNameLifebreaker=破命者；item-names 升华石=生命破坏者；待统一
+Mana Warden,法力守望者,法力守卫,\bMana Warden\b,,provisional,游戏 AscendancyNameManaWarden=法力守望者；docs 用法力守卫；待统一
+Nomad,游牧民,游牧者,\bNomad\b,,provisional,游戏 AscendancyNameNomad=游牧民；docs 用游牧者；待统一
+Sharpshooter,神射手,,,\bSharpshooter\b,,provisional,游戏 AscendancyNameSharpshooter=神射手；docs 一致
+Soul Warden,灵魂守望者,灵魂守卫,\bSoul Warden\b,,provisional,游戏 AscendancyNameSoulWarden=灵魂守望者；item-names 升华石=灵魂守卫；待统一
+Stance Dancer,姿态舞者,架式舞者,\bStance Dancer\b,,provisional,游戏 AscendancyNameStanceDancer=姿态舞者；docs 用架式舞者；待统一
+Starborn,星裔,星辰之子,\bStarborn\b,,provisional,游戏 AscendancyNameStarborn=星裔；docs 用星辰之子；待统一
+Worldshaper,造世者,塑界者,\bWorldshaper\b,,provisional,游戏 AscendancyNameWorldshaper=造世者；item-names 升华石=世界塑形者；待统一
+Awakened,觉醒者,,,\bAwakened\b,,provisional,游戏 AscendancyNameAwakened=觉醒者；docs 一致
