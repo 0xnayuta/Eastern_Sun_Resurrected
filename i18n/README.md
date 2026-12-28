@@ -226,10 +226,12 @@ python tools/i18n_docs_check.py
 python tools/i18n_wiki_check.py
 ```
 
-- `i18n_docs_check.py` 输出 `i18n/reports/docs-check.csv`、`docs-summary.csv`；检查缺失文件、编码、HTML 标签与块级文本结构、本地链接/锚点、`drop-finder.html` 的 `DF_LANG`/`DF_UI`/`DF_NAMES`、术语旧译、符文名格式与未译英文。
-- `i18n_wiki_check.py` 输出 `i18n/reports/wiki-check.csv`、`wiki-summary.csv`；检查 `wiki-data.txt`、`cube-wiki-data.txt`、`ui-strings.txt` 的编码、行/列结构、`\x1e`/`\x1f`、`ÿcX` 颜色码、`ENTRY` 标记、术语旧译、符文名格式与未译英文。
-- 术语映射见 `i18n/docs-terms.csv`（`enUS,zhCN,old_zhCN,en_regex,en_exclude,status,note`）；多义词按英文上下文匹配，禁止对中文做全局替换。
-- 当前 Phase 0 已知基线：docs 有 7 个结构/缺失 error（`changelogs.html`、5 个结构差异文件、`sets.htm` 块文本差 1）与既有链接 warning；wiki 为 0 error，80 行 `BLOCK` 少一空列为已知 warning。审计脚本默认不因 error 返回非零；`--strict` 可用于 CI 式检查。
+- `i18n_docs_check.py` 输出 `i18n/reports/docs-check.csv`、`docs-summary.csv`；检查缺失文件、编码、HTML 标签与块级文本结构（含块内标签签名）、本地链接/锚点与归一化引用、内联 `script`/`style` 主体、可见属性（`alt`/`title`/`placeholder`/`aria-label`）的未译/旧术语/占位符、`drop-finder.html` 的 `DF_LANG`/`DF_UI`/`DF_NAMES`、术语旧译、符文名格式、未译英文、数字与占位符差异。
+- `i18n_wiki_check.py` 输出 `i18n/reports/wiki-check.csv`、`wiki-summary.csv`；检查 `wiki-data.txt`、`cube-wiki-data.txt`、`ui-strings.txt` 的编码、行/列结构、行类型计数、`\x1e`/`\x1f`、`ÿcX` 颜色码、`ENTRY` 标记、`cube-wiki-data.txt` 的 `LINE R` 配方数量与格式、术语旧译、符文名格式与未译英文；布局指令（`split`、`splitflip`、`sortable`、`socketsort`、`fiveacross`、`rowsort`、`wide`）不计入未译。
+- 术语映射见 `i18n/docs-terms.csv`（`enUS,zhCN,old_zhCN,en_regex,en_exclude,status,note`）；`en_regex`/`en_exclude` 按英文上下文匹配多义词，`status` 区分 `locked` 与 `provisional`，`note` 记录游戏 Key 与依据；禁止对中文做全局替换。
+- 需记录文件哈希/行数/编码基线时，加 `--write-baseline <csv>`，例如 `python tools/i18n_docs_check.py --write-baseline i18n/reports/docs-baseline.csv` 与 `python tools/i18n_wiki_check.py --write-baseline i18n/reports/wiki-baseline.csv`；基线 CSV 为生成产物，不入库。
+- 已核实 `cube-wiki-data.txt` 来自插件在线配方页解析（628 条 `LINE R`），不是 `cubemain.txt` 全量（20421 条启用配方）；审计以英文基准逐行校验结构、控制符、配方数量与格式，不将 `cubemain.txt` 行数当作期望值。
+- 当前 Phase 0 已知基线（2026-12-28 补漏后）：docs 有 7 个结构/缺失 error（`changelogs.html`、5 个结构差异文件、`sets.htm` 块文本差 1）与 12768 warning（其中 `old_term` 12377、`number_mismatch` 166、`rune_name` 112、`untranslated_english` 90、`content_audit_skipped` 2 等；`runewords.htm` 因块内标签序列漂移暂跳过逐块内容审计，`sets.htm` 因块文本数漂移跳过）；wiki 为 0 error、16683 warning（`block_column_drift` 80、`old_term` 14653、`rune_name` 1268、`untranslated_english` 682）。审计脚本默认不因 error 返回非零；`--strict` 可用于 CI 式检查。
 
 ### 数据表引用审计
 
@@ -422,7 +424,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | 符文命名 | 东日 46 条改假名、原版 33 条加编号与英文；选择器与配方引用 82 条同步 |
 | 概念符文 | 15 条改为图标单字加空格，简体风/龙 |
 | UI 布局与插件文本 | `ui.json` 新增 8 条（储物箱标签/搜索/转移/魔盒配方）；4 个布局文本字段改 `@Key`；`esr-wiki-overlay` 插件文本 3 条统一为“赫拉迪姆魔盒”，布局覆盖 `HoradricCubeButtonhd.json` |
-| Phase 0 docs/wiki 审计 | `i18n/docs-terms.csv`、`i18n_docs_check.py`、`i18n_wiki_check.py`、`i18n_audit_common.py`；docs 7 error / wiki 0 error 基线；`AGENTS.md` §3.3 结构同步授权 |
+| Phase 0 docs/wiki 审计 | `i18n/docs-terms.csv`、`i18n_docs_check.py`、`i18n_wiki_check.py`、`i18n_audit_common.py`；docs 7 error / wiki 0 error 基线；补漏修正术语表列错位、布局指令白名单、配方/行类型计数、数字与引用及内联资源审计、基线输出；`AGENTS.md` §3.3 结构同步条款 |
 
 ### 剩余
 

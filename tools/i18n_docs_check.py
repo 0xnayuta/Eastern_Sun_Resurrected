@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import posixpath
 import re
 import sys
 from collections import Counter
@@ -21,15 +22,19 @@ from i18n_audit_common import (
     DEFAULT_EXCEL,
     DEFAULT_STRINGS,
     DEFAULT_TERMS,
+    PLACEHOLDER_RE,
     REPO,
     TermAuditor,
     build_code_set,
     build_rune_map,
     clip,
+    file_meta,
     find_rune_names,
     has_cjk,
     is_whitelisted_english,
     load_terms,
+    numeric_tokens,
+    write_baseline_csv,
 )
 
 VOID_TAGS = {
@@ -88,6 +93,23 @@ BLOCK_TAGS = {
 }
 TEXT_ATTRS = ("alt", "title", "placeholder", "aria-label")
 LINK_ATTRS = ("href", "src", "action", "poster", "data-src")
+INLINE_ASSET_RE = re.compile(r"<(script|style)\b[^>]*>(.*?)</\1\s*>", re.I | re.S)
+LANG_DIRS = {
+    "enus",
+    "zhcn",
+    "zhtw",
+    "dede",
+    "eses",
+    "esmx",
+    "frfr",
+    "itit",
+    "jajp",
+    "kokr",
+    "plpl",
+    "ptbr",
+    "ruru",
+}
+STRUCT_TAGS = {"html", "head", "body"}
 
 
 class PageParser(HTMLParser):
@@ -101,17 +123,24 @@ class PageParser(HTMLParser):
         self.links: list[tuple[str, str, str, int]] = []
         self.attrs: list[tuple[str, str, int]] = []
         self.nodes: list[tuple[int, str]] = []
+        self.token_nodes: list[tuple[int, str]] = []
+        self.signatures: list[tuple[str, ...]] = []
         self._buf: list[str] = []
+        self._tok: list[str] = []
+        self._sig: list[str] = []
         self._buf_line = 0
         self._skip = 0
 
     def _flush(self) -> None:
-        if not self._buf:
-            return
         text = re.sub(r"\s+", " ", "".join(self._buf)).strip()
+        token_text = re.sub(r"\s+", " ", "".join(self._tok)).strip()
         if text:
             self.nodes.append((self._buf_line, text))
+            self.token_nodes.append((self._buf_line, token_text))
+            self.signatures.append(tuple(self._sig))
         self._buf = []
+        self._tok = []
+        self._sig = []
         self._buf_line = 0
 
     def handle_starttag(self, tag: str, attrs) -> None:
@@ -126,9 +155,13 @@ class PageParser(HTMLParser):
             self.br_count += 1
             if self._buf:
                 self._buf.append(" ")
+                self._tok.append(" ")
             return
         if tag in BLOCK_TAGS:
             self._flush()
+        elif tag not in STRUCT_TAGS:
+            self._sig.append(tag)
+            self._tok.append(" ")
         for name, value in attrs:
             if value is None:
                 continue
@@ -154,6 +187,8 @@ class PageParser(HTMLParser):
             return
         if tag in BLOCK_TAGS:
             self._flush()
+        elif tag not in STRUCT_TAGS:
+            self._tok.append(" ")
 
     def handle_data(self, data: str) -> None:
         if self._skip:
@@ -162,8 +197,10 @@ class PageParser(HTMLParser):
             if not self._buf:
                 self._buf_line = self.getpos()[0]
             self._buf.append(data)
+            self._tok.append(data)
         elif self._buf:
             self._buf.append(" ")
+            self._tok.append(" ")
 
     def close(self) -> None:
         super().close()
@@ -175,6 +212,67 @@ def parse_page(path: Path) -> PageParser:
     parser.feed(path.read_text(encoding="utf-8-sig", errors="replace"))
     parser.close()
     return parser
+
+
+def inline_asset_blocks(text: str) -> list[tuple[str, str, int]]:
+    """提取内联 script/style 内容及起始行。"""
+    blocks: list[tuple[str, str, int]] = []
+    for match in INLINE_ASSET_RE.finditer(text):
+        line = text.count("\n", 0, match.start()) + 1
+        blocks.append((match.group(1).lower(), match.group(2), line))
+    return blocks
+
+
+def normalize_inline_asset(text: str) -> str:
+    """归一化语言切换脚本和相对路径前缀，便于比较内联脚本/样式主体。"""
+    normalized = re.sub(r'cur="[^"]+"', 'cur="XX"', text)
+    normalized = re.sub(r"esr-lang-[A-Za-z0-9]+", "esr-lang-XX", normalized)
+    normalized = re.sub(r"(?:\.\./)+", "", normalized)
+    return normalized.strip()
+
+
+def audit_text_attrs(
+    en_parser: PageParser,
+    zh_parser: PageParser,
+    file_name: str,
+    auditor: TermAuditor,
+    add,
+) -> None:
+    """按属性名与出现顺序配对，检查可见属性中的旧术语与占位符。"""
+    for attr in TEXT_ATTRS:
+        en_values = [(value, line) for name, value, line in en_parser.attrs if name == attr]
+        zh_values = [(value, line) for name, value, line in zh_parser.attrs if name == attr]
+        if len(en_values) != len(zh_values):
+            add(
+                file_name,
+                0,
+                "attr_count_drift",
+                "warning",
+                f"属性 {attr} 数量不一致: 英文 {len(en_values)} 中文 {len(zh_values)}",
+            )
+        for (en_value, _en_line), (zh_value, zh_line) in zip(en_values, zh_values):
+            for term, old in auditor.hits(en_value, zh_value):
+                add(
+                    file_name,
+                    zh_line,
+                    "old_term",
+                    "warning",
+                    f"属性 {attr} 术语 {term['enUS']} → {term['zhCN']}（旧译 {old}）",
+                    en_value,
+                    zh_value,
+                )
+            en_ph = Counter(PLACEHOLDER_RE.findall(en_value))
+            zh_ph = Counter(PLACEHOLDER_RE.findall(zh_value))
+            if en_ph != zh_ph:
+                add(
+                    file_name,
+                    zh_line,
+                    "placeholder_mismatch",
+                    "error",
+                    f"属性 {attr} 占位符不一致: {format_counter_diff(en_ph, zh_ph)}",
+                    en_value,
+                    zh_value,
+                )
 
 
 def read_bytes_checked(path: Path) -> tuple[str | None, list[tuple[str, str, str]]]:
@@ -202,6 +300,56 @@ def format_counter_diff(en: Counter, zh: Counter) -> str:
         if delta:
             parts.append(f"{key}:{delta:+d}")
     return " ".join(parts[:12])
+
+
+def reference_target(page_path: Path, docs_dir: Path, value: str):
+    """把链接/资源引用归一化为 (作用域, 目标, 锚点, 查询)。
+
+    相对路径按 docs 根目录解析，语言目录与站点根 index.html 视为同一目标，
+    这样 enUS 与 zhCN 页面的同一引用可直接比较。
+    """
+    parts = urlsplit(value)
+    if parts.scheme or parts.netloc:
+        host = parts.netloc.lower()
+        if host.startswith("www."):
+            host = host[4:]
+        if host == "easternsunresurrected.com":
+            segments = [unquote(seg) for seg in parts.path.split("/") if seg]
+            if segments and segments[0].lower() in LANG_DIRS:
+                segments = segments[1:]
+            path = "/".join(segments)
+            if path.lower() == "index.html":
+                path = ""
+            return ("site", path, parts.fragment, parts.query)
+        return ("external", value)
+
+    base = page_path.parent.relative_to(docs_dir).as_posix()
+    if parts.path:
+        target = posixpath.normpath(posixpath.join(base, unquote(parts.path)))
+    else:
+        target = base
+    if target == ".":
+        target = ""
+    segments = [seg for seg in target.split("/") if seg and seg != "."]
+    if segments and segments[0].lower() in LANG_DIRS:
+        segments = segments[1:]
+    return ("local", "/".join(segments), parts.fragment, parts.query)
+
+
+def reference_counter(parser: PageParser, page_path: Path, docs_dir: Path) -> Counter:
+    return Counter(
+        (tag, attr, reference_target(page_path, docs_dir, value))
+        for tag, attr, value, _line in parser.links
+    )
+
+
+def format_reference_diff(en_only: Counter, zh_only: Counter, limit: int = 4) -> str:
+    parts: list[str] = []
+    for (tag, attr, target), count in list(en_only.items())[:limit]:
+        parts.append(f"EN 独有 {tag}[{attr}]={target} ×{count}")
+    for (tag, attr, target), count in list(zh_only.items())[:limit]:
+        parts.append(f"ZH 独有 {tag}[{attr}]={target} ×{count}")
+    return "；".join(parts)
 
 
 def extract_js_var(text: str, name: str):
@@ -347,6 +495,7 @@ def main() -> int:
     ap.add_argument("--strings", type=Path, default=DEFAULT_STRINGS, help="游戏 strings 目录")
     ap.add_argument("--excel", type=Path, default=DEFAULT_EXCEL, help="游戏 excel 目录")
     ap.add_argument("--out-dir", type=Path, default=REPO / "i18n" / "reports", help="报告输出目录")
+    ap.add_argument("--write-baseline", type=Path, default=None, help="写入文件哈希/行数/编码基线 CSV")
     ap.add_argument("--strict", action="store_true", help="存在 error 时返回 1")
     args = ap.parse_args()
 
@@ -376,7 +525,6 @@ def main() -> int:
     for name in sorted(zh_names - en_names):
         add(name, 0, "extra_zh_file", "warning", "zhCN 存在但英文 docs 缺失")
 
-    zh_pages: dict[Path, PageParser] = {}
     ids_cache: dict[Path, set[str]] = {}
 
     def get_ids(path: Path) -> set[str]:
@@ -396,7 +544,6 @@ def main() -> int:
 
         en_parser = parse_page(en_path)
         zh_parser = parse_page(zh_path)
-        zh_pages[zh_path] = zh_parser
 
         tag_diff = format_counter_diff(en_parser.tags, zh_parser.tags)
         if tag_diff or en_parser.br_count != zh_parser.br_count:
@@ -407,6 +554,7 @@ def main() -> int:
                 "error",
                 f"标签计数差异 {tag_diff or '无'}；br {en_parser.br_count} vs {zh_parser.br_count}",
             )
+        content_ok = True
         if len(en_parser.nodes) != len(zh_parser.nodes):
             add(
                 zh_path.name,
@@ -415,12 +563,34 @@ def main() -> int:
                 "error",
                 f"块级文本数不一致: 英文 {len(en_parser.nodes)} 中文 {len(zh_parser.nodes)}",
             )
+            content_ok = False
+        elif en_parser.signatures != zh_parser.signatures:
+            first = next(
+                index
+                for index, (en_sig, zh_sig) in enumerate(
+                    zip(en_parser.signatures, zh_parser.signatures)
+                )
+                if en_sig != zh_sig
+            )
+            en_sig = en_parser.signatures[first]
+            zh_sig = zh_parser.signatures[first]
+            add(
+                zh_path.name,
+                zh_parser.nodes[first][0],
+                "block_signature_drift",
+                "warning",
+                f"块 {first + 1} 内标签序列不一致: 英文 {'/'.join(en_sig) or '无'} 中文 {'/'.join(zh_sig) or '无'}",
+                en_parser.nodes[first][1],
+                zh_parser.nodes[first][1],
+            )
+            content_ok = False
+        if not content_ok:
             add(
                 zh_path.name,
                 0,
                 "content_audit_skipped",
                 "warning",
-                "块级文本数不一致，跳过逐块术语/未译审计",
+                "块级文本数或块内标签序列不一致，跳过逐块术语/未译/数字审计",
             )
 
         # 本地链接与锚点
@@ -454,6 +624,57 @@ def main() -> int:
                         f"锚点不存在: {target.name}#{parts.fragment}",
                     )
 
+        en_text_raw = en_path.read_text(encoding="utf-8-sig", errors="replace")
+        en_assets = inline_asset_blocks(en_text_raw)
+        zh_assets = inline_asset_blocks(text)
+        if len(en_assets) != len(zh_assets):
+            add(
+                zh_path.name,
+                0,
+                "inline_asset_count_drift",
+                "warning",
+                f"内联脚本/样式块数量不一致: 英文 {len(en_assets)} 中文 {len(zh_assets)}",
+            )
+        else:
+            for (en_kind, en_body, _en_line), (zh_kind, zh_body, zh_line) in zip(en_assets, zh_assets):
+                if en_kind != zh_kind:
+                    add(
+                        zh_path.name,
+                        zh_line,
+                        "inline_asset_drift",
+                        "warning",
+                        f"内联资源类型不一致: 英文 {en_kind} 中文 {zh_kind}",
+                        en_body,
+                        zh_body,
+                    )
+                    continue
+                # drop-finder 的物品名称与 UI 数据为本地化内容，由 DF_NAMES/DF_UI 审计单独检查。
+                if "window.DF_NAMES" in en_body or "window.DF_UI" in en_body:
+                    continue
+                if normalize_inline_asset(en_body) != normalize_inline_asset(zh_body):
+                    add(
+                        zh_path.name,
+                        zh_line,
+                        "inline_asset_drift",
+                        "warning",
+                        f"内联 {en_kind} 内容不一致",
+                        en_body,
+                        zh_body,
+                    )
+
+        en_refs = reference_counter(en_parser, en_path, docs_dir)
+        zh_refs = reference_counter(zh_parser, zh_path, docs_dir)
+        en_only_refs = en_refs - zh_refs
+        zh_only_refs = zh_refs - en_refs
+        if en_only_refs or zh_only_refs:
+            add(
+                zh_path.name,
+                0,
+                "reference_drift",
+                "warning",
+                clip(format_reference_diff(en_only_refs, zh_only_refs), 360),
+            )
+
         # 可见属性未译
         for attr, value, line in zh_parser.attrs:
             if (
@@ -470,10 +691,16 @@ def main() -> int:
                     value,
                     value,
                 )
+        audit_text_attrs(en_parser, zh_parser, zh_path.name, auditor, add)
 
-        # 逐块术语、符文与未译
-        if len(en_parser.nodes) == len(zh_parser.nodes):
-            for (_, en_text), (zh_line, zh_text) in zip(en_parser.nodes, zh_parser.nodes):
+        # 逐块术语、符文、未译与数字
+        if content_ok:
+            for (_, en_text), (zh_line, zh_text), (_, en_token), (_, zh_token) in zip(
+                en_parser.nodes,
+                zh_parser.nodes,
+                en_parser.token_nodes,
+                zh_parser.token_nodes,
+            ):
                 for term, old in auditor.hits(en_text, zh_text):
                     add(
                         zh_path.name,
@@ -508,6 +735,30 @@ def main() -> int:
                         en_text,
                         zh_text,
                     )
+                en_numbers = numeric_tokens(en_token)
+                zh_numbers = numeric_tokens(zh_token)
+                if en_numbers != zh_numbers:
+                    add(
+                        zh_path.name,
+                        zh_line,
+                        "number_mismatch",
+                        "warning",
+                        f"数字差异: {format_counter_diff(en_numbers, zh_numbers)}",
+                        en_text,
+                        zh_text,
+                    )
+                en_placeholders = Counter(PLACEHOLDER_RE.findall(en_text))
+                zh_placeholders = Counter(PLACEHOLDER_RE.findall(zh_text))
+                if en_placeholders != zh_placeholders:
+                    add(
+                        zh_path.name,
+                        zh_line,
+                        "placeholder_mismatch",
+                        "error",
+                        f"占位符不一致: {format_counter_diff(en_placeholders, zh_placeholders)}",
+                        en_text,
+                        zh_text,
+                    )
 
         if zh_path.name == "drop-finder.html":
             en_text = en_path.read_text(encoding="utf-8-sig", errors="replace")
@@ -539,6 +790,12 @@ def main() -> int:
     print(f"docs 审计：error {errors} / warning {warnings}；报告 {report_path}")
     for (code, severity), count in sorted(counts.items()):
         print(f"  {severity:7s} {code:28s} {count}")
+
+    if args.write_baseline:
+        baseline_rows = [file_meta(path, "docs-en") for path in en_files]
+        baseline_rows += [file_meta(path, "docs-zh") for path in zh_files]
+        write_baseline_csv(args.write_baseline, baseline_rows)
+        print(f"文件基线：{args.write_baseline}")
 
     if args.strict and errors:
         return 1

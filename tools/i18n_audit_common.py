@@ -7,7 +7,9 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import re
+from collections import Counter
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -46,6 +48,14 @@ WHITELIST_EXACT = {
     "a-z",
     "+tp",
     "+id",
+    # wiki-data 布局指令，不是待翻译文本。
+    "split",
+    "splitflip",
+    "sortable",
+    "socketsort",
+    "fiveacross",
+    "rowsort",
+    "wide",
 }
 
 FILE_RE = re.compile(r"\.(?:txt|json|js|html?|css|png|webp|jpe?g|svg|woff2?|mp4|ico)\b", re.I)
@@ -53,6 +63,8 @@ MATH_RE = re.compile(r"[×÷=]|^/players \d+$|^(?:ceil|floor)\(", re.I)
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 COLOR_RE = re.compile(r"ÿc[0-9a-zA-Z;:@]")
 INTERNAL_CODE_RE = re.compile(r"[a-z0-9+\-_/]{1,8}")
+NUMERIC_RE = re.compile(r"(?<![A-Za-z0-9])\d+(?:[.,]\d+)*(?:-\d+(?:[.,]\d+)*)?%?(?![A-Za-z0-9])")
+PLACEHOLDER_RE = re.compile(r"\{[0-9]+\}|%%|%[0-9$+\-.]*[sdif]")
 
 
 def load_terms(path: Path = DEFAULT_TERMS) -> list[dict]:
@@ -63,7 +75,10 @@ def load_terms(path: Path = DEFAULT_TERMS) -> list[dict]:
             en = (row.get("enUS") or "").strip()
             zh = (row.get("zhCN") or "").strip()
             old = (row.get("old_zhCN") or "").strip()
-            en_pat = (row.get("en_regex") or "").strip() or (re.escape(en) if en else "")
+            # 无显式 en_regex 的条目按完整词匹配，避免 Hood 命中 hooded 之类的子串。
+            en_pat = (row.get("en_regex") or "").strip()
+            if not en_pat and en:
+                en_pat = rf"(?<![A-Za-z0-9]){re.escape(en)}(?![A-Za-z])"
             ex_pat = (row.get("en_exclude") or "").strip()
             if not en or not zh:
                 continue
@@ -123,6 +138,20 @@ def has_cjk(text: str) -> bool:
     return bool(CJK_RE.search(text))
 
 
+def numeric_tokens(text: str) -> Counter:
+    """提取可比较的数字 token。
+
+    数字前后的字母边界用于排除 1H/2H 这类类型代码；区间符号（to/到/至/~）
+    统一为减号；千分位逗号与三位分组点号去除，避免 5,000 与 5000 误报。
+    秒单位前的空格只影响 token 边界，不改变文本本身。
+    """
+    normalized = re.sub(r"(?<=\d)\s*(?:to|到|至|[~～–—])\s*(?=\d)", "-", text, flags=re.I)
+    normalized = re.sub(r"(?<=\d)(s|sec|seconds?)\b", r" \1", normalized)
+    normalized = re.sub(r"(?<=\d),(?=\d{3}(?:\D|$))", "", normalized)
+    normalized = re.sub(r"(?<=\d)\.(?=\d{3}(?:\D|$))", "", normalized)
+    return Counter(NUMERIC_RE.findall(normalized))
+
+
 def _excel_rows(path: Path):
     if not path.exists():
         return
@@ -168,7 +197,11 @@ def build_code_set(excel_dir: Path = DEFAULT_EXCEL) -> set[str]:
 
 
 def is_code_text(text: str, codes: set[str]) -> bool:
-    tokens = [t for t in re.split(r"[\s,/]+", text.strip().lower()) if t]
+    tokens = [
+        token
+        for token in (part.strip("▲▼") for part in re.split(r"[\s,/]+", text.strip().lower()))
+        if token
+    ]
     return bool(tokens) and all(t in codes for t in tokens)
 
 
@@ -233,6 +266,38 @@ def find_rune_names(en_text: str, zh_text: str, rune_map: dict[str, set[str]]) -
         if expected not in zh_text:
             found.append((name, expected))
     return found
+
+
+def file_meta(path: Path, scope: str) -> dict:
+    """生成文件基线：字节数、行数、sha256、BOM/CRLF/末尾换行。"""
+    raw = path.read_bytes()
+    line_count = raw.count(b"\n")
+    if raw and not raw.endswith(b"\n"):
+        line_count += 1
+    try:
+        rel_path = path.resolve().relative_to(REPO).as_posix()
+    except ValueError:
+        rel_path = str(path.resolve())
+    return {
+        "scope": scope,
+        "path": rel_path,
+        "bytes": len(raw),
+        "lines": line_count,
+        "sha256": hashlib.sha256(raw).hexdigest(),
+        "bom": "yes" if raw.startswith(b"\xef\xbb\xbf") else "no",
+        "crlf": "yes" if b"\r\n" in raw else "no",
+        "trailing_newline": "yes" if raw.endswith(b"\n") else "no",
+    }
+
+
+def write_baseline_csv(path: Path, rows: list[dict]) -> None:
+    """写入稳定的文件基线 CSV（LF、无 BOM），供分批回归比对。"""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fields = ["scope", "path", "bytes", "lines", "sha256", "bom", "crlf", "trailing_newline"]
+    with path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
 
 
 def clip(text: str, limit: int = 240) -> str:

@@ -21,20 +21,22 @@ from i18n_audit_common import (
     DEFAULT_EXCEL,
     DEFAULT_STRINGS,
     DEFAULT_TERMS,
+    PLACEHOLDER_RE,
     REPO,
     TermAuditor,
     build_code_set,
     build_rune_map,
     clip,
+    file_meta,
     find_rune_names,
     has_cjk,
     is_whitelisted_english,
     load_terms,
+    write_baseline_csv,
 )
 
 DEFAULT_PLUGIN = REPO / "d2rloader" / "plugins" / "esr-wiki-overlay"
 DEFAULT_ZH_LOCALE = DEFAULT_PLUGIN / "locales" / "zhCN"
-PLACEHOLDER_RE = re.compile(r"\{[0-9]+\}|%%|%[0-9$+\-.]*[dsif]")
 ASCII_WORD_RE = re.compile(r"[A-Za-z]{2,}")
 
 
@@ -100,6 +102,18 @@ def audit_wiki_data(
             f"{label} 行数不一致: 英文 {len(en_lines)} 中文 {len(zh_lines)}",
         )
         return
+
+    if label == "cube-wiki-data.txt":
+        en_recipes = sum(1 for line in en_lines if line.startswith("LINE\tR\t"))
+        zh_recipes = sum(1 for line in zh_lines if line.startswith("LINE\tR\t"))
+        if en_recipes != zh_recipes:
+            add(
+                zh_path.name,
+                0,
+                "recipe_count_drift",
+                "error",
+                f"{label} LINE R 配方数不一致: 英文 {en_recipes} 中文 {zh_recipes}",
+            )
 
     for idx, (en_line, zh_line) in enumerate(zip(en_lines, zh_lines), 1):
         ef = en_line.split("\t")
@@ -184,6 +198,22 @@ def audit_wiki_data(
                     "error",
                     f"ENTRY 标记不一致: 英文 {ef[3:]} 中文 {zf[3:]}",
                 )
+
+        if label == "cube-wiki-data.txt" and etype == "LINE" and len(ef) >= 3 and ef[1] == "R":
+            for lang, raw_line in (("英文", en_line), ("中文", zh_line)):
+                parts = raw_line.split("\t", 2)
+                line_text = parts[2] if len(parts) == 3 else ""
+                inputs, sep, outputs = line_text.partition("\x1f")
+                if sep != "\x1f" or "\x1f" in outputs or not inputs.strip() or not outputs.strip():
+                    add(
+                        zh_path.name,
+                        idx,
+                        "recipe_format_invalid",
+                        "error",
+                        f"LINE R 配方格式错误（{lang}）: 需恰好一个 \\x1f 且输入输出非空",
+                        raw_line,
+                        raw_line,
+                    )
 
         def check_cell(cell_index: int, name: str) -> None:
             if len(ef) <= cell_index or len(zf) <= cell_index:
@@ -349,6 +379,7 @@ def main() -> int:
     ap.add_argument("--strings", type=Path, default=DEFAULT_STRINGS, help="游戏 strings 目录")
     ap.add_argument("--excel", type=Path, default=DEFAULT_EXCEL, help="游戏 excel 目录")
     ap.add_argument("--out-dir", type=Path, default=REPO / "i18n" / "reports", help="报告输出目录")
+    ap.add_argument("--write-baseline", type=Path, default=None, help="写入文件哈希/行数/编码基线 CSV")
     ap.add_argument("--strict", action="store_true", help="存在 error 时返回 1")
     args = ap.parse_args()
 
@@ -397,6 +428,42 @@ def main() -> int:
     )
     audit_ui_strings(zh_dir, codes, auditor, add)
 
+    def record_counts(text: str) -> Counter:
+        return Counter(line.split("\t", 1)[0] for line in split_lines(text) if line)
+
+    def compare_record_counts(name: str, en_path: Path, zh_path: Path) -> None:
+        if not en_path.exists() or not zh_path.exists():
+            return
+        en_text, _ = read_text_checked(en_path)
+        zh_text, _ = read_text_checked(zh_path)
+        if en_text is None or zh_text is None:
+            return
+        en_counts = record_counts(en_text)
+        zh_counts = record_counts(zh_text)
+        if en_counts != zh_counts:
+            detail = []
+            for key in sorted(set(en_counts) | set(zh_counts)):
+                if en_counts.get(key, 0) != zh_counts.get(key, 0):
+                    detail.append(f"{key} {en_counts.get(key, 0)}→{zh_counts.get(key, 0)}")
+            add(
+                name,
+                0,
+                "record_count_drift",
+                "error",
+                f"行类型计数不一致: {'，'.join(detail[:12])}",
+            )
+
+    compare_record_counts(
+        "wiki-data.txt",
+        plugin_dir / "wiki-data.txt",
+        zh_dir / "wiki-data.txt",
+    )
+    compare_record_counts(
+        "cube-wiki-data.txt",
+        plugin_dir / "cube-wiki-data.txt",
+        zh_dir / "cube-wiki-data.txt",
+    )
+
     report_path = out_dir / "wiki-check.csv"
     with report_path.open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.writer(f)
@@ -415,6 +482,39 @@ def main() -> int:
     print(f"wiki 审计：error {errors} / warning {warnings}；报告 {report_path}")
     for (code, severity), count in sorted(counts.items()):
         print(f"  {severity:7s} {code:28s} {count}")
+
+    for name in ("wiki-data.txt", "cube-wiki-data.txt", "ui-strings.txt"):
+        path = zh_dir / name
+        if not path.exists():
+            continue
+        text, _ = read_text_checked(path)
+        if text is None:
+            continue
+        lines = split_lines(text)
+        if name == "ui-strings.txt":
+            entries = sum(1 for line in lines if line and not line.startswith("#"))
+            print(f"  {name}: 条目 {entries}")
+        else:
+            records = record_counts(text)
+            order = ("PAGE", "ENTRY", "BLOCK", "FIELD", "LINE", "NOTE", "TAG", "RUNE", "IMG")
+            parts = [f"{key} {records[key]}" for key in order if records.get(key)]
+            parts += [f"{key} {count}" for key, count in sorted(records.items()) if key not in order]
+            if name == "cube-wiki-data.txt":
+                recipes = sum(1 for line in lines if line.startswith("LINE\tR\t"))
+                parts.append(f"LINE R {recipes}")
+            print(f"  {name}: {', '.join(parts)}")
+
+    if args.write_baseline:
+        baseline_sources = [
+            ("wiki-en", plugin_dir / "wiki-data.txt"),
+            ("wiki-en", plugin_dir / "cube-wiki-data.txt"),
+            ("wiki-zh", zh_dir / "wiki-data.txt"),
+            ("wiki-zh", zh_dir / "cube-wiki-data.txt"),
+            ("wiki-zh", zh_dir / "ui-strings.txt"),
+        ]
+        baseline_rows = [file_meta(path, scope) for scope, path in baseline_sources if path.exists()]
+        write_baseline_csv(args.write_baseline, baseline_rows)
+        print(f"文件基线：{args.write_baseline}")
 
     if args.strict and errors:
         return 1
