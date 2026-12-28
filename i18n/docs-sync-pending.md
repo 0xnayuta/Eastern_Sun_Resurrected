@@ -1,6 +1,6 @@
 # 文档待同步清单
 
-`docs/zhCN/` 已完成 Phase 1 结构同步与 Phase 2 D1（Cube Recipes、gems、unique_armors、unique_weapons、runewords、sets）；剩余旧译按本表核对处理。
+`docs/zhCN/` 已完成 Phase 1 结构同步与 Phase 2 D1（Cube Recipes、gems、unique_armors、unique_weapons、runewords、sets）及 D2（weapons、armors、prefixes、suffixes、quality_affixes、unique_mythicals、unique_others、special_crafting_outcomes、corruptions、anointments、vessel_of_souls），并同步 sets、unique_armors、unique_weapons、unique_mythicals 的底材链接文本；剩余旧译按本表核对处理。
 
 ## 符文名（`docs/zhCN/gems.htm`，D1 已完成）
 
@@ -37,7 +37,7 @@
 | 死亡符文 | 死 符文 | 同上 |
 | 火/水/木/金/土/天/神符文 | X 符文 | 单字后补空格 |
 
-## 赫拉迪姆魔盒（`docs/zhCN/` 多处；D1 已修正 Cube Recipes、unique_armors、unique_weapons，anointments、special_crafting_outcomes、drop-finder 待后续）
+## 赫拉迪姆魔盒（`docs/zhCN/` 多处；D1 已修正 Cube Recipes、unique_armors、unique_weapons，D2 已修正 anointments、special_crafting_outcomes，drop-finder 待后续）
 
 | 文档文本 | 游戏内文本 | 位置示例 |
 |---|---|---|
@@ -64,6 +64,8 @@
 | 剥皮者之皮 | 剥离者之皮 | 1 | 0 | 0 |
 
 ### 新增底材与神话底材（2026-12-28 已改游戏文本）
+
+`docs/zhCN/` 的 `armors.htm`、`weapons.htm` 已在 Phase 2 D2 按游戏文本同步底材名与分类标签，并同步 `sets.htm`、`unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 中指向底材页的链接文本；下表 wiki 列仍待 W3 同步，本次未修改插件文本。
 
 | Key | enUS | wiki 旧文本 | 游戏内新文本 | wiki-data | cube-wiki | ui-strings |
 |---|---|---|---|---:|---:|---:|
