@@ -231,7 +231,7 @@ python tools/i18n_wiki_check.py
 - 术语映射见 `i18n/docs-terms.csv`（`enUS,zhCN,old_zhCN,en_regex,en_exclude,status,note`）；`en_regex`/`en_exclude` 按英文上下文匹配多义词，`status` 区分 `locked` 与 `provisional`，`note` 记录游戏 Key 与依据；禁止对中文做全局替换。
 - 需记录文件哈希/行数/编码基线时，加 `--write-baseline <csv>`，例如 `python tools/i18n_docs_check.py --write-baseline i18n/reports/docs-baseline.csv` 与 `python tools/i18n_wiki_check.py --write-baseline i18n/reports/wiki-baseline.csv`；基线 CSV 为生成产物，不入库。
 - 已核实 `cube-wiki-data.txt` 来自插件在线配方页解析（628 条 `LINE R`），不是 `cubemain.txt` 全量（20421 条启用配方）；审计以英文基准逐行校验结构、控制符、配方数量与格式，不将 `cubemain.txt` 行数当作期望值。
-- 当前 Phase 1 基线（2026-12-29 结构同步后）：docs 为 0 error、15336 warning（`old_term` 13590、`rune_name` 1460、`number_mismatch` 177、`untranslated_english` 90、`link_anchor_missing` 14、`link_target_missing` 3、`untranslated_attr` 2；`sets.htm` 与 `runewords.htm` 已恢复逐块审计，`changelogs.html` 新增后仅因英文页引用的 `styles.css` 在 `docs/` 缺失产生 1 条 `link_target_missing`）；wiki 为 0 error、16683 warning（`block_column_drift` 80、`old_term` 14653、`rune_name` 1268、`untranslated_english` 682）。审计脚本默认不因 error 返回非零；`--strict` 可用于 CI 式检查。
+- 当前 Phase 2 D1 基线（2026-12-29）：docs 为 0 error、9432 warning（`old_term` 9193、`number_mismatch` 134、`untranslated_english` 86、`link_anchor_missing` 14、`link_target_missing` 3、`untranslated_attr` 2；D1 六页除 `unique_weapons.htm` 14 条上游缺锚点警告外均为 0）；wiki 为 0 error、16681 warning（`block_column_drift` 80、`old_term` 14651、`rune_name` 1268、`untranslated_english` 682）。审计脚本默认不因 error 返回非零；`--strict` 可用于 CI 式检查。
 
 ### 数据表引用审计
 
@@ -426,6 +426,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | UI 布局与插件文本 | `ui.json` 新增 8 条（储物箱标签/搜索/转移/魔盒配方）；4 个布局文本字段改 `@Key`；`esr-wiki-overlay` 插件文本 3 条统一为“赫拉迪姆魔盒”，布局覆盖 `HoradricCubeButtonhd.json` |
 | Phase 0 docs/wiki 审计 | `i18n/docs-terms.csv`、`i18n_docs_check.py`、`i18n_wiki_check.py`、`i18n_audit_common.py`；docs 7 error / wiki 0 error 基线；补漏修正术语表列错位、布局指令白名单、配方/行类型计数、数字与引用及内联资源审计、基线输出；`AGENTS.md` §3.3 结构同步条款 |
 | Phase 1 docs 结构同步 | 修复 `specializations.htm`、`unique_armors.htm`、`unique_weapons.htm`、`runewords.htm`、`sets.htm` 标签/块结构差异，新增并补译 `changelogs.html`；docs 审计 error 7→0，warning 12768→15336（原跳过审计的文件恢复逐块检查） |
+| Phase 2 D1 | 修正 `Eastern Sun Resurrected Cube Recipes.html`、`gems.htm`、`unique_armors.htm`、`unique_weapons.htm`、`runewords.htm`、`sets.htm` 的术语、符文名与数字翻译；docs 审计 warning 15336→9432，D1 六页除 `unique_weapons.htm` 上游缺锚点 14 条外 0 警告 |
 
 ### 剩余
 
@@ -435,4 +436,4 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 - P4 全量语义审阅（约 1700 条长描述），当前仅抽样。
 - 外部引用扫描已覆盖 `s01`–`s96`；`item-names` 中仍有底材英文（如 `NM`、`II`、`TP`）属缩写，保留。
 - 审阅表 6899 行待人工过一遍，优先看 `latin`、`num`、`banned` 标记。
-- 按 D1→D2→D3 修正 `docs/zhCN/` 旧译（Phase 1 结构同步已完成）；按 W1→W2→W3 同步插件 `locales/zhCN/` 三文件（先 docs 后 wiki）。
+- 按 D2→D3 修正 `docs/zhCN/` 剩余旧译（Phase 1 结构同步、Phase 2 D1 已完成）；按 W1→W2→W3 同步插件 `locales/zhCN/` 三文件（先 docs 后 wiki）。

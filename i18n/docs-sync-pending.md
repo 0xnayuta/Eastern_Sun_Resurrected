@@ -1,9 +1,8 @@
 # 文档待同步清单
 
-`docs/zhCN/` 已完成 Phase 1 结构同步（与英文上游结构一致，无缺失文件），但正文旧译名仍未修正。
-后续按本表逐项核对处理。
+`docs/zhCN/` 已完成 Phase 1 结构同步与 Phase 2 D1（Cube Recipes、gems、unique_armors、unique_weapons、runewords、sets）；剩余旧译按本表核对处理。
 
-## 符文名（`docs/zhCN/gems.htm`）
+## 符文名（`docs/zhCN/gems.htm`，D1 已完成）
 
 | 文档文本 | 游戏内文本 | 说明 |
 |---|---|---|
@@ -12,7 +11,7 @@
 | 神之符文 | 神符文 | 同上 |
 | 无 `Heaven Rune` 中文条目 | 天符文 | 文档缺失该条目，需补充 |
 
-## 宝石品级（`docs/zhCN/gems.htm`）
+## 宝石品级（`docs/zhCN/gems.htm`，D1 已完成）
 
 | 文档文本 | 游戏内文本 | 说明 |
 |---|---|---|
@@ -20,14 +19,14 @@
 | 缺 `有瑕疵的`（Flawed） | 有瑕疵的 | 文档未使用该前缀，需核对实际写法 |
 | 缺 `无瑕的`（Flawless） | 无瑕的 | 同上 |
 
-## 水晶/原石品级前缀（`docs/zhCN/gems.htm`）
+## 水晶/原石品级前缀（`docs/zhCN/gems.htm`，D1 已完成）
 
 | 文档文本 | 游戏内文本 | 说明 |
 |---|---|---|
 | 缺陷（16 处） | 有瑕疵的 | Flawed 水晶统一为宝石体系前缀 |
 | 碎裂XX | 碎裂的XX | Chipped 水晶补“的” |
 
-## 概念符文（`docs/zhCN/gems.htm`）
+## 概念符文（`docs/zhCN/gems.htm`，D1 已完成）
 
 | 文档文本 | 游戏内文本 | 说明 |
 |---|---|---|
@@ -38,7 +37,7 @@
 | 死亡符文 | 死 符文 | 同上 |
 | 火/水/木/金/土/天/神符文 | X 符文 | 单字后补空格 |
 
-## 赫拉迪姆魔盒（`docs/zhCN/` 多处）
+## 赫拉迪姆魔盒（`docs/zhCN/` 多处；D1 已修正 Cube Recipes、unique_armors、unique_weapons，anointments、special_crafting_outcomes、drop-finder 待后续）
 
 | 文档文本 | 游戏内文本 | 位置示例 |
 |---|---|---|
