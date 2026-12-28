@@ -10,6 +10,7 @@ import csv
 import hashlib
 import re
 from collections import Counter
+from decimal import Decimal
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -108,6 +109,9 @@ class TermAuditor:
         active = [t for t in terms if t["status"] == "locked" and t["old_re"] and t["en_re"]]
         # 长模式优先，避免 Charm 抢先匹配 Charm Inventory。
         self.terms = sorted(active, key=lambda t: len(t["en_re"].pattern), reverse=True)
+        # 其他术语的规范中文；用于识别“甲术语的旧译恰好是乙术语的规范译名”的混合上下文。
+        # 包含未启用旧译审计的术语（如 Craft=合成），避免把同块的正常 Craft 译名误判为 Transmute 旧译。
+        self.other_correct = frozenset(t["zhCN"] for t in terms if t.get("zhCN"))
         parts = [f"(?P<t{i}>{t['en_re'].pattern})" for i, t in enumerate(self.terms)]
         self.master = re.compile("|".join(parts), re.I) if parts else None
 
@@ -130,7 +134,17 @@ class TermAuditor:
                 continue
             old_match = term["old_re"].search(zh_text)
             if old_match:
-                found.append((term, old_match.group(0)))
+                old_text = old_match.group(0)
+                # Charm 的旧译“护符”同时是 Amulet 的规范译名，“护符”出现在
+                # 含 Amulet 的混合块中时不能据此判定 Charm 仍为旧译；本块已出现
+                # 本术语的规范译名（如“神符”）时跳过该旧译匹配。
+                if (
+                    old_text != term["zhCN"]
+                    and term["zhCN"] in zh_text
+                    and old_text in self.other_correct
+                ):
+                    continue
+                found.append((term, old_text))
         return found
 
 
@@ -144,8 +158,34 @@ def numeric_tokens(text: str) -> Counter:
     数字前后的字母边界用于排除 1H/2H 这类类型代码；区间符号（to/到/至/~）
     统一为减号；千分位逗号与三位分组点号去除，避免 5,000 与 5000 误报。
     秒单位前的空格只影响 token 边界，不改变文本本身。
+    千/万/百万/十亿等单位统一换算为十进制数值，避免 10k 与 10 万、2 million 与 200 万误报。
     """
-    normalized = re.sub(r"(?<=\d)\s*(?:to|到|至|[~～–—])\s*(?=\d)", "-", text, flags=re.I)
+    # LoD 符文编号前缀（如 1# El 艾尔符文）属于名称，不参与属性数字比对。
+    normalized = re.sub(r"(?<![A-Za-z0-9])\d{1,2}#\s+(?=[A-Za-z])", "", text)
+
+    def expand_unit(match: re.Match) -> str:
+        number, unit = match.group(1), match.group(2).lower()
+        multiplier = {
+            "k": Decimal(1000),
+            "million": Decimal(1000000),
+            "billion": Decimal(1000000000),
+            "万": Decimal(10000),
+            "百万": Decimal(1000000),
+            "亿": Decimal(100000000),
+        }[unit]
+        value = Decimal(number) * multiplier
+        formatted = format(value, "f")
+        if "." in formatted:
+            formatted = formatted.rstrip("0").rstrip(".")
+        return formatted
+
+    normalized = re.sub(
+        r"(?<![A-Za-z0-9])(\d+(?:\.\d+)?)\s*(百万|万|亿|k(?![A-Za-z])|million\b|billion\b)",
+        expand_unit,
+        normalized,
+        flags=re.I,
+    )
+    normalized = re.sub(r"(?<=\d)\s*(?:to|到|至|[~～–—])\s*(?=\d)", "-", normalized, flags=re.I)
     normalized = re.sub(r"(?<=\d)(s|sec|seconds?)\b", r" \1", normalized)
     normalized = re.sub(r"(?<=\d),(?=\d{3}(?:\D|$))", "", normalized)
     normalized = re.sub(r"(?<=\d)\.(?=\d{3}(?:\D|$))", "", normalized)
