@@ -231,7 +231,7 @@ python tools/i18n_wiki_check.py
 - 术语映射见 `i18n/docs-terms.csv`（`enUS,zhCN,old_zhCN,en_regex,en_exclude,status,note`）；`en_regex`/`en_exclude` 按英文上下文匹配多义词，`status` 区分 `locked` 与 `provisional`，`note` 记录游戏 Key 与依据；禁止对中文做全局替换。
 - 需记录文件哈希/行数/编码基线时，加 `--write-baseline <csv>`，例如 `python tools/i18n_docs_check.py --write-baseline i18n/reports/docs-baseline.csv` 与 `python tools/i18n_wiki_check.py --write-baseline i18n/reports/wiki-baseline.csv`；基线 CSV 为生成产物，不入库。
 - 已核实 `cube-wiki-data.txt` 来自插件在线配方页解析（628 条 `LINE R`），不是 `cubemain.txt` 全量（20421 条启用配方）；审计以英文基准逐行校验结构、控制符、配方数量与格式，不将 `cubemain.txt` 行数当作期望值。
-- 当前 Phase 2 D2 基线（2026-12-29）：docs 为 0 error、3805 warning（`old_term` 3623、`number_mismatch` 79、`untranslated_english` 84、`link_anchor_missing` 14、`link_target_missing` 3、`untranslated_attr` 2；D1 六页除 `unique_weapons.htm` 14 条上游缺锚点警告外均为 0；D2 十一页除 `corruptions.htm`、`anointments.htm` 各 1 条 `../styles.css` 上游缺失警告外均为 0）；wiki 为 0 error、16681 warning（`block_column_drift` 80、`old_term` 14651、`rune_name` 1268、`untranslated_english` 682）。审计脚本默认不因 error 返回非零；`--strict` 可用于 CI 式检查。
+- 当前 Phase 2 D3 基线（2026-12-29）：docs 为 0 error、3419 warning（`old_term` 3329、`number_mismatch` 73、`link_anchor_missing` 14、`link_target_missing` 3；D1/D2/D3 已完成页面除既有上游链接警告外均为 0，D3 十一页 0 warning）；wiki 为 0 error、16681 warning（`block_column_drift` 80、`old_term` 14651、`rune_name` 1268、`untranslated_english` 682）。审计脚本默认不因 error 返回非零；`--strict` 可用于 CI 式检查。
 
 ### 数据表引用审计
 
@@ -428,6 +428,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | Phase 1 docs 结构同步 | 修复 `specializations.htm`、`unique_armors.htm`、`unique_weapons.htm`、`runewords.htm`、`sets.htm` 标签/块结构差异，新增并补译 `changelogs.html`；docs 审计 error 7→0，warning 12768→15336（原跳过审计的文件恢复逐块检查） |
 | Phase 2 D1 | 修正 `Eastern Sun Resurrected Cube Recipes.html`、`gems.htm`、`unique_armors.htm`、`unique_weapons.htm`、`runewords.htm`、`sets.htm` 的术语、符文名与数字翻译；docs 审计 warning 15336→9432，D1 六页除 `unique_weapons.htm` 上游缺锚点 14 条外 0 警告 |
 | Phase 2 D2 | 修正 `weapons.htm`、`armors.htm`、`prefixes.htm`、`suffixes.htm`、`quality_affixes.htm`、`unique_mythicals.htm`、`unique_others.htm`、`special_crafting_outcomes.htm`、`corruptions.htm`、`anointments.htm`、`vessel_of_souls.htm` 的术语、底材名、数字与未译文本；同步 `sets.htm`、`unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 的底材链接文本；docs 审计 warning 9432→3805，D2 十一页仅 `corruptions.htm`、`anointments.htm` 各 1 条 `../styles.css` 上游缺失警告 |
+| Phase 2 D3 | 修正 `index.html`、`installation_guide.html`、`ias-calculator.html`（标签与插件 `ui-strings.txt` 对齐，Faster Cast Rate 保留锁定术语“更快速施法”）、`skill_information.htm`、`weapon_mastery.html`、`kill_ledger.htm`、`endgame_maps.htm`、`Eastern Sun Resurrected Maps.html`、`ascendancies.htm`、`specializations.htm`、`drop-finder.html` 的术语、漏译、数字、标点与空格；`drop-finder.html` 的 `DF_UI` 与 `DF_NAMES` 物品名按游戏 strings 同步；`docs-terms.csv` 的 Chipped 旧译正则排除 `碎宝石`（Crushed Gem）误报；docs 审计 warning 3805→3419，D3 十一页 0 warning |
 
 ### 剩余
 
@@ -437,4 +438,4 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 - P4 全量语义审阅（约 1700 条长描述），当前仅抽样。
 - 外部引用扫描已覆盖 `s01`–`s96`；`item-names` 中仍有底材英文（如 `NM`、`II`、`TP`）属缩写，保留。
 - 审阅表 6899 行待人工过一遍，优先看 `latin`、`num`、`banned` 标记。
-- 按 D2→D3 修正 `docs/zhCN/` 剩余旧译（Phase 1 结构同步、Phase 2 D1/D2 已完成）；按 W1→W2→W3 同步插件 `locales/zhCN/` 三文件（先 docs 后 wiki）。
+- 按 D2→D3 修正 `docs/zhCN/` 剩余旧译（Phase 1 结构同步、Phase 2 D1/D2/D3 已完成）；按 W1→W2→W3 同步插件 `locales/zhCN/` 三文件（先 docs 后 wiki）。

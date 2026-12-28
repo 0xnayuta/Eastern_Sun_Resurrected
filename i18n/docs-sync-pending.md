@@ -1,6 +1,6 @@
 # 文档待同步清单
 
-`docs/zhCN/` 已完成 Phase 1 结构同步与 Phase 2 D1（Cube Recipes、gems、unique_armors、unique_weapons、runewords、sets）及 D2（weapons、armors、prefixes、suffixes、quality_affixes、unique_mythicals、unique_others、special_crafting_outcomes、corruptions、anointments、vessel_of_souls），并同步 sets、unique_armors、unique_weapons、unique_mythicals 的底材链接文本；剩余旧译按本表核对处理。
+`docs/zhCN/` 已完成 Phase 1 结构同步与 Phase 2 D1（Cube Recipes、gems、unique_armors、unique_weapons、runewords、sets）、D2（weapons、armors、prefixes、suffixes、quality_affixes、unique_mythicals、unique_others、special_crafting_outcomes、corruptions、anointments、vessel_of_souls）及 D3（index、installation_guide、ias-calculator、skill_information、weapon_mastery、kill_ledger、endgame_maps、Eastern Sun Resurrected Maps、ascendancies、specializations、drop-finder），并同步 sets、unique_armors、unique_weapons、unique_mythicals 的底材链接文本及 drop-finder 的 DF_NAMES 物品名；剩余旧译按本表核对处理。
 
 ## 符文名（`docs/zhCN/gems.htm`，D1 已完成）
 
@@ -37,7 +37,7 @@
 | 死亡符文 | 死 符文 | 同上 |
 | 火/水/木/金/土/天/神符文 | X 符文 | 单字后补空格 |
 
-## 赫拉迪姆魔盒（`docs/zhCN/` 多处；D1 已修正 Cube Recipes、unique_armors、unique_weapons，D2 已修正 anointments、special_crafting_outcomes，drop-finder 待后续）
+## 赫拉迪姆魔盒（`docs/zhCN/` 多处；D1 已修正 Cube Recipes、unique_armors、unique_weapons，D2 已修正 anointments、special_crafting_outcomes，D3 已修正 drop-finder）
 
 | 文档文本 | 游戏内文本 | 位置示例 |
 |---|---|---|
