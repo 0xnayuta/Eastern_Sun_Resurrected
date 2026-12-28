@@ -6,8 +6,8 @@
 
 - 分支：`i18n/zh-cn`，跟踪 `origin/i18n/zh-cn`（复刻仓库 `0xnayuta/Eastern_Sun_Resurrected`）。
 - 基线上游：`upstream` = `CelestialRayOne/Eastern_Sun_Resurrected`，基准分支 `main`（当前 `3.4.01`）；`3.4` 已合并入 `main`，不再单独作为基准。
-- 唯一目标：**Eastern Sun Resurrected（ESR）模组游戏内文本的简体中文（`zhCN`）优化与修正**。
-- 不做：其他语言（`enUS`、`zhTW`、`deDE` 等）、legacy 原版 D2、文档站 `docs/`、掉落过滤 `LootFilters/`、插件代码逻辑、游戏本体。
+- 唯一目标：**Eastern Sun Resurrected（ESR）模组游戏内文本、ESR Wiki 插件文本与 `docs/zhCN/` 文档的简体中文（`zhCN`）优化与修正**。
+- 不做：其他语言（`enUS`、`zhTW`、`deDE` 等）、legacy 原版 D2、`docs/` 下非简体中文内容、掉落过滤 `LootFilters/`、插件代码逻辑、游戏本体。
 
 ## 2. 可修改范围
 
@@ -20,7 +20,9 @@ Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/controller/*.json            
 Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/esr-wiki-overlay/*.json      # 插件布局覆盖，仅文本字段
 i18n/                                                                           # 术语表、override、报告（生成产物不入库）、基线（基线只读）
 tools/                                                                          # i18n 相关脚本
-d2rloader/plugins/esr-wiki-overlay/locales/zhCN/ui-strings.txt                  # 仅简中文本值
+d2rloader/plugins/esr-wiki-overlay/locales/zhCN/*.txt                           # 仅简中文本值（ui-strings/wiki-data/cube-wiki-data）
+docs/zhCN/*.html                                                                # 仅简体中文文档文本；不改结构/脚本/样式/链接
+docs/zhCN/*.htm                                                                 # 同上
 AGENTS.md                                                                       # 仅在明确要求时
 ```
 
@@ -29,19 +31,21 @@ AGENTS.md                                                                       
 ```text
 上述以外的任何 Eastern_Sun_Resurrected.mpq 内容（data/hd/、data/global/excel/ 等）
 Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/ 下除文本字段以外的任何字段
-docs/、LootFilters/、patchnotes/、.github/、d2rloader-install/
+docs/ 下除 docs/zhCN/*.html、docs/zhCN/*.htm 的简体中文文本外的任何内容（含 docs/zhTW、docs/ 根目录、data-guide、字体、图片、脚本、样式）
+LootFilters/、patchnotes/、.github/、d2rloader-install/
 d2rloader/ 除第 3 节例外外的任何内容
 README.md 等根目录文件（除本文件）
 ```
 
 `i18n/official/` 是官方只读快照，禁止编辑；D2R 升级时新建 build 目录，不覆盖旧目录。
 
-## 3. 插件文本与 UI 布局的例外
+## 3. 插件文本、UI 布局与文档文本的例外
 
 ### 3.1 插件文本
 
-- 仅在用户明确指示时执行，且只改文本资源（`d2rloader/plugins/esr-wiki-overlay/locales/zhCN/ui-strings.txt`）。
-- 只改简中文本值，不改键名、其他语言、插件 C++、构建脚本与加载逻辑。
+- 仅在用户明确指示时执行；只改 `d2rloader/plugins/esr-wiki-overlay/locales/zhCN/` 下的 `ui-strings.txt`、`wiki-data.txt`、`cube-wiki-data.txt` 的简体中文文本值。
+- 只改简中文本值，不改键名、其他语言、英文基础数据（插件根目录的 `wiki-data.txt`、`cube-wiki-data.txt`）、插件 C++、构建脚本与加载逻辑。
+- `cube-wiki-data.txt` 保留行内 `\x1e`（材料分隔）、`\x1f`（输出分隔）控制符与 `ÿcX` 颜色码；不得改行结构、配方对应关系或非中文内容。
 - 插件文本覆盖机制：游戏优先查 `d2r:<Key>`（本模组 `strings/*.json`），再回退插件内置文本。能用字符串表覆盖的，优先写入既有 `strings/*.json`，不新建 `strings/d2rloader/` 目录（D2R 只加载固定文件名）。
 - 插件命名空间文本用完整 Key 覆盖，例如 `celestialrayone.transfer-to-stash:TransferButtonTooltip`；这类覆盖条目不需要 `id`。
 
@@ -54,6 +58,13 @@ README.md 等根目录文件（除本文件）
 - 允许在 `Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/esr-wiki-overlay/` 新增覆盖插件内嵌布局的文件；仅改文本字段，其余字段与插件版本保持一致。
 - 允许在 `ui.json` 新增文本条目，必须提供唯一 `id`、`Key`、`enUS`、`zhCN`；新增 `id` 前扫描全库占用，避免与上游冲突。
 
+### 3.3 文档简中文本（`docs/zhCN/`）
+
+- 仅允许修改 `docs/zhCN/` 下 `.html`、`.htm` 文件中的简体中文文本内容（含 `drop-finder.html` 的中文物品名称等文本数据）。
+- 不得修改 HTML 结构、标签、属性、链接目标、CSS、JavaScript 逻辑、图片/字体等资源路径与文件名；不得修改 `docs/` 其他语言目录或 `docs/` 根目录文件。
+- 保留原文件编码（当前均为无 BOM UTF-8）、换行与 HTML 结构；只替换中文文本值，不重排标签。
+- 术语与标点遵循第 6 节；文档与游戏内文本不一致但暂未同步的条目继续记录在 `i18n/docs-sync-pending.md`。
+
 ## 4. 上游同步
 
 - 定期 `git fetch upstream`，对比 `upstream/main` 与当前分支；`upstream/3.4` 为历史分支（已并入 `main`），仅作追溯。
@@ -61,6 +72,8 @@ README.md 等根目录文件（除本文件）
 - 冲突处理原则：非 `zhCN` 字段、`Key`、`id`、结构一律取上游；`zhCN` 取本分支译文；若上游同时改了 `enUS`，按新 `enUS` 重新核对译文与占位符。
 - 布局文件合并：坐标、尺寸、动画、导航、消息名等非文本字段取上游；文本字段保留本分支引用。
 - 插件布局覆盖文件合并：与插件新版 `kCubeButtonLayout` 对比，非文本字段取插件新版，仅保留 `tooltipString` 的 `@d2r:Key` 引用。
+- 插件本地化文本合并（`locales/zhCN/*.txt`）：控制分隔符、行结构、新增条目与英文基础数据取上游；本分支已有的简中文本修正保留，若上游同步修改了对应英文/中文，按新英文与官方术语重新核对。
+- 文档简中文本合并（`docs/zhCN/*.html`、`*.htm`）：HTML 结构、链接、脚本、样式与资源路径取上游；本分支的简中译文保留，上游更新中文文本时按新版英文与术语表核对合并。
 - 插件命名空间 Key 覆盖：插件升级后确认仍定义该 Key，否则覆盖会静默失效。
 - 上游同步后必须检查：布局文本引用是否仍存在、`ui.json` 新增 `id` 是否与上游冲突、21 个 JSON 可解析、`i18n_check.py` 与 `i18n_terms.py` 通过。
 - 禁止 `git push --force` 覆盖他人提交；禁止改写已推送历史。
@@ -121,6 +134,7 @@ python tools/i18n_terms.py
 - `i18n_terms.py` 违规必须为 0。
 - warning 数量变化需在提交说明中解释原因，不得用新增 override 掩盖真实错误。
 - 21 个 JSON 必须全部可解析。
+- 修改插件 `locales/zhCN/*.txt` 后，核对 `\x1e`/`\x1f` 分隔符、`ÿcX` 颜色码与行结构未变；修改 `docs/zhCN/` 后，核对 HTML 结构、链接、脚本与样式未变；`git diff --check` 通过。
 
 游戏内验证由用户执行；游戏安装目录（`E:\SteamLibrary\steamapps\common\Diablo II Resurrected`）**只读**，禁止修改、禁止自动化写入。
 
@@ -156,7 +170,8 @@ fix(i18n): 统一掉宝率与金币获取量等 P3 属性短语
 ## 11. 禁止事项
 
 - 修改任何非 `zhCN` 文本、其他语言、`Key`、`id`（新增条目按第 3 节例外）。
-- 修改 `docs/`、`LootFilters/`、`d2rloader/`（第 3 节例外除外）、`patchnotes/`。
+- 修改 `docs/`（`docs/zhCN/*.html`、`docs/zhCN/*.htm` 的简体中文文本除外）、`LootFilters/`、`d2rloader/`（第 3 节例外除外）、`patchnotes/`。
+- 修改 `docs/zhCN` 的 HTML 结构、标签属性、链接、CSS/JS 逻辑或资源路径，或修改插件英文基础数据。
 - 在文本层修补游戏引擎逻辑缺陷（如 tooltip 分隔符），应报告并记录，不改文本绕过。
 - 修改布局文件除文本字段以外的任何字段，或硬编码中文。
 - 在 `strings/` 下新建 D2R 不会加载的字符串文件名。
