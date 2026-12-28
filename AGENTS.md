@@ -124,6 +124,12 @@ python tools/i18n_terms.py
 
 游戏内验证由用户执行；游戏安装目录（`E:\SteamLibrary\steamapps\common\Diablo II Resurrected`）**只读**，禁止修改、禁止自动化写入。
 
+### 本地目录联接（开发环境）
+
+- 本机将 `E:\SteamLibrary\steamapps\common\Diablo II Resurrected\mods\Eastern_Sun_Resurrected\{d2rloader,Eastern_Sun_Resurrected.mpq,LootFilters}` 通过 NTFS 目录联接（junction）指向仓库同名目录；修改仓库文件后重启游戏即生效，无需手动复制。
+- 游戏安装目录仍只读：不得通过游戏目录路径写入、修改、删除或替换文件；不得删除、重建或替换上述联接（除非用户明确要求）。编辑目标始终是仓库路径。
+- 游戏运行会通过联接向仓库写入 `d2rloader/logs/`（已由 `.gitignore` 忽略）及可能的 `Eastern_Sun_Resurrected.mpq/esr_launcher_manifest.json`（已忽略）；不得提交这些运行产物。切换分支、`git pull` 或批量改写仓库文件前先关闭游戏。
+
 ## 9. 临时文件与探测
 
 - 探针、试译、验证用临时文件一律放 `G:\tmp\`，不得提交，不得留在工作区。
@@ -156,6 +162,6 @@ fix(i18n): 统一掉宝率与金币获取量等 P3 属性短语
 - 在 `strings/` 下新建 D2R 不会加载的字符串文件名。
 - 修改插件 C++、构建脚本、加载逻辑。
 - 掩盖校验错误：删除检查项、放宽规则、批量加 override 而无逐条理由。
-- 使用游戏内文件作为编辑目标；游戏目录只读。
+- 使用游戏内文件作为编辑目标；游戏目录只读（本机 `mods` 下三个目录为指向仓库的 junction，编辑走仓库路径，不得删除/替换联接或经游戏路径写入）。
 - 提交探针、临时脚本、截图、`G:\tmp` 内容。
 - 强制推送或改写已推送历史。
