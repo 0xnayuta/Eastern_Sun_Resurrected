@@ -38,7 +38,7 @@ Faster Hit Recovery,更快速打击回复,更快的击中恢复|更快速击中�
 Faster Block Rate,更快速格挡,更快的格挡率|更快速格挡率|格挡速度,\bFaster Block Rate\b,,locked,官方 ModStr4y=更快速格挡
 Increased Attack Speed,提高攻击速度,提升攻击速度|增加攻击速度,\bIncreased Attack Speed\b,,locked,官方 ModStr4m=提高攻击速度
 Enhanced Damage,强化伤害,增强伤害,\bEnhanced Damage\b,,locked,官方 strModEnhancedDamage=强化伤害
-Chipped,碎裂的,碎裂(?!的|宝石)|(?<![粉碎破零琐])碎(?!裂|片),\bChipped\b,,locked,官方 item-gems 碎裂的X；通用配方碎裂宝石允许
+Chipped,碎裂的,碎裂(?!的|宝石)|(?<![粉碎破零琐])碎(?!裂|片|宝石),\bChipped\b,,locked,官方 item-gems 碎裂的X；通用配方碎宝石允许
 Flawed,有瑕疵的,缺陷|(?<!有)瑕疵,\bFlawed\b,,locked,官方 item-gems 有瑕疵的X；禁止缺陷X/瑕疵X
 Blemished,莹润的,(?<!有)瑕疵的|瑕疵(?!的),\bBlemished\b,,locked,ESR item-names gpv/skz=莹润的；禁止瑕疵的
 Flawless,无瑕的,完美,\bFlawless\b,\bPerfect\b,locked,官方 item-gems 无瑕的X；同块含 Perfect 时不报完美
