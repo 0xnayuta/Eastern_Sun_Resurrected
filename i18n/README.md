@@ -1,15 +1,16 @@
 # 简体中文（zhCN）翻译规范与官方对照
 
-本目录服务于本模组**游戏内文本的简体中文**：
+本目录服务于以下简体中文（`zhCN`）文本：
 
 - `Eastern_Sun_Resurrected.mpq/data/local/lng/strings/*.json` 的 `zhCN` 字段；
 - UI 布局文件的文本字段引用（`@Key` / `@d2r:Key`）；
-- `d2rloader/plugins/esr-wiki-overlay/locales/zhCN/ui-strings.txt` 的简中文本值。
+- `d2rloader/plugins/esr-wiki-overlay/locales/zhCN/` 的 `ui-strings.txt`、`wiki-data.txt`、`cube-wiki-data.txt`；
+- 文档站 `docs/zhCN/` 的 `.html`、`.htm`（仅简体中文文本；结构同步按 `AGENTS.md` §3.3 授权）。
 
 约束：
 
 - 不修改其他语言（`zhTW`、`enUS` 等）。
-- 不修改文档站 `docs/`、`LootFilters/` 或布局的非文本字段。
+- 不修改 `docs/` 非简体中文内容、`LootFilters/`、布局的非文本字段或插件英文基础数据。
 - 官方文本是**权威基线**：先对齐，再记录“官方待改进”项。
 - 详细允许范围与合并策略见仓库根目录 `AGENTS.md`。
 
@@ -35,7 +36,8 @@
 ```text
 i18n/
 ├─ official/3.4.95041/   官方基线（21 个 json + MANIFEST.json）
-├─ glossary.csv          术语表（唯一术语权威）
+├─ glossary.csv          术语表（游戏字符串唯一术语权威）
+├─ docs-terms.csv        docs/zhCN 与 ESR Wiki 简中术语映射（多义词/旧译）
 ├─ overrides.csv         有意偏离官方的条目登记
 ├─ reports/              本地生成产物（已 gitignore，不入库）
 ├─ term-ignore.csv       术语校验忽略清单
@@ -52,6 +54,9 @@ tools/
 ├─ i18n_terms.py         按 glossary 作用域校验术语
 ├─ i18n_review.py        生成人工审阅表
 ├─ i18n_data_audit.py    审计数据表引用的字符串 Key
+├─ i18n_docs_check.py    docs/zhCN 结构/链接/术语只读审计
+├─ i18n_wiki_check.py    ESR Wiki 简中文本只读审计
+├─ i18n_audit_common.py  上述审计脚本共用辅助
 └─ i18n_*.py             其余辅助脚本见文件头注释
 ```
 
@@ -102,7 +107,7 @@ official_only    2877
 4. **占位符**：`zhCN` 与 `enUS` 的 `%d/%i/%s/%%` 集合必须一致；数字格式、顺序按 enUS。
 5. **标点**：中文语境全部使用全角（`：`、`，`、`？`、`。`、`、`、`（）`、`……`），不使用“半角 + 空格”。
 6. **空格**：数字或不译英文与中文之间加空格（`分裂成 6 道`、`每 2 秒`、`Doomhammer 想要`）；数字与 `%` 之间不加空格（`25%`）；`%` 后接中文加空格（`25% 生命`）；占位符与中文之间同样加空格（`回复 %d 生命`）。
-7. **术语**：官方简中原版优先；官方没有的 ESR 新创词按统一表：Sigil 符徽、Maul 猛槌、Feral Rage 野性狂暴、Eldritch 邪术、Abyss 深渊、Miasma 瘴气、Goatman 羊头人、Primal Savagery 原始狂暴、Charm Inventory 护身符背包、Endgame 终局、Warlock 术士、Soft Vitality/Energy 软性体能/软性能量。
+7. **术语**：官方简中原版优先；官方没有的 ESR 新创词按统一表：Sigil 符徽、Maul 猛槌、Feral Rage 野性狂暴、Eldritch 邪术、Abyss 深渊、Miasma 瘴气、Goatman 羊头人、Primal Savagery 原始狂暴、Charm Inventory 神符物品栏、Endgame 终局、Warlock 术士、Soft Vitality/Energy 软性体能/软性能量。docs/zhCN 与 ESR Wiki 的跨语境术语见 `i18n/docs-terms.csv`。
 8. **官方疑点**：官方译法可疑时先对齐（保持 `same`），在 `glossary.csv` 的 `note` 标 `official-issue`，另行评审。
 9. **重复 Key**：修改前确认游戏取首条还是末条；台账以最后出现的条目为准，与 Python 字典语义一致。
 10. **符文命名**：分三类。东日符文（`r01`–`r46`，图标为平假名）用假名，如 `い 符文`。原版符文（`r51`–`r83`）用“编号 + 英文 + 中文”，如 `1# El 艾尔符文`。概念符文（`r50`、`r84`–`r97`，图标为汉字）用图标单字，如 `月 符文`、`火 符文`、`空 符文`。单字后加空格，其余不加。
@@ -146,20 +151,9 @@ python tools/i18n_glossary_sync.py --apply
 
 `overrides.csv` 与 `glossary.csv` 分工：前者是条目级证据（file + key + reason），后者是术语级决策，一个术语影响多条时只记一次。
 
-当前 157 条：`match` 为 SAME 127、DIFF 30；`decision` 为 official 127、retranslate 28、esr 2。
+当前 453 条：`match` 为 NEW 255、SAME 168、DIFF 30；`decision` 为 esr 245、official 177、retranslate 31；`status` 为 locked 402、provisional 51。
 
-按 `note` 分类：
-
-| note | 条数 | 说明 |
-|---|---|---|
-| （空） | 33 | 核心属性与资源术语 |
-| `技能名` | 38 | 官方技能名；2 条与官方译名不同，已标 provisional 待决策 |
-| `mod 新增技能` | 27 | ESR 独有技能，`status=provisional` |
-| `mod 改名，官方译名不适用` | 1 | `Hunger` 改为 `Primal Savagery`（原始狂暴） |
-| `UI 标签` | 47 | 生命、法力、力量、属性、抗性等界面固定词 |
-| `状态名` | 8 | 冰冷时间、冻结时间、击晕时间、毒素伤害、减速、诅咒、所有抗性 |
-
-状态名以 `StrSkill*` 与 `monsters` 的短词条为来源；`Burning`、`Knockback` 等已由核心术语或词缀条目覆盖。
+按 `note` 分类以 `glossary.csv` 当前内容为准，包含 ESR 新增底材、符文、技能名、UI 标签、状态名等分组。状态名以 `StrSkill*` 与 `monsters` 的短词条为来源；`Burning`、`Knockback` 等已由核心术语或词缀条目覆盖。
 
 禁用词（除非 overrides 登记）：
 
@@ -184,9 +178,10 @@ python tools/i18n_glossary_sync.py --apply
    - 批量应用官方译文：`python tools/i18n_apply.py --changes i18n/reports/todo-batch1.csv --only-apply`
    - 应用自译清单：`python tools/i18n_apply.py --changes i18n/reports/manual-fix-batch1.csv --escape-newlines`
    - 加 `--dry-run` 只统计不改文件。
-5. **校验**：`python tools/i18n_check.py`（JSON、占位符、禁用词、锁定术语、override）。
-6. **游戏内抽查**：实际掉落/面板/技能说明截图确认。
-7. **提交**：按文件拆分提交，术语类与内容类分开。
+5. **docs / wiki 审计（Phase 0）**：修改 `docs/zhCN/` 或插件 `locales/zhCN/` 前先运行 `python tools/i18n_docs_check.py` / `python tools/i18n_wiki_check.py`，查看 `i18n/reports/docs-check.csv`、`wiki-check.csv` 与 summary；按英文节点/上下文修正，不做全局中文词替换。
+6. **校验**：`python tools/i18n_check.py`（JSON、占位符、禁用词、锁定术语、override）。
+7. **游戏内抽查**：实际掉落/面板/技能说明截图确认。
+8. **提交**：按文件拆分提交，术语类与内容类分开。
 
 ## 8. 修正优先级
 
@@ -223,6 +218,18 @@ python tools/i18n_check.py
 | `cross_file_miss` | warning | 官方把该 Key 放在别的文件，简中与官方不同 |
 
 当前基线结果（3.4.95041）：error 0，warning 95（`missing_zhCN` 90、`official_placeholder_divergence` 5）。
+
+### docs / wiki 审计
+
+```bash
+python tools/i18n_docs_check.py
+python tools/i18n_wiki_check.py
+```
+
+- `i18n_docs_check.py` 输出 `i18n/reports/docs-check.csv`、`docs-summary.csv`；检查缺失文件、编码、HTML 标签与块级文本结构、本地链接/锚点、`drop-finder.html` 的 `DF_LANG`/`DF_UI`/`DF_NAMES`、术语旧译、符文名格式与未译英文。
+- `i18n_wiki_check.py` 输出 `i18n/reports/wiki-check.csv`、`wiki-summary.csv`；检查 `wiki-data.txt`、`cube-wiki-data.txt`、`ui-strings.txt` 的编码、行/列结构、`\x1e`/`\x1f`、`ÿcX` 颜色码、`ENTRY` 标记、术语旧译、符文名格式与未译英文。
+- 术语映射见 `i18n/docs-terms.csv`（`enUS,zhCN,old_zhCN,en_regex,en_exclude,status,note`）；多义词按英文上下文匹配，禁止对中文做全局替换。
+- 当前 Phase 0 已知基线：docs 有 7 个结构/缺失 error（`changelogs.html`、5 个结构差异文件、`sets.htm` 块文本差 1）与既有链接 warning；wiki 为 0 error，80 行 `BLOCK` 少一空列为已知 warning。审计脚本默认不因 error 返回非零；`--strict` 可用于 CI 式检查。
 
 ### 数据表引用审计
 
@@ -397,7 +404,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | 固定值 `%%` | 20 条目、39 处改单 `%`，审计为 0 |
 | N1–N4 规范化 | 标点 721、空格 698、术语 307、新创词 11，规则幂等 |
 | 重复 Key | 内容相同 3 组、内容不同 1 组，按首条优先清理 |
-| `glossary.csv` | 157 条，覆盖技能、UI、状态名，含 `decision` 列 |
+| `glossary.csv` | 453 条（locked 402、provisional 51），覆盖技能、UI、状态名、底材与符文，含 `decision` 列 |
 | `official_only` 2877 | 全部为 mod 内容调整（改名 1197、删除 1680），不恢复 |
 | `esr_only` 5937 | 全部为 mod 新增，翻译由批次流程覆盖 |
 | 缺译核查 | `enUS` 非空而 `zhCN` 空：0 条 |
@@ -415,6 +422,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | 符文命名 | 东日 46 条改假名、原版 33 条加编号与英文；选择器与配方引用 82 条同步 |
 | 概念符文 | 15 条改为图标单字加空格，简体风/龙 |
 | UI 布局与插件文本 | `ui.json` 新增 8 条（储物箱标签/搜索/转移/魔盒配方）；4 个布局文本字段改 `@Key`；`esr-wiki-overlay` 插件文本 3 条统一为“赫拉迪姆魔盒”，布局覆盖 `HoradricCubeButtonhd.json` |
+| Phase 0 docs/wiki 审计 | `i18n/docs-terms.csv`、`i18n_docs_check.py`、`i18n_wiki_check.py`、`i18n_audit_common.py`；docs 7 error / wiki 0 error 基线；`AGENTS.md` §3.3 结构同步授权 |
 
 ### 剩余
 
@@ -424,3 +432,4 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 - P4 全量语义审阅（约 1700 条长描述），当前仅抽样。
 - 外部引用扫描已覆盖 `s01`–`s96`；`item-names` 中仍有底材英文（如 `NM`、`II`、`TP`）属缩写，保留。
 - 审阅表 6899 行待人工过一遍，优先看 `latin`、`num`、`banned` 标记。
+- 按 D1→D2→D3 修正 `docs/zhCN/` 结构差异与旧译；按 W1→W2→W3 同步插件 `locales/zhCN/` 三文件（先 docs 后 wiki）。

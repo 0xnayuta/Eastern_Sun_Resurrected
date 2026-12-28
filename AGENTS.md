@@ -21,7 +21,7 @@ Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/esr-wiki-overlay/*.json      
 i18n/                                                                           # 术语表、override、报告（生成产物不入库）、基线（基线只读）
 tools/                                                                          # i18n 相关脚本
 d2rloader/plugins/esr-wiki-overlay/locales/zhCN/*.txt                           # 仅简中文本值（ui-strings/wiki-data/cube-wiki-data）
-docs/zhCN/*.html                                                                # 仅简体中文文档文本；不改结构/脚本/样式/链接
+docs/zhCN/*.html                                                                # 仅简体中文文档文本；结构同步需第 3.3 节授权
 docs/zhCN/*.htm                                                                 # 同上
 AGENTS.md                                                                       # 仅在明确要求时
 ```
@@ -31,7 +31,7 @@ AGENTS.md                                                                       
 ```text
 上述以外的任何 Eastern_Sun_Resurrected.mpq 内容（data/hd/、data/global/excel/ 等）
 Eastern_Sun_Resurrected.mpq/data/global/ui/layouts/ 下除文本字段以外的任何字段
-docs/ 下除 docs/zhCN/*.html、docs/zhCN/*.htm 的简体中文文本外的任何内容（含 docs/zhTW、docs/ 根目录、data-guide、字体、图片、脚本、样式）
+docs/ 下除 docs/zhCN/*.html、docs/zhCN/*.htm 的简体中文文本外的任何内容（含 docs/zhTW、docs/ 根目录、data-guide、字体、图片、脚本、样式；经第 3.3 节授权的结构同步除外）
 LootFilters/、patchnotes/、.github/、d2rloader-install/
 d2rloader/ 除第 3 节例外外的任何内容
 README.md 等根目录文件（除本文件）
@@ -60,10 +60,12 @@ README.md 等根目录文件（除本文件）
 
 ### 3.3 文档简中文本（`docs/zhCN/`）
 
-- 仅允许修改 `docs/zhCN/` 下 `.html`、`.htm` 文件中的简体中文文本内容（含 `drop-finder.html` 的中文物品名称等文本数据）。
-- 不得修改 HTML 结构、标签、属性、链接目标、CSS、JavaScript 逻辑、图片/字体等资源路径与文件名；不得修改 `docs/` 其他语言目录或 `docs/` 根目录文件。
-- 保留原文件编码（当前均为无 BOM UTF-8）、换行与 HTML 结构；只替换中文文本值，不重排标签。
-- 术语与标点遵循第 6 节；文档与游戏内文本不一致但暂未同步的条目继续记录在 `i18n/docs-sync-pending.md`。
+- 默认仅允许修改 `docs/zhCN/` 下 `.html`、`.htm` 文件中的简体中文文本内容（含 `drop-finder.html` 的中文物品名称等文本数据）。
+- 经用户明确授权时，可按英文上游结构同步 `docs/zhCN/`：复制英文文件的标签、属性、链接目标、资源路径与脚本/样式引用，仅替换或保留简体中文文本；不得修改脚本/样式内容或资源文件本身。提交说明必须列出结构差异文件与差异点。
+- 未经授权不得修改 HTML 结构、标签、属性、链接目标、CSS、JavaScript 逻辑、图片/字体等资源路径与文件名；不得修改 `docs/` 其他语言目录或 `docs/` 根目录文件。
+- 保留原文件编码（当前均为无 BOM UTF-8）、LF 换行与末尾换行；结构同步时保持与英文源相同的结构，文本节点仅保留简体中文译文。
+- 术语与标点遵循第 6 节及 `i18n/docs-terms.csv`；文档与游戏内文本不一致但暂未同步的条目继续记录在 `i18n/docs-sync-pending.md`。
+- 修改前、后运行 `python tools/i18n_docs_check.py`，报告写入 `i18n/reports/docs-check.csv` 与 `docs-summary.csv`；已知基线见第 8 节。
 
 ## 4. 上游同步
 
@@ -96,7 +98,8 @@ README.md 等根目录文件（除本文件）
 完整规则见 `i18n/README.md`，核心：
 
 - **官方简体中文是权威基线**：先对齐官方，再记录“官方待改进”项，不擅自改官方既有译名。
-- 术语以 `i18n/glossary.csv` 为唯一权威；锁定术语（`status=locked`）不得违反。新增术语同步更新 glossary。
+- 游戏内字符串术语以 `i18n/glossary.csv` 为唯一权威；锁定术语（`status=locked`）不得违反。新增术语同步更新 glossary。
+- `docs/zhCN/` 与 ESR Wiki 简中文本的跨语境术语（含多义词、旧译）以 `i18n/docs-terms.csv` 为补充权威；与 glossary 冲突时以游戏内已锁定术语为准。
 - 与官方不一致且需保留的条目，必须登记 `i18n/overrides.csv`（`file,key,reason,status,owner,date`）。
 - 标点：中文全角（`：`、`，`、`？`、`。`、`、`、`（）`、`……`），不用“半角 + 空格”。
 - 空格：数字、不译英文、占位符与中文之间加空格（`每 2 秒`、`回复 25% 生命值`）；数字与 `%` 之间不加空格。
@@ -118,8 +121,11 @@ README.md 等根目录文件（除本文件）
 | `tools/i18n_dedup.py` | 删除重复 Key（按首条优先或指定 id） |
 | `tools/i18n_plugin_strings.py` | 生成 `material-upgrade` 插件文本覆盖 |
 | `tools/i18n_data_audit.py` | 审计数据表引用的字符串 Key（`missing` / `official_only`） |
+| `tools/i18n_docs_check.py` | 只读审计 `docs/zhCN/` 与英文源的结构、链接、术语、符文名、未译与 `drop-finder.html` 数据；输出 `i18n/reports/docs-*.csv` |
+| `tools/i18n_wiki_check.py` | 只读审计 ESR Wiki 插件 `locales/zhCN/` 三文件的编码、行结构、列数、控制符、颜色码、术语、符文名与未译；输出 `i18n/reports/wiki-*.csv` |
+| `tools/i18n_audit_common.py` | 上述两个审计脚本共用的术语加载、代码白名单与文本工具（不单独运行） |
 
-`i18n/reports/` 下的 CSV 均为脚本输出或一次性审阅产物，已被 `.gitignore` 忽略，不入库，不要手工编辑结果列；`i18n_todo.py` 依赖 `official-vs-esr.csv`，运行前先执行 `i18n_report.py`。
+`i18n/reports/` 下的 CSV 均为脚本输出或一次性审阅产物，已被 `.gitignore` 忽略，不入库，不要手工编辑结果列；`i18n_todo.py` 依赖 `official-vs-esr.csv`，运行前先执行 `i18n_report.py`。`i18n/docs-terms.csv` 为 docs/wiki 审计的术语映射，多义词按英文上下文匹配，禁止对中文做全局替换。
 
 ## 8. 验证基线
 
@@ -128,13 +134,17 @@ README.md 等根目录文件（除本文件）
 ```bash
 python tools/i18n_check.py
 python tools/i18n_terms.py
+python tools/i18n_docs_check.py
+python tools/i18n_wiki_check.py
 ```
 
 - 当前基线：`i18n_check.py` **error 0，warning 95**（`missing_zhCN` 90、`official_placeholder_divergence` 5）。
 - `i18n_terms.py` 违规必须为 0。
 - warning 数量变化需在提交说明中解释原因，不得用新增 override 掩盖真实错误。
 - 21 个 JSON 必须全部可解析。
-- 修改插件 `locales/zhCN/*.txt` 后，核对 `\x1e`/`\x1f` 分隔符、`ÿcX` 颜色码与行结构未变；修改 `docs/zhCN/` 后，核对 HTML 结构、链接、脚本与样式未变；`git diff --check` 通过。
+- `i18n_docs_check.py` 当前 Phase 0 基线：error 7（`changelogs.html` 缺失 1、结构差异 5、`sets.htm` 块文本差 1）；已知 warning 含旧译、符文名格式、上游既有 2 处样式缺失与 14 处锚点缺失。审计脚本默认不因 error 返回非零，`--strict` 可在需要时启用。
+- `i18n_wiki_check.py` 当前 Phase 0 基线：error 0；已知 warning 含 80 行 `BLOCK` 少一空列、旧译、符文名格式与未译英文。
+- 修改插件 `locales/zhCN/*.txt` 后，运行 `python tools/i18n_wiki_check.py` 并核对 `\x1e`/`\x1f` 分隔符、`ÿcX` 颜色码与行结构未变；修改 `docs/zhCN/` 后，运行 `python tools/i18n_docs_check.py` 并核对 HTML 结构、链接、脚本与样式未变（经授权的结构同步除外）；`git diff --check` 通过。
 
 游戏内验证由用户执行；游戏安装目录（`E:\SteamLibrary\steamapps\common\Diablo II Resurrected`）**只读**，禁止修改、禁止自动化写入。
 
@@ -171,7 +181,7 @@ fix(i18n): 统一掉宝率与金币获取量等 P3 属性短语
 
 - 修改任何非 `zhCN` 文本、其他语言、`Key`、`id`（新增条目按第 3 节例外）。
 - 修改 `docs/`（`docs/zhCN/*.html`、`docs/zhCN/*.htm` 的简体中文文本除外）、`LootFilters/`、`d2rloader/`（第 3 节例外除外）、`patchnotes/`。
-- 修改 `docs/zhCN` 的 HTML 结构、标签属性、链接、CSS/JS 逻辑或资源路径，或修改插件英文基础数据。
+- 未经用户明确授权修改 `docs/zhCN` 的 HTML 结构、标签属性、链接目标、CSS/JS 逻辑或资源路径（授权结构同步按第 3.3 节执行）；不得修改插件英文基础数据。
 - 在文本层修补游戏引擎逻辑缺陷（如 tooltip 分隔符），应报告并记录，不改文本绕过。
 - 修改布局文件除文本字段以外的任何字段，或硬编码中文。
 - 在 `strings/` 下新建 D2R 不会加载的字符串文件名。
