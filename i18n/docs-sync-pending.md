@@ -48,13 +48,13 @@
 
 ## 插件 wiki 文本（`d2rloader/plugins/esr-wiki-overlay/locales/zhCN/`）
 
-`esr-wiki-overlay` 的中文文本仍使用旧译名，本次仅修正游戏内 `strings/*.json`，wiki 暂不改动；下表为需要后续同步的差异（次数为对应 wiki 文件中的当前出现次数）。
+`esr-wiki-overlay` 的 `ui-strings.txt` 已在 Phase 3 W1 修正；`wiki-data.txt`、`cube-wiki-data.txt` 仍使用旧译名，待 W2/W3 同步；下表为剩余差异（`ui-strings` 列保留 W1 后的计数）。
 
-### 兑换券（2026-12-28 已改游戏文本）
+### 兑换券（2026-12-28 已改游戏文本；W1 已修 `ui-strings.txt`）
 
 | wiki 旧文本 | 游戏内文本 | wiki-data.txt | cube-wiki-data.txt | ui-strings.txt |
 |---|---|---:|---:|---:|
-| 优惠券 | 兑换券 | 389 | 27 | 1 |
+| 优惠券 | 兑换券 | 389 | 27 | 0 |
 
 ### 十字弓与剥皮者之皮（2026-12-28 已改游戏文本）
 
