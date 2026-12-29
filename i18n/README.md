@@ -151,7 +151,7 @@ python tools/i18n_glossary_sync.py --apply
 
 `overrides.csv` 与 `glossary.csv` 分工：前者是条目级证据（file + key + reason），后者是术语级决策，一个术语影响多条时只记一次。
 
-当前 555 条：`match` 为 NEW 308、SAME 216、DIFF 31；`decision` 为 esr 286、official 238、retranslate 31；`status` 为 locked 555、provisional 0。
+当前 565 条：`match` 为 NEW 308、SAME 215、DIFF 42；`decision` 为 esr 297、official 237、retranslate 31；`status` 为 locked 565、provisional 0。
 
 按 `note` 分类以 `glossary.csv` 当前内容为准，包含 ESR 新增底材、符文、技能名、UI 标签、状态名等分组。状态名以 `StrSkill*` 与 `monsters` 的短词条为来源；`Burning`、`Knockback` 等已由核心术语或词缀条目覆盖。
 
@@ -406,7 +406,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | 固定值 `%%` | 20 条目、39 处改单 `%`，审计为 0 |
 | N1–N4 规范化 | 标点 721、空格 698、术语 307、新创词 11，规则幂等 |
 | 重复 Key | 内容相同 3 组、内容不同 1 组，按首条优先清理 |
-| `glossary.csv` | 555 条（locked 555、provisional 0），覆盖技能、UI、状态名、底材、符文、职业名、进阶职业名、技能分页与文档确认术语，含 `decision` 列 |
+| `glossary.csv` | 565 条（locked 565、provisional 0），覆盖技能、UI、状态名、底材、符文、职业名、进阶职业名、技能分页与文档确认术语，含 `decision` 列 |
 | `official_only` 2877 | 全部为 mod 内容调整（改名 1197、删除 1680），不恢复 |
 | `esr_only` 5937 | 全部为 mod 新增，翻译由批次流程覆盖 |
 | 缺译核查 | `enUS` 非空而 `zhCN` 空：0 条 |
@@ -440,14 +440,15 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | Phase 4 复查（51 项 provisional 锁定） | `glossary.csv` 的 51 条 `provisional` 全部锁定（locked 521、provisional 0）；`ModStr3m` 按 accepted override 改为“撕裂伤口”，`ModStr1k` 统一为“冰霜抗性”并同步 `docs/zhCN` 与插件，`Skillname243` 清理为 `Primal Savagery`，`Skillname377`/`Skillname386` 因官方无对应统一为“神性”“古神风暴”；`i18n_check.py` 锁定术语改为比较 `esr_zhCN`，`i18n_terms.py` 跳过 `retranslate` 条目 |
 | Phase 4 复查（术语补全与残留统一） | `glossary.csv` 增至 555 条（locked 555、provisional 0），`docs-terms.csv` 增至 91 条；修复 `wiki-data.txt` 61 条神话底材副标题 `普通 mXX`→`神话 mXX`；词缀/装备描述统一 `+X XXX技能`（后续按官方 `item-modifiers.json` 复核改回 `+X XXX技能等级`，见下一行）；`docs/zhCN` 与插件统一 `神秘的奶牛关`、`冰霜`系术语、技能分页与精通名称；`skills.json`/`item-modifiers.json` 同步残留 `冷霜箭`/`冰寒`；docs 审计 0 error/17 warning，wiki 0 error/0 warning，结构/控制符/颜色码不变 |
 | Phase 4 复查（词缀名与技能等级） | 按官方 `item-nameaffixes.json` 为主、ESR 同名条目为辅统一 `docs/zhCN/prefixes.htm`/`suffixes.htm` 的前缀/后缀名称（214/139 个唯一名、5,091/5,218 行），同步 `item-nameaffixes.json` 21 条与 `wiki-data.txt` 的 `item-affixes` 页 9,424 行；`docs/zhCN`/插件所有职业专属技能描述按官方 `item-modifiers.json` 统一回 `+X XXX技能等级`，ESR `ModStrge9` 修正并登记 override；`docs-terms.csv` 增加 `Emerald` 词缀例外；docs 审计 0 error/17 warning，wiki 0 error/0 warning，结构/控制符/颜色码不变 |
+| Phase 4 复查（技能分页方案 B 与 To 残留） | 按方案 B 将 24 个 `StrSklTabItem*` 技能树页签统一为官方 `SkillCategory*` 名称（`标枪和长矛`/`被动和魔法`/`弓和十字弩`/`战斗精通`/`召唤`/`变形`/`元素`/`恶魔`/`邪术`/`混沌` 等），同步 `item-modifiers.json`、`glossary.csv` 与 `overrides.csv`；`ItemModifierClassSkill`/`ItemModifierNonClassSkill` 恢复官方 `%+d 至%s`/`%+d 至%s %s` 空格；`docs/zhCN` 与插件修复 `召唤术`、`钢铁傀儡`、`To/to`→`至`、`Random ... Skill` 中文化及技能分页旧称；docs 审计 0 error/17 warning，wiki 0 error/0 warning，结构/控制符/颜色码不变 |
 
 ### 剩余
 
-- 本轮补充：`glossary.csv` 增至 555 条（新增符文家族、奶牛关、技能分页、精通/冰霜系与常见物品术语）；`docs-terms.csv` 增至 91 条；同步修正 `wiki-data.txt` 神话底材副标题、词缀/装备描述技能措辞、`docs/zhCN` 与插件的奶牛关名称及残留冰霜/技能分页术语；进一步统一词缀前缀/后缀名称与 `+X XXX技能等级` 技能描述（详见 `i18n/docs-sync-pending.md`）。
+- 本轮补充：`glossary.csv` 增至 565 条（新增符文家族、奶牛关、技能分页、精通/冰霜系与常见物品术语，并补齐 24 个技能分页条目）；`docs-terms.csv` 维持 91 条并更新技能分页目标；同步修正 `wiki-data.txt` 神话底材副标题、词缀/装备描述技能措辞、`docs/zhCN` 与插件的奶牛关名称及残留冰霜/技能分页术语；进一步统一词缀前缀/后缀名称、`+X XXX技能等级` 技能描述与技能分页方案 B（详见 `i18n/docs-sync-pending.md`）。
 - 可选：`glossary.csv` 继续扩充怪物名、关卡名、词缀名。
 - 可选：`official_only` 的 1197 条改名条目做人工抽查，确认译文随新 Key 迁移。
 - 可选：`D2CommandFriendsRevokeDescription` 已在单机确认取首条，如需可在战网聊天再复核。
 - P4 全量语义审阅（约 1700 条长描述），当前仅抽样。
 - 外部引用扫描已覆盖 `s01`–`s96`；`item-names` 中仍有底材英文（如 `NM`、`II`、`TP`）属缩写，保留。
 - 审阅表 6899 行待人工过一遍，优先看 `latin`、`num`、`banned` 标记。
-- 既有上游链接缺口、`平衡斧` 4 处旧赌博提示等待确认项见 `i18n/docs-sync-pending.md`；离线游戏验证已验证过 `welcome`、`runes`、`cube`、`uniques` 页面，职业名、全角标点、词缀名称与术士 `技能等级` 提示改动后需重启游戏复核。
+- 既有上游链接缺口、`平衡斧` 4 处旧赌博提示等待确认项见 `i18n/docs-sync-pending.md`；离线游戏验证已验证过 `welcome`、`runes`、`cube`、`uniques` 页面，职业名、全角标点、词缀名称、技能分页与术士 `技能等级` 提示改动后需重启游戏复核。
