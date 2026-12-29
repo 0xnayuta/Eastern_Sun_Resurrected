@@ -434,6 +434,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | Phase 3 W3 | 重建 `d2rloader/plugins/esr-wiki-overlay/locales/zhCN/wiki-data.txt`（112,923 行、17 页）：15 个网站页面按 `locale_align` 节点对齐规则使用 `docs/zhCN` 生成，welcome 手工校正，ias-calculator 通过 `ui-strings.txt` 与页面文本校正；旧译、符文名、未译英文与混合英文清理，17 个 PAGE 不变，ENTRY/BLOCK 计数持平，颜色码与控制符计数不变；wiki 审计 warning 16168→0，三文件 0 error/0 warning |
 | Phase 4 收尾 | 完成基线校验与 docs/wiki 审计（`i18n_check.py` 0 error/95 warning、`i18n_terms.py` 0 违规、21 个 JSON 可解析、`git diff --check` 通过、wiki 0 error/0 warning）；确认 docs 结构/内联脚本/引用漂移 error 0，插件 `wiki-data.txt` 112,923 行/17 页、`cube-wiki-data.txt` 981 行/628 条 `LINE R`、`ui-strings.txt` 329 行，行类型/控制符/颜色码与英文基准一致；更新 `i18n/docs-sync-pending.md` 标记 W1/W2/W3 与 D1/D2/D3 完成项，登记当时 `gemwords.htm` 3419 条剩余 warning、上游链接缺口与历史底材用词待确认项，并记录重启游戏离线验证要求 |
 | Phase 4 复查 | 修复 W3 重建导致 `wiki-data.txt` 的 `BLOCK` 字段 6（类型筛选标签）回退为英文的问题：除国家名保留英文键由 `ui-strings.txt` 本地化外，类型标签恢复简中；同步重建 `gemwords` 页。修复 `docs/zhCN/gemwords.htm` 3419 条 `old_term`/`number_mismatch`；docs 审计 0 error/3419→17 warning（仅余上游链接缺口），wiki 0 error/0 warning；`gemwords.htm` 仅变更文本节点，标签/属性/脚本/链接未变 |
+| Phase 4 复查（职业名与标点） | 按官方 `i18n/official/3.4.95041/` 校正职业名 `Sorceress`→`巫师`、`Assassin`→`猎法者`（覆盖 `docs/zhCN`、插件三文件及 ESR 专属 `item-modifiers`/`skills` 字符串；保留官方/现行物品名）；将插件中文文本 ASCII `:;(),?` 统一为全角 `：；，（）？`，保留颜色码、控制符、URL、小数与列表编号；清理可见旧底材称（`斗蓬`→`披风`、`灵魂之冠`→`灵魂王冠`、`黄铜拳套`→`黄铜指拳` 等）；docs 审计仍 0 error/17 warning，wiki 0 error/0 warning，`wiki-data.txt` 112,923 行/17 页、`cube-wiki-data.txt` 981 行/628 条 `LINE R` 结构不变 |
 
 ### 剩余
 
@@ -443,4 +444,4 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 - P4 全量语义审阅（约 1700 条长描述），当前仅抽样。
 - 外部引用扫描已覆盖 `s01`–`s96`；`item-names` 中仍有底材英文（如 `NM`、`II`、`TP`）属缩写，保留。
 - 审阅表 6899 行待人工过一遍，优先看 `latin`、`num`、`banned` 标记。
-- 既有上游链接缺口与历史底材用词确认，见 `i18n/docs-sync-pending.md`；`docs/zhCN/` 与插件简中文本的离线游戏验证待执行。
+- 既有上游链接缺口、`平衡斧` 4 处旧赌博提示等待确认项见 `i18n/docs-sync-pending.md`；离线游戏验证已验证过 `welcome`、`runes`、`cube`、`uniques` 页面，职业名与全角标点改动后需重启游戏复核。

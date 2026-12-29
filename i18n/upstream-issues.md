@@ -1,6 +1,6 @@
 # 上游数据与文本引用遗留项
 
-记录日期：2026-12-27  
+记录日期：2026-12-27；Phase 4 复核：2026-12-29
 检查对象：`Eastern_Sun_Resurrected.mpq/data/global/excel/*.txt` 与 `Eastern_Sun_Resurrected.mpq/data/local/lng/strings/*.json`  
 官方基线：`i18n/official/3.4.95041/`
 
@@ -16,7 +16,7 @@ python tools/i18n_data_audit.py
 
 `file,field,row_key,value_key,status,official_file,official_enUS,official_zhCN,context,detail`
 
-当前审计共发现 **184 条缺失引用**（`missing` 178，`official_only` 6）。此前 4 项 `official_only`（`d33`、`ColossalSummit`、`ModStrMagMastery`、`StrSkillManaCostPerSecond`）已按官方基线补齐，见第 2 节。
+当前审计共发现 **184 条缺失引用**（`missing` 178，`official_only` 6）。此前 4 项 `official_only`（`d33`、`ColossalSummit`、`ModStrMagMastery`、`StrSkillManaCostPerSecond`）已按官方基线补齐，见第 2 节。2026-12-29 Phase 4 复核运行 `python tools/i18n_data_audit.py`，结果仍为 184 条（`missing` 178、`official_only` 6）；职业名与标点的文本层修正不改变数据表引用。
 
 | 数据表 | 字段 | 状态 | 行数 | 唯一 Key |
 |---|---|---|---:|---:|

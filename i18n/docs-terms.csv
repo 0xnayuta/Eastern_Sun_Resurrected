@@ -61,7 +61,7 @@ Arcanist,秘术师,奥术师,\bArcanist\b,,provisional,游戏 AscendancyNameArca
 Battlemage,战斗法师,,\bBattlemage\b,,provisional,游戏 AscendancyNameBattlemage=战斗法师；docs 一致
 Berserker,狂战士,,\bBerserker\b,,provisional,游戏 AscendancyNameBerserker=狂战士；docs 一致
 Blademaster,剑术大师,剑圣,\bBlademaster\b,,provisional,游戏 AscendancyNameBlademaster=剑术大师；item-names 升华石=剑圣；待统一
-Bloodmage,血魔法师,血法师,\bBloodmage\b,,provisional,游戏 AscendancyNameBloodmage=血魔法师；docs 用血法师；待统一
+Bloodmage,血魔法师,血法师,\bBloodmage\b,,provisional,游戏 AscendancyNameBloodmage=血魔法师；docs/zhCN 已统一为血魔法师；old_zhCN 保留审计
 Ironbolt,铁矢,铁弩,\bIronbolt\b,,provisional,游戏 AscendancyNameIronbolt=铁矢；item-names 升华石=铁弩；待统一
 Lifebreaker,破命者,生命破坏者,\bLifebreaker\b,,provisional,游戏 AscendancyNameLifebreaker=破命者；item-names 升华石=生命破坏者；待统一
 Mana Warden,法力守望者,法力守卫,\bMana Warden\b,,provisional,游戏 AscendancyNameManaWarden=法力守望者；docs 用法力守卫；待统一
