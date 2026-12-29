@@ -103680,7 +103680,7 @@ FIELD	基础	法师的护身符
 FIELD	需求等级	75
 IMG	items_misc_amulet_leather_collar	tiny
 LINE	S	ÿc3击中时有 3% 几率施展等级 25 枷锁
-LINE	S	ÿc3当你杀敌时有 17% 几率施展等级 45 多重箭
+LINE	S	ÿc3有 10% 几率在远程攻击时施放 45 级的 多重箭
 LINE	S	ÿc3+1 所有技能
 LINE	S	ÿc3+1 巫师技能等级
 LINE	S	ÿc3+30% 提高攻击速度
