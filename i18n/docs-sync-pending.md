@@ -238,11 +238,11 @@ Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同�
 ## 2026-12-29 术语补全与残留统一
 
 - **神话底材副标题**：`wiki-data.txt` 的 `item-bases` 页有 61 条 `BLOCK` 行的第 3 字段仍为 `普通 mXX`，但第 5 字段已是 `Mythic`（筛选器正常显示为神话）。核查 `web_bases_live.cpp` 与英文基准：这是底材生成器/英文基准遗留的副标题 bug，不是有意设计；已将 61 条中文副标题统一为 `神话 mXX`，其余 17 个页面无同类字段。
-- **技能描述措辞**：按用户确认，将 `docs/zhCN` 与插件中职业专属技能加成统一为 `+X XXX技能`（去除 `技能等级` 的 `等级` 及 `到` 的冗余写法，保留 `职业技能等级`/`所有技能` 等官方/ESR 独立表述）。共修改 `docs/zhCN` 22 个页面、`wiki-data.txt` 2792 行、`cube-wiki-data.txt` 27 行。
+- **技能描述措辞（2026-12-29 复核改回 `技能等级`）**：官方 `i18n/official/3.4.95041/item-modifiers.json` 的 7 个旧职业均为 `%+d XXX技能等级`，仅 `ModStrge9`（术士）为 `+%d 术士技能`；按用户确认，将 ESR 模组、wiki、文档、插件统一为 `+X XXX技能等级`，官方基线保持只读不修改。ESR `item-modifiers.json` 的 `ModStrge9` 改为 `%+d 术士技能等级` 并登记 `overrides.csv`；同步 `docs/zhCN` 10 个页面、`wiki-data.txt` 9,804 行差异、`cube-wiki-data.txt` 17 行。保留 `职业技能等级`、`所有技能`、技能分页等官方独立表述。
 - **技能分页与精通/冰霜系术语**：按官方/ESR `item-modifiers.json` 与 `skills.json` 统一 `冰霜箭`（旧 `冷霜箭`/`冰寒之箭`）、`冰系精通`/`火系精通`/`雷系精通`（旧 `冰寒专精`/`火焰专精`/`闪电专精`）、`冰霜伤害`/`冰霜抗性`/`冰霜伤害吸收`/`冰霜法术`/`冰霜穿透`/`冰霜新星`/`冰霜涌动`/`冰霜烙印`、`冰冻高地`（旧 `寒冷高地`）；技能分页统一 `标枪和长矛技能`/`被动和魔法技能`/`弓和弩技能`/`毒素和白骨术`/`变形技能`；巫师三系分支统一 `火焰技能`/`冰霜技能`/`闪电技能`（第 214 行由误改的 `冰系法术` 回改为 `冰霜技能`）；`skills.json` 与 `item-modifiers.json` 同步残留 `冷霜箭`/`冰寒` 4 处。
 - **神秘的奶牛关**：官方 `i18n/official/3.4.95041/levels.json` 的 `Moo Moo Farm`=`神秘的奶牛关`、`To The Moo Moo Farm`=`前往神秘的奶牛关`，ESR 字符串一致；`docs/zhCN`（Cube Recipes、Maps、drop-finder）与 `cube-wiki-data.txt` 已统一为 `神秘的奶牛关`，旧 `秘密牛关卡`/`秘密乳牛关` 清零。
 - **术语表补全**：`glossary.csv` 由 521 条增至 555 条（新增 `Kanji Rune`/`LoD Rune`/`Elemental Rune`、`Moo Moo Farm`/`To The Moo Moo Farm`、14 个 `StrSklTabItem*` 技能分页、3 个精通、`Cold Arrow`/`of Cold Arrows`、`Cold Absorb`/`Cold Resist`/`Half Freeze Duration`/`ModStr3i`/`ModStr3k`/`strModColdDamage`、`Jewel`/`Ring`/`Worldstone Shard`/`Dragon Stone`）；`docs-terms.csv` 由 73 条增至 91 条，登记上述旧译拦截规则。
-- **待人工建议（未实施）**：词缀前缀名称混用 `之`/`的`/无后缀。官方 `item-nameaffixes.json` 的 `of ...` 后缀 401/401 以 `之` 结尾；前缀中普通形容词通常无后缀（`结实`、`强壮`、`祝福`），所有格 `'s` 通常用 `...的`（`战士的`、`制箭师的`、`古龙的`）。当前 `docs/zhCN/prefixes.htm` 有 54 个 `'s` 前缀缺 `的`（如 `天使`/`大天使`/`巴哈姆特`/`狂战士`/`学徒之`），建议按“普通形容词裸用、所有格加 `的`、后缀统一 `...之`”逐条对齐官方/ESR 词缀名，待人工确认后实施。
+- **词缀前缀/后缀名称（已完成）**：`docs/zhCN/prefixes.htm`（7,717 行、302 个唯一前缀）与 `suffixes.htm`（14,947 行、307 个唯一后缀）按官方 `item-nameaffixes.json` 为主、ESR `item-nameaffixes.json` 为辅逐条统一；214 个前缀名、139 个后缀名目标发生变化，分别更新 5,091/5,218 行。`Eastern_Sun_Resurrected.mpq/data/local/lng/strings/item-nameaffixes.json` 同步修正 21 条（`Apprentice's`/`Death Master's` 及 19 条 `of ...`，含 `of Stun`→`击昏之`、`of Bone Spirit`→`骨灵之`、`of the Kraken`→`海怪之`）；`wiki-data.txt` 的 `item-affixes` 页同步 9,424 行名称，名称集合与 docs 一致。规则：普通形容词裸用、所有格加 `的`、`of ...` 后缀以 `之` 结尾；官方例外 `Lizard's`=蜥蜴及 `Acrobat's`/`Gymnast's`/`Athlete's`/`Nature's`/`Terra's`/`Gaea's` 的裸形容词官方值按官方保留；ESR 独有的 `Apprentice's`/`Death Master's` 改为 `学徒的`/`死亡大师的`。`of the Colossus`/`of the Kraken` 因官方同 enUS 条目 `of the Colossus1`/`of the Kraken1` 才给出“巨神之”/“海怪之”，ESR 按同 enUS 语义统一并登记 override；`docs-terms.csv` 的 `Emerald` 增加 `^Emerald$` 排除，避免官方词缀名 `翡翠` 被宝石术语规则误报。
 - **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（仅既有链接缺口）；`i18n_wiki_check.py` 0 error/0 warning；`wiki-data.txt` 112,923 行/17 PAGE/150 ENTRY/4627 BLOCK，控制符 `6,446/146,940`、颜色码 `112,057` 不变；`cube-wiki-data.txt` 981 行/628 条 `LINE R`，控制符 `2,164/728`、颜色码 `634` 不变；docs HTML 标签/行数不变。
 
 ## 未完成 / 待确认
@@ -255,7 +255,7 @@ Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同�
 ### 底材用词与插件重跑
 
 - `docs/zhCN/unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 的历史底材旧称已清理；`wiki-data.txt` 剩余 4 处 `平衡斧` 赌博提示（见上表注）待确认对应 `bal`（平衡飞斧）或 `0b6`（平衡小斧）后处理。
-- `d2rloader/` 为指向仓库的 NTFS junction；插件文件保存后已同步到游戏目录，仍需重启游戏并在离线模式检查 `welcome`、`runes`、`cube`、`uniques` 页面。
+- `d2rloader/` 为指向仓库的 NTFS junction；插件文件保存后已同步到游戏目录，仍需重启游戏并在离线模式检查 `welcome`、`runes`、`cube`、`uniques` 页面，以及词缀筛选/描述、术士装备提示（`%+d 术士技能等级`）和 `item-nameaffixes` 修正后的名称。
 
 ## 处理约定
 
