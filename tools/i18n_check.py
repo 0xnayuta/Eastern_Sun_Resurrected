@@ -101,7 +101,7 @@ def main():
     overrides = load_overrides(Path(args.overrides))
     glossary = load_glossary(Path(args.glossary))
 
-    locked = {k: r["official_zhCN"] for k, r in glossary.items() if r.get("status") == "locked"}
+    locked = {k: (r["esr_zhCN"] or r["official_zhCN"]) for k, r in glossary.items() if r.get("status") == "locked"}
 
     report = []
     counts = Counter()

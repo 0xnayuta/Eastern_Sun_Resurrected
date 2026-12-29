@@ -14498,7 +14498,7 @@
     "jaJP": "古の神々の嵐",
     "ptBR": "Tempestade dos Antigos Deuses",
     "ruRU": "Буря Древних богов",
-    "zhCN": "远古神灵之风暴"
+    "zhCN": "古神风暴"
   },
   {
     "id": 64572,
@@ -14804,7 +14804,7 @@
     "jaJP": "神性",
     "ptBR": "Divindade",
     "ruRU": "Божественность",
-    "zhCN": "神圣"
+    "zhCN": "神性"
   },
   {
     "id": 46407,
@@ -22112,7 +22112,7 @@
     "plPL": "Regenerujesz 5% Całkowitego Życia w ciągu 1 sekundy po użyciu  \nJeśli zarówno Ukrzyżować, jak i Boskość mają 20 poziomów:",
     "ptBR": "Você Regenera 5% da Vida Total em 1 segundo ao usar  \nSe tanto Crucificar quanto Divindade tiverem 20 níveis:",
     "ruRU": "При применении восполняет 5% от общего запаса здоровья за 1 сек.\nЕсли 'Распятие' и 'Божественность' развиты до 20-го уровня:",
-    "zhCN": "使用时 1 秒内恢复 5% 总生命\n若「十字惩戒」与「神圣」皆拥有 20 级：",
+    "zhCN": "使用时 1 秒内恢复 5% 总生命\n若「十字惩戒」与「神性」皆拥有 20 级：",
     "jaJP": "使用時に1秒間で総ライフの5%を再生します  \n「十字架にかける」と「神性」の両方が20レベルの場合：",
     "esMX": "Regeneras 5% de la Vida Total en 1 segundo al usarlo  \nSi tanto Crucificar como Divinidad tienen 20 niveles:"
   },
@@ -22520,7 +22520,7 @@
     "plPL": "Ślady błyskawic mają 50% szansy na łańcuchowe działanie 2 razy więcej.  \nJeśli zarówno Uderzenie Gromu, jak i Burza Starych Bogów mają 20 poziomów:",
     "ptBR": "Os Rastros de Raio têm 50% de chance de encadear mais 2 vezes  \nSe tanto o Golpe do Trovão quanto a Tempestade dos Antigos Deuses tiverem 20 níveis:",
     "ruRU": "Следы молнии с вероятностью 50% перескакивают еще 2 раза\nЕсли 'Громовой удар' и 'Буря Древних богов' развиты до 20-го уровня:",
-    "zhCN": "闪电轨迹有 50% 几率额外连锁 2 次\n若「雷霆打击」与「远古神灵之风暴」皆拥有 20 级：",
+    "zhCN": "闪电轨迹有 50% 几率额外连锁 2 次\n若「雷霆打击」与「古神风暴」皆拥有 20 级：",
     "jaJP": "雷の軌跡は50%の確率でさらに2回連鎖します  \n雷鳴の一撃と古の神々の嵐の両方が20レベルの場合：",
     "esMX": "Los Senderos de Rayos tienen un 50% de probabilidad de encadenarse 2 veces más.  \nSi tanto Golpe de Trueno como Tormenta de los Antiguos Dioses tienen 20 niveles:"
   },
@@ -22709,7 +22709,7 @@
     "jaJP": "古の神々の嵐は、連続して2回攻撃する20%の確率を持っています  \n古の神々の嵐と雷鳴の一撃の両方が20レベルの場合：",
     "ptBR": "Tempestade dos Antigos Deuses tem 20% de chance de atingir duas vezes seguidas  \nSe tanto Tempestade dos Antigos Deuses quanto Golpe do Trovão tiverem 20 níveis:",
     "ruRU": "'Буря Древних богов' с вероятностью 20% бьет дважды подряд\nЕсли 'Буря Древних богов' и 'Громовой удар' развиты до 20-го уровня:",
-    "zhCN": "远古神灵之风暴有 20% 几率连续打击 2 次\n若「远古神灵之风暴」与「雷霆打击」皆拥有 20 级："
+    "zhCN": "古神风暴有 20% 几率连续打击 2 次\n若「古神风暴」与「雷霆打击」皆拥有 20 级："
   },
   {
     "id": 50199,
@@ -22726,7 +22726,7 @@
     "jaJP": "古の神々の嵐は10%の確率で2倍のダメージを与えます  \n古の神々の嵐と古代の力の両方が20レベルの場合：",
     "ptBR": "Tempestade dos Antigos Deuses tem 10% de chance de causar dano dobrado  \nSe tanto a Tempestade dos Antigos Deuses quanto a Força dos Antigos tiverem 20 níveis:",
     "ruRU": "'Буря Древних богов' с вероятностью 10% наносит двойной урон\nЕсли 'Буря Древних богов' и 'Сила Древних' развиты до 20-го уровня:",
-    "zhCN": "远古神灵之风暴有 10% 几率造成双倍伤害\n若「远古神灵之风暴」与「远古之力」皆拥有 20 级："
+    "zhCN": "古神风暴有 10% 几率造成双倍伤害\n若「古神风暴」与「远古之力」皆拥有 20 级："
   },
   {
     "id": 50200,

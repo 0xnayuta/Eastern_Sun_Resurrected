@@ -59,7 +59,7 @@ def main():
         en = term["enUS"].strip()
         zh = term["official_zhCN"].strip()
         scope = term.get("scope") or "all"
-        if len(en) < 4 or len(zh) < 2 or en == "Level" or term["decision"] == "esr":
+        if len(en) < 4 or len(zh) < 2 or en == "Level" or term["decision"] in ("esr", "retranslate"):
             continue
         pattern = re.compile(r"(?<![A-Za-z])" + re.escape(en) + r"(?![A-Za-z])", re.I)
         for path in glob.glob(os.path.join(args.root, "*.json")):

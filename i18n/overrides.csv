@@ -2019,3 +2019,4 @@ item-runes.json,r81,按编号+英文+中文命名，便于识别与交易,accept
 item-runes.json,r82,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
 item-runes.json,r83,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
 skills.json,StrSkillManaCostPerSecond,N1 标点与空格规范：全角冒号、数字与中文间空格，与 StrSkill34 一致,accepted,,2026-12-27
+item-modifiers.json,ModStr3m,官方“开创性伤口”措辞生硬，按 2026-12-29 评审改用“撕裂伤口”,accepted,,2026-12-29
