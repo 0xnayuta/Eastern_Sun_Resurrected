@@ -48,20 +48,38 @@
 
 ## 插件 wiki 文本（`d2rloader/plugins/esr-wiki-overlay/locales/zhCN/`）
 
-`esr-wiki-overlay` 的 `ui-strings.txt` 已在 Phase 3 W1 修正；`wiki-data.txt`、`cube-wiki-data.txt` 仍使用旧译名，待 W2/W3 同步；下表为剩余差异（`ui-strings` 列保留 W1 后的计数）。
+`esr-wiki-overlay` 的 `ui-strings.txt` 已在 Phase 3 W1 修正，`cube-wiki-data.txt` 已在 Phase 3 W2 修正（0 warning）；`wiki-data.txt` 仍使用旧译名，待 W3 同步；下表为剩余差异（`wiki-data`、`cube-wiki`、`ui-strings` 列保留 W2 后的计数）。
 
 ### 兑换券（2026-12-28 已改游戏文本；W1 已修 `ui-strings.txt`）
 
 | wiki 旧文本 | 游戏内文本 | wiki-data.txt | cube-wiki-data.txt | ui-strings.txt |
 |---|---|---:|---:|---:|
-| 优惠券 | 兑换券 | 389 | 27 | 0 |
+| 优惠券 | 兑换券 | 389 | 0 | 0 |
 
 ### 十字弓与剥皮者之皮（2026-12-28 已改游戏文本）
 
 | wiki 旧文本 | 游戏内文本 | wiki-data.txt | cube-wiki-data.txt | ui-strings.txt |
 |---|---|---:|---:|---:|
-| 十字弓 | 弩 | 13 | 25 | 0 |
+| 十字弓 | 弩 | 13 | 0 | 0 |
 | 剥皮者之皮 | 剥离者之皮 | 1 | 0 | 0 |
+
+### Phase 3 W2（`cube-wiki-data.txt` 已完成）
+
+`cube-wiki-data.txt` 的旧译、符文名、未译英文与套装底材转换名称已修正；下表为 W2 修正前后的字面计数。`合成` 与 `城镇传送卷轴` 为锁定术语，按语境保留；`护符` 的剩余计数均为 Amulet（Charm 已改为神符）。
+
+| 项目 | 修正前 | 修正后 | 说明 |
+|---|---:|---:|---|
+| 优惠券 | 27 | 0 | → 兑换券 |
+| 十字弓 | 25 | 0 | → 弩 |
+| 方块 | 2 | 0 | → 魔盒 |
+| 护身符 | 125 | 0 | Amulet→护符，Charm→神符 |
+| 护符（旧 Charm） | 14 | 0 | → 神符；现 115 处护符均为 Amulet |
+| 城镇传送卷轴 | 6 | 6 | 锁定术语；cubemain 对应 `tsc`，Tome 对应 `城镇传送之书` |
+| 合成 | 51 | 52 | `Craft` 锁定为合成（含 W2 新说明 1 处）；`Transmute` 使用重塑 |
+| 扩充 / 菁英 / 瑕疵 | 44 / 29 / 30 | 0 / 0 / 0 | → 优异 / 精英 / 莹润的 |
+| 古代解读者 / 古老的解码者 | 38 / 44 | 0 / 0 | → 古代解密者 |
+| 贴纸 / 随机牌 / 钵金 / 堕落 / 机率 | 6 / 5 / 8 / 2 / 17 | 0 / 0 / 0 / 0 / 0 | → 贴花 / 野牌 / 额甲 / 腐化 / 几率 |
+| 套裝 | 41 | 0 | → 套装 |
 
 ### 新增底材与神话底材（2026-12-28 已改游戏文本）
 
