@@ -525,20 +525,30 @@ LoD Rune,LoD Rune,LoD 符文,LoD 符文,NEW,esr,locked,all,原版符文体系；
 Elemental Rune,Elemental Rune,元素符文,元素符文,NEW,esr,locked,all,概念符文体系；r50/r84-r97 单符文用单字 + 空格 + 符文；docs-terms 锁定
 Moo Moo Farm,The Secret Cow Level,神秘的奶牛关,神秘的奶牛关,NEW,official,locked,key,官方 levels Moo Moo Farm=神秘的奶牛关；docs/zhCN 与插件统一
 To The Moo Moo Farm,To The Secret Cow Level,前往神秘的奶牛关,前往神秘的奶牛关,NEW,official,locked,key,官方 levels To The Moo Moo Farm=前往神秘的奶牛关
-StrSklTabItem1,%+d to Javelin and Spear Skills,%+d 标枪和长矛技能,%+d 标枪和长矛技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
-StrSklTabItem2,%+d to Passive and Magic Skills,%+d 被动和魔法技能,%+d 被动和魔法技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
-StrSklTabItem3,%+d to Bow and Crossbow Skills,%+d 弓和弩技能,%+d 弓和弩技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem1,%+d to Javelin and Spear Skills,%+d 标枪和长矛技能,%+d 标枪和长矛,DIFF,esr,locked,key,方案 B：技能树页签统一为官方 SkillCategoryAm1 名称
+StrSklTabItem2,%+d to Passive and Magic Skills,%+d 被动和魔法技能,%+d 被动和魔法,DIFF,esr,locked,key,方案 B：技能树页签统一为官方 SkillCategoryAm2 名称
+StrSklTabItem3,%+d to Bow and Crossbow Skills,%+d 弓和弩技能,%+d 弓和十字弩,DIFF,esr,locked,key,方案 B：技能树页签统一为官方 SkillCategoryAm3 名称
+StrSklTabItem4,%+d to Defensive Auras,%+d 防御光环,%+d 防御光环,SAME,official,locked,key,官方 SkillCategoryPa1 / StrSklTabItem4 一致
+StrSklTabItem5,%+d to Offensive Auras,%+d 攻击光环,%+d 攻击光环,SAME,official,locked,key,官方 SkillCategoryPa2 / StrSklTabItem5 一致
 StrSklTabItem6,%+d to Combat Skills,%+d 战斗技能,%+d 战斗技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
 StrSklTabItem7,%+d to Poison and Bone Skills,%+d 毒素和白骨术,%+d 毒素和白骨术,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem8,%+d to Curses,%+d 诅咒术,%+d 诅咒术,SAME,official,locked,key,官方 SkillCategoryNe3 / StrSklTabItem8 一致
+StrSklTabItem9,+%d to Summoning Skills,+%d 召唤术,%+d 召唤术,DIFF,esr,locked,key,占位符带符号格式；值与官方 SkillCategoryNe1 召唤术一致
+StrSklTabItem10,%+d to Warcries,%+d 呐喊技能,%+d 呐喊技能,SAME,official,locked,key,官方 SkillCategoryBa1 / StrSklTabItem10 一致
 StrSklTabItem11,%+d to Combat Skills,%+d 战斗技能,%+d 战斗技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem12,%+d to Masteries,%+d 精通类技能,%+d 战斗精通,DIFF,esr,locked,key,方案 B：技能树页签统一为官方 SkillCategoryBa2 名称
 StrSklTabItem13,%+d to Cold Skills,%+d 冰系法术,%+d 冰系法术,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
 StrSklTabItem14,%+d to Lightning Skills,%+d 雷系法术,%+d 雷系法术,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
 StrSklTabItem15,%+d to Fire Skills,%+d 火系法术,%+d 火系法术,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
-StrSklTabItem16,%+d to Summoning Skills,%+d 召唤技能,%+d 召唤技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
-StrSklTabItem17,%+d to Shape Shifting Skills,%+d 变形技能,%+d 变形技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
-StrSklTabItem22,+%d to Eldritch Skills,+%d 邪术技能,+%d 邪术技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
-StrSklTabItem23,+%d to Chaos Skills,+%d 混沌技能,+%d 混沌技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
-StrSklTabItem24,+%d to Demon Skills,+%d 恶魔技能,+%d 恶魔技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem16,%+d to Summoning Skills,%+d 召唤技能,%+d 召唤,DIFF,esr,locked,key,方案 B：技能树页签统一为官方 SkillCategoryDr3 名称
+StrSklTabItem17,%+d to Shape Shifting Skills,%+d 变形技能,%+d 变形,DIFF,esr,locked,key,方案 B：技能树页签统一为官方 SkillCategoryDr2 名称
+StrSklTabItem18,%+d to Elemental Skills,%+d 元素技能,%+d 元素,DIFF,esr,locked,key,方案 B：技能树页签统一为官方 SkillCategoryDr1 名称
+StrSklTabItem19,%+d to Traps,%+d 陷阱,%+d 陷阱,SAME,official,locked,key,官方 SkillCategoryAs3 / StrSklTabItem19 一致
+StrSklTabItem20,%+d to Shadow Disciplines,%+d 影身训练,%+d 影身训练,SAME,official,locked,key,官方 SkillCategoryAs2 / StrSklTabItem20 一致
+StrSklTabItem21,%+d to Martial Arts,%+d 武学技艺,%+d 武学技艺,SAME,official,locked,key,官方 SkillCategoryAs1 / StrSklTabItem21 一致
+StrSklTabItem22,+%d to Eldritch Skills,+%d 邪术技能,+%d 邪术,DIFF,esr,locked,key,方案 B：技能树页签统一为官方 SkillCategoryWa2 名称
+StrSklTabItem23,+%d to Chaos Skills,+%d 混沌技能,+%d 混沌,DIFF,esr,locked,key,方案 B：技能树页签统一为官方 SkillCategoryWa3 名称
+StrSklTabItem24,+%d to Demon Skills,+%d 恶魔技能,+%d 恶魔,DIFF,esr,locked,key,方案 B：技能树页签统一为官方 SkillCategoryWa1 名称
 skillsname61,Fire Mastery,火系精通,火系精通,SAME,official,locked,key,官方/ESR skills Fire Mastery=火系精通；禁止火焰专精
 skillname63,Lightning Mastery,雷系精通,雷系精通,SAME,official,locked,key,官方/ESR skills Lightning Mastery=雷系精通；禁止闪电专精
 skillname65,Cold Mastery,冰系精通,冰系精通,SAME,official,locked,key,官方/ESR skills Cold Mastery=冰系精通；禁止冰寒专精

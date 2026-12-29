@@ -79,12 +79,12 @@ Lightning Mastery,雷系精通,闪电专精,\bLightning Mastery\b,,locked,官方
 Cold Damage,冰霜伤害,冰冷伤害|冰寒伤害,\bCold Damage\b,,locked,官方/ESR Cold Damage=冰霜伤害；禁止冰冷伤害/冰寒伤害
 Cold Resist,冰霜抗性,冰寒抗性|冰冷抗性,\bCold Resist,,locked,官方/ESR Cold Resist=冰霜抗性；禁止冰寒抗性/冰冷抗性
 Cold Absorb,冰霜伤害吸收,冰冷吸收|冰寒吸收,\bCold Absorb,,locked,官方/ESR Cold Absorb=冰霜伤害吸收；禁止冰冷吸收/冰寒吸收
-Cold Skills,冰霜技能,冰寒技能,\bCold Skills\b,,locked,docs/wiki 三系分支统一为火焰技能/冰霜技能/闪电技能；官方 StrSklTabItem13=冰系法术，禁止冰寒技能
+Cold Skills,冰系法术,冰寒技能|冰霜技能(?!加成|伤害|法术),\bCold Skills\b,,locked,方案 B：技能树页签统一为官方 SkillCategorySo1 / StrSklTabItem13 名称；禁止冰寒技能/冰霜技能
 Poison and Bone Skills,毒素和白骨术,毒素与骨骼技能|毒素与白骨技能|毒素与骨骼|毒素与白骨,Poison and Bone,,locked,官方/ESR StrSklTabItem7=毒素和白骨术；禁止毒素与骨骼/毒素与白骨
-Passive and Magic Skills,被动和魔法技能,被动与魔法技能,Passive and Magic,,locked,官方/ESR StrSklTabItem2=被动和魔法技能；禁止被动与魔法技能
-Bow and Crossbow Skills,弓和弩技能,弓与弩技能,Bow and Crossbow,,locked,官方/ESR StrSklTabItem3=弓和弩技能；禁止弓与弩技能
-Javelin and Spear Skills,标枪和长矛技能,长矛与标枪技能,Javelin and Spear,,locked,官方/ESR StrSklTabItem1=标枪和长矛技能；禁止长矛与标枪技能
-Shape Shifting Skills,变形技能,变身技能,Shape.?Shifting,,locked,官方/ESR StrSklTabItem17=变形技能；禁止变身技能
+Passive and Magic Skills,被动和魔法,被动和魔法技能|被动与魔法技能,Passive and Magic,,locked,方案 B：技能树页签统一为官方 SkillCategoryAm2 名称；禁止被动和魔法技能/被动与魔法技能
+Bow and Crossbow Skills,弓和十字弩,弓和弩技能|弓与弩技能,Bow and Crossbow,,locked,方案 B：技能树页签统一为官方 SkillCategoryAm3 名称；禁止弓和弩技能/弓与弩技能
+Javelin and Spear Skills,标枪和长矛,标枪和长矛技能|长矛与标枪技能,Javelin and Spear,,locked,方案 B：技能树页签统一为官方 SkillCategoryAm1 名称；禁止标枪和长矛技能/长矛与标枪技能
+Shape Shifting Skills,变形,变形技能|变身技能,Shape.?Shifting,,locked,方案 B：技能树页签统一为官方 SkillCategoryDr2 名称；禁止变形技能/变身技能
 Secret Cow Level,神秘的奶牛关,秘密牛关卡|秘密乳牛关|秘密牛关,Secret Cow Level|Moo Moo Farm,,locked,官方/ESR levels=神秘的奶牛关；禁止秘密牛关卡/秘密乳牛关
 Frigid Highlands,冰冻高地,寒冷高地,Frigid Highlands,,locked,官方/ESR levels Frigid Highlands=冰冻高地
 Cold Surge,冰霜涌动,寒冷涌动,\bCold Surge\b,,locked,官方/ESR skills coldsurge1=冰霜涌动；禁止寒冷涌动

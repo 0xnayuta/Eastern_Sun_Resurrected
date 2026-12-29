@@ -2546,7 +2546,7 @@
         "plPL": "%+d do Umiejętności Włóczni i Oszczepów",
         "ptBR": "%+d para Habilidades de Azagaia e Lança",
         "ruRU": "%+d к ветке 'Копья и дротики'",
-        "zhCN": "%+d 标枪和长矛技能",
+        "zhCN": "%+d 标枪和长矛",
         "zhTW": "%+d 標槍和長矛技能"
     },
     {
@@ -2563,7 +2563,7 @@
         "plPL": "%+d do Umiejętności Pasywnych i Magicznych",
         "ptBR": "%+d para Habilidades Passivas e Mágicas",
         "ruRU": "%+d к ветке 'Пассивные и магические умения'",
-        "zhCN": "%+d 被动和魔法技能",
+        "zhCN": "%+d 被动和魔法",
         "zhTW": "%+d 被動與魔法技能"
     },
     {
@@ -2580,7 +2580,7 @@
         "plPL": "%+d do Umiejętności Łuków i Kusz",
         "ptBR": "%+d para Habilidades de Arco e Besta",
         "ruRU": "%+d к ветке 'Луки и арбалеты'",
-        "zhCN": "%+d 弓和弩技能",
+        "zhCN": "%+d 弓和十字弩",
         "zhTW": "%+d 弓與弩技能"
     },
     {
@@ -2716,7 +2716,7 @@
         "plPL": "%+d do Mistrzostw",
         "ptBR": "%+d para Maestrias",
         "ruRU": "%+d к ветке 'Мастерство'",
-        "zhCN": "%+d 精通类技能",
+        "zhCN": "%+d 战斗精通",
         "zhTW": "%+d 精通技能"
     },
     {
@@ -2784,7 +2784,7 @@
         "plPL": "%+d do Umiejętności Przywoływania",
         "ptBR": "%+d para Habilidades de Invocação",
         "ruRU": "%+d к ветке 'Умения призыва'",
-        "zhCN": "%+d 召唤技能",
+        "zhCN": "%+d 召唤",
         "zhTW": "%+d 召喚技能"
     },
     {
@@ -2801,7 +2801,7 @@
         "plPL": "%+d do Umiejętności Zmiany Kształtu",
         "ptBR": "%+d para Habilidades de Transformação",
         "ruRU": "%+d к ветке 'Смена облика'",
-        "zhCN": "%+d 变形技能",
+        "zhCN": "%+d 变形",
         "zhTW": "%+d 形態變化技能"
     },
     {
@@ -2818,7 +2818,7 @@
         "plPL": "%+d do Umiejętności Żywiołowych",
         "ptBR": "%+d para Habilidades Elementais",
         "ruRU": "%+d к ветке 'Умения стихий'",
-        "zhCN": "%+d 元素技能",
+        "zhCN": "%+d 元素",
         "zhTW": "%+d 元素技能"
     },
     {
@@ -3923,7 +3923,7 @@
         "plPL": "%+d do %s %s",
         "ptBR": "%+d para %s %s",
         "ruRU": "%+d к умению '%s' %s",
-        "zhCN": "%+d 至 %s %s",
+        "zhCN": "%+d 至%s %s",
         "zhTW": "%+d %s %s"
     },
     {
@@ -3940,7 +3940,7 @@
         "plPL": "%+d do %s",
         "ptBR": "%+d para %s",
         "ruRU": "%+d к умению '%s'",
-        "zhCN": "%+d 至 %s",
+        "zhCN": "%+d 至%s",
         "zhTW": "%+d %s"
     },
     {
@@ -4264,7 +4264,7 @@
         "jaJP": "悪魔スキル向上（+%d）",
         "ptBR": "+%d para habilidades de demônio",
         "ruRU": "+%d к демоническим умениям",
-        "zhCN": "%+d 恶魔技能"
+        "zhCN": "%+d 恶魔"
     },
     {
         "id": 27889,
@@ -4281,7 +4281,7 @@
         "jaJP": "エルドリッチスキル向上（+%d）",
         "ptBR": "+%d para habilidades sobrenaturais",
         "ruRU": "+%d к потусторонним умениям",
-        "zhCN": "%+d 邪术技能"
+        "zhCN": "%+d 邪术"
     },
     {
         "id": 27890,
@@ -4298,7 +4298,7 @@
         "jaJP": "混沌スキル向上（+%d）",
         "ptBR": "+%d para habilidades de caos",
         "ruRU": "+%d к хаотическим умениям",
-        "zhCN": "%+d 混沌技能"
+        "zhCN": "%+d 混沌"
     },
     {
         "id": 27891,
