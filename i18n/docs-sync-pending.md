@@ -1,6 +1,6 @@
-# 文档待同步清单
+# 文档与 Wiki 同步记录
 
-`docs/zhCN/` 已完成 Phase 1 结构同步与 Phase 2 D1（Cube Recipes、gems、unique_armors、unique_weapons、runewords、sets）、D2（weapons、armors、prefixes、suffixes、quality_affixes、unique_mythicals、unique_others、special_crafting_outcomes、corruptions、anointments、vessel_of_souls）及 D3（index、installation_guide、ias-calculator、skill_information、weapon_mastery、kill_ledger、endgame_maps、Eastern Sun Resurrected Maps、ascendancies、specializations、drop-finder），并同步 sets、unique_armors、unique_weapons、unique_mythicals 的底材链接文本及 drop-finder 的 DF_NAMES 物品名；剩余旧译按本表核对处理。
+Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同步与 Phase 2 D1（Cube Recipes、gems、unique_armors、unique_weapons、runewords、sets）、D2（weapons、armors、prefixes、suffixes、quality_affixes、unique_mythicals、unique_others、special_crafting_outcomes、corruptions、anointments、vessel_of_souls）及 D3（index、installation_guide、ias-calculator、skill_information、weapon_mastery、kill_ledger、endgame_maps、Eastern Sun Resurrected Maps、ascendancies、specializations、drop-finder），并同步 sets、unique_armors、unique_weapons、unique_mythicals 的底材链接文本及 drop-finder 的 DF_NAMES 物品名。插件 `esr-wiki-overlay` 三个简中文件已完成 W1/W2/W3。各节标示 D1/D2/D3/W1/W2/W3 的条目均已修正；未完成项仅剩 `docs/zhCN/gemwords.htm`、既有上游链接缺口与部分历史底材用词待确认，见文末“未完成 / 待确认”。
 
 ## 符文名（`docs/zhCN/gems.htm`，D1 已完成）
 
@@ -9,15 +9,15 @@
 | 金属符文 | 金符文 | 五行体系 `Fire/Water/Wood/Metal/Earth` 中 `Metal` 作“金” |
 | 土之符文 | 土符文 | 概念统一去“之” |
 | 神之符文 | 神符文 | 同上 |
-| 无 `Heaven Rune` 中文条目 | 天符文 | 文档缺失该条目，需补充 |
+| 无 `Heaven Rune` 中文条目 | 天符文 | D1 已按游戏文本补充 `天 符文` 条目 |
 
 ## 宝石品级（`docs/zhCN/gems.htm`，D1 已完成）
 
 | 文档文本 | 游戏内文本 | 说明 |
 |---|---|---|
 | 瑕疵的（Blemished） | 莹润的 | Blemished 为 ESR 新增第 5 品级，文档沿用旧的“瑕疵的” |
-| 缺 `有瑕疵的`（Flawed） | 有瑕疵的 | 文档未使用该前缀，需核对实际写法 |
-| 缺 `无瑕的`（Flawless） | 无瑕的 | 同上 |
+| 缺 `有瑕疵的`（Flawed） | 有瑕疵的 | D1 已按游戏文本写入 |
+| 缺 `无瑕的`（Flawless） | 无瑕的 | D1 已按游戏文本写入 |
 
 ## 水晶/原石品级前缀（`docs/zhCN/gems.htm`，D1 已完成）
 
@@ -85,9 +85,9 @@
 
 `wiki-data.txt` 的 15 个网站页面按 `locale_align` 节点对齐规则从修正后的 `docs/zhCN` 重建，welcome 手工校正，ias-calculator 通过 `ui-strings.txt` 与页面文本校正。17 个 PAGE 不变，ENTRY 150、BLOCK 4627 计数与当前持平；颜色码、`\x1e`/`\x1f` 控制符及行/列结构均与英文基准一致。旧译、符文名、未译英文与混合英文已清理，`i18n_wiki_check.py` 由 16168 warning 降至 0。
 
-### 新增底材与神话底材（2026-12-28 已改游戏文本）
+### 新增底材与神话底材（游戏文本与底材页已完成；历史底材用词待确认）
 
-`docs/zhCN/` 的 `armors.htm`、`weapons.htm` 已在 Phase 2 D2 按游戏文本同步底材名与分类标签，并同步 `sets.htm`、`unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 中指向底材页的链接文本；下表为 2026-12-28 对照记录（wiki 列保留当时计数），W3 已按 `docs/zhCN` 重生 `wiki-data.txt`，旧底材名是否残留取决于 `docs/zhCN` 对应页面。
+`docs/zhCN/` 的 `armors.htm`、`weapons.htm` 已在 Phase 2 D2 按游戏文本同步底材名与分类标签，并同步 `sets.htm`、`unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 中指向底材页的链接文本；下表为 2026-12-28 的对照记录，表内 wiki 列是当时计数，不是 W3 后最终计数。W3 已按 `docs/zhCN` 重建 `wiki-data.txt`；`unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 中仍有部分旧底材名或底材提示文本残留（如 `斗蓬`、`游侠靴子`、`黄铜拳套` 等），列为待确认项，需先在 `docs/zhCN` 修正后再重跑 W3 同步。
 
 | Key | enUS | wiki 旧文本 | 游戏内新文本 | wiki-data | cube-wiki | ui-strings |
 |---|---|---|---|---:|---:|---:|
@@ -216,6 +216,19 @@
 | `m24` | Mythical Shade Bow | 神话阴影之弓 | 神话阴影弓 | 2 | 0 | 0 |
 | `nsw` | Nether Sword | 地狱之剑 | 幽冥剑 | 3 | 2 | 0 |
 | `m38` | Mythical Arreat's Hatchet | 神话亚瑞特之斧 | 神话亚瑞特的手斧 | 2 | 0 | 0 |
+
+## 未完成 / 待确认
+
+### docs/zhCN 剩余审计项（Phase 4 基线：0 error / 3419 warning）
+
+- `gemwords.htm`：`old_term` 3329、`number_mismatch` 73。该页未纳入 Phase 2 D1–D3 的翻译批次，仍含旧属性术语及毒素伤害数字显示问题；后续按 `i18n/docs-terms.csv` 与游戏 `strings` 统一处理。
+- `anointments.htm`、`changelogs.html`、`corruptions.htm`：各 1 条 `link_target_missing`，引用 `../styles.css`；英文上游同名页面同样缺失该目标，属既有结构缺口。
+- `unique_weapons.htm`：14 条 `link_anchor_missing`（`weapons.htm#aq2` 7 条、`#cq2` 7 条）；英文上游同样缺少对应锚点，保留为既有结构缺口。
+
+### 底材用词与插件重跑
+
+- `docs/zhCN/unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 的部分底材链接/赌博提示仍使用旧称（如 `斗蓬`、`游侠靴子`、`黄铜拳套`）；本次 W3 以 `docs/zhCN` 为源重建 `wiki-data.txt`，未修改这些文档文本。修复 `docs/zhCN` 后需按 W3 流程重新生成插件文本。
+- `d2rloader/` 为指向仓库的 NTFS junction；插件文件保存后已同步到游戏目录，仍需重启游戏并在离线模式检查 `welcome`、`runes`、`cube`、`uniques` 页面。
 
 ## 处理约定
 
