@@ -51,24 +51,24 @@ Terrorized / Terror Zone,恐惧区域,恐怖地带|恐惧地带,Terroriz\w*|Terr
 Champion,勇士,冠军|精英,\bChampions?\b(?!'s)(?!\s+(?:Axe|Sword)),,locked,官方 item-nameaffixes Champion=[勇士]；物品名 Champion Axe/Sword=冠军斧/冠军剑
 Minion,爪牙,仆从,\bMinions?\b,,locked,官方 monsters minion=爪牙；禁止仆从
 Herald,使者,,\bHeralds?\b,,locked,官方 ui DesecratedZoneUniqueSpawned=使者；怪物名 HeraldOfDoom=末日先驱不自动审计
-Super Unique,超级精英,超级暗金,Super ?Unique,,provisional,待定：docs 用超级精英；wiki 用超级暗金；游戏无官方术语
-Act 1–5,第 N 幕,第 ?[1-5] ?章|第[一二三四五]章,\bAct [1-5]\b,,provisional,levels.json act1=一幕；quests 用第一幕；docs 现混用第1幕/第一幕/章节 1；待定
+Super Unique,超级精英,超级暗金,Super ?Unique,,locked,官方 3.4.95041 无 Super Unique 条目；ESR strings 无对应 Key；docs/zhCN 与插件已统一为“超级精英”，锁定
+Act 1–5,第 N 幕,第 ?[1-5] ?章|第[一二三四五]章|第[1-5]幕|第[一二三四五]幕,\bAct [1-5]\b,,locked,官方 ui/quests/presence-states 用“第一幕–第五幕”，levels act1 为“一幕”；docs/zhCN 与插件统一为“第 N 幕”（数字两侧空格）
 Craft,合成,,\bCraft\w*\b,,locked,Craft 语境保留合成/制作；Crafting Material=合成材料；不自动审计旧译
-Kanji Rune,假名 符文,,,,provisional,东日符文 r01-r46 用假名加空格（如 い 符文）；docs 仍用 I 符文
-LoD Rune,编号 + 英文 + 中文符文,,,,provisional,原版符文 r51-r83 用 1# El 艾尔符文；docs 仍用 El 符文
-Elemental Rune,汉字 符文,,,,provisional,概念符文 r50/r84-r97 用 月 符文；docs 仍用月亮符文
-Arcanist,秘术师,奥术师,\bArcanist\b,,provisional,游戏 AscendancyNameArcanist=秘术师；docs 用奥术师；待统一
-Battlemage,战斗法师,,\bBattlemage\b,,provisional,游戏 AscendancyNameBattlemage=战斗法师；docs 一致
-Berserker,狂战士,,\bBerserker\b,,provisional,游戏 AscendancyNameBerserker=狂战士；docs 一致
-Blademaster,剑术大师,剑圣,\bBlademaster\b,,provisional,游戏 AscendancyNameBlademaster=剑术大师；item-names 升华石=剑圣；待统一
-Bloodmage,血魔法师,血法师,\bBloodmage\b,,provisional,游戏 AscendancyNameBloodmage=血魔法师；docs/zhCN 已统一为血魔法师；old_zhCN 保留审计
-Ironbolt,铁矢,铁弩,\bIronbolt\b,,provisional,游戏 AscendancyNameIronbolt=铁矢；item-names 升华石=铁弩；待统一
-Lifebreaker,破命者,生命破坏者,\bLifebreaker\b,,provisional,游戏 AscendancyNameLifebreaker=破命者；item-names 升华石=生命破坏者；待统一
-Mana Warden,法力守望者,法力守卫,\bMana Warden\b,,provisional,游戏 AscendancyNameManaWarden=法力守望者；docs 用法力守卫；待统一
-Nomad,游牧民,游牧者,\bNomad\b,,provisional,游戏 AscendancyNameNomad=游牧民；docs 用游牧者；待统一
-Sharpshooter,神射手,,\bSharpshooter\b,,provisional,游戏 AscendancyNameSharpshooter=神射手；docs 一致
-Soul Warden,灵魂守望者,灵魂守卫,\bSoul Warden\b,,provisional,游戏 AscendancyNameSoulWarden=灵魂守望者；item-names 升华石=灵魂守卫；待统一
-Stance Dancer,姿态舞者,架式舞者,\bStance Dancer\b,,provisional,游戏 AscendancyNameStanceDancer=姿态舞者；docs 用架式舞者；待统一
-Starborn,星裔,星辰之子,\bStarborn\b,,provisional,游戏 AscendancyNameStarborn=星裔；docs 用星辰之子；待统一
-Worldshaper,造世者,塑界者,\bWorldshaper\b,,provisional,游戏 AscendancyNameWorldshaper=造世者；item-names 升华石=世界塑形者；待统一
-Awakened,觉醒者,,\bAwakened\b,,provisional,游戏 AscendancyNameAwakened=觉醒者；docs 一致
+Kanji Rune,假名符文,,,,locked,r01-r46 单符文用假名加空格（如 い 符文）；docs/zhCN 与插件已统一，单符文见 glossary r01-r46
+LoD Rune,LoD 符文,,,,locked,r51-r83 单符文用“编号 + 英文 + 中文符文”（如 1# El 艾尔符文）；docs/zhCN 与插件已统一，单符文见 glossary r51-r83
+Elemental Rune,元素符文,汉字符文|月亮符文,,,locked,r50/r84-r97 概念符文用单字 + 空格 + 符文（如 月 符文）；docs/zhCN 与插件已统一，单符文见 glossary r50/r84-r97
+Arcanist,秘术师,奥术师,\bArcanist\b,,locked,游戏 AscendancyNameArcanist=秘术师；docs/zhCN 与升华石统一为秘术师
+Battlemage,战斗法师,,\bBattlemage\b,,locked,游戏 AscendancyNameBattlemage=战斗法师；docs/zhCN 与升华石一致，锁定
+Berserker,狂战士,,\bBerserker\b,,locked,游戏 AscendancyNameBerserker=狂战士；docs/zhCN 与升华石一致，锁定
+Blademaster,剑术大师,剑圣,\bBlademaster\b,,locked,游戏 AscendancyNameBlademaster=剑术大师；升华石已统一为剑术大师升华石
+Bloodmage,血魔法师,血法师,\bBloodmage\b,,locked,游戏 AscendancyNameBloodmage=血魔法师；升华石已统一为血魔法师升华石
+Ironbolt,铁矢,铁弩,\bIronbolt\b,,locked,游戏 AscendancyNameIronbolt=铁矢；升华石已统一为铁矢升华石
+Lifebreaker,破命者,生命破坏者,\bLifebreaker\b,,locked,游戏 AscendancyNameLifebreaker=破命者；升华石已统一为破命者升华石
+Mana Warden,法力守望者,法力守卫,\bMana Warden\b,,locked,游戏 AscendancyNameManaWarden=法力守望者；升华石已统一为法力守望者升华石
+Nomad,游牧民,游牧者|游牧升华石,\bNomad\b,,locked,游戏 AscendancyNameNomad=游牧民；升华石已统一为游牧民升华石
+Sharpshooter,神射手,,\bSharpshooter\b,,locked,游戏 AscendancyNameSharpshooter=神射手；docs/zhCN 与升华石一致，锁定
+Soul Warden,灵魂守望者,灵魂守卫,\bSoul Warden\b,,locked,游戏 AscendancyNameSoulWarden=灵魂守望者；升华石已统一为灵魂守望者升华石
+Stance Dancer,姿态舞者,架式舞者,\bStance Dancer\b,,locked,游戏 AscendancyNameStanceDancer=姿态舞者；docs/zhCN 与升华石一致，锁定
+Starborn,星裔,星辰之子,\bStarborn\b,,locked,游戏 AscendancyNameStarborn=星裔；docs/zhCN 与升华石一致，锁定
+Worldshaper,造世者,塑界者|世界塑形者,\bWorldshaper\b,,locked,游戏 AscendancyNameWorldshaper=造世者；升华石已统一为造世者升华石
+Awakened,觉醒者,觉醒升华石,\bAwakened\b,,locked,游戏 AscendancyNameAwakened=觉醒者；升华石已统一为觉醒者升华石
