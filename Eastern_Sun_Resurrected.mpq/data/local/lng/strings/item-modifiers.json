@@ -4467,7 +4467,7 @@
         "plPL": "ÿc@Płaszcz Cieni przebija teraz odporność na żywioły zamiast fizycznej z podwójną skutecznością\nDodaje 3-4 obrażenia od Ognia, 2-5 obrażenia od Zimna i 1-7 obrażenia od Błyskawic do Ataków na każde 4 punkty Zręczności",
         "ptBR": "ÿc@Capa das Sombras agora penetra resistência elemental em vez de física com o dobro de eficácia\nAdiciona 3-4 de Dano de Fogo, 2-5 de Dano de Frio e 1-7 de Dano de Raio aos Ataques para cada 4 de Destreza",
         "ruRU": "ÿc@'Плащ теней' теперь пробивает сопротивление стихиям вместо физического с удвоенной эффективностью\nДобавляет 3–4 ед. урона огнем, 2–5 ед. урона холодом и 1–7 ед. урона молнией к атакам за каждые 4 ед. ловкости",
-        "zhCN": "ÿc@魔影斗篷现在以两倍效果穿透元素抗性而非物理抗性\n每 4 点敏捷增加 3-4 点火焰、2-5 点冰寒、1-7 点闪电伤害至攻击中",
+        "zhCN": "ÿc@魔影斗篷现在以两倍效果穿透元素抗性而非物理抗性\n每 4 点敏捷增加 3-4 点火焰、2-5 点冰霜、1-7 点闪电伤害至攻击中",
         "zhTW": "ÿc@暗影斗篷現在以兩倍效果穿透元素抗性而非物理抗性\n每 4 點敏捷增加 3-4 點火焰、2-5 點冰寒、1-7 點閃電傷害至攻擊中"
     },
     {
@@ -7527,7 +7527,7 @@
         "plPL": "ÿc@Nova Zatrucia i Eksplozja Trucizny wyzwalają teraz nowe zimna",
         "ptBR": "ÿc@Nova Venenosa e Explosão de Veneno agora liberam novas de frio",
         "ruRU": "ÿc@'Кольцо яда' и 'Взрыв яда' теперь также выпускают кольца холода",
-        "zhCN": "ÿc@剧毒新星与毒爆现在会释放冰寒新星",
+        "zhCN": "ÿc@剧毒新星与毒爆现在会释放冰霜新星",
         "zhTW": "ÿc@劇毒新星與毒素爆炸現在會釋放冰寒新星"
     },
     {
