@@ -151,7 +151,7 @@ python tools/i18n_glossary_sync.py --apply
 
 `overrides.csv` 与 `glossary.csv` 分工：前者是条目级证据（file + key + reason），后者是术语级决策，一个术语影响多条时只记一次。
 
-当前 521 条：`match` 为 NEW 301、SAME 190、DIFF 30；`decision` 为 esr 280、official 210、retranslate 31；`status` 为 locked 470、provisional 51。
+当前 521 条：`match` 为 NEW 301、SAME 189、DIFF 31；`decision` 为 esr 281、official 209、retranslate 31；`status` 为 locked 521、provisional 0。
 
 按 `note` 分类以 `glossary.csv` 当前内容为准，包含 ESR 新增底材、符文、技能名、UI 标签、状态名等分组。状态名以 `StrSkill*` 与 `monsters` 的短词条为来源；`Burning`、`Knockback` 等已由核心术语或词缀条目覆盖。
 
@@ -406,7 +406,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | 固定值 `%%` | 20 条目、39 处改单 `%`，审计为 0 |
 | N1–N4 规范化 | 标点 721、空格 698、术语 307、新创词 11，规则幂等 |
 | 重复 Key | 内容相同 3 组、内容不同 1 组，按首条优先清理 |
-| `glossary.csv` | 521 条（locked 470、provisional 51），覆盖技能、UI、状态名、底材、符文、职业名、进阶职业名与文档确认术语，含 `decision` 列 |
+| `glossary.csv` | 521 条（locked 521、provisional 0），覆盖技能、UI、状态名、底材、符文、职业名、进阶职业名与文档确认术语，含 `decision` 列 |
 | `official_only` 2877 | 全部为 mod 内容调整（改名 1197、删除 1680），不恢复 |
 | `esr_only` 5937 | 全部为 mod 新增，翻译由批次流程覆盖 |
 | 缺译核查 | `enUS` 非空而 `zhCN` 空：0 条 |
@@ -436,6 +436,8 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | Phase 4 复查 | 修复 W3 重建导致 `wiki-data.txt` 的 `BLOCK` 字段 6（类型筛选标签）回退为英文的问题：除国家名保留英文键由 `ui-strings.txt` 本地化外，类型标签恢复简中；同步重建 `gemwords` 页。修复 `docs/zhCN/gemwords.htm` 3419 条 `old_term`/`number_mismatch`；docs 审计 0 error/3419→17 warning（仅余上游链接缺口），wiki 0 error/0 warning；`gemwords.htm` 仅变更文本节点，标签/属性/脚本/链接未变 |
 | Phase 4 复查（职业名与标点） | 按官方 `i18n/official/3.4.95041/` 校正职业名 `Sorceress`→`巫师`、`Assassin`→`猎法者`（覆盖 `docs/zhCN`、插件三文件及 ESR 专属 `item-modifiers`/`skills` 字符串；保留官方/现行物品名）；将插件中文文本 ASCII `:;(),?` 统一为全角 `：；，（）？`，保留颜色码、控制符、URL、小数与列表编号；清理可见旧底材称（`斗蓬`→`披风`、`灵魂之冠`→`灵魂王冠`、`黄铜拳套`→`黄铜指拳` 等）；docs 审计仍 0 error/17 warning，wiki 0 error/0 warning，`wiki-data.txt` 112,923 行/17 页、`cube-wiki-data.txt` 981 行/628 条 `LINE R` 结构不变 |
 | Phase 4 复查（术语表与官方复核） | 15 个进阶职业名与 15 个升华石物品名统一词根（剑术大师/血魔法师/铁矢/破命者/法力守望者/灵魂守望者/造世者/觉醒者/游牧民等）；`Super Unique` 确认官方 3.4.95041 无对应条目、ESR 无对应 Key，统一 `超级精英`；`Act 1–5` 确认官方用“幕”（`第一幕`/`一幕`），docs/zhCN 与插件统一为 `第一幕–第五幕`（中文数字）；符文名按 `item-runes.json` 与 glossary 核对，docs/zhCN 与插件无旧符文名残留；清理 `item-modifiers`/docs/插件中残留职业称谓“女巫”（保留专名“女巫猎人/女巫之眼/怪物名”）；docs-terms 20 项 provisional 锁定，glossary 扩充至 521 条（locked 470、provisional 51）；docs 审计 0 error/17 warning，wiki 0 error/0 warning |
+
+| Phase 4 复查（51 项 provisional 锁定） | `glossary.csv` 的 51 条 `provisional` 全部锁定（locked 521、provisional 0）；`ModStr3m` 按 accepted override 改为“撕裂伤口”，`ModStr1k` 统一为“冰霜抗性”并同步 `docs/zhCN` 与插件，`Skillname243` 清理为 `Primal Savagery`，`Skillname377`/`Skillname386` 因官方无对应统一为“神性”“古神风暴”；`i18n_check.py` 锁定术语改为比较 `esr_zhCN`，`i18n_terms.py` 跳过 `retranslate` 条目 |
 
 ### 剩余
 

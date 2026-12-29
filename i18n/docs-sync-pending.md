@@ -5,6 +5,7 @@ Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同�
 ## 术语表与官方复核（2026-12-29 补充）
 
 - **职业与进阶职业**：按官方 `i18n/official/3.4.95041/` 与游戏 `AscendancyName*` 统一 15 个进阶职业名；升华石物品名按同一词根修正（剑术大师升华石、血魔法师升华石、铁矢升华石、破命者升华石、法力守望者升华石、灵魂守望者升华石、造世者升华石、觉醒者升华石、游牧民升华石等）；`docs-terms.csv` 原 20 项 `provisional` 已全部锁定，`glossary.csv` 扩充至 521 条。
+- **51 项 provisional 术语复核（2026-12-29）**：`glossary.csv` 的 51 条 `provisional` 已全部锁定（现 locked 521、provisional 0）；`ModStr3m` 改为“撕裂伤口”并登记 `overrides.csv`，`ModStr1k` 统一为“冰霜抗性”并同步 `docs/zhCN` 与插件，`Skillname243` 按 ESR 改名清理为 `Primal Savagery`，`Skillname377`/`Skillname386` 因官方 3.4.95041 无对应分别统一为“神性”“古神风暴”。
 - **Super Unique**：官方 3.4.95041 无 `Super Unique` 词条，ESR `strings` 也无对应 Key；`docs/zhCN` 与插件统一为“超级精英”（旧译“超级暗金”禁用）。
 - **Act 1–5**：官方 `ui.json`/`quests.json`/`presence-states.json` 用“第一幕–第五幕”，`levels.json` 的 `act1` 为“一幕”；确认中文词根为“幕”而非“章节”，`docs/zhCN` 与插件统一为“第某幕”（中文数字）。
 - **符文**：按 `item-runes.json` 与 `glossary.csv` 的 94 条锁定符文核对；`docs/zhCN` 与插件无旧符文名残留（旧 `I 符文`/`El 符文`/`月亮符文` 仅在 HTML `value`/`data-*` 内部筛选键中保留，避免破坏页面脚本）；`docs/zhCN` 的“汉字符文”改为“元素符文”，`暗金大符文` 改为“暗金巨型神符”，`套裝` 统一为“套装”。
