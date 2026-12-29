@@ -1,6 +1,6 @@
 Calculator	计算器
 The calculator data is not available.	计算器数据不可用。
-Attacks and casts resolve in whole animation frames at 25 frames per second, so speed only changes when you cross a breakpoint. Pick your setup to see where you land and what the next tier costs.	攻击和施法以每秒25帧的完整动画帧为单位结算，因此只有跨过断点时速度才会改变。选择你的配置即可查看当前位置以及下一档的代价。
+Attacks and casts resolve in whole animation frames at 25 frames per second, so speed only changes when you cross a breakpoint. Pick your setup to see where you land and what the next tier costs.	攻击与施法以每秒 25 帧的完整动画帧来结算，所以只有在跨过断点时速度才会改变。选择你的配置，看看你目前落在哪里，以及下一阶需要多少。
 Frames	帧数
 From here	从此处起
 Not available for this setup.	此配置不可用。
@@ -51,7 +51,7 @@ Output	输出
 Input	输入
 Result	结果
 Orb	宝珠
-Act	章节
+Act	幕
 Location	位置
 Monster	怪物
 Description	描述
@@ -69,7 +69,7 @@ Increased attack speed (off hand)	攻击速度提升（副手）
 Base attack speed (weapon)	基础攻击速度（武器）
 Base attack speed (off hand)	基础攻击速度（副手）
 Base attack speed (skills, buffs)	基础攻击速度（技能、增益）
-Faster cast rate	施法速度提升
+Faster cast rate	更快速施法
 Caps at {0}.	上限为 {0}。
 Number in brackets is the weapon speed modifier. Lower is faster.	括号中的数字是武器速度修正。数值越低越快。
 Averaged with the main hand - the engine toggles each weapon's stats on and off.	与主手取平均——引擎会轮流开关每把武器的属性。
@@ -121,7 +121,7 @@ Hand to Hand 1	空手格斗 1
 Hand to Hand 2	空手格斗 2
 Javelin	标枪
 Knife	小刀
-Knuckle	拳套
+Knuckle	指拳
 Mace	钉锤
 Missile Potion	投掷药水
 Necromancer Dagger	死灵法师匕首
@@ -194,20 +194,20 @@ Eastern Sun’s Frenzy frames bonus takes one frame off each of the two swings f
 The first nine steps come from the normal attack and the main hand strikes on step 5; the last eight come from the left-hand swing and the off hand strikes on step 10.	前九步来自普通攻击，主手在第 5 步命中；后八步来自左手挥击，副手在第 10 步命中。
 One claw or bare hands: twelve steps, striking on step 7. A claw in each hand: sixteen steps, the first claw striking on step 7 and the second on step 11, so dual claws make the cycle longer and hit twice.	一只爪或空手：十二步，在第 7 步命中。双手各一只爪：十六步，第一只爪在第 7 步命中，第二只在第 11 步命中，因此双爪会使循环更长并命中两次。
 Every step is a frame of the cast animation, played as an attack, so it runs on attack speed.	每一步都是施法动画的一帧，以攻击方式播放，因此取决于攻击速度。
-Faster cast rate is capped at {0}, and the rate it allows is already reached at {1}.	施法速度提升上限为 {0}，它所允许的速度在 {1} 时已经达到。
+Faster cast rate is capped at {0}, and the rate it allows is already reached at {1}.	更快速施法上限为 {0}，它所允许的速度在 {1} 时已经达到。
 At exactly −120 the game divides by zero and crashes.	恰好在 −120 时，游戏会除以零并崩溃。
 Below −54 the game’s arithmetic wraps around and the cast becomes instant.	低于 −54 时，游戏的运算会回绕，施法变为瞬发。
 Casting from a form uses the form’s own animation.	在形态下施法使用该形态自己的动画。
 Every class shares this cast animation, so this table is the same for all of them outside a form.	所有职业共用此施法动画，因此在形态之外，这张表对所有职业都相同。
 Normal	普通
-Exceptional	扩展级
+Exceptional	优异
 Elite	精英
 Nightmare	噩梦
 Hell	地狱
 Mythic	神话
 Prefix	前缀
 Suffix	后缀
-Superior	特等的
+Superior	精良
 1 Socket	1 孔
 America	美国
 Austria	奥地利
@@ -232,9 +232,9 @@ Boss	首领
 7 Sockets	7 孔
 8 Sockets	8 孔
 Rune Bonuses:	符文加成：
-(Coupon only)	（仅限优惠券）
+(Coupon only)	（仅限兑换券）
 Set bonus	套装加成
-Hands	双手
+Hands	持握
 Average	平均
 Set bonuses	套装加成列表
 frames per cast	每次施法帧数
@@ -255,7 +255,7 @@ Helms	头盔
 Shields	盾牌
 Belts	腰带
 Rings	戒指
-Amulets	护身符
+Amulets	护符
 Quivers	箭袋
 Other	其他
 Generic	通用
@@ -274,7 +274,7 @@ Orb of Wind	疾风宝珠
 Orb of Fire	烈火宝珠
 Orb of Storms	风暴宝珠
 The Hole Level 2 (Black Marsh)	洞穴二层（黑色沼泽）
-The Halls of the Dead Level 2 (Dry Hills)	亡者大厅二层（干燥山丘）
+The Halls of the Dead Level 2 (Dry Hills)	亡者大厅二层（干燥高地）
 South-East of the Council (Travincal)	议会东南方（崔凡克）
 Westside of the "Crystal River" Entrance (Arreat Plateau)	“水晶河”入口西侧（阿瑞特高原）
 North-West Corner of the Worldstone Chamber	世界之石大厅西北角
@@ -283,13 +283,13 @@ Horazon's Deciple	霍拉佐恩的门徒
 Uldyssian's Hound	乌迪森的猎犬
 Mathael's Imp	马萨尔的小鬼
 Inarius' Stalker	伊纳里乌斯的追踪者
-Combine the 5 elemental orbs in the cube to create Orb of Creation	在魔盒中合成 5 个元素宝珠以创造“创造宝珠”
+Combine the 5 elemental orbs in the cube to create Orb of Creation	在魔盒中重塑 5 个元素宝珠，以取得创造宝珠
 To upgrade your Ascendancy refer to the Higher Tier Challenges	要升级你的进阶职业，请参阅高阶挑战
 Elemental Runes cannot be found as monster drops - they must be crafted using the Horadric Cube.	元素符文无法通过怪物掉落获得，必须使用赫拉迪姆魔盒制作。
-1. Cube a Wo Rune together with a Full Rejuvenation Potion to create a Null Rune.	1. 将一枚 Wo 符文和一瓶完全恢复药水在魔盒中合成，制作空符文。
-2. Hell difficulty Treasure Goblins drop Crystal Shards. Cube 5 matching Crystal Shards to upgrade them into a Flawed Crystal, then cube 5 matching Flawed Crystals to upgrade into a named Catalyst Stone.	2. 地狱难度的宝藏哥布林会掉落水晶碎片。将 5 个相同的水晶碎片在魔盒中合成，升级为有瑕疵的水晶，再将 5 个相同的有瑕疵的水晶合成，升级为指定的催化石。
-3. Cube the Catalyst Stone together with a Null Rune to create the matching Elemental Rune.	3. 将催化石与空符文在魔盒中合成，制作对应的元素符文。
-Heaven Rune and God Rune instead require four different Catalyst Stones together with a Null Rune.	天堂符文和神符文则需要四种不同的催化石加一枚空符文。
+1. Cube a Wo Rune together with a Full Rejuvenation Potion to create a Null Rune.	1. 将一枚 Wo 符文和一瓶完全恢复药水一同放入魔盒重塑，以制作空 符文。
+2. Hell difficulty Treasure Goblins drop Crystal Shards. Cube 5 matching Crystal Shards to upgrade them into a Flawed Crystal, then cube 5 matching Flawed Crystals to upgrade into a named Catalyst Stone.	2. 地狱难度的宝藏哥布林会掉落水晶碎片。将 5 个相同的水晶碎片一同放入魔盒重塑，升级为有瑕疵的水晶，再将 5 个相同的有瑕疵的水晶一同放入魔盒重塑，升级为指定名称的催化石。
+3. Cube the Catalyst Stone together with a Null Rune to create the matching Elemental Rune.	3. 将催化石与空 符文一同放入魔盒重塑，以制作对应的元素符文。
+Heaven Rune and God Rune instead require four different Catalyst Stones together with a Null Rune.	天 符文和神 符文则需要四种不同的催化石加一枚空 符文。
 Kills	击杀
 Gem	宝石
 (Other-Class Base)	（其他职业基础）
@@ -298,32 +298,32 @@ Abilities	能力
 Two-Handed	双手
 Organs	器官
 Soul cost	灵魂消耗
-Blemished ingredients	瑕疵材料
-Mythical base	神话基础
-To craft combine the following in the Horadric Cube	制作时，请在赫拉迪姆魔盒中合成以下物品
-a corresponding Magic base item	一件对应的魔法基础物品
-Your hits apply a 3% physical resist debuff for every 2% of enemy's	你的攻击每对应敌人当前生命的 2%，就施加 3% 的物理抗性削减。
+Blemished ingredients	莹润的材料
+Mythical base	神话底材
+To craft combine the following in the Horadric Cube	制作时，请将以下物品一同放入赫拉迪姆魔盒重塑
+a corresponding Magic base item	一件对应的魔法底材
+Your hits apply a 3% physical resist debuff for every 2% of enemy's	你的攻击每对应敌人当前生命的 2%，就施加 3% 的物理抗性降低。
 current life. Enemies you hit that are below 20% life die instantly	被你攻击且生命低于 20% 的敌人会立即死亡
 Assassin 1H Katana Prefixes	刺客单手太刀 前缀
-Assassin 1H Katana Prefixes (131)	刺客单手太刀 前缀 (131)
+Assassin 1H Katana Prefixes (131)	刺客单手太刀 前缀（131）
 Assassin 1H Katana Suffixes	刺客单手太刀 后缀
-Assassin 1H Katana Suffixes (241)	刺客单手太刀 后缀 (241)
-Assassin 1H Katana Superior	刺客单手太刀 特等的
-Assassin 1H Katana Superior (31)	刺客单手太刀 特等的 (31)
+Assassin 1H Katana Suffixes (241)	刺客单手太刀 后缀（241）
+Assassin 1H Katana Superior	刺客单手太刀 精良
+Assassin 1H Katana Superior (31)	刺客单手太刀 精良（31）
 Assassin 2H Katana Prefixes	刺客双手太刀 前缀
-Assassin 2H Katana Prefixes (143)	刺客双手太刀 前缀 (143)
+Assassin 2H Katana Prefixes (143)	刺客双手太刀 前缀（143）
 Assassin 2H Katana Suffixes	刺客双手太刀 后缀
-Assassin 2H Katana Suffixes (259)	刺客双手太刀 后缀 (259)
-Assassin 2H Katana Superior	刺客双手太刀 特等的
-Assassin 2H Katana Superior (31)	刺客双手太刀 特等的 (31)
+Assassin 2H Katana Suffixes (259)	刺客双手太刀 后缀（259）
+Assassin 2H Katana Superior	刺客双手太刀 精良
+Assassin 2H Katana Superior (31)	刺客双手太刀 精良（31）
 Melee Weapon (Excluded: Thrown Weapon)	近战武器（排除：投掷武器）
 Weapons / Gloves	武器 / 手套
-Weapons / Gloves:	武器 / 手套:
+Weapons / Gloves:	武器 / 手套：
 Helms / Boots	头盔 / 靴子
-Helms / Boots:	头盔 / 靴子:
+Helms / Boots:	头盔 / 靴子：
 Armor / Shields / Belts	护甲 / 盾牌 / 腰带
-Armor / Shields / Belts:	护甲 / 盾牌 / 腰带:
+Armor / Shields / Belts:	护甲 / 盾牌 / 腰带：
 Helms / Boots / Armor / Shields / Belts	头盔 / 靴子 / 护甲 / 盾牌 / 腰带
-Helms / Boots / Armor / Shields / Belts:	头盔 / 靴子 / 护甲 / 盾牌 / 腰带:
+Helms / Boots / Armor / Shields / Belts:	头盔 / 靴子 / 护甲 / 盾牌 / 腰带：
 All Items	所有物品
-All Items:	所有物品:
+All Items:	所有物品：
