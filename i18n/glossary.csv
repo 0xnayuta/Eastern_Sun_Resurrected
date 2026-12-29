@@ -520,3 +520,37 @@ AscendancyNameAwakened,Awakened,觉醒者,觉醒者,NEW,esr,locked,key,ESR 新�
 Awakened Ascendancy Stone,ÿc@Awakened Ascendancy Stone,ÿc@觉醒者升华石,ÿc@觉醒者升华石,NEW,esr,locked,key,ESR 新增升华石；item-names Awakened Ascendancy Stone=ÿc@觉醒者升华石；与进阶名统一词根
 Super Unique,Super Unique,超级精英,超级精英,NEW,esr,locked,all,官方 3.4.95041 无 Super Unique 条目；ESR strings 无对应 Key；docs/zhCN 与插件统一为超级精英
 Act 1–5,Act 1–5,第一幕–第五幕,第一幕–第五幕,NEW,official,locked,all,官方 ui/quests/presence-states 用第一幕–第五幕；docs/zhCN 与插件统一为第某幕（中文数字）
+Kanji Rune,Kanji Rune,假名符文,假名符文,NEW,esr,locked,all,ESR 符文体系；r01-r46 单符文用假名加空格；docs-terms 锁定
+LoD Rune,LoD Rune,LoD 符文,LoD 符文,NEW,esr,locked,all,原版符文体系；r51-r83 单符文用编号 + 英文 + 中文符文；docs-terms 锁定
+Elemental Rune,Elemental Rune,元素符文,元素符文,NEW,esr,locked,all,概念符文体系；r50/r84-r97 单符文用单字 + 空格 + 符文；docs-terms 锁定
+Moo Moo Farm,The Secret Cow Level,神秘的奶牛关,神秘的奶牛关,NEW,official,locked,key,官方 levels Moo Moo Farm=神秘的奶牛关；docs/zhCN 与插件统一
+To The Moo Moo Farm,To The Secret Cow Level,前往神秘的奶牛关,前往神秘的奶牛关,NEW,official,locked,key,官方 levels To The Moo Moo Farm=前往神秘的奶牛关
+StrSklTabItem1,%+d to Javelin and Spear Skills,%+d 标枪和长矛技能,%+d 标枪和长矛技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem2,%+d to Passive and Magic Skills,%+d 被动和魔法技能,%+d 被动和魔法技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem3,%+d to Bow and Crossbow Skills,%+d 弓和弩技能,%+d 弓和弩技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem6,%+d to Combat Skills,%+d 战斗技能,%+d 战斗技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem7,%+d to Poison and Bone Skills,%+d 毒素和白骨术,%+d 毒素和白骨术,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem11,%+d to Combat Skills,%+d 战斗技能,%+d 战斗技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem13,%+d to Cold Skills,%+d 冰系法术,%+d 冰系法术,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem14,%+d to Lightning Skills,%+d 雷系法术,%+d 雷系法术,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem15,%+d to Fire Skills,%+d 火系法术,%+d 火系法术,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem16,%+d to Summoning Skills,%+d 召唤技能,%+d 召唤技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem17,%+d to Shape Shifting Skills,%+d 变形技能,%+d 变形技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem22,+%d to Eldritch Skills,+%d 邪术技能,+%d 邪术技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem23,+%d to Chaos Skills,+%d 混沌技能,+%d 混沌技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+StrSklTabItem24,+%d to Demon Skills,+%d 恶魔技能,+%d 恶魔技能,SAME,official,locked,key,官方/ESR item-modifiers 技能分页名称
+skillsname61,Fire Mastery,火系精通,火系精通,SAME,official,locked,key,官方/ESR skills Fire Mastery=火系精通；禁止火焰专精
+skillname63,Lightning Mastery,雷系精通,雷系精通,SAME,official,locked,key,官方/ESR skills Lightning Mastery=雷系精通；禁止闪电专精
+skillname65,Cold Mastery,冰系精通,冰系精通,SAME,official,locked,key,官方/ESR skills Cold Mastery=冰系精通；禁止冰寒专精
+skillname11,Cold Arrow,冰霜箭,冰霜箭,SAME,official,locked,key,官方/ESR skills Cold Arrow=冰霜箭；禁止冷霜箭
+of Cold Arrows,of Cold Arrow,冰霜箭之,冰霜箭之,SAME,official,locked,key,官方/ESR item-nameaffixes of Cold Arrow=冰霜箭之
+ModStr5m,Cold Absorb %+d%%,冰霜伤害吸收 %+d%%,冰霜伤害吸收 %+d%%,SAME,official,locked,key,官方/ESR ModStr5m=冰霜伤害吸收 %+d%%
+ModStr5v,%+d%% to Maximum Cold Resist,%+d%% 冰霜抗性上限,%+d%% 冰霜抗性上限,SAME,official,locked,key,官方/ESR ModStr5v=冰霜抗性上限
+ModStr4b,Half Freeze Duration,冻结时间减半,冻结时间减半,SAME,official,locked,key,官方/ESR ModStr4b=冻结时间减半
+ModStr3i,%+d to Fire Skills,%+d 火焰技能,%+d 火焰技能,SAME,official,locked,key,官方/ESR ModStr3i=火焰技能
+ModStr3k,%+d to All Skills,%+d 所有技能,%+d 所有技能,SAME,official,locked,key,官方/ESR ModStr3k=所有技能
+strModColdDamage,%+d cold damage,%+d 冰霜伤害,%+d 冰霜伤害,SAME,official,locked,key,官方/ESR strModColdDamage=冰霜伤害
+jew,Jewel,珠宝,珠宝,SAME,official,locked,key,官方 item-names jew=珠宝
+rin,Ring,戒指,戒指,SAME,official,locked,key,官方 item-names rin=戒指
+Worldstone Shard,Worldstone Shard,世界之石碎片,世界之石碎片,NEW,esr,locked,key,ESR item-names Worldstone Shard=世界之石碎片
+Dragon Stone,Dragon Stone,龙石,龙石,NEW,esr,locked,all,ESR item-modifiers MaterialUpgrade_ddd/vvv=Dragon Stone=龙石
