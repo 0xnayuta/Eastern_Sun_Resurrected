@@ -231,7 +231,7 @@ python tools/i18n_wiki_check.py
 - 术语映射见 `i18n/docs-terms.csv`（`enUS,zhCN,old_zhCN,en_regex,en_exclude,status,note`）；`en_regex`/`en_exclude` 按英文上下文匹配多义词，`status` 区分 `locked` 与 `provisional`，`note` 记录游戏 Key 与依据；禁止对中文做全局替换。
 - 需记录文件哈希/行数/编码基线时，加 `--write-baseline <csv>`，例如 `python tools/i18n_docs_check.py --write-baseline i18n/reports/docs-baseline.csv` 与 `python tools/i18n_wiki_check.py --write-baseline i18n/reports/wiki-baseline.csv`；基线 CSV 为生成产物，不入库。
 - 已核实 `cube-wiki-data.txt` 来自插件在线配方页解析（628 条 `LINE R`），不是 `cubemain.txt` 全量（20421 条启用配方）；审计以英文基准逐行校验结构、控制符、配方数量与格式，不将 `cubemain.txt` 行数当作期望值。Phase 3 W2 补充代码级交叉核对：628 条英文/中文逐行一致，控制符、颜色码与组件数 628/628 一致；按输入材料族可自动匹配 `cubemain.txt` 407/628（Legacy Craft 36/36、Tinker 9/9、D-Stone 67/92、Sockets 25/31、Secret 67/97 等），其余 221 条为网站汇总型/带条件或替代输入的展示条目，不能按单条 `cubemain.txt` 行一一对应；未发现需改译的输入/输出代码冲突。
-- 当前 Phase 3 W2 基线（2026-12-29）：docs 为 0 error、3419 warning（`old_term` 3329、`number_mismatch` 73、`link_anchor_missing` 14、`link_target_missing` 3；D1/D2/D3 已完成页面除既有上游链接警告外均为 0，D3 十一页 0 warning）；wiki 为 0 error、16168 warning（`old_term` 14239、`rune_name` 1171、`untranslated_english` 678、`block_column_drift` 80；`ui-strings.txt` 与 `cube-wiki-data.txt` 均 0 warning，`wiki-data.txt` 待 W3）。审计脚本默认不因 error 返回非零；`--strict` 可用于 CI 式检查。
+- 当前 Phase 3 W3 基线（2026-12-29）：docs 为 0 error、3419 warning（`old_term` 3329、`number_mismatch` 73、`link_anchor_missing` 14、`link_target_missing` 3；D1/D2/D3 已完成页面除既有上游链接警告外均为 0，D3 十一页 0 warning）；wiki 为 0 error、0 warning（`wiki-data.txt`、`cube-wiki-data.txt`、`ui-strings.txt` 均 0 error/0 warning）。`wiki-data.txt` 共 112,923 行、17 页：15 个由网站页面重建的页面按 `locale_align` 节点对齐规则使用 `docs/zhCN` 生成，welcome 手工校正，ias-calculator 通过 `ui-strings.txt` 与页面内文本校正；17 个 PAGE 不变，ENTRY 150、BLOCK 4627 与当前持平，颜色码 112,057 个、`\x1e` 6,446 个、`\x1f` 146,940 个与英文基准一致。审计脚本默认不因 error 返回非零；`--strict` 可用于 CI 式检查。
 
 ### 数据表引用审计
 
@@ -431,6 +431,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | Phase 2 D3 | 修正 `index.html`、`installation_guide.html`、`ias-calculator.html`（标签与插件 `ui-strings.txt` 对齐，Faster Cast Rate 保留锁定术语“更快速施法”）、`skill_information.htm`、`weapon_mastery.html`、`kill_ledger.htm`、`endgame_maps.htm`、`Eastern Sun Resurrected Maps.html`、`ascendancies.htm`、`specializations.htm`、`drop-finder.html` 的术语、漏译、数字、标点与空格；`drop-finder.html` 的 `DF_UI` 与 `DF_NAMES` 物品名按游戏 strings 同步；`docs-terms.csv` 的 Chipped 旧译正则排除 `碎宝石`（Crushed Gem）误报；docs 审计 warning 3805→3419，D3 十一页 0 warning |
 | Phase 3 W1 | 修正 `d2rloader/plugins/esr-wiki-overlay/locales/zhCN/ui-strings.txt`（329 行）的术语与样式：优惠券→兑换券、护身符→护符、God/Heaven/Null Rune 统一为“神 符文/天 符文/空 符文”、6 处合成→重塑/放入魔盒、Faster Cast Rate→更快速施法、Exceptional→优异、Superior→精良、Blemished ingredients→莹润的材料、Knuckle→指拳、Act→幕、Hands→持握，对齐 `docs/zhCN/ias-calculator.html` 文案；wiki 审计 warning 16681→16676，`ui-strings.txt` 0 warning |
 | Phase 3 W2 | 修正 `d2rloader/plugins/esr-wiki-overlay/locales/zhCN/cube-wiki-data.txt`（981 行、628 条 `LINE R`）：优惠券、十字弓、方块、护身符等旧译与符文名/未译英文、套装底材转换名称、贴纸/随机牌/钵金/堕落/机率统一；保留锁定术语“城镇传送卷轴”（6 处均对应 cubemain `tsc`）与“合成”（Craft 语境）；628 条控制符、颜色码与组件数不变；wiki 审计 warning 16676→16168，`cube-wiki-data.txt` 0 error/0 warning；`cubemain.txt` 输入材料族匹配 407/628，其余为网站汇总型条目 |
+| Phase 3 W3 | 重建 `d2rloader/plugins/esr-wiki-overlay/locales/zhCN/wiki-data.txt`（112,923 行、17 页）：15 个网站页面按 `locale_align` 节点对齐规则使用 `docs/zhCN` 生成，welcome 手工校正，ias-calculator 通过 `ui-strings.txt` 与页面文本校正；旧译、符文名、未译英文与混合英文清理，17 个 PAGE 不变，ENTRY/BLOCK 计数持平，颜色码与控制符计数不变；wiki 审计 warning 16168→0，三文件 0 error/0 warning |
 
 ### 剩余
 
@@ -440,4 +441,4 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 - P4 全量语义审阅（约 1700 条长描述），当前仅抽样。
 - 外部引用扫描已覆盖 `s01`–`s96`；`item-names` 中仍有底材英文（如 `NM`、`II`、`TP`）属缩写，保留。
 - 审阅表 6899 行待人工过一遍，优先看 `latin`、`num`、`banned` 标记。
-- 按 D2→D3 修正 `docs/zhCN/` 剩余旧译（Phase 1 结构同步、Phase 2 D1/D2/D3 已完成）；按 W3 同步插件 `locales/zhCN/` 三文件（Phase 3 W1 `ui-strings.txt`、W2 `cube-wiki-data.txt` 已完成，`wiki-data.txt` 待 W3）。
+- 按 D2→D3 修正 `docs/zhCN/` 剩余旧译（Phase 1 结构同步、Phase 2 D1/D2/D3 已完成）；按 W3 同步插件 `locales/zhCN/` 三文件（Phase 3 W1 `ui-strings.txt`、W2 `cube-wiki-data.txt`、W3 `wiki-data.txt` 均已完成）。

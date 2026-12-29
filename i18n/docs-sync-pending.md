@@ -48,20 +48,20 @@
 
 ## 插件 wiki 文本（`d2rloader/plugins/esr-wiki-overlay/locales/zhCN/`）
 
-`esr-wiki-overlay` 的 `ui-strings.txt` 已在 Phase 3 W1 修正，`cube-wiki-data.txt` 已在 Phase 3 W2 修正（0 warning）；`wiki-data.txt` 仍使用旧译名，待 W3 同步；下表为剩余差异（`wiki-data`、`cube-wiki`、`ui-strings` 列保留 W2 后的计数）。
+`esr-wiki-overlay` 的 `ui-strings.txt`、`cube-wiki-data.txt`、`wiki-data.txt` 已分别在 Phase 3 W1/W2/W3 修正（`i18n_wiki_check.py` 0 error/0 warning）；下表为历史差异及完成后的计数。
 
 ### 兑换券（2026-12-28 已改游戏文本；W1 已修 `ui-strings.txt`）
 
 | wiki 旧文本 | 游戏内文本 | wiki-data.txt | cube-wiki-data.txt | ui-strings.txt |
 |---|---|---:|---:|---:|
-| 优惠券 | 兑换券 | 389 | 0 | 0 |
+| 优惠券 | 兑换券 | 0 | 0 | 0 |
 
 ### 十字弓与剥皮者之皮（2026-12-28 已改游戏文本）
 
 | wiki 旧文本 | 游戏内文本 | wiki-data.txt | cube-wiki-data.txt | ui-strings.txt |
 |---|---|---:|---:|---:|
-| 十字弓 | 弩 | 13 | 0 | 0 |
-| 剥皮者之皮 | 剥离者之皮 | 1 | 0 | 0 |
+| 十字弓 | 弩 | 0 | 0 | 0 |
+| 剥皮者之皮 | 剥离者之皮 | 0 | 0 | 0 |
 
 ### Phase 3 W2（`cube-wiki-data.txt` 已完成）
 
@@ -81,9 +81,13 @@
 | 贴纸 / 随机牌 / 钵金 / 堕落 / 机率 | 6 / 5 / 8 / 2 / 17 | 0 / 0 / 0 / 0 / 0 | → 贴花 / 野牌 / 额甲 / 腐化 / 几率 |
 | 套裝 | 41 | 0 | → 套装 |
 
+### Phase 3 W3（`wiki-data.txt` 已完成）
+
+`wiki-data.txt` 的 15 个网站页面按 `locale_align` 节点对齐规则从修正后的 `docs/zhCN` 重建，welcome 手工校正，ias-calculator 通过 `ui-strings.txt` 与页面文本校正。17 个 PAGE 不变，ENTRY 150、BLOCK 4627 计数与当前持平；颜色码、`\x1e`/`\x1f` 控制符及行/列结构均与英文基准一致。旧译、符文名、未译英文与混合英文已清理，`i18n_wiki_check.py` 由 16168 warning 降至 0。
+
 ### 新增底材与神话底材（2026-12-28 已改游戏文本）
 
-`docs/zhCN/` 的 `armors.htm`、`weapons.htm` 已在 Phase 2 D2 按游戏文本同步底材名与分类标签，并同步 `sets.htm`、`unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 中指向底材页的链接文本；下表 wiki 列仍待 W3 同步，本次未修改插件文本。
+`docs/zhCN/` 的 `armors.htm`、`weapons.htm` 已在 Phase 2 D2 按游戏文本同步底材名与分类标签，并同步 `sets.htm`、`unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 中指向底材页的链接文本；下表为 2026-12-28 对照记录（wiki 列保留当时计数），W3 已按 `docs/zhCN` 重生 `wiki-data.txt`，旧底材名是否残留取决于 `docs/zhCN` 对应页面。
 
 | Key | enUS | wiki 旧文本 | 游戏内新文本 | wiki-data | cube-wiki | ui-strings |
 |---|---|---|---|---:|---:|---:|
