@@ -93,12 +93,12 @@ Kick	踢
 Laying traps	放置陷阱
 Smite	盾牌重击
 Amazon	亚马逊
-Assassin	刺客
+Assassin	猎法者
 Barbarian	野蛮人
 Druid	德鲁伊
 Necromancer	死灵法师
 Paladin	圣骑士
-Sorceress	女法师
+Sorceress	巫师
 Warlock	术士
 Werewolf	狼人
 Werebear	熊人
@@ -106,8 +106,8 @@ Elemental Form	元素形态
 Amazon Bow	亚马逊弓
 Amazon Javelin	亚马逊标枪
 Amazon Spear	亚马逊长矛
-Assassin 1H Katana	刺客单手太刀
-Assassin 2H Katana	刺客双手太刀
+Assassin 1H Katana	猎法者单手太刀
+Assassin 2H Katana	猎法者双手太刀
 Axe	斧
 Barbarian Javs	野蛮人标枪
 Bow	弓
@@ -130,7 +130,7 @@ Paladin Sword	圣骑士剑
 Polearm	长柄武器
 Scepter	权杖
 Shuriken	手里剑
-Sorceress Mana Blade	女法师法力之刃
+Sorceress Mana Blade	巫师法力之刃
 Spear	长矛
 Staff	法杖
 Sword	剑
@@ -168,9 +168,9 @@ Everything you wear, weapon included. Pooled and diminished together.	你穿戴�
 Increased attack speed on the main-hand weapon, sockets included.	主手武器的攻击速度提升，包含镶嵌孔内的部分。
 Only Whirlwind, Frenzy and charge-up strikes use both hands.	只有旋风斩、狂乱连击和蓄力攻击会使用双手。
 Pick a main hand first.	请先选择主手。
-The Assassin dual wields claws only.	刺客只能用爪双持。
+The Assassin dual wields claws only.	猎法者只能用爪双持。
 The Barbarian can pair any one-handed weapon, and two-handed swords.	野蛮人可以搭配任意单手武器以及双手剑。
-Only the Barbarian and the Assassin dual wield.	只有野蛮人和刺客可以双持。
+Only the Barbarian and the Assassin dual wield.	只有野蛮人和猎法者可以双持。
 Leave empty to swing one weapon.	留空则只挥动一把武器。
 Each hand is timed on its own weapon, the two intervals averaged rounding up. Each strike lands one hit per weapon.	每只手按各自的武器计时，两个间隔向上取整后取平均。每次攻击每把武器命中一次。
 Each hand is read on its own weapon’s stats and the two rates are averaged.	每只手按各自武器的属性读取，两个速度取平均。
@@ -304,18 +304,18 @@ To craft combine the following in the Horadric Cube	制作时，请将以下物�
 a corresponding Magic base item	一件对应的魔法底材
 Your hits apply a 3% physical resist debuff for every 2% of enemy's	你的攻击每对应敌人当前生命的 2%，就施加 3% 的物理抗性降低。
 current life. Enemies you hit that are below 20% life die instantly	被你攻击且生命低于 20% 的敌人会立即死亡
-Assassin 1H Katana Prefixes	刺客单手太刀 前缀
-Assassin 1H Katana Prefixes (131)	刺客单手太刀 前缀（131）
-Assassin 1H Katana Suffixes	刺客单手太刀 后缀
-Assassin 1H Katana Suffixes (241)	刺客单手太刀 后缀（241）
-Assassin 1H Katana Superior	刺客单手太刀 精良
-Assassin 1H Katana Superior (31)	刺客单手太刀 精良（31）
-Assassin 2H Katana Prefixes	刺客双手太刀 前缀
-Assassin 2H Katana Prefixes (143)	刺客双手太刀 前缀（143）
-Assassin 2H Katana Suffixes	刺客双手太刀 后缀
-Assassin 2H Katana Suffixes (259)	刺客双手太刀 后缀（259）
-Assassin 2H Katana Superior	刺客双手太刀 精良
-Assassin 2H Katana Superior (31)	刺客双手太刀 精良（31）
+Assassin 1H Katana Prefixes	猎法者单手太刀 前缀
+Assassin 1H Katana Prefixes (131)	猎法者单手太刀 前缀（131）
+Assassin 1H Katana Suffixes	猎法者单手太刀 后缀
+Assassin 1H Katana Suffixes (241)	猎法者单手太刀 后缀（241）
+Assassin 1H Katana Superior	猎法者单手太刀 精良
+Assassin 1H Katana Superior (31)	猎法者单手太刀 精良（31）
+Assassin 2H Katana Prefixes	猎法者双手太刀 前缀
+Assassin 2H Katana Prefixes (143)	猎法者双手太刀 前缀（143）
+Assassin 2H Katana Suffixes	猎法者双手太刀 后缀
+Assassin 2H Katana Suffixes (259)	猎法者双手太刀 后缀（259）
+Assassin 2H Katana Superior	猎法者双手太刀 精良
+Assassin 2H Katana Superior (31)	猎法者双手太刀 精良（31）
 Melee Weapon (Excluded: Thrown Weapon)	近战武器（排除：投掷武器）
 Weapons / Gloves	武器 / 手套
 Weapons / Gloves:	武器 / 手套：
