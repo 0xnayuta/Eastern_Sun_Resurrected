@@ -243,26 +243,39 @@ Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同�
 - **神秘的奶牛关**：官方 `i18n/official/3.4.95041/levels.json` 的 `Moo Moo Farm`=`神秘的奶牛关`、`To The Moo Moo Farm`=`前往神秘的奶牛关`，ESR 字符串一致；`docs/zhCN`（Cube Recipes、Maps、drop-finder）与 `cube-wiki-data.txt` 已统一为 `神秘的奶牛关`，旧 `秘密牛关卡`/`秘密乳牛关` 清零。
 - **术语表补全**：`glossary.csv` 由 521 条增至 555 条（后续方案 B 补齐 24 个 `StrSklTabItem*` 条目后为 565 条；新增 `Kanji Rune`/`LoD Rune`/`Elemental Rune`、`Moo Moo Farm`/`To The Moo Moo Farm`、`StrSklTabItem*` 技能分页、3 个精通、`Cold Arrow`/`of Cold Arrows`、`Cold Absorb`/`Cold Resist`/`Half Freeze Duration`/`ModStr3i`/`ModStr3k`/`strModColdDamage`、`Jewel`/`Ring`/`Worldstone Shard`/`Dragon Stone`）；`docs-terms.csv` 由 73 条增至 91 条，登记上述旧译拦截规则。
 - **词缀前缀/后缀名称（已完成）**：`docs/zhCN/prefixes.htm`（7,717 行、302 个唯一前缀）与 `suffixes.htm`（14,947 行、307 个唯一后缀）按官方 `item-nameaffixes.json` 为主、ESR `item-nameaffixes.json` 为辅逐条统一；214 个前缀名、139 个后缀名目标发生变化，分别更新 5,091/5,218 行。`Eastern_Sun_Resurrected.mpq/data/local/lng/strings/item-nameaffixes.json` 同步修正 21 条（`Apprentice's`/`Death Master's` 及 19 条 `of ...`，含 `of Stun`→`击昏之`、`of Bone Spirit`→`骨灵之`、`of the Kraken`→`海怪之`）；`wiki-data.txt` 的 `item-affixes` 页同步 9,424 行名称，名称集合与 docs 一致。规则：普通形容词裸用、所有格加 `的`、`of ...` 后缀以 `之` 结尾；官方例外 `Lizard's`=蜥蜴及 `Acrobat's`/`Gymnast's`/`Athlete's`/`Nature's`/`Terra's`/`Gaea's` 的裸形容词官方值按官方保留；ESR 独有的 `Apprentice's`/`Death Master's` 改为 `学徒的`/`死亡大师的`。`of the Colossus`/`of the Kraken` 因官方同 enUS 条目 `of the Colossus1`/`of the Kraken1` 才给出“巨神之”/“海怪之”，ESR 按同 enUS 语义统一并登记 override；`docs-terms.csv` 的 `Emerald` 增加 `^Emerald$` 排除，避免官方词缀名 `翡翠` 被宝石术语规则误报。
-- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（仅既有链接缺口）；`i18n_wiki_check.py` 0 error/0 warning；`wiki-data.txt` 112,923 行/17 PAGE/150 ENTRY/4627 BLOCK，控制符 `6,446/146,940`、颜色码 `112,057` 不变；`cube-wiki-data.txt` 981 行/628 条 `LINE R`，控制符 `2,164/728`、颜色码 `634` 不变；docs HTML 标签/行数不变。
+- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（当时为 14 `link_anchor_missing` + 3 `link_target_missing`；3.4.02 合并后变为 14 `link_anchor_missing` + 3 `extra_zh_file`，见下节）；`i18n_wiki_check.py` 0 error/0 warning；`wiki-data.txt` 112,923 行/17 PAGE/150 ENTRY/4627 BLOCK，控制符 `6,446/146,940`、颜色码 `112,057` 不变；`cube-wiki-data.txt` 981 行/628 条 `LINE R`，控制符 `2,164/728`、颜色码 `634` 不变；docs HTML 标签/行数不变。
 
 ## 2026-12-30 技能分页方案 B 与 To 残留
 
 - **技能分页方案 B（界面完全统一）**：24 个 `StrSklTabItem*` 模板全部对齐官方 `SkillCategory*` 页签名（如 `标枪和长矛`、`被动和魔法`、`弓和十字弩`、`战斗精通`、`召唤`、`变形`、`元素`、`恶魔`、`邪术`、`混沌`）；`item-modifiers.json` 中 10 个值发生变化，`glossary.csv` 补齐 24 个条目，`overrides.csv` 登记 10 个偏离项。`docs/zhCN` 与插件同步技能分页名称；`Cold Skills` 的 docs 术语目标改为 `冰系法术`，旧译正则排除 `冰霜技能加成/伤害/法术`。
 - **技能模板空格**：`ItemModifierClassSkill`/`ItemModifierNonClassSkill` 恢复官方 `%+d 至%s %s`/`%+d 至%s`，移除已无必要的旧空格 override。
 - **To 与技能名残留**：`docs/zhCN` 中 `+X To <技能>` 与 `+(...) to <技能>` 统一为 `至<技能>`；`To Random <Class> Skill` 统一为 `随机<Class>技能`；保留 `To 符文` 符文标签。`召唤技能` 按语境统一为死灵法师 `召唤术`、德鲁伊 `召唤`；`钢铁魔像` 在物品/技能语境改为 `钢铁傀儡`，`drop-finder.html` 的怪物列表保留。
-- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（仅既有链接缺口）；`i18n_wiki_check.py` 0 error/0 warning；`wiki-data.txt` 112,923 行/17 PAGE/150 ENTRY/4627 BLOCK，`cube-wiki-data.txt` 981 行/628 条 `LINE R`；docs HTML 标签/行数不变。
+- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（合并 3.4.02 前的 17 条均为链接缺口；合并后构成见下节）；`i18n_wiki_check.py` 0 error/0 warning；`wiki-data.txt` 112,923 行/17 PAGE/150 ENTRY/4627 BLOCK，`cube-wiki-data.txt` 981 行/628 条 `LINE R`；docs HTML 标签/行数不变。
+
+## 2026-12-30 吸收上游 3.4.02
+
+- **合并范围**：`upstream/main` 的 `556c6ddb`（3.4.02）、`92224528`（插件 DLL 重建）、`6eae0284`（wiki overlay 元数据）以 merge commit `d6e0e684` 吸收；合并基线为 `fe15d22c`（3.4.01），本分支此前 139 个提交保留。
+- **冲突解决**：`docs/zhCN/runewords.htm`、`docs/zhCN/unique_others.htm`、`docs/zhCN/unique_weapons.htm` 三文件保留本分支译文与术语，吸收上游 `Unknown Skill` 移除、`Headstriker` 昏迷固定 2 秒与 `Lady's Leather Collar` 远程多重箭触发文案；`skills.json`（`abyssknightpoisonnovadamage` 改为 `Average Poison Burst Damage`/`平均毒素爆发伤害`）与 `docs/zhCN/drop-finder.html`（`dropfinder-data.js` 版本哈希）自动合并。同步 `wiki-data.txt` 的 `女主人的皮革项圈` 行为 `有 10% 几率在远程攻击时施放 45 级的 多重箭`。
+- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（14 `link_anchor_missing`、3 `extra_zh_file`）；`i18n_wiki_check.py` 0 error/0 warning；21 个 JSON 可解析；`git diff --check` 通过。
+
+### 上游删除的三个 docs 页面调查
+
+- `docs/anointments.htm`、`docs/corruptions.htm`：旧版独立页面（最后更新 `ac046b55` 3.2.19），结构与新版 docs 不同，引用缺失的 `../styles.css`；其内容已由 `docs/special_crafting_outcomes.htm` 的 `#corruptions`/`#anointments` 章节承载，`Eastern Sun Resurrected Cube Recipes.html` 的链接也指向该页锚点。英文根目录页面无任何当前页面链接，仅旧页之间互相引用，属于已被合并页面取代的遗留页。
+- `docs/changelogs.html`：旧版更新日志（最后更新 `306ded8c` 3.2.02），内容停留在旧版本；上游改以 `patchnotes/*.md`（含 `patchnotes/3.4.02.md`）维护更新说明，docs 首页未链接该页。
+- **简中侧现状**：`docs/zhCN/anointments.htm`、`docs/zhCN/corruptions.htm` 在 `upstream/main` 中仍存在但同样停留在旧版；`docs/zhCN/changelogs.html` 为本分支 `3f63e56f` 补译的页面，上游无对应中文页。合并后英文根目录页面缺失，审计将三者计为 3 条 `extra_zh_file` warning。
+- **建议**：经确认后删除这三个简中遗留页，与上游清理保持一致并消除 3 条 warning；`docs/zhCN/special_crafting_outcomes.htm` 已包含“腐化结果”“涂油结果”章节，不会丢失当前有效内容。若仍需保留中文更新日志，可单独保留 `changelogs.html` 并接受 1 条 warning，但不建议维护旧版日志。
 
 ## 未完成 / 待确认
 
-### docs/zhCN 剩余审计项（Phase 4 修复后：0 error / 17 warning）
+### docs/zhCN 剩余审计项（吸收 3.4.02 后：0 error / 17 warning）
 
-- `anointments.htm`、`changelogs.html`、`corruptions.htm`：各 1 条 `link_target_missing`，引用 `../styles.css`；英文上游同名页面同样缺失该目标，属既有结构缺口。
+- `anointments.htm`、`changelogs.html`、`corruptions.htm`：各 1 条 `extra_zh_file`；上游 3.4.02 已删除英文根目录同名页面，简中页暂保留，待确认是否按上述建议清理。
 - `unique_weapons.htm`：14 条 `link_anchor_missing`（`weapons.htm#aq2` 7 条、`#cq2` 7 条）；英文上游同样缺少对应锚点，保留为既有结构缺口。
 
 ### 底材用词与插件重跑
 
 - `docs/zhCN/unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 的历史底材旧称已清理；`wiki-data.txt` 剩余 4 处 `平衡斧` 赌博提示（见上表注）待确认对应 `bal`（平衡飞斧）或 `0b6`（平衡小斧）后处理。
-- `d2rloader/` 为指向仓库的 NTFS junction；插件文件保存后已同步到游戏目录，仍需重启游戏并在离线模式检查 `welcome`、`runes`、`cube`、`uniques` 页面，以及词缀筛选/描述、术士装备提示（`%+d 术士技能等级`）和 `item-nameaffixes` 修正后的名称。
+- `d2rloader/` 为指向仓库的 NTFS junction；插件文件保存后已同步到游戏目录，仍需重启游戏并在离线模式检查 `welcome`、`runes`、`cube`、`uniques` 页面，以及词缀筛选/描述、术士装备提示（`%+d 术士技能等级`）、`item-nameaffixes` 修正后的名称与 3.4.02 物品触发文案。
 
 ## 处理约定
 
