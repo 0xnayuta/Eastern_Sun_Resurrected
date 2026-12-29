@@ -2020,3 +2020,6 @@ item-runes.json,r82,按编号+英文+中文命名，便于识别与交易,accept
 item-runes.json,r83,按编号+英文+中文命名，便于识别与交易,accepted,,2026-12-27
 skills.json,StrSkillManaCostPerSecond,N1 标点与空格规范：全角冒号、数字与中文间空格，与 StrSkill34 一致,accepted,,2026-12-27
 item-modifiers.json,ModStr3m,官方“开创性伤口”措辞生硬，按 2026-12-29 评审改用“撕裂伤口”,accepted,,2026-12-29
+item-modifiers.json,ModStrge9,官方 3.4.95041 术士技能缺少“等级”，按 2026-12-29 评审统一为“术士技能等级”,accepted,,2026-12-29
+item-nameaffixes.json,of the Colossus,官方同 enUS 条目 of the Colossus1 为“巨神之”；ESR 按词缀 enUS 语义统一为“巨神之”,accepted,,2026-12-29
+item-nameaffixes.json,of the Kraken,官方同 enUS 条目 of the Kraken1 为“海怪之”；ESR 按词缀 enUS 语义统一为“海怪之”,accepted,,2026-12-29

@@ -45,7 +45,7 @@ Flawless,无瑕的,完美,\bFlawless\b,\bPerfect\b,locked,官方 item-gems 无�
 Perfect,完美的,完美(?!的|宝石),\bPerfect\b,Perfect Form,locked,官方 item-gems 完美的X；通用配方完美宝石允许
 Amethyst,紫宝石,紫水晶,\bAmethyst\b,,locked,官方 item-gems gcv=碎裂的紫宝石；禁止紫水晶
 Topaz,黄宝石,黄玉,\bTopaz\b,,locked,官方 item-gems gcy=碎裂的黄宝石；禁止黄玉
-Emerald,绿宝石,翡翠,\bEmerald\b,,locked,官方 item-gems gcg=碎裂的绿宝石；禁止翡翠
+Emerald,绿宝石,翡翠,\bEmerald\b,^Emerald$,locked,官方 item-gems gcg=碎裂的绿宝石；禁止翡翠；词缀名 Emerald=翡翠（item-nameaffixes），单独成块不报
 Skull (gem),头骨宝石,骷髅|头骨(?!宝石),(?:Chipped|Flawed|Blemished|Flawless|Perfect) Skull,,locked,官方 item-gems skc=碎裂的头骨宝石
 Terrorized / Terror Zone,恐惧区域,恐怖地带|恐惧地带,Terroriz\w*|Terror Zones?,,locked,官方 ui EnteringDesecratedLevelNotification=恐惧区域；禁止恐怖地带/恐惧地带
 Champion,勇士,冠军|精英,\bChampions?\b(?!'s)(?!\s+(?:Axe|Sword)),,locked,官方 item-nameaffixes Champion=[勇士]；物品名 Champion Axe/Sword=冠军斧/冠军剑
