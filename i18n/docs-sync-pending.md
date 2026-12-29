@@ -256,20 +256,19 @@ Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同�
 
 - **合并范围**：`upstream/main` 的 `556c6ddb`（3.4.02）、`92224528`（插件 DLL 重建）、`6eae0284`（wiki overlay 元数据）以 merge commit `d6e0e684` 吸收；合并基线为 `fe15d22c`（3.4.01），本分支此前 139 个提交保留。
 - **冲突解决**：`docs/zhCN/runewords.htm`、`docs/zhCN/unique_others.htm`、`docs/zhCN/unique_weapons.htm` 三文件保留本分支译文与术语，吸收上游 `Unknown Skill` 移除、`Headstriker` 昏迷固定 2 秒与 `Lady's Leather Collar` 远程多重箭触发文案；`skills.json`（`abyssknightpoisonnovadamage` 改为 `Average Poison Burst Damage`/`平均毒素爆发伤害`）与 `docs/zhCN/drop-finder.html`（`dropfinder-data.js` 版本哈希）自动合并。同步 `wiki-data.txt` 的 `女主人的皮革项圈` 行为 `有 10% 几率在远程攻击时施放 45 级的 多重箭`。
-- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（14 `link_anchor_missing`、3 `extra_zh_file`）；`i18n_wiki_check.py` 0 error/0 warning；21 个 JSON 可解析；`git diff --check` 通过。
+- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（14 `link_anchor_missing`、3 `extra_zh_file`，删除三个简中遗留页后为 0 error/14 warning）；`i18n_wiki_check.py` 0 error/0 warning；21 个 JSON 可解析；`git diff --check` 通过。
 
 ### 上游删除的三个 docs 页面调查
 
 - `docs/anointments.htm`、`docs/corruptions.htm`：旧版独立页面（最后更新 `ac046b55` 3.2.19），结构与新版 docs 不同，引用缺失的 `../styles.css`；其内容已由 `docs/special_crafting_outcomes.htm` 的 `#corruptions`/`#anointments` 章节承载，`Eastern Sun Resurrected Cube Recipes.html` 的链接也指向该页锚点。英文根目录页面无任何当前页面链接，仅旧页之间互相引用，属于已被合并页面取代的遗留页。
 - `docs/changelogs.html`：旧版更新日志（最后更新 `306ded8c` 3.2.02），内容停留在旧版本；上游改以 `patchnotes/*.md`（含 `patchnotes/3.4.02.md`）维护更新说明，docs 首页未链接该页。
 - **简中侧现状**：`docs/zhCN/anointments.htm`、`docs/zhCN/corruptions.htm` 在 `upstream/main` 中仍存在但同样停留在旧版；`docs/zhCN/changelogs.html` 为本分支 `3f63e56f` 补译的页面，上游无对应中文页。合并后英文根目录页面缺失，审计将三者计为 3 条 `extra_zh_file` warning。
-- **建议**：经确认后删除这三个简中遗留页，与上游清理保持一致并消除 3 条 warning；`docs/zhCN/special_crafting_outcomes.htm` 已包含“腐化结果”“涂油结果”章节，不会丢失当前有效内容。若仍需保留中文更新日志，可单独保留 `changelogs.html` 并接受 1 条 warning，但不建议维护旧版日志。
+- **处理结果**：经用户确认，已删除 `docs/zhCN/anointments.htm`、`docs/zhCN/corruptions.htm`、`docs/zhCN/changelogs.html`；`docs/zhCN` 内无残留指向这三个页面的链接，`docs/zhCN/special_crafting_outcomes.htm` 保留“腐化结果”“涂油结果”章节。`i18n_docs_check.py` 由 0 error/17 warning 降为 0 error/14 warning（仅剩 14 条 `link_anchor_missing`）。
 
 ## 未完成 / 待确认
 
-### docs/zhCN 剩余审计项（吸收 3.4.02 后：0 error / 17 warning）
+### docs/zhCN 剩余审计项（删除三个简中遗留页后：0 error / 14 warning）
 
-- `anointments.htm`、`changelogs.html`、`corruptions.htm`：各 1 条 `extra_zh_file`；上游 3.4.02 已删除英文根目录同名页面，简中页暂保留，待确认是否按上述建议清理。
 - `unique_weapons.htm`：14 条 `link_anchor_missing`（`weapons.htm#aq2` 7 条、`#cq2` 7 条）；英文上游同样缺少对应锚点，保留为既有结构缺口。
 
 ### 底材用词与插件重跑
