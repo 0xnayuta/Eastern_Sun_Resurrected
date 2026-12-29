@@ -1,6 +1,6 @@
 # 文档与 Wiki 同步记录
 
-Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同步与 Phase 2 D1（Cube Recipes、gems、unique_armors、unique_weapons、runewords、sets）、D2（weapons、armors、prefixes、suffixes、quality_affixes、unique_mythicals、unique_others、special_crafting_outcomes、corruptions、anointments、vessel_of_souls）及 D3（index、installation_guide、ias-calculator、skill_information、weapon_mastery、kill_ledger、endgame_maps、Eastern Sun Resurrected Maps、ascendancies、specializations、drop-finder），并同步 sets、unique_armors、unique_weapons、unique_mythicals 的底材链接文本及 drop-finder 的 DF_NAMES 物品名。插件 `esr-wiki-overlay` 三个简中文件已完成 W1/W2/W3。各节标示 D1/D2/D3/W1/W2/W3 的条目均已修正；未完成项仅剩 `docs/zhCN/gemwords.htm`、既有上游链接缺口与部分历史底材用词待确认，见文末“未完成 / 待确认”。
+Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同步与 Phase 2 D1（Cube Recipes、gems、unique_armors、unique_weapons、runewords、sets）、D2（weapons、armors、prefixes、suffixes、quality_affixes、unique_mythicals、unique_others、special_crafting_outcomes、corruptions、anointments、vessel_of_souls）及 D3（index、installation_guide、ias-calculator、skill_information、weapon_mastery、kill_ledger、endgame_maps、Eastern Sun Resurrected Maps、ascendancies、specializations、drop-finder），并同步 sets、unique_armors、unique_weapons、unique_mythicals 的底材链接文本及 drop-finder 的 DF_NAMES 物品名。插件 `esr-wiki-overlay` 三个简中文件已完成 W1/W2/W3；`docs/zhCN/gemwords.htm` 已在 Phase 4 复查中修复。各节标示 D1/D2/D3/W1/W2/W3 的条目均已修正；未完成项仅剩既有上游链接缺口与部分历史底材用词待确认，见文末“未完成 / 待确认”。
 
 ## 符文名（`docs/zhCN/gems.htm`，D1 已完成）
 
@@ -217,11 +217,15 @@ Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同�
 | `nsw` | Nether Sword | 地狱之剑 | 幽冥剑 | 3 | 2 | 0 |
 | `m38` | Mythical Arreat's Hatchet | 神话亚瑞特之斧 | 神话亚瑞特的手斧 | 2 | 0 | 0 |
 
+### Phase 4 复查（已完成）
+
+- `docs/zhCN/gemwords.htm`：原 3419 条 warning（`old_term` 3329、`number_mismatch` 73）已全部修复；宝石品级/宝石名按官方 `item-gems`/`item-names`，属性术语按 `i18n/docs-terms.csv`，毒素伤害行按英文 `Adds X-Y Poison Damage to Attacks over N Seconds` 恢复数字顺序与持续时间。
+- `wiki-data.txt`：修复 W3 重建时 `BLOCK` 字段 6（“类型”筛选标签）回退为英文的问题；除国家名由 `ui-strings.txt` 本地化外，类型标签均为简中，17 PAGE/150 ENTRY/4627 BLOCK 及控制符/颜色码/行结构保持不变；`gemwords` 页面已按修正后的 `docs/zhCN/gemwords.htm` 重建。
+
 ## 未完成 / 待确认
 
-### docs/zhCN 剩余审计项（Phase 4 基线：0 error / 3419 warning）
+### docs/zhCN 剩余审计项（Phase 4 修复后：0 error / 17 warning）
 
-- `gemwords.htm`：`old_term` 3329、`number_mismatch` 73。该页未纳入 Phase 2 D1–D3 的翻译批次，仍含旧属性术语及毒素伤害数字显示问题；后续按 `i18n/docs-terms.csv` 与游戏 `strings` 统一处理。
 - `anointments.htm`、`changelogs.html`、`corruptions.htm`：各 1 条 `link_target_missing`，引用 `../styles.css`；英文上游同名页面同样缺失该目标，属既有结构缺口。
 - `unique_weapons.htm`：14 条 `link_anchor_missing`（`weapons.htm#aq2` 7 条、`#cq2` 7 条）；英文上游同样缺少对应锚点，保留为既有结构缺口。
 
