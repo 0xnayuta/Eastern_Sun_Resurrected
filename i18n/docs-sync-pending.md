@@ -6,7 +6,7 @@ Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同�
 
 - **职业与进阶职业**：按官方 `i18n/official/3.4.95041/` 与游戏 `AscendancyName*` 统一 15 个进阶职业名；升华石物品名按同一词根修正（剑术大师升华石、血魔法师升华石、铁矢升华石、破命者升华石、法力守望者升华石、灵魂守望者升华石、造世者升华石、觉醒者升华石、游牧民升华石等）；`docs-terms.csv` 原 20 项 `provisional` 已全部锁定，`glossary.csv` 扩充至 521 条。
 - **Super Unique**：官方 3.4.95041 无 `Super Unique` 词条，ESR `strings` 也无对应 Key；`docs/zhCN` 与插件统一为“超级精英”（旧译“超级暗金”禁用）。
-- **Act 1–5**：官方 `ui.json`/`quests.json`/`presence-states.json` 用“第一幕–第五幕”，`levels.json` 的 `act1` 为“一幕”；确认中文词根为“幕”而非“章节”，`docs/zhCN` 与插件统一为“第 N 幕”（数字两侧空格）。
+- **Act 1–5**：官方 `ui.json`/`quests.json`/`presence-states.json` 用“第一幕–第五幕”，`levels.json` 的 `act1` 为“一幕”；确认中文词根为“幕”而非“章节”，`docs/zhCN` 与插件统一为“第某幕”（中文数字）。
 - **符文**：按 `item-runes.json` 与 `glossary.csv` 的 94 条锁定符文核对；`docs/zhCN` 与插件无旧符文名残留（旧 `I 符文`/`El 符文`/`月亮符文` 仅在 HTML `value`/`data-*` 内部筛选键中保留，避免破坏页面脚本）；`docs/zhCN` 的“汉字符文”改为“元素符文”，`暗金大符文` 改为“暗金巨型神符”，`套裝` 统一为“套装”。
 - **残留职业称谓**：官方无“女巫专属技能/女巫技能等级”这类第二译法；`item-modifiers.json` 的 `u38desc` 改为“巫师专属技能”，`docs/zhCN/Eastern Sun Resurrected Cube Recipes.html` 10 处与 `wiki-data.txt` 9 处“女巫技能等级”改为“巫师技能等级”；保留专名“女巫猎人”“女巫之眼”及怪物名。
 

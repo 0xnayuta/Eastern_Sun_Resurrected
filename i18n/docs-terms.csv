@@ -52,7 +52,7 @@ Champion,勇士,冠军|精英,\bChampions?\b(?!'s)(?!\s+(?:Axe|Sword)),,locked,�
 Minion,爪牙,仆从,\bMinions?\b,,locked,官方 monsters minion=爪牙；禁止仆从
 Herald,使者,,\bHeralds?\b,,locked,官方 ui DesecratedZoneUniqueSpawned=使者；怪物名 HeraldOfDoom=末日先驱不自动审计
 Super Unique,超级精英,超级暗金,Super ?Unique,,locked,官方 3.4.95041 无 Super Unique 条目；ESR strings 无对应 Key；docs/zhCN 与插件已统一为“超级精英”，锁定
-Act 1–5,第 N 幕,第 ?[1-5] ?章|第[一二三四五]章|第[1-5]幕|第[一二三四五]幕,\bAct [1-5]\b,,locked,官方 ui/quests/presence-states 用“第一幕–第五幕”，levels act1 为“一幕”；docs/zhCN 与插件统一为“第 N 幕”（数字两侧空格）
+Act 1–5,第一幕–第五幕,第 ?[1-5] ?[章幕]|第 ?[1-5](?:、[1-5])+ ?幕|第[一二三四五]章,\bAct [1-5]\b,,locked,官方 ui/quests/presence-states 用“第一幕–第五幕”，levels act1 为“一幕”；docs/zhCN 与插件统一为“第某幕”（中文数字）
 Craft,合成,,\bCraft\w*\b,,locked,Craft 语境保留合成/制作；Crafting Material=合成材料；不自动审计旧译
 Kanji Rune,假名符文,,,,locked,r01-r46 单符文用假名加空格（如 い 符文）；docs/zhCN 与插件已统一，单符文见 glossary r01-r46
 LoD Rune,LoD 符文,,,,locked,r51-r83 单符文用“编号 + 英文 + 中文符文”（如 1# El 艾尔符文）；docs/zhCN 与插件已统一，单符文见 glossary r51-r83

@@ -65,6 +65,7 @@ CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 COLOR_RE = re.compile(r"ÿc[0-9a-zA-Z;:@]")
 INTERNAL_CODE_RE = re.compile(r"[a-z0-9+\-_/]{1,8}")
 NUMERIC_RE = re.compile(r"(?<![A-Za-z0-9])\d+(?:[.,]\d+)*(?:-\d+(?:[.,]\d+)*)?%?(?![A-Za-z0-9])")
+CN_ACT_DIGITS = str.maketrans("一二三四五", "12345")
 PLACEHOLDER_RE = re.compile(r"\{[0-9]+\}|%%|%[0-9$+\-.]*[sdif]")
 
 
@@ -162,6 +163,12 @@ def numeric_tokens(text: str) -> Counter:
     """
     # LoD 符文编号前缀（如 1# El 艾尔符文）属于名称，不参与属性数字比对。
     normalized = re.sub(r"(?<![A-Za-z0-9])\d{1,2}#\s+(?=[A-Za-z])", "", text)
+    # 官方 Act 序数用中文数字（第一幕–第五幕），与英文 Act 1–5 归一后比较。
+    normalized = re.sub(
+        r"第([一二三四五](?:、[一二三四五])*)幕",
+        lambda m: "第" + m.group(1).translate(CN_ACT_DIGITS) + "幕",
+        normalized,
+    )
 
     def expand_unit(match: re.Match) -> str:
         number, unit = match.group(1), match.group(2).lower()
