@@ -151,7 +151,7 @@ python tools/i18n_glossary_sync.py --apply
 
 `overrides.csv` 与 `glossary.csv` 分工：前者是条目级证据（file + key + reason），后者是术语级决策，一个术语影响多条时只记一次。
 
-当前 453 条：`match` 为 NEW 255、SAME 168、DIFF 30；`decision` 为 esr 245、official 177、retranslate 31；`status` 为 locked 402、provisional 51。
+当前 489 条：`match` 为 NEW 269、SAME 190、DIFF 30；`decision` 为 esr 249、official 209、retranslate 31；`status` 为 locked 438、provisional 51。
 
 按 `note` 分类以 `glossary.csv` 当前内容为准，包含 ESR 新增底材、符文、技能名、UI 标签、状态名等分组。状态名以 `StrSkill*` 与 `monsters` 的短词条为来源；`Burning`、`Knockback` 等已由核心术语或词缀条目覆盖。
 
@@ -406,7 +406,7 @@ python tools/i18n_dedup.py --file commands.json --drop-id 25183 --apply
 | 固定值 `%%` | 20 条目、39 处改单 `%`，审计为 0 |
 | N1–N4 规范化 | 标点 721、空格 698、术语 307、新创词 11，规则幂等 |
 | 重复 Key | 内容相同 3 组、内容不同 1 组，按首条优先清理 |
-| `glossary.csv` | 453 条（locked 402、provisional 51），覆盖技能、UI、状态名、底材与符文，含 `decision` 列 |
+| `glossary.csv` | 489 条（locked 438、provisional 51），覆盖技能、UI、状态名、底材、符文、职业名与文档确认术语，含 `decision` 列 |
 | `official_only` 2877 | 全部为 mod 内容调整（改名 1197、删除 1680），不恢复 |
 | `esr_only` 5937 | 全部为 mod 新增，翻译由批次流程覆盖 |
 | 缺译核查 | `enUS` 非空而 `zhCN` 空：0 条 |

@@ -452,3 +452,39 @@ an2,ÿc4Unique Stone (eli),ÿc4独特之石（精英）,ÿc4独特之石（精�
 bcpn3,ÿc9Coupon (eli),ÿc9兑换券（精英）,ÿc9兑换券（精英）,NEW,esr,locked,key,ESR 兑换券标签；品质轴统一精英
 knuckle,Knuckle,指拳,指拳,SAME,official,locked,all,官方 item-names knuckle=指拳；禁止指虎
 as2,Knuckles,铁指套,铁指套,SAME,official,locked,key,官方 item-names as2；Knuckles=铁指套
+Amazon,Amazon,亚马逊,亚马逊,SAME,official,locked,key,官方 ui Amazon；职业名；docs/zhCN 与插件已统一
+Assassin,Assassin,猎法者,猎法者,SAME,official,locked,key,官方 ui Assassin；职业名；docs/zhCN 与插件已统一；物品专名 assas/刺客之匕等保留官方“刺客”
+Barbarian,Barbarian,野蛮人,野蛮人,SAME,official,locked,key,官方 ui Barbarian；职业名
+Druid,Druid,德鲁伊,德鲁伊,SAME,official,locked,key,官方 ui Druid；职业名
+Necromancer,Necromancer,死灵法师,死灵法师,SAME,official,locked,key,官方 ui Necromancer；职业名
+Paladin,Paladin,圣骑士,圣骑士,SAME,official,locked,key,官方 ui Paladin；职业名
+Sorceress,Sorceress,巫师,巫师,SAME,official,locked,key,官方 ui Sorceress；职业名；docs/zhCN 与插件已统一；物品/怪物专名中的 Witch/女巫不改
+Warlock,Warlock,术士,术士,SAME,official,locked,key,官方 ui Warlock；职业名
+Wirt's Leg,Wirt's Leg,怀特的腿,怀特的腿,SAME,official,locked,all,官方 item-names leg=怀特的腿
+Starter Pack,Starter Pack,新手礼包,新手礼包,NEW,esr,locked,all,ESR 新增 item-names ag8；官方无对应；docs/zhCN 与插件统一新手礼包
+Tome of Town Portal,Tome of Town Portal,城镇传送之书,城镇传送之书,SAME,official,locked,all,官方 item-names tbk/skills skillname220=城镇传送之书
+Scroll of Town Portal,Scroll of Town Portal,城镇传送卷轴,城镇传送卷轴,SAME,official,locked,all,官方 skills skillname219=城镇传送卷轴；item-names tsc 为快捷提示
+Tome of Identify,Tome of Identify,鉴定之书,鉴定之书,SAME,official,locked,all,官方 item-names ibk/skills skillname218=鉴定之书
+Scroll of Identify,Scroll of Identify,鉴定卷轴,鉴定卷轴,SAME,official,locked,all,官方 skills skillname217=鉴定卷轴；item-names isc 为快捷提示
+Mystical Tesseract,Mystical Tesseract,神秘超立方体,神秘超立方体,NEW,esr,locked,all,ESR 新增 item-names u43（带 ÿc@ 前缀）；官方基线无对应；非魔盒
+LootFilterSetRarity,Set,套装,套装,SAME,official,locked,key,官方 ui LootFilterSetRarity=套装；普通词义 settings 不审计
+Unique,Unique,暗金,暗金,SAME,official,locked,key,官方 ui Unique=暗金；普通词义 unique=独特不自动审计
+LootFilterRareRarity,Rare,稀有,稀有,SAME,official,locked,key,官方 ui LootFilterRareRarity=稀有
+LootFilterMagicRarity,Magic,魔法,魔法,SAME,official,locked,key,官方 ui LootFilterMagicRarity=魔法
+Item Quantity,Item Quantity,找到物品数量,找到物品数量,NEW,esr,locked,all,ESR item-modifiers itemquantity；官方基线无对应键；docs-terms 锁定
+Increased Attack Speed,Increased Attack Speed,提高攻击速度,提高攻击速度,NEW,official,locked,key,官方 ModStr4m=提高攻击速度；描述性短语另有“攻击速度增加”，不自动审计
+Enhanced Damage,Enhanced Damage,强化伤害,强化伤害,NEW,official,locked,key,官方 strModEnhancedDamage=强化伤害；描述性短语旧译待统一
+Chipped,Chipped,碎裂的,碎裂的,NEW,official,locked,key,官方 item-gems 碎裂的X；通用配方“碎裂宝石”简称保留，不自动审计
+Flawed,Flawed,有瑕疵的,有瑕疵的,NEW,official,locked,key,官方 item-gems 有瑕疵的X；禁止缺陷X/瑕疵X；配方/描述例外不自动审计
+Blemished,Blemished,莹润的,莹润的,NEW,esr,locked,all,ESR item-names gpv/skz=莹润的；官方基线无 Blemished 品级；禁止瑕疵的
+Flawless,Flawless,无瑕的,无瑕的,NEW,official,locked,key,官方 item-gems 无瑕的X；chinese-overlay/配方简称例外不自动审计
+Perfect,Perfect,完美的,完美的,NEW,official,locked,key,官方 item-gems 完美的X；通用配方“完美宝石”及完美平衡/形态等专名不自动审计
+Amethyst,Amethyst,紫宝石,紫宝石,SAME,official,locked,all,官方 item-names gcv/gsv=紫宝石；禁止紫水晶
+Topaz,Topaz,黄宝石,黄宝石,SAME,official,locked,all,官方 item-names gcy/gsy=黄宝石；禁止黄玉
+Emerald (gem),Emerald,绿宝石,绿宝石,SAME,official,locked,key,官方 item-names gcg/gsg=绿宝石；item-nameaffixes Emerald=翡翠为词缀专名，避免同 Key 冲突
+Skull (gem),Skull (gem),头骨宝石,头骨宝石,NEW,official,locked,all,官方 item-gems skc=碎裂的头骨宝石；与 item-nameaffixes Skull=颅骨区分
+Terrorized / Terror Zone,Terrorized / Terror Zone,恐惧区域,恐惧区域,NEW,official,locked,all,官方 ui EnteringDesecratedLevelNotification=恐惧区域；禁止恐怖地带/恐惧地带
+Champion,Champion,[勇士],[勇士],SAME,official,locked,key,官方 item-nameaffixes Champion=[勇士]；Champion Axe/Sword=冠军斧/冠军剑不自动审计
+minion,Minion,爪牙,爪牙,SAME,official,locked,key,官方 monsters minion=爪牙；禁止仆从
+Herald,Herald,使者,使者,NEW,official,locked,key,官方 ui DesecratedZoneUniqueSpawned=使者；HeraldOfChaos/HeraldOfDoom 为怪物专名，不自动审计
+Craft,Craft,合成,合成,NEW,official,locked,key,Craft 语境保留合成/制作；Crafting Material=合成材料；不自动审计旧译
