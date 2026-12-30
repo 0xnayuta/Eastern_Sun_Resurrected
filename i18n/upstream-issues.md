@@ -1,10 +1,10 @@
 # 上游数据与文本引用遗留项
 
-记录日期：2026-12-27；Phase 4 复核：2026-12-29
+记录日期：2026-12-27；Phase 4 复核：2026-12-29；3.4.02 合并后复核：2026-12-30
 检查对象：`Eastern_Sun_Resurrected.mpq/data/global/excel/*.txt` 与 `Eastern_Sun_Resurrected.mpq/data/local/lng/strings/*.json`  
 官方基线：`i18n/official/3.4.95041/`
 
-本文件只记录上游数据表与字符串表之间的引用关系，不修改数据表、`enUS` 或其他语言。游戏内文本仍以当前 `strings/*.json` 的 `zhCN` 为准。
+本文件只记录上游数据表与字符串表之间的引用关系，不修改数据表、`enUS` 或其他语言。游戏内文本仍以当前 `strings/*.json` 的 `zhCN` 为准。历史已完成项与 3.4.02 合并摘要见 `i18n/completed.md`。
 
 复现方式：
 
@@ -16,7 +16,7 @@ python tools/i18n_data_audit.py
 
 `file,field,row_key,value_key,status,official_file,official_enUS,official_zhCN,context,detail`
 
-当前审计共发现 **184 条缺失引用**（`missing` 178，`official_only` 6）。此前 4 项 `official_only`（`d33`、`ColossalSummit`、`ModStrMagMastery`、`StrSkillManaCostPerSecond`）已按官方基线补齐，见第 2 节。2026-12-29 Phase 4 复核运行 `python tools/i18n_data_audit.py`，结果仍为 184 条（`missing` 178、`official_only` 6）；职业名与标点的文本层修正不改变数据表引用。
+当前审计共发现 **184 条缺失引用**（`missing` 178，`official_only` 6）。此前 4 项 `official_only`（`d33`、`ColossalSummit`、`ModStrMagMastery`、`StrSkillManaCostPerSecond`）已按官方基线补齐，见第 2 节。2026-12-29 Phase 4 复核与 2026-12-30 合并 3.4.02 后复跑 `python tools/i18n_data_audit.py`，结果均为 184 条（`missing` 178、`official_only` 6）；职业名、标点与 3.4.02 文本层修正不改变数据表引用。
 
 | 数据表 | 字段 | 状态 | 行数 | 唯一 Key |
 |---|---|---|---:|---:|
@@ -204,7 +204,7 @@ python tools/i18n_data_audit.py
 4. 将本清单作为上游同步检查项：每次拉取上游后运行 `python tools/i18n_data_audit.py`，与当前结果（184 条：missing 178、official_only 6）对比；若上游补齐了缺失 Key，再按官方基线/术语表翻译。
 5. `Ascendancy Stone` 的 `ascendancystonedesc` 若上游未提供，需由上游补充英文原文后再翻译；本分支不自行发明物品描述。
 
-## 6. 储藏箱遗留数据：`ht1` / `ht2` / `ht3`（已处理）
+## 6. 储藏箱遗留数据：`ht1` / `ht2` / `ht3`（已处理，历史记录）
 
 `misc.txt` 第 1125–1127 行的 `ht1`（Diablo's Enhanced Horn）、`ht2`（Baal's Enhanced Eye）、`ht3`（Mephisto's Enhanced Brain）曾保留 `AdvancedStashStackable=1`、`*stash tab=materials`，但 `bankexpansionlayouthd.json`（桌面与手柄）没有对应 `AdvancedStashSlotWidget`。
 

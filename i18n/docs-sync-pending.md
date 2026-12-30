@@ -1,6 +1,6 @@
 # 文档与 Wiki 同步记录
 
-Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同步、Phase 2 D1—D3 与 Phase 4 复查；插件 `esr-wiki-overlay` 的 `ui-strings.txt`、`cube-wiki-data.txt`、`wiki-data.txt` 已完成 Phase 3 W1—W3 与 Phase 4 复查。复查内容：`docs/zhCN/gemwords.htm` 的 3419 条警告修复；`wiki-data.txt` 的 `BLOCK` 字段 6 类型标签回退修复；职业名称按官方 3.4.95041 校正（Sorceress→巫师、Assassin→猎法者，保留官方/现行物品名）；插件中文文本标点统一为全角；清理底材旧称。当前 docs 审计为 0 error / 17 warning（仅既有上游链接缺口），wiki 审计为 0 error / 0 warning；各节标示 D1/D2/D3/W1/W2/W3 的条目均已完成，剩余待确认项见文末“未完成 / 待确认”。
+当前状态（2026-12-30）：`docs/zhCN/` 已完成 Phase 1 结构同步、Phase 2 D1—D3 与 Phase 4 复查；插件 `esr-wiki-overlay` 的 `ui-strings.txt`、`cube-wiki-data.txt`、`wiki-data.txt` 已完成 Phase 3 W1—W3 与 Phase 4 复查；上游 `3.4.02` 已合并，三个遗留页已删除。docs 审计为 **0 error / 14 warning**（仅 `unique_weapons.htm` 14 条上游锚点缺失），wiki 审计为 **0 error / 0 warning**。各节历史完成记录与逐项细节见 `i18n/completed.md`，当前待确认项见文末“未完成 / 待确认”。
 
 ## 术语表与官方复核（2026-12-29 补充）
 
@@ -46,12 +46,12 @@ Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同�
 | 死亡符文 | 死 符文 | 同上 |
 | 火/水/木/金/土/天/神符文 | X 符文 | 单字后补空格 |
 
-## 赫拉迪姆魔盒（`docs/zhCN/` 多处；D1 已修正 Cube Recipes、unique_armors、unique_weapons，D2 已修正 anointments、special_crafting_outcomes，D3 已修正 drop-finder）
+## 赫拉迪姆魔盒（`docs/zhCN/` 多处；D1 已修正 Cube Recipes、unique_armors、unique_weapons，D2 已修正 special_crafting_outcomes，D3 已修正 drop-finder；原 `anointments.htm` 已于 2026-12-30 删除）
 
 | 文档文本 | 游戏内文本 | 位置示例 |
 |---|---|---|
 | 赫拉迪姆方块配方 | 赫拉迪姆魔盒配方 | `unique_armors.htm` |
-| 方块材料、方块试剂、放入方块 | 魔盒材料、魔盒试剂、放入魔盒 | `Eastern Sun Resurrected Cube Recipes.html`、`anointments.htm`、`special_crafting_outcomes.htm` |
+| 方块材料、方块试剂、放入方块 | 魔盒材料、魔盒试剂、放入魔盒 | `Eastern Sun Resurrected Cube Recipes.html`、`special_crafting_outcomes.htm` |
 
 `specializations.htm` 的“神秘超立方体”对应 Mystical Tesseract，非魔盒，无需改。
 
@@ -239,18 +239,18 @@ Phase 4 收尾状态（2026-12-29）：`docs/zhCN/` 已完成 Phase 1 结构同�
 
 - **神话底材副标题**：`wiki-data.txt` 的 `item-bases` 页有 61 条 `BLOCK` 行的第 3 字段仍为 `普通 mXX`，但第 5 字段已是 `Mythic`（筛选器正常显示为神话）。核查 `web_bases_live.cpp` 与英文基准：这是底材生成器/英文基准遗留的副标题 bug，不是有意设计；已将 61 条中文副标题统一为 `神话 mXX`，其余 17 个页面无同类字段。
 - **技能描述措辞（2026-12-29 复核改回 `技能等级`）**：官方 `i18n/official/3.4.95041/item-modifiers.json` 的 7 个旧职业均为 `%+d XXX技能等级`，仅 `ModStrge9`（术士）为 `+%d 术士技能`；按用户确认，将 ESR 模组、wiki、文档、插件统一为 `+X XXX技能等级`，官方基线保持只读不修改。ESR `item-modifiers.json` 的 `ModStrge9` 改为 `%+d 术士技能等级` 并登记 `overrides.csv`；同步 `docs/zhCN` 10 个页面、`wiki-data.txt` 9,804 行差异、`cube-wiki-data.txt` 17 行。保留 `职业技能等级`、`所有技能`、技能分页等官方独立表述。
-- **技能分页与精通/冰霜系术语**：按官方/ESR `item-modifiers.json` 与 `skills.json` 统一 `冰霜箭`（旧 `冷霜箭`/`冰寒之箭`）、`冰系精通`/`火系精通`/`雷系精通`（旧 `冰寒专精`/`火焰专精`/`闪电专精`）、`冰霜伤害`/`冰霜抗性`/`冰霜伤害吸收`/`冰霜法术`/`冰霜穿透`/`冰霜新星`/`冰霜涌动`/`冰霜烙印`、`冰冻高地`（旧 `寒冷高地`）；技能分页统一 `标枪和长矛技能`/`被动和魔法技能`/`弓和弩技能`/`毒素和白骨术`/`变形技能`；巫师三系分支统一 `火焰技能`/`冰霜技能`/`闪电技能`（第 214 行由误改的 `冰系法术` 回改为 `冰霜技能`）；`skills.json` 与 `item-modifiers.json` 同步残留 `冷霜箭`/`冰寒` 4 处。
+- **技能分页与精通/冰霜系术语**：按官方/ESR `item-modifiers.json` 与 `skills.json` 统一 `冰霜箭`（旧 `冷霜箭`/`冰寒之箭`）、`冰系精通`/`火系精通`/`雷系精通`（旧 `冰寒专精`/`火焰专精`/`闪电专精`）、`冰霜伤害`/`冰霜抗性`/`冰霜伤害吸收`/`冰霜法术`/`冰霜穿透`/`冰霜新星`/`冰霜涌动`/`冰霜烙印`、`冰冻高地`（旧 `寒冷高地`）；技能分页与巫师三系分支当时曾按旧页签名统一，2026-12-30 已按方案 B 统一为官方 `SkillCategory*` 名称（见下节），`冰霜技能` 等伤害描述保留；`skills.json` 与 `item-modifiers.json` 同步残留 `冷霜箭`/`冰寒` 4 处。
 - **神秘的奶牛关**：官方 `i18n/official/3.4.95041/levels.json` 的 `Moo Moo Farm`=`神秘的奶牛关`、`To The Moo Moo Farm`=`前往神秘的奶牛关`，ESR 字符串一致；`docs/zhCN`（Cube Recipes、Maps、drop-finder）与 `cube-wiki-data.txt` 已统一为 `神秘的奶牛关`，旧 `秘密牛关卡`/`秘密乳牛关` 清零。
 - **术语表补全**：`glossary.csv` 由 521 条增至 555 条（后续方案 B 补齐 24 个 `StrSklTabItem*` 条目后为 565 条；新增 `Kanji Rune`/`LoD Rune`/`Elemental Rune`、`Moo Moo Farm`/`To The Moo Moo Farm`、`StrSklTabItem*` 技能分页、3 个精通、`Cold Arrow`/`of Cold Arrows`、`Cold Absorb`/`Cold Resist`/`Half Freeze Duration`/`ModStr3i`/`ModStr3k`/`strModColdDamage`、`Jewel`/`Ring`/`Worldstone Shard`/`Dragon Stone`）；`docs-terms.csv` 由 73 条增至 91 条，登记上述旧译拦截规则。
 - **词缀前缀/后缀名称（已完成）**：`docs/zhCN/prefixes.htm`（7,717 行、302 个唯一前缀）与 `suffixes.htm`（14,947 行、307 个唯一后缀）按官方 `item-nameaffixes.json` 为主、ESR `item-nameaffixes.json` 为辅逐条统一；214 个前缀名、139 个后缀名目标发生变化，分别更新 5,091/5,218 行。`Eastern_Sun_Resurrected.mpq/data/local/lng/strings/item-nameaffixes.json` 同步修正 21 条（`Apprentice's`/`Death Master's` 及 19 条 `of ...`，含 `of Stun`→`击昏之`、`of Bone Spirit`→`骨灵之`、`of the Kraken`→`海怪之`）；`wiki-data.txt` 的 `item-affixes` 页同步 9,424 行名称，名称集合与 docs 一致。规则：普通形容词裸用、所有格加 `的`、`of ...` 后缀以 `之` 结尾；官方例外 `Lizard's`=蜥蜴及 `Acrobat's`/`Gymnast's`/`Athlete's`/`Nature's`/`Terra's`/`Gaea's` 的裸形容词官方值按官方保留；ESR 独有的 `Apprentice's`/`Death Master's` 改为 `学徒的`/`死亡大师的`。`of the Colossus`/`of the Kraken` 因官方同 enUS 条目 `of the Colossus1`/`of the Kraken1` 才给出“巨神之”/“海怪之”，ESR 按同 enUS 语义统一并登记 override；`docs-terms.csv` 的 `Emerald` 增加 `^Emerald$` 排除，避免官方词缀名 `翡翠` 被宝石术语规则误报。
-- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（当时为 14 `link_anchor_missing` + 3 `link_target_missing`；3.4.02 合并后变为 14 `link_anchor_missing` + 3 `extra_zh_file`，见下节）；`i18n_wiki_check.py` 0 error/0 warning；`wiki-data.txt` 112,923 行/17 PAGE/150 ENTRY/4627 BLOCK，控制符 `6,446/146,940`、颜色码 `112,057` 不变；`cube-wiki-data.txt` 981 行/628 条 `LINE R`，控制符 `2,164/728`、颜色码 `634` 不变；docs HTML 标签/行数不变。
+- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（当时为 14 `link_anchor_missing` + 3 `link_target_missing`；3.4.02 合并后曾为 14 + 3 `extra_zh_file`，删除遗留页后为 0 error/14 warning，见下节）；`i18n_wiki_check.py` 0 error/0 warning；`wiki-data.txt` 112,923 行/17 PAGE/150 ENTRY/4627 BLOCK，控制符 `6,446/146,940`、颜色码 `112,057` 不变；`cube-wiki-data.txt` 981 行/628 条 `LINE R`，控制符 `2,164/728`、颜色码 `634` 不变；docs HTML 标签/行数不变。
 
 ## 2026-12-30 技能分页方案 B 与 To 残留
 
 - **技能分页方案 B（界面完全统一）**：24 个 `StrSklTabItem*` 模板全部对齐官方 `SkillCategory*` 页签名（如 `标枪和长矛`、`被动和魔法`、`弓和十字弩`、`战斗精通`、`召唤`、`变形`、`元素`、`恶魔`、`邪术`、`混沌`）；`item-modifiers.json` 中 10 个值发生变化，`glossary.csv` 补齐 24 个条目，`overrides.csv` 登记 10 个偏离项。`docs/zhCN` 与插件同步技能分页名称；`Cold Skills` 的 docs 术语目标改为 `冰系法术`，旧译正则排除 `冰霜技能加成/伤害/法术`。
 - **技能模板空格**：`ItemModifierClassSkill`/`ItemModifierNonClassSkill` 恢复官方 `%+d 至%s %s`/`%+d 至%s`，移除已无必要的旧空格 override。
 - **To 与技能名残留**：`docs/zhCN` 中 `+X To <技能>` 与 `+(...) to <技能>` 统一为 `至<技能>`；`To Random <Class> Skill` 统一为 `随机<Class>技能`；保留 `To 符文` 符文标签。`召唤技能` 按语境统一为死灵法师 `召唤术`、德鲁伊 `召唤`；`钢铁魔像` 在物品/技能语境改为 `钢铁傀儡`，`drop-finder.html` 的怪物列表保留。
-- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（合并 3.4.02 前的 17 条均为链接缺口；合并后构成见下节）；`i18n_wiki_check.py` 0 error/0 warning；`wiki-data.txt` 112,923 行/17 PAGE/150 ENTRY/4627 BLOCK，`cube-wiki-data.txt` 981 行/628 条 `LINE R`；docs HTML 标签/行数不变。
+- **验证**：`i18n_check.py` 0 error/95 warning；`i18n_terms.py` 0 违规；`i18n_docs_check.py` 0 error/17 warning（合并 3.4.02 前为 14 `link_anchor_missing` + 3 `link_target_missing`；合并后曾为 14 + 3 `extra_zh_file`，删除遗留页后为 14 `link_anchor_missing`，见下节）；`i18n_wiki_check.py` 0 error/0 warning；`wiki-data.txt` 112,923 行/17 PAGE/150 ENTRY/4627 BLOCK，`cube-wiki-data.txt` 981 行/628 条 `LINE R`；docs HTML 标签/行数不变。
 
 ## 2026-12-30 吸收上游 3.4.02
 
