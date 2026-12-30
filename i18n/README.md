@@ -253,12 +253,12 @@ python tools/i18n_todo.py
 已完成工作见 `i18n/completed.md`。当前剩余：
 
 - 可选：`glossary.csv` 继续扩充怪物名、关卡名、词缀名。
-- 可选：`official_only` 条目按需抽查（主要为 mod 改名或删除），确认译文随新 Key 迁移。
-- 可选：`D2CommandFriendsRevokeDescription` 已在单机确认取首条，如需可在战网聊天再复核。
-- P4 全量语义审阅（约 1700 条长描述），当前仅抽样。
-- 外部引用扫描已覆盖 `s01`–`s96`；`item-names` 中仍有底材英文（如 `NM`、`II`、`TP`）属缩写，保留。
-- 审阅表 6899 行待人工过一遍，优先看 `latin`、`num`、`banned` 标记。
-- 文档 `unique_weapons.htm` 14 条上游锚点缺失、`wiki-data.txt` 4 处 `平衡斧` 旧赌博提示等待确认项见 `i18n/docs-sync-pending.md`；离线游戏验证已验证 `welcome`、`runes`、`cube`、`uniques` 页面，职业名、全角标点、词缀名称、技能分页、术士 `技能等级` 提示与 3.4.02 物品触发文案改动后需重启游戏复核。
+- 已核对：`official_only` 6 条均为 `disabled=1` 的 Sunder 护符，上游未启用前不补文本。
+- 已核对：`D2CommandFriendsRevokeDescription` 重复条目已删除，`commands.json` 仅保留官方首条；单机取首条已确认，无需再处理（如需可复核战网聊天）。
+- P4 语义审阅：`p4-sample-review.csv` 抽样 20 条（OK 8、MINOR 7、ISSUE 4、NOTE 1）；当前 `enUS` 不少于 120 字符的条目 1098 条，未逐条复核。
+- 外部引用扫描已覆盖 `s01`–`s96`；`item-names` 中 `NM`、`II`、`TP` 等底材英文属缩写，保留。
+- 审阅表 6899 行（item-modifiers 1504、item-names 3628、skills 1767），其中带标记 84 行（num 54、short 29、ph 1）；优先处理带标记行，其余可按抽样。
+- 文档 `unique_weapons.htm` 14 条上游锚点缺失（`weapons.htm` 无 `aq2`/`cq2` 锚点及箭袋底材段，英文上游同样缺失）；`wiki-data.txt` 4 处 `平衡斧` 已按英文 `Balanced Axe`/`bal` 统一为 `平衡飞斧`；离线游戏验证待用户重启后复核 `welcome`、`runes`、`cube`、`uniques` 页面及职业名、全角标点、词缀名称、技能分页、术士 `技能等级` 提示与 3.4.02 物品触发文案。
 
 ## 11. 相关文档
 

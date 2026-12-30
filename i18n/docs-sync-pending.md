@@ -94,7 +94,7 @@
 
 `wiki-data.txt` 的 15 个网站页面按 `locale_align` 节点对齐规则从修正后的 `docs/zhCN` 重建，welcome 手工校正，ias-calculator 通过 `ui-strings.txt` 与页面文本校正。17 个 PAGE 不变，ENTRY 150、BLOCK 4627 计数与当前持平；颜色码、`\x1e`/`\x1f` 控制符及行/列结构均与英文基准一致。旧译、符文名、未译英文与混合英文已清理，`i18n_wiki_check.py` 由 16168 warning 降至 0。
 
-### 新增底材与神话底材（游戏文本与底材页已完成；历史底材旧称已清理，余 4 处平衡斧提示待确认）
+### 新增底材与神话底材（游戏文本与底材页已完成；历史底材旧称已清理，4 处平衡斧提示已修正）
 
 `docs/zhCN/` 的 `armors.htm`、`weapons.htm` 已在 Phase 2 D2 按游戏文本同步底材名与分类标签，并同步 `sets.htm`、`unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 中指向底材页的链接文本。下表已按 2026-12-29 当前插件文件重新统计；`wiki-data`、`cube-wiki`、`ui-strings` 列为当前字面计数（包括新名称中的子串命中与仍为现行名称的底材，见下表后的说明）。D2 之后残留的 `斗蓬`、`灵魂之冠`、`军用盾牌`、`游侠靴子`、`泰坦靴子`、`荆棘盾牌`、`可怜的镰刀`、`黄铜拳套`、`伟大的权杖`、`部落斧`、`堡垒盾牌`、`仪式盾牌`、`神话古代碎片长矛`、`地狱之剑`、`刀剑` 已清理；`仪式匕首 (nrd)`、`天使权杖`（0gp）与`平衡斧` 等歧义项按上下文清理。
 
@@ -226,7 +226,7 @@
 | `nsw` | Nether Sword | 地狱之剑 | 幽冥剑 | 0 | 0 | 0 |
 | `m38` | Mythical Arreat's Hatchet | 神话亚瑞特之斧 | 神话亚瑞特的手斧 | 0 | 0 | 0 |
 
-> 注：余下非零项均为当前文件字面匹配：`费多拉`（费多拉帽）、`龙鳞`（龙鳞甲/龙鳞）、`链甲衫`（锁链甲衫）、`木棍`（橡木棍）、`铁手`（铁手甲）、`面甲`（护面甲等）、`天使权杖`（炽天使权杖）为子串命中；`重斧`（gax/p09）、`神圣权杖`（9ws/q17）、`仪式匕首`（0rd/m14）为另一现行名称；`铁卫` 为 `爱斯特龙的铁卫` 名称的一部分；`平衡斧` 仍为 wiki 中 4 处旧赌博提示（待确认对应 `bal` 或 `0b6` 后清理）。这些非零项不属于需要全局替换的旧称，保留以免误改现行名称。
+> 注：余下非零项均为当前文件字面匹配：`费多拉`（费多拉帽）、`龙鳞`（龙鳞甲/龙鳞）、`链甲衫`（锁链甲衫）、`木棍`（橡木棍）、`铁手`（铁手甲）、`面甲`（护面甲等）、`天使权杖`（炽天使权杖）为子串命中；`重斧`（gax/p09）、`神圣权杖`（9ws/q17）、`仪式匕首`（0rd/m14）为另一现行名称；`铁卫` 为 `爱斯特龙的铁卫` 名称的一部分；`平衡斧` 曾为 wiki 中 4 处旧赌博提示，已按英文 `Balanced Axe`/`bal` 统一为 `平衡飞斧`，不再残留。这些非零项不属于需要全局替换的旧称，保留以免误改现行名称。
 
 ### Phase 4 复查（已完成）
 
@@ -269,11 +269,11 @@
 
 ### docs/zhCN 剩余审计项（删除三个简中遗留页后：0 error / 14 warning）
 
-- `unique_weapons.htm`：14 条 `link_anchor_missing`（`weapons.htm#aq2` 7 条、`#cq2` 7 条）；英文上游同样缺少对应锚点，保留为既有结构缺口。
+- `unique_weapons.htm`：14 条 `link_anchor_missing`（`weapons.htm#aq2` 7 条、`#cq2` 7 条）。2026-12-30 深入复核：`docs/zhCN/weapons.htm` 与 `upstream/main:docs/weapons.htm` 均无 `aq2`/`cq2` 锚点，也没有 Bow/Crossbow Quiver 底材段；`unique_weapons.htm` 的 Bow Quiver 7 条与 Crossbow Quiver 7 条仍链接到这两个锚点。属英文上游结构缺口，无法仅改简中文本修复；建议上游补充箭袋底材段/锚点，或经授权同步修改链接目标。
 
 ### 底材用词与插件重跑
 
-- `docs/zhCN/unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 的历史底材旧称已清理；`wiki-data.txt` 剩余 4 处 `平衡斧` 赌博提示（见上表注）待确认对应 `bal`（平衡飞斧）或 `0b6`（平衡小斧）后处理。
+- `docs/zhCN/unique_armors.htm`、`unique_weapons.htm`、`unique_mythicals.htm` 的历史底材旧称已清理；`wiki-data.txt` 的 4 处 `平衡斧` 赌博提示已按英文 `Balanced Axe`/`bal` 统一为 `平衡飞斧`（`0b6` 为 `平衡小斧`，不受影响）。
 - `d2rloader/` 为指向仓库的 NTFS junction；插件文件保存后已同步到游戏目录，仍需重启游戏并在离线模式检查 `welcome`、`runes`、`cube`、`uniques` 页面，以及词缀筛选/描述、术士装备提示（`%+d 术士技能等级`）、`item-nameaffixes` 修正后的名称与 3.4.02 物品触发文案。
 
 ## 处理约定

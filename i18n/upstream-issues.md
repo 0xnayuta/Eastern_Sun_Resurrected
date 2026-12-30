@@ -203,6 +203,10 @@ python tools/i18n_data_audit.py
    - 其余 `monstats`/`magicsuffix`/`automagic`/`pettype` 在游戏内遇到后再补。
 4. 将本清单作为上游同步检查项：每次拉取上游后运行 `python tools/i18n_data_audit.py`，与当前结果（184 条：missing 178、official_only 6）对比；若上游补齐了缺失 Key，再按官方基线/术语表翻译。
 5. `Ascendancy Stone` 的 `ascendancystonedesc` 若上游未提供，需由上游补充英文原文后再翻译；本分支不自行发明物品描述。
+6. **2026-12-30 深入复核**：
+   - 高优先级可见候选：`skilldesc` 的 `lightningstrike3`（`Lightning Strike` 短/长描述；`skills.json` 仅有 `skillname34` 闪电攻击）、`physicaldamagewhilewwdesc`（`Fire Whirlwind`/`Magic Whirlwind` 的 `desctexta3`）；`misc` 的 `me1`–`me8`（`Magic Eraser`，`spawnable=1`，`type=cube`）、`ek2`（`Elixir of Skill2`，`spawnable=1`，`type=ques`）、`dmgaugdesc`（`cm7`/`cm7n`）、`ascendancystonedesc`（`ast`，`spawnable=1`）；`setitems` 三个 `Tyrael's ..._old`（`spawnable=1`，旧套装变体）；`pettype` 5 个 UI Key；`monstats` 5 个 `NameStr` 与 11 个 `DescStr`（均 `enabled=1`）；`magicsuffix` 的 `of Summon Aura`/`of Dummy` 与 `automagic` 的 `Axe Bonus`/`Faster Cast` 需上游确认是否可见。
+   - 低优先级/无需处理：`misc` 其余 35 个 `spawnable=0` Key（旧任务物品、6 件套、`md*`、`can5/6`、`rib`、`tkz` 等）；`automagic` 的 `null` 占位；`monstats` 的 `stancedancer*defunct`；`itemstatcost` 的 `ModStr3u2`/`ModStr3kSum`（未发现其他表引用）；`objects` 17 个名称多为内部占位；`The Perfect Cello`（`disabled=1`）；`Azurewrath_old`（旧版条目）；6 个 `official_only` Sunder 护符（`disabled=1`）。
+   - 建议：缺失 Key 的英文与中文原文由上游补齐；本分支只做 `zhCN` 校对，不凭推测新增；每次同步后重跑 `i18n_data_audit.py`，优先核对可见候选。
 
 ## 6. 储藏箱遗留数据：`ht1` / `ht2` / `ht3`（已处理，历史记录）
 
