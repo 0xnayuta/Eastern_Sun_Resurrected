@@ -93745,8 +93745,8 @@ LINE	S	ÿc3+15 力量
 LINE	S	ÿc3+15 敏捷
 LINE	S	ÿc3+40 生命
 BLOCK	1	矿工			Normal	投掷斧	12
-TAG	赌博物品：\n平衡斧 - 物品等级：16
-FIELD	基础	平衡斧
+TAG	赌博物品：\n平衡飞斧 - 物品等级：16
+FIELD	基础	平衡飞斧
 FIELD	需求等级	12
 IMG	items_weapon_axe_balanced_axe
 LINE	S	ÿc3+50-100% 强化伤害
@@ -93772,7 +93772,7 @@ LINE	S	ÿc3+50-150% 命中值加成
 LINE	S	ÿc3+200-300 命中值
 LINE	S	ÿc3+6-13% 敏捷加成
 BLOCK	1	牛头人之副手			Exceptional	投掷斧	32
-TAG	赌博物品：\n平衡斧 - 物品等级：41
+TAG	赌博物品：\n平衡飞斧 - 物品等级：41
 FIELD	基础	飞蝠斧
 FIELD	需求等级	32
 IMG	items_weapon_axe_hand_axe
@@ -93803,7 +93803,7 @@ LINE	S	ÿc3-30-击中使怪物防御 -20
 LINE	S	ÿc3+1-2 击中时获得 生命值
 NOTE	部落小斧变体
 BLOCK	1	赫法斯托的最后工程			Elite	投掷斧	67
-TAG	赌博物品：\n平衡斧 - 物品等级：80
+TAG	赌博物品：\n平衡飞斧 - 物品等级：80
 FIELD	基础	平衡小斧
 FIELD	需求等级	67
 IMG	items_weapon_axe_hand_axe
